@@ -2549,8 +2549,10 @@
  },
  "meta": {
   "weekly_reported": {
+   "alibaba:qwen-audio-3-1-live": "2026-11-28",
    "google:gemini-4-neon": "2026-11-21",
    "google:genie-4": "2026-11-21",
+   "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare": "2026-11-28",
    "openai:gpt-6-2+gpt-6-2-astra": "2026-11-21",
    "openai:gpt-6-2-sol": "2026-11-21",
    "openai:gpt-live-1-1": "2026-11-21"
