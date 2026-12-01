@@ -12,6 +12,12 @@
    "priority": "P2",
    "title": "Early outputs: Anthropic is A/B testing Claude Opus 5.6"
   },
+  "model:anthropic:claude-sonnet-4-5": {
+   "at": "2026-12-01T02:36:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Claude models page: Claude Sonnet 4.5  200K tokens 64K tokens $3 / MTok $15 / MTok"
+  },
   "model:google:gemini-3-6": {
    "at": "2026-11-19T22:22:21+00:00",
    "channel": "release",
@@ -174,6 +180,12 @@
    "priority": "P3",
    "title": "Form DEF 14A XAI CLO & Income Opportunities Fund For: 17 November By Investing.com - Investing.com India"
   },
+  "title:15 200k 3 4.5 64k claude models mtok page sonnet tokens": {
+   "at": "2026-12-01T02:36:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Claude models page: Claude Sonnet 4.5  200K tokens 64K tokens $3 / MTok $15 / MTok"
+  },
   "title:19th-century anthropic claims claude guardian he hypothesis mathematician prove riemann used": {
    "at": "2026-11-21T19:19:33+00:00",
    "channel": "digest",
@@ -335,6 +347,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic announces deprecation schedule for Claude Opus 4.5"
+  },
+  "title:4.8 claude opus": {
+   "at": "2026-12-01T02:36:51+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Claude Opus 4.8"
   },
   "title:40 after astra error faster gpt-6.2 hit limits openai patched pricing users": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -768,6 +786,12 @@
    "priority": "P2",
    "title": "Former xAI Founders Launch 'Time Portal' Historical Agent Search"
   },
+  "title:agentic enterprise netomi unlocks web": {
+   "at": "2026-12-01T02:36:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Netomi unlocks the agentic web for the enterprise"
+  },
   "title:agents ai barg builds clay gtm head jeff": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -1128,6 +1152,12 @@
    "priority": "P3",
    "title": "Anthropic's Claude Gains Scheduled Cloud Tasks"
   },
+  "title:anthropic claude controls memory prepares": {
+   "at": "2026-12-01T02:36:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Anthropic prepares new memory controls for Claude"
+  },
   "title:anthropic claude elevated errors models multiple resolves": {
    "at": "2026-11-25T08:34:38+00:00",
    "channel": "digest",
@@ -1301,6 +1331,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Claude Monthly Recap out of beta with cloud task integration"
+  },
+  "title:biz builds businesses coach cyber dots small smart": {
+   "at": "2026-12-01T02:36:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots"
   },
   "title:blue daybreak get started": {
    "at": "2026-11-20T03:31:17+00:00",
@@ -5310,6 +5346,12 @@
    "priority": "P2",
    "title": "How Intentful uses dots to make more time for growth"
   },
+  "url:https://openai.com/business/customer-stories/netomi-2026": {
+   "at": "2026-12-01T02:36:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Netomi unlocks the agentic web for the enterprise"
+  },
   "url:https://openai.com/business/customer-stories/revolut": {
    "at": "2026-11-17T14:39:48+00:00",
    "channel": "alerts",
@@ -5321,6 +5363,12 @@
    "channel": "release",
    "priority": "P1",
    "title": "GPT-6"
+  },
+  "url:https://openai.com/business/customer-stories/smart-biz-it-dots": {
+   "at": "2026-12-01T02:36:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots"
   },
   "url:https://openai.com/business/customer-stories/sumitomo-life": {
    "at": "2026-11-19T03:40:14+00:00",
@@ -5520,6 +5568,12 @@
    "priority": "P2",
    "title": "Anthropic announces deprecation schedule for Claude Opus 4.5"
   },
+  "url:https://platform.claude.com/docs/about-claude/models/overview": {
+   "at": "2026-12-01T02:36:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Claude models page: Claude Sonnet 4.5  200K tokens 64K tokens $3 / MTok $15 / MTok"
+  },
   "url:https://platform.claude.com/docs/about-claude/pricing": {
    "at": "2026-11-25T08:34:38+00:00",
    "channel": "digest",
@@ -5527,10 +5581,10 @@
    "title": "Claude Managed Agents pricing announced"
   },
   "url:https://platform.claude.com/docs/release-notes/overview": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic announces deprecation schedule for Claude Opus 4.5"
+   "at": "2026-12-01T02:36:51+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Claude Opus 4.8"
   },
   "url:https://platform.openai.com/docs/changelog": {
    "at": "2026-11-24T22:29:22+00:00",
@@ -5885,6 +5939,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic prepares Google Drive file browser for Claude"
+  },
+  "url:https://testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude": {
+   "at": "2026-12-01T02:36:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Anthropic prepares new memory controls for Claude"
   },
   "url:https://testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window": {
    "at": "2026-12-01T02:01:19+00:00",

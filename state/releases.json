@@ -1,6 +1,48 @@
 {
  "changes": [
   {
+   "at": "2026-12-01T02:36:50+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "GPT Image 1 mini",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "GPT Image 1 mini: details changed on OpenAI model catalog"
+  },
+  {
+   "at": "2026-12-01T02:36:50+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "chatgpt-image-latest",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "chatgpt-image-latest: details changed on OpenAI model catalog"
+  },
+  {
+   "at": "2026-12-01T02:36:50+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "GPT Image 1.5",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "GPT Image 1.5: details changed on OpenAI model catalog"
+  },
+  {
+   "at": "2026-12-01T02:36:50+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "anthropic",
+   "model": "claude-sonnet-4-5-20250929",
+   "sources": [
+    "Claude Platform release notes",
+    "Claude Platform release notes",
+    "Claude model deprecations"
+   ],
+   "title": "We’ve retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API."
+  },
+  {
    "at": "2026-11-24T23:11:45+00:00",
    "category": "PRODUCT_OR_FEATURE_ANNOUNCEMENT",
    "company": "google",
@@ -127,6 +169,106 @@
  "failures": {},
  "health": {},
  "history": {
+  "alibaba:glm-5-2": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists GLM-5.2 for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2026-06-13."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T02:36:50+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-01T02:36:50+00:00",
+   "id": "alibaba:glm-5-2",
+   "last_updated": "2026-12-01T02:36:50+00:00",
+   "model_ids": [
+    "ZHIPU/GLM-5.2"
+   ],
+   "model_name": "GLM 5.2",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=ZHIPU/GLM-5.2"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=ZHIPU/GLM-5.2",
+   "verification": "UNCONFIRMED"
+  },
+  "alibaba:glm-5-3": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists GLM-5.3 for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2026-08-14."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T02:36:50+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-01T02:36:50+00:00",
+   "id": "alibaba:glm-5-3",
+   "last_updated": "2026-12-01T02:36:50+00:00",
+   "model_ids": [
+    "ZHIPU/GLM-5.3"
+   ],
+   "model_name": "GLM 5.3",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=ZHIPU/GLM-5.3"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=ZHIPU/GLM-5.3",
+   "verification": "UNCONFIRMED"
+  },
   "alibaba:glm-5-3-prime": {
    "announcement_date": null,
    "availability_date": null,
@@ -175,6 +317,56 @@
    "previous_model": null,
    "priority": "P2",
    "source_url": "https://models.dev/?search=glm-5.3-prime",
+   "verification": "UNCONFIRMED"
+  },
+  "alibaba:kimi-k-3": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists Kimi K3 for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2026-07-16."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T02:36:50+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-01T02:36:50+00:00",
+   "id": "alibaba:kimi-k-3",
+   "last_updated": "2026-12-01T02:36:50+00:00",
+   "model_ids": [
+    "kimi/kimi-k3"
+   ],
+   "model_name": "Kimi K3",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=kimi/kimi-k3"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=kimi/kimi-k3",
    "verification": "UNCONFIRMED"
   },
   "alibaba:kimi-k-3-1-pro": {
@@ -635,6 +827,275 @@
    "priority": "P1",
    "source_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
    "verification": "OFFICIAL_CONFIRMED"
+  },
+  "alibaba:qwen-flash-character": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists Qwen Flash Character for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2026-01-13."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T02:36:50+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-01T02:36:50+00:00",
+   "id": "alibaba:qwen-flash-character",
+   "last_updated": "2026-12-01T02:36:50+00:00",
+   "model_ids": [
+    "qwen-flash-character"
+   ],
+   "model_name": "qwen-flash-character",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=qwen-flash-character"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=qwen-flash-character",
+   "verification": "UNCONFIRMED"
+  },
+  "alibaba:qwen-mt-flash": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists Qwen-MT Flash for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2025-11-11."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T02:36:50+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-01T02:36:50+00:00",
+   "id": "alibaba:qwen-mt-flash",
+   "last_updated": "2026-12-01T02:36:50+00:00",
+   "model_ids": [
+    "qwen-mt-flash"
+   ],
+   "model_name": "qwen-mt-flash",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=qwen-mt-flash"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=qwen-mt-flash",
+   "verification": "UNCONFIRMED"
+  },
+  "alibaba:qwen-mt-lite": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists Qwen-MT Lite for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2025-11-19."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T02:36:50+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-01T02:36:50+00:00",
+   "id": "alibaba:qwen-mt-lite",
+   "last_updated": "2026-12-01T02:36:50+00:00",
+   "model_ids": [
+    "qwen-mt-lite"
+   ],
+   "model_name": "qwen-mt-lite",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=qwen-mt-lite"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=qwen-mt-lite",
+   "verification": "UNCONFIRMED"
+  },
+  "alibaba:qwen-plus-character": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists Qwen Plus Character for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2026-01-30."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T02:36:50+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-01T02:36:50+00:00",
+   "id": "alibaba:qwen-plus-character",
+   "last_updated": "2026-12-01T02:36:50+00:00",
+   "model_ids": [
+    "qwen-plus-character"
+   ],
+   "model_name": "qwen-plus-character",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=qwen-plus-character"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=qwen-plus-character",
+   "verification": "UNCONFIRMED"
+  },
+  "anthropic:claude-opus-4-8@MAJOR_MODEL_UPGRADE:claude-opus-4-8": {
+   "announcement_date": "2026-11-30",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MAJOR_MODEL_UPGRADE",
+   "company": "anthropic",
+   "comparison_summary": "We’ve removed fast mode for Claude Opus 4.8.",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1096
+    ],
+    "notification": "anthropic:claude-opus-4-8@MAJOR_MODEL_UPGRADE:claude-opus-4-8|update|4c3fd981c2",
+    "receipt": {
+     "at": "2026-12-01T02:36:51+00:00",
+     "message_id": 1097,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-01T02:36:51+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "official update to an existing model"
+    ],
+    "text": "We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: \"fast\" now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove speed from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep speed: \"fast\" . See Migrating to Claude Opus 5.5 from Claude Opus 4.8 and Availability of fast mode ."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T02:36:50+00:00",
+     "note": "official update to an existing model",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "07c062a91bc7f352",
+    "f8e214c8586aebaa",
+    "f9b29aee35998e04",
+    "https://platform.claude.com/docs/release-notes/overview#fast-mode-claude-opus-4-8-removal"
+   ],
+   "first_detected": "2026-12-01T02:36:50+00:00",
+   "id": "anthropic:claude-opus-4-8@MAJOR_MODEL_UPGRADE:claude-opus-4-8",
+   "last_updated": "2026-12-01T02:36:51+00:00",
+   "model_ids": [
+    "claude-opus-4-8",
+    "Claude Opus 4.8"
+   ],
+   "model_name": "Claude Opus 4.8",
+   "official_sources": [
+    {
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal"
+    },
+    {
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal"
+    },
+    {
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P1",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal",
+   "verification": "OFFICIAL_UPDATE"
   },
   "anthropic:claude-opus-5-5": {
    "announcement_date": null,
@@ -2519,7 +2980,10 @@
   }
  },
  "index": {
+  "alibaba:glm-5-2": "alibaba:glm-5-2",
+  "alibaba:glm-5-3": "alibaba:glm-5-3",
   "alibaba:glm-5-3-prime": "alibaba:glm-5-3-prime",
+  "alibaba:kimi-k-3": "alibaba:kimi-k-3",
   "alibaba:kimi-k-3-1-pro": "alibaba:kimi-k-3-1-pro",
   "alibaba:kimi-k-3-1-pro-prime": "alibaba:kimi-k-3-1-pro-prime",
   "alibaba:macaron-v-1-1-coding-venti": "alibaba:macaron-v-1-1-coding-venti",
@@ -2528,6 +2992,10 @@
   "alibaba:macaron-v-1-tall": "alibaba:macaron-v-1-tall",
   "alibaba:qwen-4-max": "alibaba:qwen-4-max",
   "alibaba:qwen-audio-3-1-live": "alibaba:qwen-audio-3-1-live",
+  "alibaba:qwen-flash-character": "alibaba:qwen-flash-character",
+  "alibaba:qwen-mt-flash": "alibaba:qwen-mt-flash",
+  "alibaba:qwen-mt-lite": "alibaba:qwen-mt-lite",
+  "alibaba:qwen-plus-character": "alibaba:qwen-plus-character",
   "anthropic:claude-opus-5-5": "anthropic:claude-opus-5-5",
   "anthropic:claude-opus-5-6": "anthropic:claude-opus-5-6",
   "google:gemini-3-6": "google:gemini-3-6",
@@ -2597,6 +3065,39 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
+  },
+  "anthropic:claude-opus-4-8@MAJOR_MODEL_UPGRADE:claude-opus-4-8|update|4c3fd981c2": {
+   "attempts": 1,
+   "category": "MAJOR_MODEL_UPGRADE",
+   "created": "2026-12-01T02:36:50+00:00",
+   "id": "anthropic:claude-opus-4-8@MAJOR_MODEL_UPGRADE:claude-opus-4-8|update|4c3fd981c2",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-01T02:36:51+00:00 SENT: Telegram confirmed message id(s) [1096]",
+    "2026-12-01T02:36:51+00:00 delivery receipt SENT (message id 1097)"
+   ],
+   "model_name": "Claude Opus 4.8",
+   "parts": [
+    "<b>🔄 MAJOR MODEL UPGRADE</b>\n<b>Claude Opus 4.8: We’ve removed fast mode for Claude Opus 4.8.</b>\n<i>🟠 P1 High · OFFICIAL UPDATE · 📅 30 Nov 2026</i>\n🏢 Anthropic\n<b>What happened:</b> We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: &quot;fast&quot; now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove speed from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep speed: &quot;fast&quot; . See Migrating to Claude Opus 5.5 from Claude Opus 4.8 and Availability of fast mode .\n<b>Why it matters:</b> A new version of a model people already use: behaviour, quality or price may change.\n<b>Details:</b> claude-opus-4-8, Claude Opus 4.8\n🔗 <a href=\"https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal\">Claude Platform release notes</a> · <a href=\"https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal\">Claude Platform release notes</a> · <a href=\"https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal\">Claude Platform release notes</a>\n<i>official update to an existing model</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-01T02:36:51+00:00",
+    "message_id": 1097,
+    "status": "SENT"
+   },
+   "release_id": "anthropic:claude-opus-4-8@MAJOR_MODEL_UPGRADE:claude-opus-4-8",
+   "sent_at": "2026-12-01T02:36:51+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-01T02:36:51+00:00",
+     "message_id": 1096,
+     "telegram_date": 1796092610
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
   },
   "google:gemini-3-6|review|a44c039e6b": {
    "attempts": 1,
@@ -6054,7 +6555,7 @@
     "specs": {
      "retirement": "November 30, 2026"
     },
-    "status": "deprecated"
+    "status": "retired"
    },
    "claude-sonnet-4-6": {
     "first_seen": "2026-11-16T22:18:58+00:00",
@@ -7395,7 +7896,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Deprecated. Previous image model used in ChatGPT."
+     "description": "Shut down. Previous image model used in ChatGPT."
     },
     "status": "deprecated"
    },
@@ -8274,7 +8775,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Deprecated. A cost-efficient version of GPT Image 1"
+     "description": "Shut down. A cost-efficient version of GPT Image 1"
     },
     "status": "deprecated"
    },
@@ -8285,7 +8786,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Deprecated. Our previous image generation model"
+     "description": "Shut down. Our previous image generation model"
     },
     "status": "deprecated"
    },
@@ -8313,7 +8814,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-11-24T02:21:12+00:00",
+    "specs_checked": "2026-12-01T02:36:50+00:00",
     "status": "active"
    },
    "gpt-image-2.5-sunburst": {
@@ -8329,7 +8830,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-11-24T02:21:12+00:00",
+    "specs_checked": "2026-12-01T02:36:50+00:00",
     "status": "active"
    },
    "gpt-image-2.6-flare": {
@@ -8345,7 +8846,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-11-24T02:21:12+00:00",
+    "specs_checked": "2026-12-01T02:36:50+00:00",
     "status": "active"
    },
    "gpt-image-2.6-sunburst": {
@@ -8361,7 +8862,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-11-24T02:21:13+00:00",
+    "specs_checked": "2026-12-01T02:36:50+00:00",
     "status": "active"
    },
    "gpt-live-1": {
@@ -9977,6 +10478,15 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "c7ae9f879bde7cef",
+    "81a03fd3d97f6265",
+    "ce2bc951e65cc908",
+    "e31c9250d4ee378c",
+    "aa95e281f5eeb592",
+    "066c39391848bd16",
+    "05063a6f16f061da",
+    "0c6877787f1a43d7",
+    "bd3693fb2cd02d82",
     "f3cb8e00c4cf1a10",
     "6a58c70dcff1acb7",
     "6ebc950fcccc8720",
@@ -10503,8 +11013,8 @@
      "status": "retired"
     },
     "claude-sonnet-4-5-20250929": {
-     "h": "96df9a1f85a9",
-     "status": "deprecated"
+     "h": "8e29d060e63f",
+     "status": "retired"
     },
     "claude-sonnet-4-6": {
      "h": "6db1f5841d34",
@@ -11591,6 +12101,7 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "0f2c5b1d0e31c1c7",
     "2dd25b97ede7bebf",
     "e32eff4c33b7c593",
     "ee6631c8ba2851ab",
@@ -11627,6 +12138,8 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "b2d15b271521b842",
+    "f863dba50720529c",
     "55df58cd391f3df3",
     "7ad69e0a53c82c48",
     "4fe163eee8880b96",
@@ -12031,7 +12544,7 @@
      "status": "deprecated"
     },
     "chatgpt-image-latest": {
-     "h": "f583171b90eb",
+     "h": "c79b0f820077",
      "status": "deprecated"
     },
     "codex-mini-latest": {
@@ -12291,11 +12804,11 @@
      "status": "deprecated"
     },
     "gpt-image-1-mini": {
-     "h": "68b5553de87e",
+     "h": "44ea23b2b549",
      "status": "deprecated"
     },
     "gpt-image-1.5": {
-     "h": "194cb16b3f6c",
+     "h": "bfb44cb4737e",
      "status": "deprecated"
     },
     "gpt-image-2": {
@@ -12455,6 +12968,9 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "6c9bb32ebf53f52f",
+    "bd83c56e1c75ddaf",
+    "24d213cd74931371",
     "c1f6172fc7479329",
     "c3940a82d91a7619",
     "7f3262edbf36575d",
@@ -14156,6 +14672,13 @@
   "models.dev listings (early signal)": {
    "initialized": true,
    "seen": [
+    "alibaba/qwen-mt-flash",
+    "alibaba/qwen-mt-lite",
+    "alibaba/qwen-flash-character",
+    "alibaba/qwen-plus-character",
+    "alibaba/kimi/kimi-k3",
+    "alibaba/ZHIPU/GLM-5.3",
+    "alibaba/ZHIPU/GLM-5.2",
     "alibaba/mindlab/macaron-v1.1-venti-pro",
     "alibaba/mindlab/macaron-v1.1-coding-venti",
     "alibaba/mindlab/macaron-v1.1-venti",
