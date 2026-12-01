@@ -1,6 +1,116 @@
 {
  "changes": [
   {
+   "at": "2026-12-01T21:33:46+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 4 Argon",
+   "sources": [
+    "Gemini API release notes"
+   ],
+   "title": "Gemini 4 Carbon and Gemini 4 Argon standard pricing"
+  },
+  {
+   "at": "2026-12-01T21:33:46+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 2.5 Flash-Lite",
+   "sources": [
+    "Gemini API release notes"
+   ],
+   "title": "Gemini 2.5 Flash deprecation and automatic routing"
+  },
+  {
+   "at": "2026-12-01T21:33:46+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 3.5 Flash-Lite",
+   "sources": [
+    "Gemini API release notes"
+   ],
+   "title": "Gemini 2.5 Flash deprecation and automatic routing"
+  },
+  {
+   "at": "2026-12-01T21:33:46+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 2.5 Flash",
+   "sources": [
+    "Gemini API release notes"
+   ],
+   "title": "Gemini 2.5 Flash deprecation and automatic routing"
+  },
+  {
+   "at": "2026-12-01T21:33:46+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 3.8 Flash",
+   "sources": [
+    "Gemini API release notes"
+   ],
+   "title": "Gemini 2.5 Pro deprecation and automatic routing"
+  },
+  {
+   "at": "2026-12-01T21:33:46+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 2.5 Pro",
+   "sources": [
+    "Gemini API release notes"
+   ],
+   "title": "Gemini 2.5 Pro deprecation and automatic routing"
+  },
+  {
+   "at": "2026-12-01T21:33:46+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "GPT-Realtime-2",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "GPT-Realtime-2: active → deprecated (OpenAI model catalog)"
+  },
+  {
+   "at": "2026-12-01T21:33:46+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "GPT-Live-1",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "GPT-Live-1: active → deprecated (OpenAI model catalog)"
+  },
+  {
+   "at": "2026-12-01T21:33:46+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "GPT Image 1 mini",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "GPT Image 1 mini: details changed on OpenAI model catalog"
+  },
+  {
+   "at": "2026-12-01T21:33:46+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "chatgpt-image-latest",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "chatgpt-image-latest: details changed on OpenAI model catalog"
+  },
+  {
+   "at": "2026-12-01T21:33:46+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "GPT Image 1.5",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "GPT Image 1.5: details changed on OpenAI model catalog"
+  },
+  {
    "at": "2026-12-01T02:36:50+00:00",
    "category": "DOCUMENTATION_OR_PRICING_CHANGE",
    "company": "openai",
@@ -669,6 +779,106 @@
    "source_url": "https://models.dev/?search=mindlab/macaron-v1-tall",
    "verification": "UNCONFIRMED"
   },
+  "alibaba:qwen-3-5-omni-flash": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists Qwen3.5 Omni Flash for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2026-03-30."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T21:33:46+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-01T21:33:46+00:00",
+   "id": "alibaba:qwen-3-5-omni-flash",
+   "last_updated": "2026-12-01T21:33:46+00:00",
+   "model_ids": [
+    "qwen3.5-omni-flash"
+   ],
+   "model_name": "qwen3.5-omni-flash",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=qwen3.5-omni-flash"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=qwen3.5-omni-flash",
+   "verification": "UNCONFIRMED"
+  },
+  "alibaba:qwen-3-5-omni-plus": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists Qwen3.5 Omni Plus for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2026-03-30."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T21:33:46+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-01T21:33:46+00:00",
+   "id": "alibaba:qwen-3-5-omni-plus",
+   "last_updated": "2026-12-01T21:33:46+00:00",
+   "model_ids": [
+    "qwen3.5-omni-plus"
+   ],
+   "model_name": "qwen3.5-omni-plus",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=qwen3.5-omni-plus"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=qwen3.5-omni-plus",
+   "verification": "UNCONFIRMED"
+  },
   "alibaba:qwen-4-max": {
    "announcement_date": null,
    "availability_date": null,
@@ -1323,12 +1533,153 @@
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "google:gemini-4-carbon": {
+   "announcement_date": "2026-12-01",
+   "availability_date": "2026-12-01",
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "google",
+   "comparison_summary": "compared with Gemini 3.8 Flash",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1104
+    ],
+    "notification": "google:gemini-4-carbon|review|354af0bb6f",
+    "sent_at": "2026-12-01T21:33:47+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "gemini-4-carbon",
+    "benchmarks": [],
+    "claims": [],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "1,048,576 tokens",
+      "previous": "1,048,576 tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": "in: Text, Image, Video, Audio, and PDF · out: Text",
+      "previous": "in: Text, Image, Video, Audio, and PDF · out: Text",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "65,536 tokens",
+      "previous": "65,536 tokens",
+      "quote": ""
+     },
+     "pricing": {
+      "basis": "official specs",
+      "new": "$4 input / $20 output per 1M tokens",
+      "previous": null,
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "API costs will increase now that the introductory pricing period has ended.",
+     "different": "Replaces introductory pricing with standard rates of $4.00 per 1M input tokens and $20.00 per 1M output tokens.",
+     "does": "Establishes standard paid-tier rates, including Batch, Flex, and Priority tiers.",
+     "introduced": "Standard pricing rates for Gemini 4 Carbon and Gemini 4 Argon.",
+     "who": "Developers and organizations using Gemini 4 Carbon in the paid API tier."
+    },
+    "flagship": true,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 1048576,
+     "description": "Gemini 3.8 Flash",
+     "input_modalities": "Text, Image, Video, Audio, and PDF",
+     "latest_update": "September 2026",
+     "max_output_tokens": 65536,
+     "output_modalities": "Text"
+    },
+    "priority": "P1",
+    "reasons": [
+     "previously only an unconfirmed signal; now confirmed by Gemini API release notes",
+     "the AI reading found the official text describes an existing model: The introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026."
+    ],
+    "regressed": [],
+    "specs": {
+     "gemini-4-carbon": {
+      "name": "Gemini 4 Carbon",
+      "specs": {
+       "context_tokens": 1048576,
+       "description": "Gemini 4 Carbon",
+       "input_modalities": "Text, Image, Video, Audio, and PDF",
+       "input_price": 4.0,
+       "latest_update": "November 2026",
+       "max_output_tokens": 65536,
+       "output_modalities": "Text",
+       "output_price": 20.0
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [
+     "Context window unchanged (1,048,576 tokens)",
+     "Output limit unchanged (65,536 tokens)"
+    ],
+    "whats_new": [
+     "Introductory pricing ended on November 30, 2026, transitioning to standard paid-tier rates.",
+     "Standard paid-tier rates are $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens), and $0.20 per 1M cached input tokens."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-11-24T02:21:12+00:00",
+     "note": "only third-party sources so far: TestingCatalog (early signal)",
+     "type": "detected"
+    },
+    {
+     "at": "2026-12-01T21:33:46+00:00",
+     "note": "UNCONFIRMED → REQUIRES_MANUAL_REVIEW",
+     "type": "confirmed"
+    }
+   ],
+   "fingerprints": [
+    "dc66458d0039386d"
+   ],
+   "first_detected": "2026-11-24T02:21:12+00:00",
+   "id": "google:gemini-4-carbon",
+   "last_updated": "2026-12-01T21:33:47+00:00",
+   "model_ids": [
+    "gemini-4-carbon"
+   ],
+   "model_name": "Gemini 4 Carbon",
+   "official_sources": [
+    {
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    }
+   ],
+   "previous_model": {
+    "id": "gemini-3.8-flash",
+    "method": "model lineage: same family, previous version (different tier, lower confidence)",
+    "name": "Gemini 3.8 Flash"
+   },
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "REQUIRES_MANUAL_REVIEW"
+  },
+  "google:gemini-4-carbon-high": {
    "announcement_date": null,
    "availability_date": null,
    "availability_status": null,
    "classification": "UNCONFIRMED_EARLY_SIGNAL",
    "company": "google",
-   "comparison_summary": "Google adds task checklists to Antigravity and Carbon for Pro",
+   "comparison_summary": "Early Outputs: Google is testing Gemini 4 Helium on Arena",
    "delivery": {
     "attempts": 0,
     "last_error": null,
@@ -1341,35 +1692,85 @@
     "reasons": [
      "only third-party sources so far: TestingCatalog (early signal)"
     ],
-    "text": "Google resets Antigravity quotas, opens Gemini 4 Carbon to paid Pro users and Hydrogen to all, and adds Orchestrator settings and checklists."
+    "text": "Testers report a gemini-4-carbon-high Arena checkpoint they call Gemini 4 Helium, a rumored Flash-Lite model with no official name or date."
    },
    "duplicates": 0,
    "events": [
     {
-     "at": "2026-11-24T02:21:12+00:00",
+     "at": "2026-12-01T21:33:46+00:00",
      "note": "only third-party sources so far: TestingCatalog (early signal)",
      "type": "detected"
     }
    ],
    "fingerprints": [
-    "https://testingcatalog.com/google-adds-task-checklists-to-antigravity-and-carbon-for-pro"
+    "https://testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena"
    ],
-   "first_detected": "2026-11-24T02:21:12+00:00",
-   "id": "google:gemini-4-carbon",
-   "last_updated": "2026-11-24T02:21:12+00:00",
+   "first_detected": "2026-12-01T21:33:46+00:00",
+   "id": "google:gemini-4-carbon-high",
+   "last_updated": "2026-12-01T21:33:46+00:00",
    "model_ids": [
-    "Gemini 4 Carbon"
+    "gemini-4-carbon-high"
    ],
-   "model_name": "Gemini 4 Carbon",
+   "model_name": "Gemini 4 Carbon High",
    "official_sources": [
     {
      "source": "TestingCatalog (early signal)",
-     "url": "https://www.testingcatalog.com/google-adds-task-checklists-to-antigravity-and-carbon-for-pro/"
+     "url": "https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena/"
     }
    ],
    "previous_model": null,
    "priority": "P2",
-   "source_url": "https://www.testingcatalog.com/google-adds-task-checklists-to-antigravity-and-carbon-for-pro/",
+   "source_url": "https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena/",
+   "verification": "UNCONFIRMED"
+  },
+  "google:gemini-4-helium": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "google",
+   "comparison_summary": "Early Outputs: Google is testing Gemini 4 Helium on Arena",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: TestingCatalog (early signal)"
+    ],
+    "text": "Testers report a gemini-4-carbon-high Arena checkpoint they call Gemini 4 Helium, a rumored Flash-Lite model with no official name or date."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T21:33:46+00:00",
+     "note": "only third-party sources so far: TestingCatalog (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena"
+   ],
+   "first_detected": "2026-12-01T21:33:46+00:00",
+   "id": "google:gemini-4-helium",
+   "last_updated": "2026-12-01T21:33:46+00:00",
+   "model_ids": [
+    "Gemini 4 Helium"
+   ],
+   "model_name": "Gemini 4 Helium",
+   "official_sources": [
+    {
+     "source": "TestingCatalog (early signal)",
+     "url": "https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena/"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena/",
    "verification": "UNCONFIRMED"
   },
   "google:gemini-4-neon": {
@@ -1586,6 +1987,56 @@
    "priority": "P0",
    "source_url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
    "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemma-4": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "google",
+   "comparison_summary": "Google DeepMind releases CellGemma to predict cell responses",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: TestingCatalog (early signal)"
+    ],
+    "text": "Google DeepMind is releasing CellGemma, an open Gemma 4 model that predicts cell responses to treatments and was lab-tested with CAR T therapy."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-01T21:33:46+00:00",
+     "note": "only third-party sources so far: TestingCatalog (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://testingcatalog.com/google-deepmind-releases-cellgemma-to-predict-cell-responses"
+   ],
+   "first_detected": "2026-12-01T21:33:46+00:00",
+   "id": "google:gemma-4",
+   "last_updated": "2026-12-01T21:33:46+00:00",
+   "model_ids": [
+    "Gemma 4"
+   ],
+   "model_name": "Gemma 4 26B A4B IT",
+   "official_sources": [
+    {
+     "source": "TestingCatalog (early signal)",
+     "url": "https://www.testingcatalog.com/google-deepmind-releases-cellgemma-to-predict-cell-responses/"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://www.testingcatalog.com/google-deepmind-releases-cellgemma-to-predict-cell-responses/",
+   "verification": "UNCONFIRMED"
   },
   "google:gemma-4@MAJOR_MODEL_UPGRADE:gemma-4": {
    "announcement_date": null,
@@ -2990,6 +3441,8 @@
   "alibaba:macaron-v-1-1-venti": "alibaba:macaron-v-1-1-venti",
   "alibaba:macaron-v-1-1-venti-pro": "alibaba:macaron-v-1-1-venti-pro",
   "alibaba:macaron-v-1-tall": "alibaba:macaron-v-1-tall",
+  "alibaba:qwen-3-5-omni-flash": "alibaba:qwen-3-5-omni-flash",
+  "alibaba:qwen-3-5-omni-plus": "alibaba:qwen-3-5-omni-plus",
   "alibaba:qwen-4-max": "alibaba:qwen-4-max",
   "alibaba:qwen-audio-3-1-live": "alibaba:qwen-audio-3-1-live",
   "alibaba:qwen-flash-character": "alibaba:qwen-flash-character",
@@ -3000,7 +3453,10 @@
   "anthropic:claude-opus-5-6": "anthropic:claude-opus-5-6",
   "google:gemini-3-6": "google:gemini-3-6",
   "google:gemini-4-carbon": "google:gemini-4-carbon",
+  "google:gemini-4-carbon-high": "google:gemini-4-carbon-high",
+  "google:gemini-4-helium": "google:gemini-4-helium",
   "google:gemini-4-neon": "google:gemini-4-neon",
+  "google:gemma-4": "google:gemma-4",
   "google:genie-4": "google:genie-4",
   "openai:gpt-6": "openai:gpt-6",
   "openai:gpt-6-1-sol-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
@@ -3124,6 +3580,36 @@
      "at": "2026-11-19T22:22:21+00:00",
      "message_id": 773,
      "telegram_date": 1795126941
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
+  },
+  "google:gemini-4-carbon|review|354af0bb6f": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-01T21:33:46+00:00",
+   "id": "google:gemini-4-carbon|review|354af0bb6f",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-01T21:33:47+00:00 SENT: Telegram confirmed message id(s) [1104]"
+   ],
+   "model_name": "Gemini 4 Carbon",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: Gemini 4 Carbon</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 1 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> An official Google source points to Gemini 4 Carbon (gemini-4-carbon), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> previously only an unconfirmed signal; now confirmed by Gemini API release notes · the AI reading found the official text describes an existing model: The introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon…\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-4-carbon",
+   "sent_at": "2026-12-01T21:33:47+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-01T21:33:47+00:00",
+     "message_id": 1104,
+     "telegram_date": 1796160826
     }
    },
    "status": "SENT",
@@ -7896,7 +8382,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Shut down. Previous image model used in ChatGPT."
+     "description": "Shut down. Retired image generation model"
     },
     "status": "deprecated"
    },
@@ -8775,7 +9261,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Shut down. A cost-efficient version of GPT Image 1"
+     "description": "Shut down. Retired image generation model"
     },
     "status": "deprecated"
    },
@@ -8786,7 +9272,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Shut down. Our previous image generation model"
+     "description": "Shut down. Retired image generation model"
     },
     "status": "deprecated"
    },
@@ -8872,13 +9358,13 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Our premier model for natural, expressive voice conversations with smooth interruption handling.",
+     "description": "Deprecated. Full-duplex voice model for natural conversations with smooth interruption handling.",
      "input_modalities": "audio, text",
      "knowledge_cutoff": "Jul 31, 2025",
      "output_modalities": "audio, text"
     },
     "specs_checked": "2026-11-24T23:11:45+00:00",
-    "status": "active"
+    "status": "deprecated"
    },
    "gpt-live-1.1": {
     "first_seen": "2026-11-19T22:17:03+00:00",
@@ -8980,7 +9466,7 @@
     ],
     "specs": {
      "context_tokens": 128000,
-     "description": "Reasoning model with tool use",
+     "description": "Deprecated. Reasoning model with tool use",
      "input_modalities": "text, audio, image",
      "input_price": 4.0,
      "knowledge_cutoff": "Sep 30, 2024",
@@ -8989,7 +9475,7 @@
      "output_price": 24.0
     },
     "specs_checked": "2026-11-17T23:04:02+00:00",
-    "status": "active"
+    "status": "deprecated"
    },
    "gpt-realtime-2.1": {
     "first_seen": "2026-11-16T22:18:58+00:00",
@@ -10478,6 +10964,7 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "a43364ec223ad34c",
     "c7ae9f879bde7cef",
     "81a03fd3d97f6265",
     "ce2bc951e65cc908",
@@ -11568,6 +12055,9 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "4fd335af3bdd021d",
+    "64465c1fbf2b73fe",
+    "39190369a283ee3c",
     "36efeaeb8cb50593",
     "67df12c396732ed7",
     "cb08cfcb99716a49",
@@ -11992,6 +12482,8 @@
   "Google DeepMind blog": {
    "initialized": true,
    "seen": [
+    "c5b7ecb08abd853e",
+    "1e314a02fd1c32e3",
     "6c73b9863a524758",
     "0c9da2c9f5e742c1",
     "9ee12424a91a2976",
@@ -12138,6 +12630,7 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "3a4a07900a858b71",
     "b2d15b271521b842",
     "f863dba50720529c",
     "55df58cd391f3df3",
@@ -12318,6 +12811,7 @@
   "OpenAI API changelog": {
    "initialized": true,
    "seen": [
+    "b90bc4ac75646a12",
     "8e030b1b1f5c155b",
     "a3538c39702975fc",
     "154939ca3880c01c",
@@ -12544,7 +13038,7 @@
      "status": "deprecated"
     },
     "chatgpt-image-latest": {
-     "h": "c79b0f820077",
+     "h": "a5e9207debfa",
      "status": "deprecated"
     },
     "codex-mini-latest": {
@@ -12804,11 +13298,11 @@
      "status": "deprecated"
     },
     "gpt-image-1-mini": {
-     "h": "44ea23b2b549",
+     "h": "a5e9207debfa",
      "status": "deprecated"
     },
     "gpt-image-1.5": {
-     "h": "bfb44cb4737e",
+     "h": "a5e9207debfa",
      "status": "deprecated"
     },
     "gpt-image-2": {
@@ -12832,8 +13326,8 @@
      "status": "active"
     },
     "gpt-live-1": {
-     "h": "f408787b89f2",
-     "status": "active"
+     "h": "96d87d5b94e7",
+     "status": "deprecated"
     },
     "gpt-live-1.1": {
      "h": "a3f760c7f11e",
@@ -12860,8 +13354,8 @@
      "status": "active"
     },
     "gpt-realtime-2": {
-     "h": "7b854e3250bf",
-     "status": "active"
+     "h": "c87994865cfa",
+     "status": "deprecated"
     },
     "gpt-realtime-2.1": {
      "h": "7b854e3250bf",
@@ -12968,6 +13462,7 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "e4795c0476ec5239",
     "6c9bb32ebf53f52f",
     "bd83c56e1c75ddaf",
     "24d213cd74931371",
@@ -14631,6 +15126,8 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "ea946eaf5e58802c",
+    "22d1da9122a69e7e",
     "b7da52b46ae4431e",
     "446722d0a4378948",
     "e3a21332b100485f",
@@ -14672,6 +15169,8 @@
   "models.dev listings (early signal)": {
    "initialized": true,
    "seen": [
+    "alibaba/qwen3.5-omni-plus",
+    "alibaba/qwen3.5-omni-flash",
     "alibaba/qwen-mt-flash",
     "alibaba/qwen-mt-lite",
     "alibaba/qwen-flash-character",
