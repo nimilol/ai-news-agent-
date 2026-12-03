@@ -42,12 +42,6 @@
    "priority": "P1",
    "title": "Gemini 4 Live + Gemini 4 Live Translate"
   },
-  "model:google:gemini-4-neon": {
-   "at": "2026-11-18T22:10:43+00:00",
-   "channel": "release",
-   "priority": "P0",
-   "title": "Gemini 4 Neon"
-  },
   "model:google:genie-4": {
    "at": "2026-11-19T22:22:22+00:00",
    "channel": "release",
@@ -324,12 +318,6 @@
    "priority": "P1",
    "title": "Gemini 4 Live + Gemini 4 Live Translate"
   },
-  "title:4 gemini neon": {
-   "at": "2026-11-18T22:10:43+00:00",
-   "channel": "release",
-   "priority": "P0",
-   "title": "Gemini 4 Neon"
-  },
   "title:4 genie": {
    "at": "2026-11-19T22:22:22+00:00",
    "channel": "release",
@@ -455,12 +443,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Research acceleration: The jagged frontier"
-  },
-  "title:access auditors direct gives independent models openai unreleased": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "OpenAI Gives Independent Auditors Direct Access to Unreleased Models"
   },
   "title:access but chatgpt county deal faculty free gives openai orange register say students uc unwise": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -611,12 +593,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "WebMD Ignite runs ChatGPT ads for hospitals, but OpenAI decides who gets in - PPC Land"
-  },
-  "title:advancing chip design models openai": {
-   "at": "2026-11-18T22:10:54+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Advancing chip design with OpenAI models"
   },
   "title:adversarial against details distillation multi-layered openai strategy": {
    "at": "2026-11-21T07:09:49+00:00",
@@ -858,12 +834,6 @@
    "priority": "P3",
    "title": "Elon Musk’s Grok AI Predicts a Huge XRP Price Reversal: Could This Happen? - Cryptonews"
   },
-  "title:ai deployment frontier managing risk training": {
-   "at": "2026-11-18T22:10:54+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Managing frontier AI risk: From training to deployment"
-  },
   "title:ai development frontier limits openai perplexity-based proposes": {
    "at": "2026-11-22T19:39:39+00:00",
    "channel": "digest",
@@ -899,12 +869,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "ChatGPT users may hit limits sooner as OpenAI merges Chat and Work - The American Bazaar"
-  },
-  "title:amid anthropic blockbuster demand finalizes high ipo pricing": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Finalizes Pricing for Blockbuster IPO Amid High Demand"
   },
   "title:amid controls grok introduces lawsuits over parental teen": {
    "at": "2026-11-29T07:30:03+00:00",
@@ -1067,12 +1031,6 @@
    "channel": "digest",
    "priority": "P0",
    "title": "OpenAI introduces GPT-6.2 Astra and GPT-6.2 Sol in API"
-  },
-  "title:api claude cloud platform pricing": {
-   "at": "2026-11-18T22:10:54+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Claude API pricing: Cloud platform pricing"
   },
   "title:api deprecation openai pricing timelines updates": {
    "at": "2026-11-20T07:17:37+00:00",
@@ -1326,23 +1284,11 @@
    "priority": "P1",
    "title": "Hacker News Discussion Links Claude and Rubin Observatory to Dwarf Planet Discovery"
   },
-  "title:claude finds models protein sequences study trained": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Study Finds Claude Models Trained on Protein Sequences"
-  },
   "title:codex explore plugin security": {
    "at": "2026-11-20T03:31:17+00:00",
    "channel": "alerts",
    "priority": "P2",
    "title": "Explore the Codex Security Plugin"
-  },
-  "title:codex inside sandbox": {
-   "at": "2026-11-18T22:10:54+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Inside the Codex sandbox"
   },
   "title:coding glm-5.4 introduces plan support users vision zhipu": {
    "at": "2026-11-23T07:37:38+00:00",
@@ -1379,12 +1325,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Connected intelligence for in-house legal"
-  },
-  "title:consensus silent": {
-   "at": "2026-11-18T22:10:54+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "The Silent Consensus"
   },
   "title:consistency deepmind everyday exam fail frontier models repeated shows tasks": {
    "at": "2026-11-28T20:03:45+00:00",
@@ -1469,12 +1409,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenCode lists Qwen4 Max Free model"
-  },
-  "title:frontier gao leading models reveal tests vulnerabilities": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "GAO Tests Reveal Vulnerabilities in Leading Frontier Models"
   },
   "title:generation grok image mexico over safeguards sues xai": {
    "at": "2026-12-02T02:29:17+00:00",
@@ -1644,12 +1578,6 @@
    "priority": "P1",
    "title": "Gemini 4 Live + Gemini 4 Live Translate"
   },
-  "url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon": {
-   "at": "2026-11-18T22:10:43+00:00",
-   "channel": "release",
-   "priority": "P0",
-   "title": "Gemini 4 Neon"
-  },
   "url:https://bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading": {
    "at": "2026-11-24T22:29:22+00:00",
    "channel": "digest",
@@ -1775,12 +1703,6 @@
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 4 Live + Gemini 4 Live Translate"
-  },
-  "url:https://deepmind.google/blog/introducing-gemini-4-neon": {
-   "at": "2026-11-18T22:10:43+00:00",
-   "channel": "release",
-   "priority": "P0",
-   "title": "Gemini 4 Neon"
   },
   "url:https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus": {
    "at": "2026-11-19T22:22:23+00:00",
@@ -2014,11 +1936,6 @@
    "channel": "discovery",
    "title": "agentapigate/agentapigate-mcp"
   },
-  "url:https://github.com/agentgates-ai/agentgates": {
-   "at": "2026-11-19T02:46:27+00:00",
-   "channel": "discovery",
-   "title": "agentgates-ai/agentgates"
-  },
   "url:https://github.com/agentpit-io/hunter-community": {
    "at": "2026-11-29T18:04:53+00:00",
    "channel": "discovery",
@@ -2221,11 +2138,6 @@
    "channel": "discovery",
    "title": "codepawl/crucible"
   },
-  "url:https://github.com/codewhale-hq/codewhale": {
-   "at": "2026-11-18T20:50:39+00:00",
-   "channel": "discovery",
-   "title": "codewhale-hq/Codewhale"
-  },
   "url:https://github.com/comet-ml/opik": {
    "at": "2026-11-19T12:01:00+00:00",
    "channel": "discovery",
@@ -2351,15 +2263,15 @@
    "channel": "discovery",
    "title": "Edge-AI-HQ/proactive-assistant"
   },
-  "url:https://github.com/eigent-ai/eigent": {
-   "at": "2026-11-19T02:46:27+00:00",
-   "channel": "discovery",
-   "title": "eigent-ai/eigent"
-  },
   "url:https://github.com/el4cteo/fast-anything": {
    "at": "2026-11-24T02:29:06+00:00",
    "channel": "discovery",
    "title": "EL4CTEO/fast-anything"
+  },
+  "url:https://github.com/electronbladesmith/whisperdesk-offlinetranscriber": {
+   "at": "2026-12-03T02:53:27+00:00",
+   "channel": "discovery",
+   "title": "ElectronBladesmith/WhisperDesk-OfflineTranscriber"
   },
   "url:https://github.com/elvarofficial/teardown": {
    "at": "2026-11-22T19:54:50+00:00",
@@ -2380,6 +2292,11 @@
    "at": "2026-11-20T20:40:57+00:00",
    "channel": "discovery",
    "title": "EricJujianZou/rederive"
+  },
+  "url:https://github.com/erjokoi-tech/media2md-studio": {
+   "at": "2026-12-03T02:53:27+00:00",
+   "channel": "discovery",
+   "title": "erjokoi-tech/Media2MD-Studio"
   },
   "url:https://github.com/erkamyaman/rust-anything": {
    "at": "2026-11-19T20:54:44+00:00",
@@ -2491,16 +2408,6 @@
    "channel": "discovery",
    "title": "globalmpc/nomore"
   },
-  "url:https://github.com/google-deepmind/robotics-antigravity-plugin": {
-   "at": "2026-11-18T20:50:39+00:00",
-   "channel": "discovery",
-   "title": "google-deepmind/robotics-antigravity-plugin"
-  },
-  "url:https://github.com/google-gemini/gemini-managed-agents-workshop": {
-   "at": "2026-11-19T02:46:27+00:00",
-   "channel": "discovery",
-   "title": "google-gemini/gemini-managed-agents-workshop"
-  },
   "url:https://github.com/google-labs-code/stitch-skills": {
    "at": "2026-11-27T23:38:09+00:00",
    "channel": "discovery",
@@ -2566,20 +2473,10 @@
    "channel": "discovery",
    "title": "Jakeschincariol/arena-skill"
   },
-  "url:https://github.com/jakeschincariol/day-trader-skill": {
-   "at": "2026-11-19T02:46:27+00:00",
-   "channel": "discovery",
-   "title": "Jakeschincariol/day-trader-skill"
-  },
   "url:https://github.com/jakeschincariol/founder-skill": {
    "at": "2026-11-20T02:29:58+00:00",
    "channel": "discovery",
    "title": "Jakeschincariol/founder-skill"
-  },
-  "url:https://github.com/jakeschincariol/replica-skill": {
-   "at": "2026-11-18T20:50:39+00:00",
-   "channel": "discovery",
-   "title": "Jakeschincariol/replica-skill"
   },
   "url:https://github.com/jakeschincariol/trader-skill": {
    "at": "2026-11-25T08:58:31+00:00",
@@ -2631,11 +2528,6 @@
    "channel": "discovery",
    "title": "jpicklyk/task-orchestrator"
   },
-  "url:https://github.com/jub0t/concat": {
-   "at": "2026-11-18T20:50:39+00:00",
-   "channel": "discovery",
-   "title": "jub0t/Concat"
-  },
   "url:https://github.com/judgmentlabs/judgeval": {
    "at": "2026-11-23T13:26:43+00:00",
    "channel": "discovery",
@@ -2645,6 +2537,11 @@
    "at": "2026-11-28T08:15:17+00:00",
    "channel": "discovery",
    "title": "juliobsz/skills"
+  },
+  "url:https://github.com/kadaliao/open-super-agent": {
+   "at": "2026-12-03T02:53:27+00:00",
+   "channel": "discovery",
+   "title": "kadaliao/open-super-agent"
   },
   "url:https://github.com/kaellee335/enterprise-support-agent-v2": {
    "at": "2026-11-29T18:04:53+00:00",
@@ -2686,6 +2583,11 @@
    "channel": "discovery",
    "title": "kostja94/bricks"
   },
+  "url:https://github.com/krocean/pphtml-bd": {
+   "at": "2026-12-03T02:53:27+00:00",
+   "channel": "discovery",
+   "title": "Krocean/PPHTML-BD"
+  },
   "url:https://github.com/ktwu01/benchmark-radar": {
    "at": "2026-11-28T08:15:17+00:00",
    "channel": "discovery",
@@ -2710,6 +2612,11 @@
    "at": "2026-11-25T08:58:31+00:00",
    "channel": "discovery",
    "title": "lbc9168/antigravity-codex-worker"
+  },
+  "url:https://github.com/leopiney/neuralnoise": {
+   "at": "2026-12-03T02:53:27+00:00",
+   "channel": "discovery",
+   "title": "leopiney/neuralnoise"
   },
   "url:https://github.com/ling-stack-org/ling-stack": {
    "at": "2026-11-22T19:54:50+00:00",
@@ -2801,11 +2708,6 @@
    "channel": "discovery",
    "title": "microsoft/magentic-ui"
   },
-  "url:https://github.com/microsoft/web-grounding-evals": {
-   "at": "2026-11-19T02:46:27+00:00",
-   "channel": "discovery",
-   "title": "microsoft/web-grounding-evals"
-  },
   "url:https://github.com/minimax-ai/mcode-stack": {
    "at": "2026-11-21T19:40:04+00:00",
    "channel": "discovery",
@@ -2856,6 +2758,11 @@
    "channel": "discovery",
    "title": "Nanako0129/pilotfish"
   },
+  "url:https://github.com/nb-corp/gpt-with-taste": {
+   "at": "2026-12-03T02:53:27+00:00",
+   "channel": "discovery",
+   "title": "NB-Corp/gpt-with-taste"
+  },
   "url:https://github.com/nexu-io/opengame": {
    "at": "2026-11-27T23:38:09+00:00",
    "channel": "discovery",
@@ -2900,11 +2807,6 @@
    "at": "2026-11-19T12:01:00+00:00",
    "channel": "discovery",
    "title": "openfilm/openfilm"
-  },
-  "url:https://github.com/orchestratorinc/agent-orchestrator": {
-   "at": "2026-11-19T02:46:27+00:00",
-   "channel": "discovery",
-   "title": "OrchestratorInc/agent-orchestrator"
   },
   "url:https://github.com/oriliz/agent-crop": {
    "at": "2026-12-02T03:17:45+00:00",
@@ -2951,11 +2853,6 @@
    "channel": "discovery",
    "title": "praetorian-inc/julius"
   },
-  "url:https://github.com/prefecthq/fastmcp": {
-   "at": "2026-11-18T20:50:39+00:00",
-   "channel": "discovery",
-   "title": "PrefectHQ/fastmcp"
-  },
   "url:https://github.com/punit2911/hirepanel": {
    "at": "2026-11-29T18:04:53+00:00",
    "channel": "discovery",
@@ -2965,11 +2862,6 @@
    "at": "2026-11-24T02:29:06+00:00",
    "channel": "discovery",
    "title": "pvjbuilds/delegate-router"
-  },
-  "url:https://github.com/pydantic/pydantic-ai": {
-   "at": "2026-11-19T02:46:27+00:00",
-   "channel": "discovery",
-   "title": "pydantic/pydantic-ai"
   },
   "url:https://github.com/q00/ouroboros": {
    "at": "2026-11-22T01:33:01+00:00",
@@ -2985,11 +2877,6 @@
    "at": "2026-11-19T20:54:44+00:00",
    "channel": "discovery",
    "title": "QingYunA/answer-me-with-html"
-  },
-  "url:https://github.com/qybaihe/bla": {
-   "at": "2026-11-18T20:50:39+00:00",
-   "channel": "discovery",
-   "title": "qybaihe/bla"
   },
   "url:https://github.com/rehan-remade/universal-modder": {
    "at": "2026-11-19T12:01:00+00:00",
@@ -3086,11 +2973,6 @@
    "channel": "discovery",
    "title": "stoyan-stoyanov/wavefunction"
   },
-  "url:https://github.com/strands-agents/harness-sdk": {
-   "at": "2026-11-19T02:46:27+00:00",
-   "channel": "discovery",
-   "title": "strands-agents/harness-sdk"
-  },
   "url:https://github.com/sybil-solutions/skill-distill": {
    "at": "2026-11-30T00:38:18+00:00",
    "channel": "discovery",
@@ -3115,11 +2997,6 @@
    "at": "2026-11-30T14:09:45+00:00",
    "channel": "discovery",
    "title": "TannerMidd/pi-pocket"
-  },
-  "url:https://github.com/team-commonly/commonly": {
-   "at": "2026-11-18T20:50:39+00:00",
-   "channel": "discovery",
-   "title": "Team-Commonly/commonly"
   },
   "url:https://github.com/test-zeus-ai/testzeus-hercules": {
    "at": "2026-11-20T20:40:57+00:00",
@@ -3175,6 +3052,11 @@
    "at": "2026-11-28T08:15:17+00:00",
    "channel": "discovery",
    "title": "Umair/stalemap"
+  },
+  "url:https://github.com/umutyesildal/berlin-job-search": {
+   "at": "2026-12-03T02:53:27+00:00",
+   "channel": "discovery",
+   "title": "umutyesildal/berlin-job-search"
   },
   "url:https://github.com/useapi/muse-api": {
    "at": "2026-11-28T23:53:39+00:00",
@@ -3357,10 +3239,10 @@
    "priority": "P1",
    "title": "Anthropic completes record $81.3 B IPO on Nasdaq at $1.5 T valuation"
   },
-  "url:https://huggingface.co/datasets/llamaindex/parsebench-2": {
-   "at": "2026-11-18T20:50:39+00:00",
+  "url:https://huggingface.co/datasets/vinyeh/autoontologybench": {
+   "at": "2026-12-03T02:53:27+00:00",
    "channel": "discovery",
-   "title": "llamaindex/ParseBench-2"
+   "title": "Vinyeh/AutoOntologyBench"
   },
   "url:https://huggingface.co/huggingfacetb/smolvlm2-256m-video-instruct": {
    "at": "2026-11-19T20:54:44+00:00",
@@ -3586,12 +3468,6 @@
    "priority": "P2",
    "title": "Virginia and Oregon attorneys general sue SpaceX over Grok explicit images"
   },
-  "url:https://news.google.com/rss/articles/cbmi7gfbvv95cuxnwujoewdztkpsvs1eewz1qxfuyu1snk0tujnkzhjovum4vjbvbu5kylqtodmxt0jlq3pjd2ffwerenetvquholtlwa0t6anntszlysmewnjn1nfdgywjjtevcmzq5qvbswlz3uwtinlbwow9ibnrar0l4eevpx1nucljbvkj0dgz1yxexwlrksvzqt08za1pvve5iv0zqbhbgnwl4z25zbupplvvcs1zoclfprjjymmjpu3nvyzfpngzzlwlxmeryqxzwewlpz2vfu214slq1s3vgwevkcunmnwjvejd6lwrqvk4xtupb0ghzaufvx3lxte1lcnnpznn1sgtqsvhvny1hqkljagvlx3jgv004rxe5rhnqq2jkwwnvwvzhduy5wkhqlw5lngrjbvhtbvvxmnjlcll2tgg1a1bpbfpku1rsv3hftlbtmkfeytrjltvmmnfxrhzmrnluv0nfa2sxym1sytn5wnf5rnpdagfswdr4wucyse1my1vpvg02sfrjc1hnvjrvcvndehpouuq5z3k1edvnouvtnfjsslvkb0d6tnhwudledue3wxnsagherlq2cmh3uzetmc12ele4ovlmrs1zmvfycflmqzlou0hoahzfak1lmmkta2dowq": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "GAO Tests Reveal Vulnerabilities in Leading Frontier Models"
-  },
   "url:https://news.google.com/rss/articles/cbmi7wfbvv95cuxnn1vuzzjlx1btc004vefrbmlmbujzvlfevmtzeetzvgsyum9regcymtjpvnfswdhwyxzeovvtqll0cc1ldxoztkvotkprqvd1evzraxrnmlbunehzsfnebwzbagtmaldjr1zwandmtzu0sfboywf0r1jlazbrmkpeq2vlqu45cu1nandrthktbg1bzgmzandtt2dmnmxfqtu5bwtqn2rwz1v0sgmztznhwev3qwfkuglncehylu05unvss0zjqxnkreg2oxk4ofdimzfwy0zlcfhbtxbzs2xfmxzodgjkmgkzzkj2wjv4rq": {
    "at": "2026-12-02T02:29:17+00:00",
    "channel": "digest",
@@ -3688,12 +3564,6 @@
    "priority": "P1",
    "title": "Anthropic completes record $81.3 B IPO on Nasdaq at $1.5 T valuation"
   },
-  "url:https://news.google.com/rss/articles/cbmid0fvx3lxte5fn2zowvz6ykv0emdtawu3mglktzhwcfngrl9pyxn2d2kwcnrozw9hs0luwlp4clhwsxk3eexteeljd1n4sklrz3ltvkdruzrcze9sufpoadfyytnya19kthnzszvkaev0rxl5ymjwqk9nrnrxr08w0gf8qvvfexfmtlzsnhk0mjhxnte4mvdny1m5clbuykjkx1zonlrrzexmbf9leu5jn3jswk83zkc1quvunlzcrdvfeexrqw1zuulweve0nvvvvgj1metuywfhsvnxx2i5bglfb0lcszlkaexmexnnsvpfltdpu0ozn0vptmdxna": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Finalizes Pricing for Blockbuster IPO Amid High Demand"
-  },
   "url:https://news.google.com/rss/articles/cbmid0fvx3lxtfbox05aewrcbu85tmzflvuyu25vdg9weed3zwg4b25eumjqzw5zem9mdnu2akm1ofhcnvnmm0jhzkhyvjllq0rhmjvrdvnsc1rhsetiq0vlv09evhvpwk5sbwhrbhrmqljfwmfvztnmwuu2yup1y2xf": {
    "at": "2026-11-28T07:50:22+00:00",
    "channel": "digest",
@@ -3778,12 +3648,6 @@
    "priority": "P1",
    "title": "OpenAI preprint claims exact 9/4 exponent for matrix multiplication"
   },
-  "url:https://news.google.com/rss/articles/cbmieefvx3lxte5kc3h1v3vzbfftnwxwbkdxegpwy2y0tknzb21ywff6wxjqd0h4r21ytenbb25ox3r0lur1be9jexjdcle4envcrhbyq0e5q1vwvk5na3rjwmxrzhpkrhb3zxbhmw9vouptcehezg04azrvrepfemxxsq": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Finalizes Pricing for Blockbuster IPO Amid High Demand"
-  },
   "url:https://news.google.com/rss/articles/cbmieefvx3lxte5xwtluswvvae9usgtkswlfzddvz0yzuxbmv25tqlbaymnrytbjsxptvm4zmeqzdmzxanhnvza4r183m1lsaupau2vnwtzxaxvqothqbfhiawl6mk42akzhznbht2dky3zirew0ter4metcec15wvpszg": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -3795,12 +3659,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic closes $93.5B initial public offering on Nasdaq"
-  },
-  "url:https://news.google.com/rss/articles/cbmieefvx3lxtfbwn3rzuulsz2xnx2reuk5useh0rtdschbhqvd5x1j2dk1eams5c1pdahlwm3pjnkl3mxr0zzr3qzriowy3a24zbtzpb21qvlrzmhlvyjmtttnyows1cmozwhneyxpls1z6rwtyoelvrmi1nfa0mgpvyw": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Finalizes Pricing for Blockbuster IPO Amid High Demand"
   },
   "url:https://news.google.com/rss/articles/cbmiekfvx3lxtfbmdwfyynppmc1qahhxuglyelc3uvzztujlzvfau3ztatc4zwm3qulju2vmz1fevg9znfbasfvqae1utxvwsjv2mi1kuxdzwvverhvsmnbisthuavptwjhorjvcz3bym1rgnen0n2pwcdh3znq0be52utn3": {
    "at": "2026-12-02T02:29:17+00:00",
@@ -3838,12 +3696,6 @@
    "priority": "P1",
    "title": "Anthropic completes record $81.3 B IPO on Nasdaq at $1.5 T valuation"
   },
-  "url:https://news.google.com/rss/articles/cbmifefvx3lxte1nq3jieuuxqkdyelmxelhauudmatflstfva2pnr2fhy08wbxdmt01jvk56auvhrgtqrufhc1j2sfr0cep4thbgc3m3aghlale3muleb3dqbelfrezhylvjemrowdrvrm51qxviakzkm2pmzi03by1hui1fn04": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Finalizes Pricing for Blockbuster IPO Amid High Demand"
-  },
   "url:https://news.google.com/rss/articles/cbmifefvx3lxtfbxsgxksk92nthxemttmvyymzm1oxlveu1roeytm2lia2fjqja4dw5jseu0vdblvwf0ahfnujlfvlliu1gzsdvibllxsuuwym1mwkl6azv0a19hqjdqaw0wwg1zsmitrtziqlrzvwvvn0lzs0itnwmxb2dcslnsayibqvvfexfmt1p0ckc3akjru1zwn2rhy2tlt29gvujwz3ffzuhau1lrt2xtb1lhchr4cy0xqxdhdudmcglbuzytu3azc1b5zzjfruxjdmltnmz4rjewqs1zetdhx3zitejvbehpamhucjflv0j6rzy0ujjqcjzsctd5rzbjqtnby3fsqq": {
    "at": "2026-11-24T22:29:22+00:00",
    "channel": "digest",
@@ -3873,12 +3725,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI reveals Performance Factory for automated optimization"
-  },
-  "url:https://news.google.com/rss/articles/cbmigafbvv95cuxpuxotrhbaofpmdjhan1zjatvuylk5r1dvev9pee4ydgstx1e3nnjux3y1y2prus1drvr6cdzwmk1xtv8xrksxdwprv3hhquexzmjzwgtpluhuy2s3a0vmyuitttvzve9nx3dcsu9iu2vfm2zuwg93c1zwykp1cy1bstibhgfbvv95cuxoc1cwum52zvfinfzkq2hwyxpan2nvz2zstg52m0ntmnzvnvn5bgxtaxm2suhlakkyznftdmtnywp3oefzz2nsylfytxpprtm1mnvlntvxywrhamhir3znwu9rn0gyx2lqzjjdoutmmnd5wnpzbnqyahbusew5wgvru0vezxowdw": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Finalizes Pricing for Blockbuster IPO Amid High Demand"
   },
   "url:https://news.google.com/rss/articles/cbmigafbvv95cuxqyznwbdzmakzjthnpzmrjotftv0fpand6yzjlz182zxg2u0peszczyjvrof9neg1sadjrcexbagnxntkxckvtekndsziteljvrl9vy2xqbmrxnu1ss3ncdvhfumtkztrzu1rewlzvme55snv0vgnsmdnpml9fm19vbq": {
    "at": "2026-11-20T07:17:37+00:00",
@@ -3939,12 +3785,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Judge grants bail to OpenAI engineer accused of corporate espionage"
-  },
-  "url:https://news.google.com/rss/articles/cbmihafbvv95cuxqqmznm3dbm3hkbkvsb2iwdu51tuhiz1ozmelwszninudrckh4weutaknpznnrazh5z3hlawk5sjhwovbdte1dyw96rhzztmjiohdfu1r4bw9kmvlrwdiwukq2adfga3czs3nyem52udrlxy1hcmjpwg5vse9wdkp4wuozudbsaywbqvvfexfmt3bfc19yynrttghszwruwkhlshj6mgnlvy0xs2zbb2l3ckfwu1uxrjjjy2hbtfpjnw5oqla5ynviaxj3rulxluhqrxp3rfp3wmhesno1ewdvbnbms2x1wmzuexzkqjr0r1k3szryb045mwvvszc4ae9rwjhacmrizzznx2dilwg2nmvxyxq": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Finalizes Pricing for Blockbuster IPO Amid High Demand"
   },
   "url:https://news.google.com/rss/articles/cbmihwfbvv95cuxnazlkem9hvzh4aufnrgv4mmfvrvztrtdmd0jactlmx2xrqi1tb2rnb2jnnmftogpsywxmxzbzvmvebgxcwkdwym1ys1n2vnpvmzdmqklecwdjwxlovktod3zaz01uzwxlx25evmlkzgppztdsadvvu3llumjmbxm4ue1swdh2eke": {
    "at": "2026-11-29T07:30:03+00:00",
@@ -4023,12 +3863,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic researcher claims Claude helped discover Riemann Hypothesis proof"
-  },
-  "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxncunqb1nachrjturfvzvwdxpiymplsm15egzrukrtnvrnmtnznmo4ujd5zw93ewewa3dcd1pxqvbiyxdiy0dasf92dg0wv1q4ynbvnwj1znjztljeotrolulkquxpyxldtnl2d1vsm3ljdudytznxcfzzv2xbn3jxrlz0v292u0humg9ub2vr": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "GAO Tests Reveal Vulnerabilities in Leading Frontier Models"
   },
   "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxnoez3uxo2mfdmqu5ddk9lnlpsqmhmdhbccndwsutiafhywen2bu9odlr1vk5sblhwdnffqnfld3l5amljbffozko1v1m2u0dirul3z3f2q1jkb3g4ze0xmzbctznnavhmemzqsennx3zvrkg4anrfmxhub2nuzwfhz0nrz1npzna2um9qtdd3": {
    "at": "2026-12-01T02:01:19+00:00",
@@ -4227,12 +4061,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI 2026 cash burn projected to reach $45 billion"
-  },
-  "url:https://news.google.com/rss/articles/cbminafbvv95cuxqwdzlajjrb1z4ovkyc3hvu1lxqvhuv0y4zvpkamzetxjmeuh3qnnvcxltvtrsrhb4cvpzy1hiumq4s0dicmm4tjjuouo3uuxxcwdkdedyv1ixzwxlburrvgjfejhvumq3advpm0r0dln2vevxr3jfzwtibgfrvu1pru0tvudkukxlmjdmry11awg0a1zmve9jdddglxu": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "GAO Tests Reveal Vulnerabilities in Leading Frontier Models"
   },
   "url:https://news.google.com/rss/articles/cbmingfbvv95cuxnve5runjar1j3sna1d0y5tktxwxpluldqdkhlaexuuwdrctfqadrtudffs25hu0rcykpmwhzqrm9cdevktdvpylhlde9oykh6owhxa3jyqkw3bthsvmdtempzotlvbje4dwluufztbujubho1x0h5ohlhqmxvmgnwc1fsn2f2ufvilwdpuju4skvjqlljdklja3hbx05suq": {
    "at": "2026-12-01T02:01:19+00:00",
@@ -4534,12 +4362,6 @@
    "priority": "P2",
    "title": "OpenAI 2026 cash burn projected to reach $45 billion"
   },
-  "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxon2q5zgtyedhkr1nhznnznnvhmzzzqxfwveh2dhpzskxjz2r0sxh4sdnfmuffvtn3vtzfwxe5exblnuozbjztxzr6nfj1eknjznvxdzfpqvzkotdgq0wyotvja0nkrdloexr1mux2ruvuexrjsuyyal93r0e2dkjnzddxei1nb2xiedrzutfiwetuv1lcctztru9udhnhvkmzy0kwdfa0nkrgrkljq0rfzklhwq": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Finalizes Pricing for Blockbuster IPO Amid High Demand"
-  },
   "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxpqxn0thhhqkvnvgjdzeszvuhnrhv0b2hvskhpx011eunvanbtd1zvn3jrs0o0s3pjedjwyknnbljer2tpew5grhlbovfpchb0annxetllaljlb1bev20twwjjx2dlqmjfcgmtbmmyszq2dvn1der2ulmxenk3bkhfzjhsrmmzy0m4zui2tk45mnnmexhwnw9ca0fzrwf2se5pq3d3v0xoam5ou0xjvmfpb2rmrq": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -4587,12 +4409,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
-  },
-  "url:https://news.google.com/rss/articles/cbmitgfbvv95cuxqulbou2zudgdwz0xpvgrur0dhajbwemxix0vhmmy5tkjlbtnmsmm0lwzaclb5r3p1nmrcrnbwegtrotrjemdktnlunkpxq1rqwxdncgtvmuhqvxa4bgnwwtzjx1fov1ztemtrx0diduv5x1r6auxnzgfeudzjzjbdnl9rwxnjtzrfslnbz2f6m2pzn0dqdxvem1ljm1iztmz6tjdnywx1zmxsntr4a0s0cwvqanjqqq": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "GAO Tests Reveal Vulnerabilities in Leading Frontier Models"
   },
   "url:https://news.google.com/rss/articles/cbmitwfbvv95cuxpvg5prhdnmc0yr0uwm0w2ovy4uhfmnfhsoevkeknvb2lhzkfoahdzrmfnbxbpmzb3r2ptwhg4nlzkb2zqu01ralrmsjhmegjlbee5qwu1ekzzul9ntfjrd2xjnnn0dgjublftv3djogrbetutdjbqvgjsvkfmn3pimfj5emt2bxz6wfo1rmzamkniuwh3rwrjbfnuawxvrmvichfiuxdrdza3zestrth6s2s3bfi3yvk": {
    "at": "2026-11-30T08:22:02+00:00",
@@ -4912,12 +4728,6 @@
    "priority": "P2",
    "title": "See PR scans in action"
   },
-  "url:https://openai.com/index/advancing-chip-design-with-our-models": {
-   "at": "2026-11-18T22:10:54+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Advancing chip design with OpenAI models"
-  },
   "url:https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
    "at": "2026-12-02T17:36:42+00:00",
    "channel": "alerts",
@@ -4942,12 +4752,6 @@
    "priority": "P3",
    "title": "OpenAI reveals Performance Factory for automated optimization"
   },
-  "url:https://openai.com/index/inside-the-codex-sandbox": {
-   "at": "2026-11-18T22:10:54+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Inside the Codex sandbox"
-  },
   "url:https://openai.com/index/introducing-medchembench": {
    "at": "2026-11-21T07:09:49+00:00",
    "channel": "digest",
@@ -4959,12 +4763,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI and Cisco launch open-source Shirudo eBPF runtime for Linux security"
-  },
-  "url:https://openai.com/index/managing-frontier-ai-risk": {
-   "at": "2026-11-18T22:10:54+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Managing frontier AI risk: From training to deployment"
   },
   "url:https://openai.com/index/openai-aws-reinvent-2026": {
    "at": "2026-12-02T02:29:17+00:00",
@@ -4995,12 +4793,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Searching for distant planets with Astra"
-  },
-  "url:https://openai.com/index/the-silent-consensus": {
-   "at": "2026-11-18T22:10:54+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "The Silent Consensus"
   },
   "url:https://openai.com/safety-alignment/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot": {
    "at": "2026-11-21T19:19:33+00:00",
@@ -5482,12 +5274,6 @@
    "priority": "P1",
    "title": "OpenAI details multi-layered strategy against adversarial distillation"
   },
-  "url:https://the-decoder.com/openai-opens-its-ai-systems-to-four-independent-on-site-auditors-for-the-first-time": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "OpenAI Gives Independent Auditors Direct Access to Unreleased Models"
-  },
   "url:https://the-decoder.com/openai-shares-new-prompting-tips-for-gpt-6-2-astra-and-sol-to-fix-brief-answers-and-unnecessary-questions": {
    "at": "2026-11-21T19:19:33+00:00",
    "channel": "digest",
@@ -5697,12 +5483,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Elon Musk outlines Grok Bot multi-agent orchestration and specialized company roles"
-  },
-  "url:https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences": {
-   "at": "2026-11-18T20:33:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Study Finds Claude Models Trained on Protein Sequences"
   },
   "url:https://xinyadu.github.io/blog/claude-code-sabotage.html": {
    "at": "2026-11-28T20:03:45+00:00",
