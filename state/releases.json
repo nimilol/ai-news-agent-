@@ -1,6 +1,16 @@
 {
  "changes": [
   {
+   "at": "2026-12-03T19:42:52+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 4 Argon",
+   "sources": [
+    "Gemini API release notes"
+   ],
+   "title": "Gemini 4 Argon deprecation"
+  },
+  {
    "at": "2026-12-02T17:36:29+00:00",
    "category": "DOCUMENTATION_OR_PRICING_CHANGE",
    "company": "google",
@@ -316,9 +326,7 @@
    "title": "GPT-6 Astra: details changed on OpenAI model catalog"
   }
  ],
- "failures": {
-  "Gemini app release notes": 1
- },
+ "failures": {},
  "health": {},
  "history": {
   "alibaba:glm-5-2": {
@@ -1574,6 +1582,136 @@
    "source_url": "https://aistudio.google.com/docs/changelog.md",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
+  "google:gemini-4": {
+   "announcement_date": "2026-12-02",
+   "availability_date": null,
+   "availability_status": "rolled out",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "google",
+   "comparison_summary": "compared with Gemini 3.8 Flash",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1139
+    ],
+    "notification": "google:gemini-4|review|ad93420ec0",
+    "sent_at": "2026-12-03T19:42:52+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-lite-latest",
+    "api_access": "Available via the Gemini API paid tier in Google AI Studio and Android Studio",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "@Bhavani_00007 ran the same animated 3D desert ranch prompt on Gemini 3.8 Flash and Hydrogen, with Hydrogen creating the scene in under a minute.",
+      "source": 1,
+      "text": "Hydrogen created an animated 3D desert ranch scene in under a minute."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "1,048,576 tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "in: Text, Image, Video, Audio, and PDF · out: Text",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "65,536 tokens",
+      "quote": ""
+     },
+     "reasoning": {
+      "basis": "company statement",
+      "new": "Gemini 4 Carbon is the strongest model for advanced reasoning and long-horizon agentic workflows.",
+      "previous": null,
+      "quote": "Gemini 4 Carbon , our strongest model for advanced reasoning and long-horizon agentic workflows"
+     }
+    },
+    "explain": {
+     "care": "Provides versatile options for integrating specific performance-to-cost and reasoning-to-speed tradeoffs into applications.",
+     "different": "Split into three distinct variants (Carbon, Hydrogen, Neon) with adjustable thinking levels and specific performance profiles compared to previous single iterations.",
+     "does": "Powers advanced reasoning, long-horizon agentic workflows, rapid execution, and everyday coding.",
+     "introduced": "Gemini 4 models (Carbon, Hydrogen, and Neon)",
+     "problem": "Addresses the need for specialized models optimized for different speeds, capabilities, and agentic tasks.",
+     "who": "Developers, enterprise teams, and AI builders"
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 1048576,
+     "description": "Gemini 3.8 Flash",
+     "input_modalities": "Text, Image, Video, Audio, and PDF",
+     "latest_update": "September 2026",
+     "max_output_tokens": 65536,
+     "output_modalities": "Text"
+    },
+    "priority": "P1",
+    "reasons": [
+     "an official source mentions a model the agent has not seen before, without introducing it"
+    ],
+    "regressed": [],
+    "specs": {
+     "Gemini 4": {
+      "name": null,
+      "specs": {},
+      "status": null
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "Google introduced three new Gemini 4 models: Carbon, Hydrogen, and Neon."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-03T19:42:51+00:00",
+     "note": "an official source mentions a model the agent has not seen before, without introducing it",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "8ac79c2fc3b726fb",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects"
+   ],
+   "first_detected": "2026-12-03T19:42:51+00:00",
+   "id": "google:gemini-4",
+   "last_updated": "2026-12-03T19:42:52+00:00",
+   "model_ids": [
+    "Gemini 4"
+   ],
+   "model_name": "Gemini 4",
+   "official_sources": [
+    {
+     "kind": "announcement",
+     "source": "Google Gemini blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"
+    }
+   ],
+   "previous_model": {
+    "id": "gemini-3.8-flash",
+    "method": "named in the official sources (read by AI, quote checked)",
+    "name": "Gemini 3.8 Flash"
+   },
+   "priority": "P1",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+   "verification": "REQUIRES_MANUAL_REVIEW"
+  },
   "google:gemini-4-carbon": {
    "announcement_date": "2026-12-01",
    "availability_date": "2026-12-01",
@@ -1765,6 +1903,68 @@
    "source_url": "https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena/",
    "verification": "UNCONFIRMED"
   },
+  "google:gemini-4-carbon@MAJOR_MODEL_UPGRADE:gemini-4-carbon": {
+   "announcement_date": "2026-12-03",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MAJOR_MODEL_UPGRADE",
+   "company": "google",
+   "comparison_summary": "Mid-conversation system instructions (Public Preview)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1144
+    ],
+    "notification": "google:gemini-4-carbon@MAJOR_MODEL_UPGRADE:gemini-4-carbon|update|d6c9074a2e",
+    "receipt": {
+     "at": "2026-12-03T19:42:58+00:00",
+     "message_id": 1145,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-03T19:42:56+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "official update to an existing model"
+    ],
+    "text": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-03T19:42:52+00:00",
+     "note": "official update to an existing model",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "4fee913d2a030afd",
+    "d90a2b5c1085422c"
+   ],
+   "first_detected": "2026-12-03T19:42:52+00:00",
+   "id": "google:gemini-4-carbon@MAJOR_MODEL_UPGRADE:gemini-4-carbon",
+   "last_updated": "2026-12-03T19:42:56+00:00",
+   "model_ids": [
+    "gemini-4-carbon"
+   ],
+   "model_name": "Gemini 4 Carbon",
+   "official_sources": [
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "google:gemini-4-helium": {
    "announcement_date": null,
    "availability_date": null,
@@ -1814,6 +2014,63 @@
    "priority": "P2",
    "source_url": "https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena/",
    "verification": "UNCONFIRMED"
+  },
+  "google:gemini-4-hydrogen@MAJOR_MODEL_UPGRADE:gemini-4-hydrogen": {
+   "announcement_date": "2026-12-03",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MAJOR_MODEL_UPGRADE",
+   "company": "google",
+   "comparison_summary": "Mid-conversation system instructions (Public Preview)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1148
+    ],
+    "notification": "google:gemini-4-hydrogen@MAJOR_MODEL_UPGRADE:gemini-4-hydrogen|update|cdc9f0e168",
+    "receipt": {
+     "at": "2026-12-03T19:43:01+00:00",
+     "message_id": 1149,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-03T19:43:00+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "official update to an existing model"
+    ],
+    "text": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-03T19:42:52+00:00",
+     "note": "official update to an existing model",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "d90a2b5c1085422c"
+   ],
+   "first_detected": "2026-12-03T19:42:52+00:00",
+   "id": "google:gemini-4-hydrogen@MAJOR_MODEL_UPGRADE:gemini-4-hydrogen",
+   "last_updated": "2026-12-03T19:43:00+00:00",
+   "model_ids": [
+    "gemini-4-hydrogen"
+   ],
+   "model_name": "Gemini 4 Hydrogen",
+   "official_sources": [
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_UPDATE"
   },
   "google:gemini-4-live+gemini-4-live-translate": {
    "announcement_date": "2026-11-18",
@@ -1960,12 +2217,22 @@
      "Both models add support for over 2,000 preset voices in Google AI Studio and the Gemini Live API."
     ]
    },
-   "duplicates": 0,
+   "duplicates": 2,
    "events": [
     {
      "at": "2026-12-02T17:36:29+00:00",
      "note": "not seen in any official catalog before; introduced by: Google DeepMind blog (announcement), Google Gemini blog (announcement), Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-03T19:42:52+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "duplicate"
+    },
+    {
+     "at": "2026-12-03T19:42:52+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -1982,7 +2249,7 @@
    ],
    "first_detected": "2026-12-02T17:36:29+00:00",
    "id": "google:gemini-4-live+gemini-4-live-translate",
-   "last_updated": "2026-12-02T17:36:31+00:00",
+   "last_updated": "2026-12-03T19:42:52+00:00",
    "model_ids": [
     "gemini-4-live",
     "gemini-4-live-translate"
@@ -2264,6 +2531,68 @@
    "source_url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
    "verification": "OFFICIAL_CONFIRMED"
   },
+  "google:gemini-4-neon@MAJOR_MODEL_UPGRADE:gemini-4-neon": {
+   "announcement_date": "2026-12-03",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MAJOR_MODEL_UPGRADE",
+   "company": "google",
+   "comparison_summary": "Mid-conversation system instructions (Public Preview)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1146
+    ],
+    "notification": "google:gemini-4-neon@MAJOR_MODEL_UPGRADE:gemini-4-neon|update|d724ba4d96",
+    "receipt": {
+     "at": "2026-12-03T19:42:59+00:00",
+     "message_id": 1147,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-03T19:42:58+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "official update to an existing model"
+    ],
+    "text": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-03T19:42:52+00:00",
+     "note": "official update to an existing model",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "4fee913d2a030afd",
+    "d90a2b5c1085422c"
+   ],
+   "first_detected": "2026-12-03T19:42:52+00:00",
+   "id": "google:gemini-4-neon@MAJOR_MODEL_UPGRADE:gemini-4-neon",
+   "last_updated": "2026-12-03T19:42:58+00:00",
+   "model_ids": [
+    "gemini-4-neon"
+   ],
+   "model_name": "Gemini 4 Neon",
+   "official_sources": [
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "google:gemma-4": {
    "announcement_date": null,
    "availability_date": null,
@@ -2474,6 +2803,91 @@
    "previous_model": null,
    "priority": "P1",
    "source_url": "https://aistudio.google.com/docs/models.md",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:medgemma-2": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": "Not stated in the official sources",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "google",
+   "comparison_summary": "",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1140
+    ],
+    "notification": "google:medgemma-2|release|cfd9376126",
+    "receipt": {
+     "at": "2026-12-03T19:42:54+00:00",
+     "message_id": 1141,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-03T19:42:53+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": null,
+    "api_access": "Not stated in the official sources",
+    "benchmarks": [],
+    "claims": [],
+    "comparison": {},
+    "explain": {
+     "introduced": "Medgemma 2, a new Gemini model from Google."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {},
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Google on Hugging Face (repo_created)"
+    ],
+    "regressed": [],
+    "specs": {
+     "medgemma-2-E4B-it": {
+      "name": null,
+      "specs": {},
+      "status": null
+     }
+    },
+    "unchanged": [],
+    "whats_new": []
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-03T19:42:52+00:00",
+     "note": "not seen in any official catalog before; introduced by: Google on Hugging Face (repo_created)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://huggingface.co/google/medgemma-2-26b-a4b-it",
+    "https://huggingface.co/google/medgemma-2-e4b-it"
+   ],
+   "first_detected": "2026-12-03T19:42:52+00:00",
+   "id": "google:medgemma-2",
+   "last_updated": "2026-12-03T19:42:53+00:00",
+   "model_ids": [
+    "medgemma-2-E4B-it"
+   ],
+   "model_name": "Medgemma 2",
+   "official_sources": [
+    {
+     "kind": "repo_created",
+     "source": "Google on Hugging Face",
+     "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+    },
+    {
+     "kind": "repo_created",
+     "source": "Google on Hugging Face",
+     "url": "https://huggingface.co/google/medgemma-2-E4B-it"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P1",
+   "source_url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
    "verification": "OFFICIAL_CONFIRMED"
   },
   "openai:chat-latest@MAJOR_MODEL_UPGRADE:chat-latest": {
@@ -3418,6 +3832,64 @@
    "source_url": "https://openrouter.ai/openai/gpt-6.2-sol-pro",
    "verification": "UNCONFIRMED"
   },
+  "openai:gpt-6-2@MAJOR_MODEL_UPGRADE:gpt-6-2": {
+   "announcement_date": "2026-12-02",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MAJOR_MODEL_UPGRADE",
+   "company": "openai",
+   "comparison_summary": "Momentic builds software tests that adapt as products change",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1142
+    ],
+    "notification": "openai:gpt-6-2@MAJOR_MODEL_UPGRADE:gpt-6-2|update|e1ea281c24",
+    "receipt": {
+     "at": "2026-12-03T19:42:56+00:00",
+     "message_id": 1143,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-03T19:42:55+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "new snapshot or variant of a known model: GPT-6.2"
+    ],
+    "text": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-03T19:42:52+00:00",
+     "note": "new snapshot or variant of a known model: GPT-6.2",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "53c6c83280c19e9e",
+    "https://openai.com/business/customer-stories/momentic"
+   ],
+   "first_detected": "2026-12-03T19:42:52+00:00",
+   "id": "openai:gpt-6-2@MAJOR_MODEL_UPGRADE:gpt-6-2",
+   "last_updated": "2026-12-03T19:42:55+00:00",
+   "model_ids": [
+    "GPT-6.2"
+   ],
+   "model_name": "GPT-6.2",
+   "official_sources": [
+    {
+     "source": "OpenAI news",
+     "url": "https://openai.com/business/customer-stories/momentic"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P1",
+   "source_url": "https://openai.com/business/customer-stories/momentic",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "openai:gpt-6-astra": {
    "announcement_date": null,
    "availability_date": null,
@@ -3728,6 +4200,7 @@
   "anthropic:claude-opus-5-5": "anthropic:claude-opus-5-5",
   "anthropic:claude-opus-5-6": "anthropic:claude-opus-5-6",
   "google:gemini-3-6": "google:gemini-3-6",
+  "google:gemini-4": "google:gemini-4",
   "google:gemini-4-carbon": "google:gemini-4-carbon",
   "google:gemini-4-carbon-high": "google:gemini-4-carbon-high",
   "google:gemini-4-helium": "google:gemini-4-helium",
@@ -3736,6 +4209,7 @@
   "google:gemini-4-neon": "google:gemini-4-neon",
   "google:gemma-4": "google:gemma-4",
   "google:genie-4": "google:genie-4",
+  "google:medgemma-2": "google:medgemma-2",
   "openai:gpt-6": "openai:gpt-6",
   "openai:gpt-6-1-sol-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
   "openai:gpt-6-2": "openai:gpt-6-2+gpt-6-2-astra",
@@ -3863,6 +4337,39 @@
    "status": "SENT",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
+  "google:gemini-4-carbon@MAJOR_MODEL_UPGRADE:gemini-4-carbon|update|d6c9074a2e": {
+   "attempts": 1,
+   "category": "MAJOR_MODEL_UPGRADE",
+   "created": "2026-12-03T19:42:52+00:00",
+   "id": "google:gemini-4-carbon@MAJOR_MODEL_UPGRADE:gemini-4-carbon|update|d6c9074a2e",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-03T19:42:56+00:00 SENT: Telegram confirmed message id(s) [1144]",
+    "2026-12-03T19:42:58+00:00 delivery receipt SENT (message id 1145)"
+   ],
+   "model_name": "Gemini 4 Carbon",
+   "parts": [
+    "<b>🔄 MAJOR MODEL UPGRADE</b>\n<b>Gemini 4 Carbon: Mid-conversation system instructions (Public Preview)</b>\n<i>🟠 P1 High · OFFICIAL UPDATE · 📅 3 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide.\n<b>Why it matters:</b> A new version of a model people already use: behaviour, quality or price may change.\n<b>Details:</b> gemini-4-carbon\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a> · <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<i>official update to an existing model</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-03T19:42:58+00:00",
+    "message_id": 1145,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-4-carbon@MAJOR_MODEL_UPGRADE:gemini-4-carbon",
+   "sent_at": "2026-12-03T19:42:56+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-03T19:42:56+00:00",
+     "message_id": 1144,
+     "telegram_date": 1796326976
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "google:gemini-4-carbon|review|354af0bb6f": {
    "attempts": 1,
    "category": "NEW_MODEL_RELEASE",
@@ -3892,6 +4399,39 @@
    },
    "status": "SENT",
    "verification": "REQUIRES_MANUAL_REVIEW"
+  },
+  "google:gemini-4-hydrogen@MAJOR_MODEL_UPGRADE:gemini-4-hydrogen|update|cdc9f0e168": {
+   "attempts": 1,
+   "category": "MAJOR_MODEL_UPGRADE",
+   "created": "2026-12-03T19:42:52+00:00",
+   "id": "google:gemini-4-hydrogen@MAJOR_MODEL_UPGRADE:gemini-4-hydrogen|update|cdc9f0e168",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-03T19:43:00+00:00 SENT: Telegram confirmed message id(s) [1148]",
+    "2026-12-03T19:43:01+00:00 delivery receipt SENT (message id 1149)"
+   ],
+   "model_name": "Gemini 4 Hydrogen",
+   "parts": [
+    "<b>🔄 MAJOR MODEL UPGRADE</b>\n<b>Gemini 4 Hydrogen: Mid-conversation system instructions (Public Preview)</b>\n<i>🟠 P1 High · OFFICIAL UPDATE · 📅 3 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide.\n<b>Why it matters:</b> A new version of a model people already use: behaviour, quality or price may change.\n<b>Details:</b> gemini-4-hydrogen\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<i>official update to an existing model</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-03T19:43:01+00:00",
+    "message_id": 1149,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-4-hydrogen@MAJOR_MODEL_UPGRADE:gemini-4-hydrogen",
+   "sent_at": "2026-12-03T19:43:00+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-03T19:43:00+00:00",
+     "message_id": 1148,
+     "telegram_date": 1796326980
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
   },
   "google:gemini-4-live+gemini-4-live-translate|release|d77dba0908": {
    "attempts": 1,
@@ -3932,6 +4472,39 @@
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
   },
+  "google:gemini-4-neon@MAJOR_MODEL_UPGRADE:gemini-4-neon|update|d724ba4d96": {
+   "attempts": 1,
+   "category": "MAJOR_MODEL_UPGRADE",
+   "created": "2026-12-03T19:42:52+00:00",
+   "id": "google:gemini-4-neon@MAJOR_MODEL_UPGRADE:gemini-4-neon|update|d724ba4d96",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-03T19:42:58+00:00 SENT: Telegram confirmed message id(s) [1146]",
+    "2026-12-03T19:42:59+00:00 delivery receipt SENT (message id 1147)"
+   ],
+   "model_name": "Gemini 4 Neon",
+   "parts": [
+    "<b>🔄 MAJOR MODEL UPGRADE</b>\n<b>Gemini 4 Neon: Mid-conversation system instructions (Public Preview)</b>\n<i>🟠 P1 High · OFFICIAL UPDATE · 📅 3 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide.\n<b>Why it matters:</b> A new version of a model people already use: behaviour, quality or price may change.\n<b>Details:</b> gemini-4-neon\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a> · <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<i>official update to an existing model</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-03T19:42:59+00:00",
+    "message_id": 1147,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-4-neon@MAJOR_MODEL_UPGRADE:gemini-4-neon",
+   "sent_at": "2026-12-03T19:42:58+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-03T19:42:58+00:00",
+     "message_id": 1146,
+     "telegram_date": 1796326978
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "google:gemini-4-neon|release|6e9d8aab4b": {
    "attempts": 1,
    "category": "NEW_MODEL_RELEASE",
@@ -3970,6 +4543,36 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-4|review|ad93420ec0": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-03T19:42:51+00:00",
+   "id": "google:gemini-4|review|ad93420ec0",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-03T19:42:52+00:00 SENT: Telegram confirmed message id(s) [1139]"
+   ],
+   "model_name": "Gemini 4",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: Gemini 4</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 2 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> An official Google source points to Gemini 4 (Gemini 4), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/\">Google Gemini blog</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-4",
+   "sent_at": "2026-12-03T19:42:52+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-03T19:42:52+00:00",
+     "message_id": 1139,
+     "telegram_date": 1796326972
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "google:gemma-4@MAJOR_MODEL_UPGRADE:gemma-4|update|39ad57bffb": {
    "attempts": 1,
@@ -4038,6 +4641,39 @@
      "at": "2026-11-19T22:22:22+00:00",
      "message_id": 775,
      "telegram_date": 1795126942
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:medgemma-2|release|cfd9376126": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-03T19:42:52+00:00",
+   "id": "google:medgemma-2|release|cfd9376126",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-03T19:42:53+00:00 SENT: Telegram confirmed message id(s) [1140]",
+    "2026-12-03T19:42:54+00:00 delivery receipt SENT (message id 1141)"
+   ],
+   "model_name": "Medgemma 2",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nGoogle (Gemini)\n\n<b>NEW MODEL:</b>\nMedgemma 2\n<code>medgemma-2-E4B-it</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: Not stated in the official sources\n• Availability date: Not stated in the official sources\n• Model category: New model release\n• Availability status: Not stated in the official sources\n• API access: Not stated in the official sources\n\n<b>WHAT'S NEW:</b>\n<i>The official sources did not describe the changes in readable text.</i>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: <i>not established</i> (no earlier model in the same family was found in the official sources)\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Nothing measurable could be established from the official sources yet.\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• Which model this replaces\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Multimodal, Context window, Output limit, Tool use &amp; agents, Speed &amp; latency, API pricing, Availability\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• The availability date\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: no release note yet\n• Model information / API page: <a href=\"https://huggingface.co/google/medgemma-2-26B-A4B-it\">Google on Hugging Face</a>\n\n<b>WHY THIS MATTERS:</b>\nGoogle has a new Gemini model. Builders should check whether it changes which model they use for their tasks and costs; for teaching, it is a chance to show how Gemini models evolve.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Medgemma 2</i>\n<blockquote expandable><b>A. NEWS: Google releases Medgemma 2: what&#x27;s new</b>\n<i>Angle:</i> What changed compared with the previous Gemini model, who can use it and where.\n<i>Why it's interesting:</i> A new Gemini model changes what builders and viewers can do.\n<i>Research or testing needed:</i> Read the full announcement; confirm pricing, limits and regional availability.\n\n<b>B. EDUCATION: How Medgemma 2 works, explained</b>\n<i>Angle:</i> The capabilities and limits behind the announcement, in plain language.\n<i>Why it's interesting:</i> Viewers want to know when to use it, not just that it exists.\n<i>Research or testing needed:</i> Check the model card or system card; architecture details are often not disclosed.\n\n<b>C. ANALYSIS: Medgemma 2 vs the previous Gemini model: a hands-on test</b>\n<i>Angle:</i> Test the company&#x27;s claims on the same tasks with both models.\n<i>Why it's interesting:</i> Company benchmarks are self-reported; a fair test is real value for viewers.\n<i>Research or testing needed:</i> Run identical prompts on both; compare quality, speed and cost; look for independent benchmarks.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Google on Hugging Face (repo_created)</i>\n<i>No AI reading this run: facts above come straight from the official pages.</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-03T19:42:54+00:00",
+    "message_id": 1141,
+    "status": "SENT"
+   },
+   "release_id": "google:medgemma-2",
+   "sent_at": "2026-12-03T19:42:53+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-03T19:42:53+00:00",
+     "message_id": 1140,
+     "telegram_date": 1796326973
     }
    },
    "status": "SENT",
@@ -4222,6 +4858,39 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
+  },
+  "openai:gpt-6-2@MAJOR_MODEL_UPGRADE:gpt-6-2|update|e1ea281c24": {
+   "attempts": 1,
+   "category": "MAJOR_MODEL_UPGRADE",
+   "created": "2026-12-03T19:42:52+00:00",
+   "id": "openai:gpt-6-2@MAJOR_MODEL_UPGRADE:gpt-6-2|update|e1ea281c24",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-03T19:42:55+00:00 SENT: Telegram confirmed message id(s) [1142]",
+    "2026-12-03T19:42:56+00:00 delivery receipt SENT (message id 1143)"
+   ],
+   "model_name": "GPT-6.2",
+   "parts": [
+    "<b>🔄 MAJOR MODEL UPGRADE</b>\n<b>GPT-6.2: Momentic builds software tests that adapt as products change</b>\n<i>🟠 P1 High · OFFICIAL UPDATE · 📅 2 Dec 2026</i>\n🏢 OpenAI\n<b>What happened:</b> Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.\n<b>Why it matters:</b> A new version of a model people already use: behaviour, quality or price may change.\n<b>Details:</b> GPT-6.2\n🔗 <a href=\"https://openai.com/business/customer-stories/momentic\">OpenAI news</a>\n<i>new snapshot or variant of a known model: GPT-6.2</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-03T19:42:56+00:00",
+    "message_id": 1143,
+    "status": "SENT"
+   },
+   "release_id": "openai:gpt-6-2@MAJOR_MODEL_UPGRADE:gpt-6-2",
+   "sent_at": "2026-12-03T19:42:55+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-03T19:42:55+00:00",
+     "message_id": 1142,
+     "telegram_date": 1796326975
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
   },
   "openai:gpt-6-astra@MAJOR_MODEL_UPGRADE:gpt-6-astra|update|da4b8ffb75": {
    "attempts": 1,
@@ -11277,6 +11946,7 @@
   "Anthropic news": {
    "initialized": true,
    "seen": [
+    "aedf24f613811afa",
     "a1658c10303bb081",
     "8898e6f37647566e",
     "68da069bce5aee47",
@@ -11309,6 +11979,7 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "21e7931d4e367d02",
     "0af9fc8cf1e4dd3e",
     "a71cfcfe59b023c7",
     "fa4df4b30a64872c",
@@ -12422,6 +13093,8 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "1b143c827ef039e5",
+    "a3e2d8b3016c2bb5",
     "8cb2a51c50997098",
     "73d8371fcf7f9337",
     "4fd335af3bdd021d",
@@ -12963,6 +13636,8 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "ed7fcfd5bee6b9af",
+    "a1a969aa21fb158f",
     "2ce3c883f416fb2b",
     "0f2c5b1d0e31c1c7",
     "2dd25b97ede7bebf",
@@ -13001,6 +13676,8 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "44bec85fd9a20dcf",
+    "d73c393ecb77ffd6",
     "a3c3122d077b12c6",
     "3a4a07900a858b71",
     "b2d15b271521b842",
@@ -13043,6 +13720,8 @@
   "Google on Hugging Face": {
    "initialized": true,
    "seen": [
+    "google/medgemma-2-26B-A4B-it",
+    "google/medgemma-2-E4B-it",
     "google/embeddinggemma-2",
     "google/gemma-4-12B"
    ]
@@ -13183,6 +13862,7 @@
   "OpenAI API changelog": {
    "initialized": true,
    "seen": [
+    "12bea027b19b6ef0",
     "b90bc4ac75646a12",
     "8e030b1b1f5c155b",
     "a3538c39702975fc",
@@ -13834,6 +14514,15 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "e519c0d8a1ba32ac",
+    "98762fe70da64f5b",
+    "578057f3fdb7874f",
+    "a4d1cc650f9de1e6",
+    "31e1b58b26e4d846",
+    "bf96c6c48dcb5330",
+    "f7263350ac2c4362",
+    "636ea0602a7dd8dc",
+    "f5d687c9e305d40c",
     "9aabc4e9c5f081cb",
     "e4795c0476ec5239",
     "6c9bb32ebf53f52f",
@@ -15499,6 +16188,7 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "a6df144061e98818",
     "cf4d2fc3fd5b31db",
     "ea946eaf5e58802c",
     "22d1da9122a69e7e",
