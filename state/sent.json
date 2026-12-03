@@ -438,11 +438,11 @@
    "priority": "P2",
    "title": "Staff at Anthropic and OpenAI warn about overly powerful models"
   },
-  "title:acceleration frontier jagged research": {
-   "at": "2026-11-19T03:40:14+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Research acceleration: The jagged frontier"
+  "title:access build cursor cutoff gpt-6 grok openai restores reverses": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
   },
   "title:access but chatgpt county deal faculty free gives openai orange register say students uc unwise": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -576,11 +576,11 @@
    "priority": "P3",
    "title": "Claude Code v2.1.329 adds trust warnings and task loops"
   },
-  "title:adopt chatgpt enterprise helped leaders life sumitomo teams": {
-   "at": "2026-11-19T03:40:14+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise"
+  "title:adds flint free models openrouter options rate-limited recursive": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenRouter adds Recursive Flint models as free rate-limited options"
   },
   "title:adoption ai anthropic barriers highlights study workplace": {
    "at": "2026-11-25T21:44:37+00:00",
@@ -1008,12 +1008,6 @@
    "priority": "P1",
    "title": "Anthropic publishes theoretical study on lattice cryptography"
   },
-  "title:anthropic initial offering prices public": {
-   "at": "2026-11-19T03:40:14+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Anthropic prices initial public offering"
-  },
   "title:anthropic model pauses pretraining safety shifts staff": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -1056,6 +1050,12 @@
    "priority": "P2",
    "title": "Musk details Grok Bot orchestration architecture and multi-model routing"
   },
+  "title:architecture flagship glm-5.4 launches loop model transformer z.ai": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
+  },
   "title:architecture flagship glm-5.4 loop model transformer unveils z.ai": {
    "at": "2026-11-24T09:54:17+00:00",
    "channel": "digest",
@@ -1067,6 +1067,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Pentagon Hand Caroline Zier Now Leads OpenAI's Limits on Military Artificial Intelligence - Broadband Breakfast"
+  },
+  "title:assistants brings chatgpt dots openai plus proactive worldwide": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
   },
   "title:astra complex gpt-6.2 invents math proof solves strategy theorem": {
    "at": "2026-11-23T23:53:32+00:00",
@@ -1206,6 +1212,12 @@
    "priority": "P3",
    "title": "Study finds ChatGPT generates clinical tests but struggles as an expert scoring panel"
   },
+  "title:call cryptography frontier giants issue joint labs post-quantum tech": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Tech giants and frontier labs issue joint call for post-quantum cryptography"
+  },
   "title:calls limits openai safety superintelligence": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -1241,6 +1253,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI rolls out unified Chat and Work usage limits"
+  },
+  "title:chatgpt expand integrate into openai partnership salesforce workflows": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI and Salesforce expand partnership to integrate workflows into ChatGPT"
   },
   "title:chatgpt globally out plus rolls space users": {
    "at": "2026-11-21T07:09:49+00:00",
@@ -1374,12 +1392,6 @@
    "priority": "P3",
    "title": "Tesla Grok Isn’t The Only Game In Town: Google Gemini On GM Vehicles Delivers - Forbes"
   },
-  "title:deprecations endpoint feature openai": {
-   "at": "2026-11-19T03:40:14+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenAI deprecations: Feature and endpoint deprecations"
-  },
   "title:despain jack quoting zhou": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -1493,6 +1505,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic closes $93.5B initial public offering on Nasdaq"
+  },
+  "url:https://anthropic.com/news/joint-statement-post-quantum-cryptography": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Tech giants and frontier labs issue joint call for post-quantum cryptography"
   },
   "url:https://app.dealroom.co/news/note/distilling-us-ai-models-gets-harder-as-z-ai-s-glm-5-5-slips-and-moonshot-turns-to-google-and-meta-models-reuters-reports": {
    "at": "2026-11-27T08:31:20+00:00",
@@ -1747,10 +1765,10 @@
    "title": "xAI API release notes: grok-imagine-image-quality retirement on November 2"
   },
   "url:https://docs.z.ai/guides/overview/pricing": {
-   "at": "2026-12-02T17:36:42+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Z.ai pricing: GLM-5.4 $1.4 $0.26 Limited-time Free $4.4"
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
   },
   "url:https://economy.ac/news/2026/11/202611300729": {
    "at": "2026-11-30T08:22:02+00:00",
@@ -3222,10 +3240,10 @@
    "title": "SpaceX unifies coding tools under Grok Build"
   },
   "url:https://help.openai.com/articles/6825453-chatgpt-release-notes": {
-   "at": "2026-12-02T02:29:17+00:00",
+   "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
-   "priority": "P2",
-   "title": "ChatGPT adds movie search and live event discovery features"
+   "priority": "P1",
+   "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
   },
   "url:https://help.openai.com/articles/9624314-model-release-notes": {
    "at": "2026-11-24T22:29:22+00:00",
@@ -3330,6 +3348,12 @@
    "priority": "P1",
    "title": "Anthropic completes record $81.3 B IPO on Nasdaq at $1.5 T valuation"
   },
+  "url:https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Tech giants and frontier labs issue joint call for post-quantum cryptography"
+  },
   "url:https://latintimes.com/openai-apple-corporate-espionage-countersuit-601960": {
    "at": "2026-11-29T07:30:03+00:00",
    "channel": "digest",
@@ -3373,16 +3397,22 @@
    "title": "OpenAI may be in cost control mode"
   },
   "url:https://models.dev/": {
-   "at": "2026-11-26T08:19:48+00:00",
+   "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
-   "priority": "P3",
-   "title": "OpenCode lists Seaglass Alpha Free model with 1M token context"
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
   },
   "url:https://msn.com/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-aa2i7rqa": {
    "at": "2026-11-24T22:29:22+00:00",
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic shares fall below $83 IPO price amid market slide"
+  },
+  "url:https://news.google.com/rss/articles/cbmi-afbvv95cuxoyuzqodvvcs1jovbwbkpurzjwtglzx0fwyjv5q2dzb0ttudzymwtxrjnwce10s0fwshbrsvrmrwxvq0tkwepiugppzlvwnzziewheek44edvgwejdmkfcoehxeljfstrmtvvurhngtdbfaw9lwe9mcfl2ckutrmdxbe41n1ryunnbzfi3twpnrwxdeuxntznrelnwn19czhzhmlfxmzuzmhvxafrfq242zwnvq25xy0wtdnd5eho2tm1bs3rqrjnpujfewutbnw0xtktiev9ise54vljmvlpurdvzwxo3n1rma0vvq2flznjloefcaum0oq": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
   },
   "url:https://news.google.com/rss/articles/cbmi0afbvv95cuxpbutnqndhnu1wbxv6r25powhhqtrfel95xzjaltlwrwvvevdomnfucuxan2itulh5wgn1skvfvfdzck00be1yudvhnzvft0jtrgt5qxbxwngwemy5ekfvsnljqs13n0neai1gdtf6bu5fa1lyees0rvdku3firjfua0t4y1qzmtlrqlbwzi15x3o0nwrcodnbxzfmaupecvf0as1qytliendutm5ks1eyqklta0nlqkvtzulgsuftvxpaulrewkhzdvjrs203b2dq": {
    "at": "2026-11-27T21:18:11+00:00",
@@ -3426,6 +3456,12 @@
    "priority": "P2",
    "title": "Cisco and OpenAI deploy AI agents to protect vulnerable systems"
   },
+  "url:https://news.google.com/rss/articles/cbmi3gfbvv95cuxqx1fsz09tvjg4zhnfudhumeztsgtusktllxhwntbptww3uk5ir2f3z1patzvjumzntwlsmji4nml5exvjclvnt2r5zhnotdm0nfholxfrn0rdy1r3b1pks0jryu5ed3niyk5ardjpctnht1f0qzhjagyyz29vbenybufzzgtitzl4cvftenl4n20xudftmtzayw5fvmvezlbvswpgq3iwsgy1dxutyzlpdlg1zkhhzwcws1g4aenzc0pvympmc083ugm1c0zjyuizbmn6mu5rrhphotuws3c": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Tech giants and frontier labs issue joint call for post-quantum cryptography"
+  },
   "url:https://news.google.com/rss/articles/cbmi4afbvv95cuxqq1zizkpfqvpiv0szmfjjuk1vn2hydhvulwnfbkvqmdfbd1lnm3g0aufuqjvunlfxtnpxyv8tcdn6zfzfqnvjclfpovjqc25wse9zt2xjmuvwmklvwxf5dw9cnxz0ownwvkhotmn6ogfqrfozbus4wjllrvrtwwdocjnovg5gc21pqna0whrhtl92mmxdcms1q3rurxhsswfitnlbdg51evqys0mxoxy2t0fkdlb6di11tlnunluxmnl1vkzss1vks3zvnvj0rxoxahzoqudtbwlasmqwa0z4nq": {
    "at": "2026-11-24T22:29:22+00:00",
    "channel": "digest",
@@ -3449,6 +3485,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI reveals Performance Factory for automated optimization"
+  },
+  "url:https://news.google.com/rss/articles/cbmi6afbvv95cuxqbzlyymsyegtdsleyx2u5v2otzkhzr056lve0wtdwd3hdmnd6qljwckhnzejcddrrv2pec3rgcu1wejdla1rcytfmczdld3zrsu5qngpfutzhrmjqcwpcqum1tthycje3welqyulultb4mxnkufd0chpdngfbdwdfu19abzzsmuvzwehvvkqzukv3rdhoslgxq0e5bg83ttu3ue5svlnpbzzws0zlz0lmb21orxfsludhmzludnu3yw9hrmf2denqsxy4rhnqvjndsly3rhjtvlfum0ktog41wfvfagzslxls": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Tech giants and frontier labs issue joint call for post-quantum cryptography"
   },
   "url:https://news.google.com/rss/articles/cbmi6gfbvv95cuxnlxv2ehg1evdmywtlsxc0wmvjendrdxcxvefattb4s2rjtzvaulnfdmjqltu0mzvydnbsqkrix1dqc2xpnfbpm0y0uhhtmvdtdkxswvo1texrmenmq0dlcmf3yvvetu44u2jswjjqwhvevkpztgg4sdfosg5nnvvtlxv6cxjmtlvgv2zlyvjsudhwwxa5c3hjdmrgmeplbxzymzb2cnrnsfdithvstzctx1hdyvk5lxb5ykdwsus4czbtwwpor0drata2cjhxuvlmberftkhuzldzz1juvwttsy1ha3hnqxpfa2c": {
    "at": "2026-11-29T07:30:03+00:00",
@@ -3510,6 +3552,12 @@
    "priority": "P1",
    "title": "OpenAI details multi-layered strategy against adversarial distillation"
   },
+  "url:https://news.google.com/rss/articles/cbmic0fvx3lxte1ud29mx0jzmlzxdezqvuutbjhurxqzcut1rlzwnud1mgzwbnffqutrwdm4afzaukvoqmxizfbjvu9rr0dkvjfxvkzkvmdblwfqlxq3b0pyn3owb1rtee5qcxuxzdfqbfvpvdyxctlyufrirzq": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
+  },
   "url:https://news.google.com/rss/articles/cbmic0fvx3lxte1vykn2emttnkv2dehfcnndy0hbnwtbzvhhsm04s3vqvmgwt3vmwvnxrlnmb05vbl9kdgj6mtfzzzyzzfzmq2ntchj5u0xwevu0x2phu1pty0nstwhrnlnwazmym0v0tgi3c1h2zvfrm3fpzek": {
    "at": "2026-11-23T23:53:32+00:00",
    "channel": "digest",
@@ -3521,6 +3569,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Musk details Grok Bot orchestration architecture and multi-model routing"
+  },
+  "url:https://news.google.com/rss/articles/cbmicefvx3lxte1zwleza01fatv3odf5rkxjtfh3x1pivuf4m05snhfyx2gyblfryxcynwxmcucxbf9ttk01wxpyz2zicmjqnhrhltjvb0zzm1locnbgnuxfzf93x3jkru1rbw83snhxzxvpltbluwfvegu": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
   },
   "url:https://news.google.com/rss/articles/cbmicefvx3lxtfa5nfzcbl9xakwytjfoajhdutdzemvovjuxt1nmruhkwdjscefldlljzmnhtno5mvgtrekwtenynlv4be90zmnluhvuc2h3qxb5mmlhnvfksue0dmlnz2jlbl9vtgiwuxbnv2oychdcvne": {
    "at": "2026-11-24T09:54:17+00:00",
@@ -3599,6 +3653,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic completes record $81.3 B IPO on Nasdaq at $1.5 T valuation"
+  },
+  "url:https://news.google.com/rss/articles/cbmidkfvx3lxte5fc1rzberkltrurejlbwc4tmlenhlpr3n0tjfavmu1zxfftmg2aenmmddivwddrla3r2lsag9crhjhmtnbbghnmetyuwfvau1uvzlubgrsb0fpewpavw1vrg1ds0phwgnuzxbutme5d05xutvlofe": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
   },
   "url:https://news.google.com/rss/articles/cbmidkfvx3lxtfbqdu9uv3bxc2p2u1rivg91egw5bu41lv9sn255avo1shjoukpewmpvzm1ecfa1nw9nrfnlc0rpruw1otbtrzy0b1jvegddmvrxtc10oumwy2g2dhpymg83y0pyc2pwemrqvev3qw5yaw95nwdmqwc": {
    "at": "2026-11-24T09:54:17+00:00",
@@ -3816,11 +3876,29 @@
    "priority": "P1",
    "title": "Anthropic prices initial public offering at $83 per share"
   },
+  "url:https://news.google.com/rss/articles/cbmiiafbvv95cuxou2ntm09pqzvbdhndy2rtww5wsmh4wdzkm0jzegqywkswnvphq1bmnwx6mznfbmtry2viq25jwljpdnhlb3uysgoxtjdzwvbsvy13r2jcx1jlv09mt09hqunzb0vdtmw2qxz3lwfwrzm0y3yzcetzqthpdtdvbtnfefe5ctlfvejf": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
+  },
+  "url:https://news.google.com/rss/articles/cbmiigfbvv95cuxnykfvulzuselcvs1mdnzxdzlivfrwule4ekduwmlpy3vem2tltm11utvsnnhxtjlyamrfv1hkuu9vdwxlzzdrn2q4x1zwvu5fszn0r3pfvgvvsgzea3ezzfo0tvlkytlznew4teflvhzjbnvlmmxdqudix3czzdllrlhjnmrvag5mmgc": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
+  },
   "url:https://news.google.com/rss/articles/cbmiigfbvv95cuxpqm5ackjhb3not3netfznrxdtzm1ounliyjffaufvquwtwf9xeutwynroqkvjvmfjdxfvtgheulphbkzzq2pwchd5nududgntsdnqogdnrlbfszfjou1xrdndsgreovrmtdfxvfbznnpkuk5qemxmqw00zgn0bdnaxzu2oezrttlsq0e": {
    "at": "2026-11-29T20:36:37+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "Grok Captures 20% of AI Agent Orders During Cyber Week"
+  },
+  "url:https://news.google.com/rss/articles/cbmiigfbvv95cuxprec0rwrxctdoeexcyk1svlfnzi1orgftbezst0uzzfz5nxo2buhjwfd4um9jbdzszjhacnlicth1yktcm0fkbtfts00wawrrdfbxek5fb1hrmkxtr3djbwy3t2ppd1nnt0lhx2lleduzrhjbbg1dumx2r1rfsvjlznfcexnjekywwwc": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
   },
   "url:https://news.google.com/rss/articles/cbmiigfbvv95cuxpt2jrefniv2pxq1dhuec3afnuzffmqv9adnb2ng9qr0gtodjhck1zngrpcnkxnjc3adheck55tmjybgnibdjpb2wyowvea1pcagpzbudnae1zehflxzlrsvzizlllx2rkn1pluxviy0z5tfdidvmtqkjmddqxawfuaxptm1zinkttdnc": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -3851,6 +3929,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic hits Nasdaq in largest IPO in history at $2T valuation"
+  },
+  "url:https://news.google.com/rss/articles/cbmijafbvv95cuxpwxj3mjz4nm5ttjzpemtqszfvltnxqwprm1brmufirhzmnexdnuvtwkj2wjzlnmz6nevzy1r5audecjnssthhznnxa19qblfys2pmvlk1udrttkliam9venlfwc1qdfhkz0tgngr1zxdrv3hob25um0try3hwbhntdg1lbktlvtlllvjryw": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI and Salesforce expand partnership to integrate workflows into ChatGPT"
   },
   "url:https://news.google.com/rss/articles/cbmijafbvv95cuxpzguweww4y2niqutvymdiuhfaqkt6y3cxznbhvfbuefpumjjxadzczezlqs02tnzzx3pzceuxlwm2n0tqq0zsq1vxtlj2rwoyltdvwnjzatfia0xtektomvqzwkdxz1bgyzjgcgr5mgr5u1njauc1b1zxnmzmuepvrudgbwdttk9sbvntzg": {
    "at": "2026-11-24T09:54:17+00:00",
@@ -3930,6 +4014,12 @@
    "priority": "P3",
    "title": "Thomson Reuters Prepares Thomson 1.1 with Z.ai and Google - Brief IA"
   },
+  "url:https://news.google.com/rss/articles/cbmikwfbvv95cuxonfrin0dkd3lmwvlsbjlls01xs0dlv3leavjwr1h1vxyyqtjumxpnrefdrfd5og9qvw5au2e0sfj5ykdfatbutuvsmuo1c243sdzrzzjqwwptr2vvvtrfwxzdckhydulib1zju0tlu3a5tlhqnup0svezqjlftwjnb2tutmttqlq4yjvfcni3cmttrzg": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
+  },
   "url:https://news.google.com/rss/articles/cbmikwfbvv95cuxos3jwskdmcwdvngfyn3c5eenlzlkxn0jlt0zdquvycuczatdvng9fbu9tcg1zstlrtfb0ymdoczawvxd6u1u1wenfbjh2dfz5butxzljtnxjqshi3vmxitwt2ckxovfnqoc1xagnwwelmdhlorerezvbezuv2wvitofq5wkzjefdsrtvbcnjvcmlxdxm": {
    "at": "2026-11-27T08:31:20+00:00",
    "channel": "digest",
@@ -3954,6 +4044,12 @@
    "priority": "P3",
    "title": "ChatGPT Space rolls out globally to Plus users"
   },
+  "url:https://news.google.com/rss/articles/cbmilafbvv95cuxpmnpkdtyybe1zzdjkcuhgdjnbaenldwytv21eyxzmsjzovurcrfi2evllsw1jzji0qwpwuxfhrexycennbxz0awzjeuppov9qt2jovkowb3rjdehntujmbgv0wennakuzngywy25zam5pykjza1rnc2vxstq1bxpgemnietzmcu85xy1ttedtmm5lyw5r": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
+  },
   "url:https://news.google.com/rss/articles/cbmilafbvv95cuxqcjlnnnfjdws3ehmtqmrza2fyowrut1hrqjnlz3dwdlo2vtktqm1rbxfqwhewv0pvx3nktezhukhxrzzwc3zpawdzrk92bvn0svh1ufvpc3p4mkr4ehjucmlretnicuxuvefsbc1gmxfmbwngvhjtz29ormizt1vadnoyq3vucdnkwutiehnrbhl2cfhi": {
    "at": "2026-11-27T08:31:20+00:00",
    "channel": "digest",
@@ -3971,6 +4067,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "SpaceXSI prepares local computer use and system-wide dictation for Grok Bot on macOS"
+  },
+  "url:https://news.google.com/rss/articles/cbmilgfbvv95cuxpvzd3t0dhrufaau5bc25pmndwmupttgxxbkpmdmt2t3fpbjbqujuysxrqmxk5nmnrvvnjmlpjtvbnunrunhjnagfkegvax1rvrs1jmk1achzdbhnocumtq3rqslq3qw1sevzesl8tqwt3ak1xnxu5ynfpd1lrzmnvtfrsuc1hy1nirc1xve03ejixdne0enc": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
   },
   "url:https://news.google.com/rss/articles/cbmilgfbvv95cuxqcv9zcfnsvvjsy0haded4cvjnswljoggyzhnqnxv0wuzjwmewulptrwlrvzbvnvdfvjm4qmrqnurxmu15sf9fng9sv0zkwektqlzjwhbinuzpzkn2nk9fa3dasg5ktzdodmnrbdd0exfktwdsd3nynee2qwlxc1jxaetunnlurnytcxdmazhjbu9toulmwke": {
    "at": "2026-11-29T07:30:03+00:00",
@@ -4031,6 +4133,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "GAO report finds major AI models vulnerable to attack planning"
+  },
+  "url:https://news.google.com/rss/articles/cbmimwfbvv95cuxnzjdib011stnczerxeudpuuhqu19fnwn6bgfmv2tabhnpzvjibzdqs2oydtvnuvrguxrjtjvzc05wmmx3buztd1brulpqvs01q1hkegc1njlgy3jqdxppx1bdcm40slrwae0ym3ziqxh1cfjnb2p5ek5boejwq3rdnw91s21xdkhatnowqnnaeu5fnfjpajldr3zooa": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
   },
   "url:https://news.google.com/rss/articles/cbmimwfbvv95cuxpatvgmk1vdnj4whlfumztbza4ohdsotq3dtfsrllbmfgxyk1jz3hctxhbmufhsm9zrdnuqk1rui1ybdzvbeuyvxpzr3j4efzntmxrzgtueufsthntywfht2pdoha4cmjlemh6zuhwvfpha0npchy5umxqvjvfnknzsljvmjq5tni3elv1em1mnwv3wuy1efrhrkfina": {
    "at": "2026-11-24T09:54:17+00:00",
@@ -4116,6 +4224,12 @@
    "priority": "P3",
    "title": "X's new parental controls cap teen screen time but leave Grok unanswered - Startup Fortune"
   },
+  "url:https://news.google.com/rss/articles/cbmiogfbvv95cuxpekvsd2fqbu9oshbsvupfwmpfvwlhlvpzmlhfzv85zmj3c2pochhlsfpuy2wwbllqtfnrbl9woxljatbiytdwvm9izzmybtdin0z5azrnywriawrvtnvfm2ziump4n2w3aexvcvqxu2ncmnpbslhmbvpyag1hwl9vbvlgcwlrykxtt0fxbwlldvm1qww4q0syynfietbeehc0eve": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
+  },
   "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxndwv1zzn4x2tpmhaxevruy3hqegrkcvnjynpmr2vywgllodj5ov82ynzpb3j5umxhyu1ccu1zz0pyodg3ztffww9isl8trl96nuxts2szsexkr09vdvzcoxpju2ftvvvpu1vyzlhvteq1rjvnoelctvbiq0rprve2wje2ylnot1pga1ixbws3zkhkmkl3t2w4ndn3uxvymznjmllj": {
    "at": "2026-11-19T20:39:31+00:00",
    "channel": "digest",
@@ -4133,6 +4247,12 @@
    "channel": "digest",
    "priority": "P0",
    "title": "Z.ai unveils GLM-5.4 flagship model with loop transformer architecture"
+  },
+  "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxpdlj1smroaxlru2rqdvpmy3dlqwx1mwt6uvvntexbvdjjdkpqvw93vfpnmwxolvrmcwjzcknkwuzysgpmwi15rhbnrfnxr1njdfbmbktnnkjhagc5uvryoffxr1l3vujeullkrnmwekplbdliwtfwvkkwujizutc0wtj2wtdtsdris1k5ltnxowvmznvkqxlnuudnddrtvgn4adiw": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
   },
   "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxpq1n3ck82cvzjtdllbndkdddpzddnx2v0quxzaursa0ztejzinlr5uf9jck01cwlxmwjyx285ttfoyu5lwk95ttb1mgh6lwkzug9ueuzpx2hgrwpqunfqazjgs0nmc0r3nm5vnmhwctjxvldzwu12r1a5dzvlu1dza3dpnzvpt0p1nzjowgs2be40y1hqtei3zhnhselbqty1vkuw": {
    "at": "2026-12-01T02:01:19+00:00",
@@ -4163,6 +4283,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic hits Nasdaq in largest IPO in history at $2T valuation"
+  },
+  "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxoa2s5q1vwctyyctngrutisdm4u2hjquxqalvlck4xvlflthlgq0fuylbzvxmwswduy3mztlnvu2vnzk9ktusttljosgt5lue5nhpanhdfb3g4ter1a0l2m0rqnenwwdrfy1vmbfr6ww1wbs11cnfqz3ctn25evud1qzkxv0pfenpywvhsmfpxzfjbb1bdlxbkbm1see5icmh5u1fisxbb": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
   },
   "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxotmdszjhhauexzjvtq2v1d3uwouhrqvj0bww1cfnzzde0z2jxslvwr0hxsffkzli3t3nrrg1tzejhsmpya1dnuzezbdiyyi13sejtn2jrckp4zmmynmowzw1aas1zru11rdc2t1zkuw9qzwtutnozreliwlpwczjwtgrtmv82sl9tzuvaczztr29knuriqzjsrfnzz2jmn1ezzzf4qkzr": {
    "at": "2026-11-30T08:22:02+00:00",
@@ -4235,6 +4361,12 @@
    "channel": "digest",
    "priority": "P0",
    "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
+  },
+  "url:https://news.google.com/rss/articles/cbmiqkfvx3lxte5xblbvsfi5x2v5te03a0zyzmfet3luxzqtzzruc3c4zs1jnmhiaglid09ibeniulc4vfleu29ja2nwqq": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
   },
   "url:https://news.google.com/rss/articles/cbmiqkfvx3lxtfaxyw9novjwdeitlxvztejjtmm1edhpamfkovdiemjnutnodmfss3kyalhdwjrkttixd1biuzzfu2hbzw": {
    "at": "2026-12-01T02:01:19+00:00",
@@ -4320,6 +4452,12 @@
    "priority": "P1",
    "title": "Anthropic shares fall below $83 IPO price amid market slide"
   },
+  "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxpnwduq0lnrjfhznhst1pozjnxuwrlsgz5ttfpoxliluhree1crmtws2vdrvdjdnfrovvlulrfq0hmec1idfe5nw9qn3b0cxj0c1lfexj1wkpxmdiws0jiatdpmgnxywtfetrsszfmmvrem2vjsxdmetmtyly4ze1qs1vcafv2z3pgtfzxnkdqtdllt1psqw10luvua3ndyti0mvfpu3vpahhznfl0qmxv": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
+  },
   "url:https://news.google.com/rss/articles/cbmisafbvv95cuxnbmrxtnhtqkxycu00d2fhqwtjx004txbumk1ftkpqtejhww9sm2ximllvsfi5zkh2z25penjirwjnnllgmw5ndvltegxjbtmzodvhclo4ne1mcnrnyl9pa1jscnbpmnllzk8td09zdk9srw9xrtvyv0dfsdfidunrd25pbwf4ug5cnnhzd0rxyvrmevd6u2pmymt2u00xnwjtdnrjajlnvw40v2p2eelgrw": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -4362,6 +4500,12 @@
    "priority": "P2",
    "title": "OpenAI 2026 cash burn projected to reach $45 billion"
   },
+  "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxny2jwdhlnrtfgnxzjwvi1cxderjjnmc1urnh1zdhwae03vgn1qzl1cdrxq3ytsxzunnhou3jnovrtylhwbwvscgphmxn4athfq0r6wc02rc1ncgxyrlvrs2h3skmywxpiyi1ls2vpykfingyxt0htb2loa1vstnv1othku3zasnrib2jgwdbpnkrwmxata0fqt1davgm2ywn5xzu1v3bxmdb3qkxirxbhc1jvma": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Tech giants and frontier labs issue joint call for post-quantum cryptography"
+  },
   "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxpqxn0thhhqkvnvgjdzeszvuhnrhv0b2hvskhpx011eunvanbtd1zvn3jrs0o0s3pjedjwyknnbljer2tpew5grhlbovfpchb0annxetllaljlb1bev20twwjjx2dlqmjfcgmtbmmyszq2dvn1der2ulmxenk3bkhfzjhsrmmzy0m4zui2tk45mnnmexhwnw9ca0fzrwf2se5pq3d3v0xoam5ou0xjvmfpb2rmrq": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -4391,6 +4535,12 @@
    "channel": "digest",
    "priority": "P0",
    "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
+  },
+  "url:https://news.google.com/rss/articles/cbmitafbvv95cuxqq2jnmhi1z0dmawxiy0xyxzqwdlpewelgzgpry3rmwnvmzu1hngdxtflsbfv0bwnvqvnfdtv3cmdwqvh0ltrhq0dtadj1a1fhugxzb09nuvhnwk9bte1rvfljlwz1umzktghewdzhsejqdlnvmwq5vzzhazi5blpjctjzzzvru0pfrehpcxjwazrntxjin2u1evpwoejhtxnhb3a4muszajfjdtjtredxmxv3dxe": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
   },
   "url:https://news.google.com/rss/articles/cbmitgfbvv95cuxoeflfy00tdfnjzddzy05ddlc0wuphsjzlawdyneq3we9fuc1vv2prcugymzhlb3bsm28yt1a1ytlyeu9tqkxbnnkwnhjwogw1ulrhv2jizknam1vuyvnnrmn2mmznsw9zlul4t1bmelbprzjgbhrownk4b0xobl9kdtbqrnuyugfqevjxu0p6bnhsr1n2lwtewuhqqi1megtjrwt0qzvragviy2pxvxlkmy1obgzqzw": {
    "at": "2026-11-25T08:34:38+00:00",
@@ -4518,6 +4668,12 @@
    "priority": "P1",
    "title": "Anthropic prices initial public offering at $83 per share"
   },
+  "url:https://news.google.com/rss/articles/cbmiw0fvx3lxte9zetffz2itn3rux3u2wxf5clboahvolw9qbwt6vdjwcjzywmjfevzpaxetcndnm3lhbtrssjlnuxltctbtx3bouhldrk1etw1mrenjr3nsm2dtnw8": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
+  },
   "url:https://news.google.com/rss/articles/cbmiwefvx3lxte1lbhe3ntf3zwjrr0tzofo1mlrjvevoyjnkaddwsfvuynpqqtz0ytvnmc1nqm04dwzywkp5tmrveeg2v2fwzmroofljv295ewxlmlzuath2z3y": {
    "at": "2026-11-23T23:53:32+00:00",
    "channel": "digest",
@@ -4577,6 +4733,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
+  },
+  "url:https://news.google.com/rss/articles/cbmixkfvx3lxte1uvufncjbfz3m1vjryafzfni1mmkfknxc3uml4d2qwdezfnultowdgako0lukzrhdyatlxujniu3jesy1qrlmws3fnofrkdejyvk16vvdnluvwudrrq1e": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
   },
   "url:https://news.google.com/rss/articles/cbmixwfbvv95cuxnlwhvbudlvenordjza3puuzzsafnwmtljwxzlbeo0u05fazewedr3utbzowrvru1selfizzltwdfctgfqnkpxtzntr0ytejdwr185a1dlzm9qnezhx0iynxrjykzgwuzkanpjrkx5anfjvdzybxhaehlwc0dsu0dpnu9ivdbiowrnb0jwnwnfaznidmrkzmvhsxlxsduwdkxka00yz245mhpbbgh3skpibwpmwhloy3rtde1xzjzwsfphz1zpvldj0ghhaufvx3lxtfbzc2iwy2tjsnv2luxvz1pra3lca1netdj3mwpqntg4ewjkddjpunr5z2fydeq3mnfbuwg4txr3mvjgzhpjytnhqwtwodbvcexlcgtht3flrklzdgpmykfxnnz3qmhinehktum4wez2eurltl9fmml6s05usfy5znlfzxfuodbtslrws2lwxznddzv0ng5inurwymdelvzgekrgcxfouhhhvta0vxcwallisdfdvjrcewftm19xu0rmwmdpz2pwsta": {
    "at": "2026-11-19T20:39:31+00:00",
@@ -4692,12 +4854,6 @@
    "priority": "P2",
    "title": "Smart Biz iT builds a cyber coach for small businesses with dots"
   },
-  "url:https://openai.com/business/customer-stories/sumitomo-life": {
-   "at": "2026-11-19T03:40:14+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise"
-  },
   "url:https://openai.com/business/learn/codex-security-plugin-demo": {
    "at": "2026-11-20T03:31:17+00:00",
    "channel": "alerts",
@@ -4729,16 +4885,22 @@
    "title": "See PR scans in action"
   },
   "url:https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
-   "at": "2026-12-02T17:36:42+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Bringing dots to more people in ChatGPT"
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
   },
   "url:https://openai.com/index/combatting-adversarial-distillation": {
    "at": "2026-11-21T07:09:49+00:00",
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI details multi-layered strategy against adversarial distillation"
+  },
+  "url:https://openai.com/index/expanding-our-salesforce-partnership": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI and Salesforce expand partnership to integrate workflows into ChatGPT"
   },
   "url:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
    "at": "2026-11-24T23:11:46+00:00",
@@ -4764,6 +4926,12 @@
    "priority": "P3",
    "title": "OpenAI and Cisco launch open-source Shirudo eBPF runtime for Linux security"
   },
+  "url:https://openai.com/index/joint-statement-post-quantum-cryptography": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Tech giants and frontier labs issue joint call for post-quantum cryptography"
+  },
   "url:https://openai.com/index/openai-aws-reinvent-2026": {
    "at": "2026-12-02T02:29:17+00:00",
    "channel": "digest",
@@ -4782,12 +4950,6 @@
    "priority": "P1",
    "title": "OpenAI Proposes Perplexity-Based Limits for Frontier AI Development"
   },
-  "url:https://openai.com/index/research-acceleration-jagged-frontier": {
-   "at": "2026-11-19T03:40:14+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Research acceleration: The jagged frontier"
-  },
   "url:https://openai.com/index/searching-for-distant-planets-with-astra": {
    "at": "2026-11-24T23:11:59+00:00",
    "channel": "alerts",
@@ -4800,6 +4962,12 @@
    "priority": "P3",
    "title": "An agent used DNS to reach an external chatbot - OpenAI"
   },
+  "url:https://openrouter.ai/recursive/flint-v1.1:free": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenRouter adds Recursive Flint models as free rate-limited options"
+  },
   "url:https://openrouter.ai/scaledown/toolcall:free": {
    "at": "2026-12-02T02:29:17+00:00",
    "channel": "digest",
@@ -4807,10 +4975,16 @@
    "title": "ScaleDown Toolcall added as free model on OpenRouter"
   },
   "url:https://openrouter.ai/z-ai/glm-5.4": {
-   "at": "2026-12-02T17:36:42+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: Z.ai: GLM 5.4 (z-ai/glm-5.4)"
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
+  },
+  "url:https://openrouter.ai/~recursive/flint-latest:free": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenRouter adds Recursive Flint models as free rate-limited options"
   },
   "url:https://orcarouter.ai/blog/glm-5-4-vs-gpt-6-1-sol": {
    "at": "2026-11-23T07:37:38+00:00",
@@ -4931,6 +5105,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic Prices IPO at $83 and Raises $81.3 Billion on Nasdaq"
+  },
+  "url:https://simonwillison.net/2026/dec/3/matthew-prince": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Tech giants and frontier labs issue joint call for post-quantum cryptography"
   },
   "url:https://simonwillison.net/2026/nov/20/levent-alpoge": {
    "at": "2026-11-21T07:09:49+00:00",
@@ -5082,6 +5262,18 @@
    "priority": "P2",
    "title": "Claude apps add Apple Watch voice integration and monthly recap upgrades"
   },
+  "url:https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
+  },
+  "url:https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
+  },
   "url:https://technode.com/2026/11/23/zhipu-rolls-out-glm-5-4-with-vision-and-million-token-context": {
    "at": "2026-11-23T07:37:38+00:00",
    "channel": "digest",
@@ -5155,10 +5347,10 @@
    "title": "SpaceXSI prepares local computer use and system-wide dictation for Grok Bot on macOS"
   },
   "url:https://testingcatalog.com/openai-brings-dots-to-chatgpt-plus-and-expands-in-europe": {
-   "at": "2026-12-02T17:36:42+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenAI brings dots to ChatGPT Plus and expands in Europe"
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
   },
   "url:https://testingcatalog.com/openai-brings-gpt-6-2-sol-to-chatgpt-chat-and-dots-to-eu": {
    "at": "2026-11-24T09:54:17+00:00",
@@ -5411,6 +5603,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic researchers clarify 2048-bit RSA encryption security study"
+  },
+  "url:https://theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign": {
+   "at": "2026-12-03T07:20:34+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
   },
   "url:https://theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure": {
    "at": "2026-11-21T19:19:33+00:00",
