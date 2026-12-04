@@ -96,12 +96,6 @@
    "priority": "P1",
    "title": "GPT-6.2 Astra Healthcare + GPT-6.2 Sol Healthcare + GPT-6 Astra Healthcare + GPT-6.1 Sol Healthcare"
   },
-  "model:xai:grok-build-0-1": {
-   "at": "2026-11-20T21:18:38+00:00",
-   "channel": "alerts",
-   "priority": "P1",
-   "title": "xAI API release notes: grok-build-0.1 end of life"
-  },
   "title:0.26 1.4 4.4 free glm-5.4 limited-time pricing z.ai": {
    "at": "2026-12-02T17:36:42+00:00",
    "channel": "alerts",
@@ -576,12 +570,6 @@
    "priority": "P1",
    "title": "OpenAI details multi-layered strategy against adversarial distillation"
   },
-  "title:adversarial combatting distillation": {
-   "at": "2026-11-20T21:18:38+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Combatting adversarial distillation"
-  },
   "title:advisors ai ben biden buchanan collins fate lead safety spend tantum world": {
    "at": "2026-11-21T19:19:33+00:00",
    "channel": "digest",
@@ -767,12 +755,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "AI just BROKE SaaS..."
-  },
-  "title:ai can candidates drug help identify promising scientists": {
-   "at": "2026-11-20T21:18:38+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Can AI help scientists identify promising drug candidates?"
   },
   "title:ai can fact former less matters openai produce proof researcher riemann says system than": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -1038,12 +1020,6 @@
    "priority": "P0",
    "title": "OpenAI introduces GPT-6.2 Astra and GPT-6.2 Sol in API"
   },
-  "title:api end grok-build-0.1 life notes release xai": {
-   "at": "2026-11-20T21:18:38+00:00",
-   "channel": "alerts",
-   "priority": "P1",
-   "title": "xAI API release notes: grok-build-0.1 end of life"
-  },
   "title:app beta claude interface introduces items library pinned redesign sidebar web": {
    "at": "2026-12-04T20:50:47+00:00",
    "channel": "digest",
@@ -1097,12 +1073,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Searching for distant planets with Astra"
-  },
-  "title:astra gpt-6": {
-   "at": "2026-11-20T21:18:25+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-6 Astra"
   },
   "title:astra gpt-6 gpt-6.1 gpt-6.2 healthcare sol": {
    "at": "2026-11-24T23:11:47+00:00",
@@ -1278,12 +1248,6 @@
    "priority": "P3",
    "title": "ChatGPT Space rolls out globally to Plus users"
   },
-  "title:chatgpt notes out plus release rolling space": {
-   "at": "2026-11-20T21:18:38+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "ChatGPT release notes: ChatGPT Space is rolling out to Plus"
-  },
   "title:chemistry evaluation introduces medchembench medicinal openai": {
    "at": "2026-11-21T07:09:49+00:00",
    "channel": "digest",
@@ -1445,18 +1409,6 @@
    "channel": "release",
    "priority": "P1",
    "title": "GPT-6"
-  },
-  "title:gpt-6 luna": {
-   "at": "2026-11-20T21:18:28+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "GPT-6 Luna"
-  },
-  "title:gpt-6.1 terra": {
-   "at": "2026-11-20T21:18:27+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "GPT-6.1 Terra"
   },
   "title:gpt-6.2": {
    "at": "2026-12-03T19:42:55+00:00",
@@ -2119,6 +2071,11 @@
    "channel": "discovery",
    "title": "codepawl/crucible"
   },
+  "url:https://github.com/cortexkit/aft": {
+   "at": "2026-12-04T22:41:55+00:00",
+   "channel": "discovery",
+   "title": "cortexkit/aft"
+  },
   "url:https://github.com/cortexkit/magic-context": {
    "at": "2026-11-21T02:42:19+00:00",
    "channel": "discovery",
@@ -2298,6 +2255,11 @@
    "at": "2026-11-27T01:56:48+00:00",
    "channel": "discovery",
    "title": "Flow-Steward/flow-steward-app"
+  },
+  "url:https://github.com/flyhero/antumi": {
+   "at": "2026-12-04T22:41:55+00:00",
+   "channel": "discovery",
+   "title": "flyhero/antumi"
   },
   "url:https://github.com/foreactlabs/openexecutive": {
    "at": "2026-11-27T23:38:09+00:00",
@@ -2789,6 +2751,11 @@
    "channel": "discovery",
    "title": "Rikinshah787/dotpals"
   },
+  "url:https://github.com/rossark0/rossark-motion-skill": {
+   "at": "2026-12-04T22:41:55+00:00",
+   "channel": "discovery",
+   "title": "rossark0/rossark-motion-skill"
+  },
   "url:https://github.com/rustxng/rustxng": {
    "at": "2026-11-21T19:40:04+00:00",
    "channel": "discovery",
@@ -2839,10 +2806,20 @@
    "channel": "discovery",
    "title": "shuxiachai/academic-commercialization-agent"
   },
+  "url:https://github.com/simbasjungles/free-my-tv": {
+   "at": "2026-12-04T22:41:55+00:00",
+   "channel": "discovery",
+   "title": "simbasjungles/free-my-tv"
+  },
   "url:https://github.com/sinan6021/codex-cli-unlimited": {
    "at": "2026-11-25T08:58:31+00:00",
    "channel": "discovery",
    "title": "Sinan6021/codex-cli-unlimited"
+  },
+  "url:https://github.com/sitor-ai/frametell": {
+   "at": "2026-12-04T22:41:55+00:00",
+   "channel": "discovery",
+   "title": "sitor-ai/frametell"
   },
   "url:https://github.com/slow-stack/mneme": {
    "at": "2026-11-29T18:04:53+00:00",
@@ -2959,6 +2936,11 @@
    "channel": "discovery",
    "title": "useapi/muse-api"
   },
+  "url:https://github.com/video-db/director": {
+   "at": "2026-12-04T22:41:55+00:00",
+   "channel": "discovery",
+   "title": "video-db/Director"
+  },
   "url:https://github.com/vincentsch/explainroo": {
    "at": "2026-11-21T02:42:19+00:00",
    "channel": "discovery",
@@ -3044,6 +3026,11 @@
    "channel": "discovery",
    "title": "yjid/kensaku"
   },
+  "url:https://github.com/yologdev/yoagent": {
+   "at": "2026-12-04T22:41:55+00:00",
+   "channel": "discovery",
+   "title": "yologdev/yoagent"
+  },
   "url:https://github.com/yolow92/pagesift": {
    "at": "2026-11-22T11:50:20+00:00",
    "channel": "discovery",
@@ -3083,6 +3070,11 @@
    "at": "2026-12-01T06:03:11+00:00",
    "channel": "discovery",
    "title": "zhouxiaoka/autoclip"
+  },
+  "url:https://github.com/zhtyyx/codex-seo": {
+   "at": "2026-12-04T22:41:55+00:00",
+   "channel": "discovery",
+   "title": "zhtyyx/codex-seo"
   },
   "url:https://github.com/zichuanlan/agent-purge": {
    "at": "2026-11-22T19:54:50+00:00",
@@ -4583,12 +4575,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work"
-  },
-  "url:https://openai.com/business/customer-stories/hebbia": {
-   "at": "2026-11-20T21:18:25+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-6 Astra"
   },
   "url:https://openai.com/business/customer-stories/ifood": {
    "at": "2026-11-24T23:11:59+00:00",
