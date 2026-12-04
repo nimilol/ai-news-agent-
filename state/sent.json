@@ -25,7 +25,7 @@
    "title": "Claude models page: Claude Sonnet 4.5  200K tokens 64K tokens $3 / MTok $15 / MTok"
   },
   "model:google:gemini-4": {
-   "at": "2026-12-03T19:42:52+00:00",
+   "at": "2026-12-04T19:19:03+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 4"
@@ -289,7 +289,7 @@
    "title": "Gemini 4 Carbon"
   },
   "title:4 gemini": {
-   "at": "2026-12-03T19:42:52+00:00",
+   "at": "2026-12-04T19:19:03+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 4"
@@ -419,6 +419,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Staff at Anthropic and OpenAI warn about overly powerful models"
+  },
+  "title:access ai california expanding public servants": {
+   "at": "2026-12-04T19:19:14+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Expanding AI access for California’s public servants"
   },
   "title:access build cursor cutoff gpt-6 grok openai restores reverses": {
    "at": "2026-12-03T07:20:34+00:00",
@@ -966,6 +972,12 @@
    "priority": "P1",
    "title": "Anthropic resolves elevated errors on multiple Claude models"
   },
+  "title:anthropic claude look out rolling web": {
+   "at": "2026-12-04T19:19:14+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Anthropic rolling out a new look for Claude on the web"
+  },
   "title:anthropic cryptography lattice publishes study theoretical": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -1435,10 +1447,10 @@
    "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
   "url:https://aistudio.google.com/docs/changelog.md": {
-   "at": "2026-12-03T19:43:00+00:00",
+   "at": "2026-12-04T19:19:03+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "Gemini 4 Hydrogen"
+   "title": "Gemini 4"
   },
   "url:https://aistudio.google.com/docs/models.md": {
    "at": "2026-12-02T17:36:31+00:00",
@@ -4594,6 +4606,12 @@
    "priority": "P1",
    "title": "OpenAI details multi-layered strategy against adversarial distillation"
   },
+  "url:https://openai.com/index/expanding-ai-access-california-government": {
+   "at": "2026-12-04T19:19:14+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Expanding AI access for California’s public servants"
+  },
   "url:https://openai.com/index/expanding-our-salesforce-partnership": {
    "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
@@ -4971,6 +4989,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Anthropic prepares new memory controls for Claude"
+  },
+  "url:https://testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web": {
+   "at": "2026-12-04T19:19:14+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Anthropic rolling out a new look for Claude on the web"
   },
   "url:https://testingcatalog.com/chatgpt-adds-live-event-search-movie-showtimes-and-gift-cards": {
    "at": "2026-12-02T17:36:42+00:00",

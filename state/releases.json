@@ -1010,12 +1010,17 @@
      "It features an efficient model architecture design combining linear attention and sparse attention with n-gram embeddings."
     ]
    },
-   "duplicates": 0,
+   "duplicates": 1,
    "events": [
     {
      "at": "2026-12-04T10:22:52+00:00",
      "note": "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed), Qwen on Hugging Face (repo_created)",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-04T19:19:03+00:00",
+     "note": "OpenRouter model list (early signal); models.dev listings (early signal)",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -1025,7 +1030,7 @@
    ],
    "first_detected": "2026-12-04T10:22:52+00:00",
    "id": "alibaba:qwen-4",
-   "last_updated": "2026-12-04T10:22:53+00:00",
+   "last_updated": "2026-12-04T19:19:03+00:00",
    "model_ids": [
     "qwen4-35b-a3b"
    ],
@@ -1710,9 +1715,9 @@
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "google:gemini-4": {
-   "announcement_date": "2026-12-02",
+   "announcement_date": "2026-12-04",
    "availability_date": null,
-   "availability_status": "rolled out",
+   "availability_status": "Not stated in the official sources",
    "classification": "NEW_MODEL_RELEASE",
    "company": "google",
    "comparison_summary": "compared with Gemini 3.8 Flash",
@@ -1720,21 +1725,21 @@
     "attempts": 1,
     "last_error": null,
     "message_ids": [
-     1139
+     1170
     ],
-    "notification": "google:gemini-4|review|ad93420ec0",
-    "sent_at": "2026-12-03T19:42:52+00:00",
+    "notification": "google:gemini-4|review|d90f91f626",
+    "sent_at": "2026-12-04T19:19:03+00:00",
     "status": "SENT"
    },
    "details": {
-    "ai_model": "gemini/gemini-flash-lite-latest",
-    "api_access": "Available via the Gemini API paid tier in Google AI Studio and Android Studio",
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Not stated in the official sources",
     "benchmarks": [],
     "claims": [
      {
-      "quote": "@Bhavani_00007 ran the same animated 3D desert ranch prompt on Gemini 3.8 Flash and Hydrogen, with Hydrogen creating the scene in under a minute.",
+      "quote": "to increase cache hit rates, at no extra storage fee.",
       "source": 1,
-      "text": "Hydrogen created an animated 3D desert ranch scene in under a minute."
+      "text": "Durable implicit caching on SSD increases cache hit rates at no extra storage fee."
      }
     ],
     "comparison": {
@@ -1761,21 +1766,15 @@
       "new": null,
       "previous": "65,536 tokens",
       "quote": ""
-     },
-     "reasoning": {
-      "basis": "company statement",
-      "new": "Gemini 4 Carbon is the strongest model for advanced reasoning and long-horizon agentic workflows.",
-      "previous": null,
-      "quote": "Gemini 4 Carbon , our strongest model for advanced reasoning and long-horizon agentic workflows"
      }
     },
     "explain": {
-     "care": "Provides versatile options for integrating specific performance-to-cost and reasoning-to-speed tradeoffs into applications.",
-     "different": "Split into three distinct variants (Carbon, Hydrogen, Neon) with adjustable thinking levels and specific performance profiles compared to previous single iterations.",
-     "does": "Powers advanced reasoning, long-horizon agentic workflows, rapid execution, and everyday coding.",
-     "introduced": "Gemini 4 models (Carbon, Hydrogen, and Neon)",
-     "problem": "Addresses the need for specialized models optimized for different speeds, capabilities, and agentic tasks.",
-     "who": "Developers, enterprise teams, and AI builders"
+     "care": "Higher cache hit rates directly translate to reduced prompt latency and lower token costs without added storage fees.",
+     "different": "Prefixes persist on SSD for up to 12 hours instead of solely relying on volatile memory, except for zero data retention setups.",
+     "does": "Stores evicted implicit cache prefixes in encrypted durable storage for up to 12 hours.",
+     "introduced": "Durable implicit caching on encrypted SSD storage for Gemini 4 models.",
+     "problem": "Cache prefixes being lost quickly upon in-memory eviction, lowering cache hit rates.",
+     "who": "Developers building with Gemini 4 who do not have zero data retention exceptions."
     },
     "flagship": false,
     "improved": [],
@@ -1801,7 +1800,7 @@
     },
     "unchanged": [],
     "whats_new": [
-     "Google introduced three new Gemini 4 models: Carbon, Hydrogen, and Neon."
+     "Gemini 4 models can store evicted implicit cache prefixes in encrypted SSD storage for up to 12 hours at no extra fee."
     ]
    },
    "duplicates": 0,
@@ -1810,33 +1809,37 @@
      "at": "2026-12-03T19:42:51+00:00",
      "note": "an official source mentions a model the agent has not seen before, without introducing it",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-04T19:19:03+00:00",
+     "note": "REQUIRES_MANUAL_REVIEW → REQUIRES_MANUAL_REVIEW",
+     "type": "updated"
     }
    ],
    "fingerprints": [
-    "8ac79c2fc3b726fb",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects"
+    "8e034dccdd05fb04"
    ],
    "first_detected": "2026-12-03T19:42:51+00:00",
    "id": "google:gemini-4",
-   "last_updated": "2026-12-03T19:42:52+00:00",
+   "last_updated": "2026-12-04T19:19:03+00:00",
    "model_ids": [
     "Gemini 4"
    ],
    "model_name": "Gemini 4",
    "official_sources": [
     {
-     "kind": "announcement",
-     "source": "Google Gemini blog",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
     }
    ],
    "previous_model": {
     "id": "gemini-3.8-flash",
-    "method": "named in the official sources (read by AI, quote checked)",
+    "method": "model lineage: same family, previous version (different tier, lower confidence)",
     "name": "Gemini 3.8 Flash"
    },
    "priority": "P1",
-   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "google:gemini-4-carbon": {
@@ -4736,6 +4739,36 @@
      "at": "2026-12-03T19:42:52+00:00",
      "message_id": 1139,
      "telegram_date": 1796326972
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
+  },
+  "google:gemini-4|review|d90f91f626": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-04T19:19:03+00:00",
+   "id": "google:gemini-4|review|d90f91f626",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-04T19:19:03+00:00 SENT: Telegram confirmed message id(s) [1170]"
+   ],
+   "model_name": "Gemini 4",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: Gemini 4</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 4 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> An official Google source points to Gemini 4 (Gemini 4), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-4",
+   "sent_at": "2026-12-04T19:19:03+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-04T19:19:03+00:00",
+     "message_id": 1170,
+     "telegram_date": 1796411943
     }
    },
    "status": "SENT",
@@ -12176,6 +12209,7 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "ffb7f2065b0c919a",
     "21e7931d4e367d02",
     "0af9fc8cf1e4dd3e",
     "a71cfcfe59b023c7",
@@ -13290,6 +13324,7 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "f38afb0196884ba3",
     "1b143c827ef039e5",
     "a3e2d8b3016c2bb5",
     "8cb2a51c50997098",
@@ -14713,6 +14748,7 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "039c76ca1bf0fe29",
     "e519c0d8a1ba32ac",
     "98762fe70da64f5b",
     "578057f3fdb7874f",
@@ -16171,6 +16207,7 @@
   "OpenRouter model list (early signal)": {
    "initialized": true,
    "seen": [
+    "qwen/qwen4-35b-a3b",
     "google/gemini-4-neon",
     "openai/gpt-6.2-astra-pro",
     "openai/gpt-6.2-astra",
@@ -16434,6 +16471,7 @@
   "models.dev listings (early signal)": {
    "initialized": true,
    "seen": [
+    "alibaba/qwen4-35b-a3b",
     "alibaba/qwen3.5-omni-plus",
     "alibaba/qwen3.5-omni-flash",
     "alibaba/qwen-mt-flash",
