@@ -486,12 +486,6 @@
    "priority": "P3",
    "title": "ScaleDown Toolcall added as free model on OpenRouter"
   },
-  "title:additional announces anthropic closing concurrent exercise full including initial offering option placement private public purchase shares underwriters": {
-   "at": "2026-11-20T13:11:42+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent"
-  },
   "title:additional information models pricing regarding xai": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -1965,6 +1959,11 @@
    "priority": "P3",
    "title": "Claude Code v2.1.332 adds new MCP skills and PreSkillShellCommand hook"
   },
+  "url:https://github.com/aryandinakaran/epochgo": {
+   "at": "2026-12-04T15:15:19+00:00",
+   "channel": "discovery",
+   "title": "AryanDinakaran/EpochGo"
+  },
   "url:https://github.com/assafkip/claudemy": {
    "at": "2026-11-30T14:09:45+00:00",
    "channel": "discovery",
@@ -1989,11 +1988,6 @@
    "at": "2026-11-21T11:33:38+00:00",
    "channel": "discovery",
    "title": "BaaRai/ARTEX"
-  },
-  "url:https://github.com/bethington/ghidra-mcp": {
-   "at": "2026-11-20T12:00:37+00:00",
-   "channel": "discovery",
-   "title": "bethington/ghidra-mcp"
   },
   "url:https://github.com/bil0000/hill-climb": {
    "at": "2026-11-25T19:33:28+00:00",
@@ -2029,11 +2023,6 @@
    "at": "2026-11-29T07:50:46+00:00",
    "channel": "discovery",
    "title": "btsouth/toolport"
-  },
-  "url:https://github.com/builderio/agent-native": {
-   "at": "2026-11-20T12:00:37+00:00",
-   "channel": "discovery",
-   "title": "BuilderIO/agent-native"
   },
   "url:https://github.com/burns1028/moa-plus": {
    "at": "2026-12-01T06:03:11+00:00",
@@ -2130,11 +2119,6 @@
    "channel": "discovery",
    "title": "db-lyon/ue-mcp"
   },
-  "url:https://github.com/deepset-ai/haystack": {
-   "at": "2026-11-20T12:00:37+00:00",
-   "channel": "discovery",
-   "title": "deepset-ai/haystack"
-  },
   "url:https://github.com/desplega-ai/agent-swarm": {
    "at": "2026-11-28T23:53:39+00:00",
    "channel": "discovery",
@@ -2180,20 +2164,10 @@
    "channel": "discovery",
    "title": "dzhng/jevgrep"
   },
-  "url:https://github.com/ebony-vinyl/eac-design-world": {
-   "at": "2026-11-20T12:00:37+00:00",
-   "channel": "discovery",
-   "title": "Ebony-Vinyl/EAC-design-world"
-  },
   "url:https://github.com/echris6/motion-video-kit": {
    "at": "2026-11-28T23:53:39+00:00",
    "channel": "discovery",
    "title": "echris6/motion-video-kit"
-  },
-  "url:https://github.com/edenfunf/reelmimic": {
-   "at": "2026-11-20T12:00:37+00:00",
-   "channel": "discovery",
-   "title": "edenfunf/reelmimic"
   },
   "url:https://github.com/edge-ai-hq/proactive-assistant": {
    "at": "2026-11-26T17:13:14+00:00",
@@ -2345,11 +2319,6 @@
    "channel": "discovery",
    "title": "HaqayaDe25/codex-cli-rotator"
   },
-  "url:https://github.com/harnessrouter/harnessrouter": {
-   "at": "2026-11-20T12:00:37+00:00",
-   "channel": "discovery",
-   "title": "HarnessRouter/harnessrouter"
-  },
   "url:https://github.com/hey-pu/willow": {
    "at": "2026-11-28T23:53:39+00:00",
    "channel": "discovery",
@@ -2409,6 +2378,11 @@
    "at": "2026-12-02T03:17:45+00:00",
    "channel": "discovery",
    "title": "JEen-wang/Adaptive-rag"
+  },
+  "url:https://github.com/jfarcand/mirroir-mcp": {
+   "at": "2026-12-04T15:15:19+00:00",
+   "channel": "discovery",
+   "title": "jfarcand/mirroir-mcp"
   },
   "url:https://github.com/jiji262/claude-design-skill": {
    "at": "2026-11-24T14:05:37+00:00",
@@ -2580,6 +2554,11 @@
    "channel": "discovery",
    "title": "matebenyovszky/agentplaybooks"
   },
+  "url:https://github.com/mattpocock/skills": {
+   "at": "2026-12-04T15:15:19+00:00",
+   "channel": "discovery",
+   "title": "mattpocock/skills"
+  },
   "url:https://github.com/maximhq/bifrost": {
    "at": "2026-11-28T23:53:39+00:00",
    "channel": "discovery",
@@ -2599,11 +2578,6 @@
    "at": "2026-11-27T23:38:09+00:00",
    "channel": "discovery",
    "title": "MervinPraison/PraisonAI"
-  },
-  "url:https://github.com/microsoft/agent-governance-toolkit": {
-   "at": "2026-11-20T12:00:37+00:00",
-   "channel": "discovery",
-   "title": "microsoft/agent-governance-toolkit"
   },
   "url:https://github.com/microsoft/hybrid-computer-use": {
    "at": "2026-11-28T17:43:01+00:00",
@@ -2660,11 +2634,6 @@
    "channel": "discovery",
    "title": "nexu-io/opengame"
   },
-  "url:https://github.com/niazmorshed2007/reanimate": {
-   "at": "2026-11-20T12:00:37+00:00",
-   "channel": "discovery",
-   "title": "NiazMorshed2007/reanimate"
-  },
   "url:https://github.com/nocobase/nocobase": {
    "at": "2026-11-30T14:09:45+00:00",
    "channel": "discovery",
@@ -2710,6 +2679,11 @@
    "channel": "discovery",
    "title": "outcrawlai/scout"
   },
+  "url:https://github.com/overmind-core/overmind": {
+   "at": "2026-12-04T15:15:19+00:00",
+   "channel": "discovery",
+   "title": "overmind-core/overmind"
+  },
   "url:https://github.com/owasp/www-project-agent-memory-guard": {
    "at": "2026-11-23T01:59:00+00:00",
    "channel": "discovery",
@@ -2745,6 +2719,11 @@
    "channel": "discovery",
    "title": "praetorian-inc/julius"
   },
+  "url:https://github.com/promptise-com/foundry": {
+   "at": "2026-12-04T15:15:19+00:00",
+   "channel": "discovery",
+   "title": "promptise-com/Foundry"
+  },
   "url:https://github.com/punit2911/hirepanel": {
    "at": "2026-11-29T18:04:53+00:00",
    "channel": "discovery",
@@ -2774,6 +2753,11 @@
    "at": "2026-11-23T01:59:00+00:00",
    "channel": "discovery",
    "title": "repoprompt/repoprompt-ce"
+  },
+  "url:https://github.com/reticlehq/reticle": {
+   "at": "2026-12-04T15:15:19+00:00",
+   "channel": "discovery",
+   "title": "reticlehq/reticle"
   },
   "url:https://github.com/rikinshah787/dotpals": {
    "at": "2026-11-24T02:29:06+00:00",
@@ -2805,6 +2789,11 @@
    "channel": "discovery",
    "title": "scarletkc/seiso"
   },
+  "url:https://github.com/scenario-labs/skills": {
+   "at": "2026-12-04T15:15:19+00:00",
+   "channel": "discovery",
+   "title": "scenario-labs/skills"
+  },
   "url:https://github.com/seira-bot/seira": {
    "at": "2026-11-30T00:38:18+00:00",
    "channel": "discovery",
@@ -2819,6 +2808,11 @@
    "at": "2026-11-28T08:15:17+00:00",
    "channel": "discovery",
    "title": "shibing624/agentica"
+  },
+  "url:https://github.com/shuxiachai/academic-commercialization-agent": {
+   "at": "2026-12-04T15:15:19+00:00",
+   "channel": "discovery",
+   "title": "shuxiachai/academic-commercialization-agent"
   },
   "url:https://github.com/sinan6021/codex-cli-unlimited": {
    "at": "2026-11-25T08:58:31+00:00",
