@@ -1,5 +1,11 @@
 {
  "sent": {
+  "model:alibaba:qwen-4": {
+   "at": "2026-12-04T10:22:53+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Qwen4-35B-A3B"
+  },
   "model:alibaba:qwen-audio-3-1-live": {
    "at": "2026-11-23T14:56:30+00:00",
    "channel": "release",
@@ -1422,6 +1428,12 @@
    "priority": "P1",
    "title": "qwen-audio-3.1-live"
   },
+  "title:qwen4-35b-a3b": {
+   "at": "2026-12-04T10:22:53+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Qwen4-35B-A3B"
+  },
   "url:https://aa.com.tr/science-technology/openai-files-countersuit-against-apple-in-dispute-over-alleged-trade-secret-theft/4141145": {
    "at": "2026-11-28T07:50:22+00:00",
    "channel": "digest",
@@ -1441,10 +1453,10 @@
    "title": "Gemini 4 Live + Gemini 4 Live Translate"
   },
   "url:https://alibabacloud.com/help/model-studio/newly-released-models": {
-   "at": "2026-11-23T14:56:30+00:00",
+   "at": "2026-12-04T10:22:53+00:00",
    "channel": "release",
-   "priority": "P1",
-   "title": "qwen-audio-3.1-live"
+   "priority": "P0",
+   "title": "Qwen4-35B-A3B"
   },
   "url:https://anthropic.com/news/ipo-close": {
    "at": "2026-11-21T07:09:49+00:00",
@@ -3129,6 +3141,12 @@
    "at": "2026-11-25T08:58:31+00:00",
    "channel": "discovery",
    "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+  },
+  "url:https://huggingface.co/qwen/qwen4-35b-a3b": {
+   "at": "2026-12-04T10:22:53+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Qwen4-35B-A3B"
   },
   "url:https://icv2.com/articles/news/view/63980/wizards-coast-give-anthropic-settlement-d-d-authors": {
    "at": "2026-11-28T07:50:22+00:00",

@@ -929,6 +929,133 @@
    "source_url": "https://models.dev/?search=qwen3.5-omni-plus",
    "verification": "UNCONFIRMED"
   },
+  "alibaba:qwen-4": {
+   "announcement_date": null,
+   "availability_date": "2026-12",
+   "availability_status": "open-source",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "alibaba",
+   "comparison_summary": "compared with Qwen3.8",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1162,
+     1163
+    ],
+    "notification": "alibaba:qwen-4|release|d81fbe4cf1",
+    "receipt": {
+     "at": "2026-12-04T10:22:54+00:00",
+     "message_id": 1164,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-04T10:22:53+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-lite-latest",
+    "api_access": "Yes: listed in Alibaba Cloud Model Studio new models as `qwen4-35b-a3b`",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "Built on a hybrid of linear attention and sparse attention, the Qwen4 architecture delivers outstanding efficiency in long-sequence scenarios — with faster inference and a drastically reduced cache footprint",
+      "source": 3,
+      "text": "The Qwen4 architecture delivers outstanding efficiency in long-sequence scenarios with faster inference and a drastically reduced cache footprint."
+     },
+     {
+      "quote": "Qwen4 substantially lowers the overall cost of task completion.",
+      "source": 3,
+      "text": "Qwen4 substantially lowers the overall cost of task completion through improved token efficiency."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "It offers frontier-level open-source capabilities with extremely high efficiency for long contexts and agentic workflows.",
+     "different": "Uses a hybrid of linear attention, sparse attention, and n-gram embeddings in a sparse MoE layout with 3B activated parameters.",
+     "does": "Serves as an open-source language and vision model with a 1-million-token context window and enhanced long-horizon agentic capabilities.",
+     "introduced": "Qwen4-35B-A3B, an open-source sparse Mixture-of-Experts model.",
+     "problem": "High inference cost and limited context windows in handling long-sequence and complex agentic tasks.",
+     "who": "Developers, researchers, and creators building local or cloud-hosted AI applications and agents."
+    },
+    "flagship": true,
+    "improved": [],
+    "previous_specs": {
+     "description": "A 27B native vision-language Dense model of the Qwen3.8 series. Compared with 3.6-27B, it focuses on improving coding and office-scenario capabilities under text and visual modalities, able to more reliably complete complex tasks end-to-end and deliver trustworthy results."
+    },
+    "priority": "P0",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed), Qwen on Hugging Face (repo_created)"
+    ],
+    "regressed": [],
+    "specs": {
+     "qwen4-35b-a3b": {
+      "name": null,
+      "specs": {
+       "description": "Qwen4-35B-A3B is the open-source version of the latest flagship Tongyi Qianwen series, released in December 2026. It uses a sparse MoE architecture with 35 billion total parameters, approximately 3 billion activated per step, and supports a 1-million-token context window."
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "It uses a sparse MoE architecture with 35 billion total parameters and approximately 3 billion activated per step.",
+     "It supports a native 1-million-token context window.",
+     "It features an efficient model architecture design combining linear attention and sparse attention with n-gram embeddings."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-04T10:22:52+00:00",
+     "note": "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed), Qwen on Hugging Face (repo_created)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://alibabacloud.com/help/model-studio/newly-released-models#Qwen4-35B-A3B",
+    "https://alibabacloud.com/help/model-studio/newly-released-models#qwen4-35b-a3b",
+    "https://huggingface.co/qwen/qwen4-35b-a3b"
+   ],
+   "first_detected": "2026-12-04T10:22:52+00:00",
+   "id": "alibaba:qwen-4",
+   "last_updated": "2026-12-04T10:22:53+00:00",
+   "model_ids": [
+    "qwen4-35b-a3b"
+   ],
+   "model_name": "Qwen4-35B-A3B",
+   "official_sources": [
+    {
+     "kind": "listed",
+     "source": "Alibaba Cloud Model Studio new models",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
+     "kind": "listed",
+     "source": "Alibaba Cloud Model Studio new models",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
+     "kind": "repo_created",
+     "source": "Qwen on Hugging Face",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    }
+   ],
+   "previous_model": {
+    "id": "qwen3.8-27b",
+    "method": "named in the official sources (read by AI, quote checked)",
+    "name": "Qwen3.8"
+   },
+   "priority": "P0",
+   "source_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
   "alibaba:qwen-4-max": {
    "announcement_date": null,
    "availability_date": null,
@@ -4191,6 +4318,7 @@
   "alibaba:macaron-v-1-tall": "alibaba:macaron-v-1-tall",
   "alibaba:qwen-3-5-omni-flash": "alibaba:qwen-3-5-omni-flash",
   "alibaba:qwen-3-5-omni-plus": "alibaba:qwen-3-5-omni-plus",
+  "alibaba:qwen-4": "alibaba:qwen-4",
   "alibaba:qwen-4-max": "alibaba:qwen-4-max",
   "alibaba:qwen-audio-3-1-live": "alibaba:qwen-audio-3-1-live",
   "alibaba:qwen-flash-character": "alibaba:qwen-flash-character",
@@ -4235,6 +4363,45 @@
   }
  },
  "outbox": {
+  "alibaba:qwen-4|release|d81fbe4cf1": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-04T10:22:52+00:00",
+   "id": "alibaba:qwen-4|release|d81fbe4cf1",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-04T10:22:53+00:00 SENT: Telegram confirmed message id(s) [1162, 1163]",
+    "2026-12-04T10:22:54+00:00 delivery receipt SENT (message id 1164)"
+   ],
+   "model_name": "Qwen4-35B-A3B",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🔴 P0 Critical · flagship</i>\n\n<b>COMPANY:</b>\nAlibaba (Qwen)\n\n<b>NEW MODEL:</b>\nQwen4-35B-A3B\n<code>qwen4-35b-a3b</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: Not stated in the official sources\n• Availability date: December 2026 (day not stated)\n• Model category: New model release\n• Availability status: open-source\n• API access: Yes: listed in Alibaba Cloud Model Studio new models as <code>qwen4-35b-a3b</code>\n\n<b>WHAT'S NEW:</b>\n• It uses a sparse MoE architecture with 35 billion total parameters and approximately 3 billion activated per step.\n• It supports a native 1-million-token context window.\n• It features an efficient model architecture design combining linear attention and sparse attention with n-gram embeddings.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Qwen4-35B-A3B, an open-source sparse Mixture-of-Experts model.\n<b>What it actually does:</b> Serves as an open-source language and vision model with a 1-million-token context window and enhanced long-horizon agentic capabilities.\n<b>What problem it solves:</b> High inference cost and limited context windows in handling long-sequence and complex agentic tasks.\n<b>How it differs from before:</b> Uses a hybrid of linear attention, sparse attention, and n-gram embeddings in a sparse MoE layout with 3B activated parameters.\n<b>Who benefits:</b> Developers, researchers, and creators building local or cloud-hosted AI applications and agents.\n<b>Why creators and developers should care:</b> It offers frontier-level open-source capabilities with extremely high efficiency for long contexts and agentic workflows.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Qwen3.8 (<code>qwen3.8-27b</code>)\nNew model: Qwen4-35B-A3B (<code>qwen4-35b-a3b</code>)\n<i>How the previous model was chosen: named in the official sources (read by AI, quote checked)</i>\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• The Qwen4 architecture delivers outstanding efficiency in long-sequence scenarios with faster inference and a drastically reduced cache footprint.\n• Qwen4 substantially lowers the overall cost of task completion through improved token efficiency.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Qwen4-35B-A3B is a newly released open-source sparse Mixture-of-Experts model featuring 35 billion total parameters with about 3 billion active per step. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n• It introduces a hybrid linear and sparse attention architecture that natively supports a 1-million-token context window. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n• The model targets improved long-horizon agentic capabilities and efficient local or cloud deployment. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Multimodal, Context window, Output limit, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: no release note yet\n• Model information / API page: <a href=\"https://www.alibabacloud.com/help/en/model-studio/newly-released-models\">Alibaba Cloud Model Studio new models</a>\n<i>(1/2)</i>",
+    "<b>WHY THIS MATTERS:</b>\nQwen4-35B-A3B brings a massive 1-million-token context window and a highly efficient 35B sparse MoE architecture to open-source developers. For AI creators and educators, it represents a new class of powerful, cost-effective models that can be run locally or via API for long-horizon agentic workflows.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Qwen4-35B-A3B</i>\n<blockquote expandable><b>A. NEWS: Alibaba Drops Qwen4-35B-A3B: What You Need to Know</b>\n<i>Angle:</i> Covering the release of Alibaba&#x27;s new 35B sparse MoE open-source model with a 1M token context window.\n<i>Why it's interesting:</i> It&#x27;s a major open-source release with unique architectural choices like linear/sparse attention mixes.\n<i>Research or testing needed:</i> Verify local deployment performance using vLLM and SGLang.\n\n<b>B. EDUCATION: How Qwen4&#x27;s Sparse MoE and Hybrid Attention Work</b>\n<i>Angle:</i> Breaking down the architecture behind Qwen4-35B-A3B, including its 3B activated parameters and n-gram embeddings.\n<i>Why it's interesting:</i> Understanding hybrid linear-sparse attention helps educators explain modern context-scaling techniques.\n<i>Research or testing needed:</i> Examine the exact layer layout and n-gram embedding specifications provided in the model card.\n\n<b>C. ANALYSIS: Qwen4-35B-A3B Tested: Can It Handle 1 Million Tokens?</b>\n<i>Angle:</i> A practical look at the model&#x27;s long-context capabilities, token efficiency, and agentic task completion.\n<i>Why it's interesting:</i> Audience members want to know if open-source models can truly rival closed-source alternatives at scale.\n<i>Research or testing needed:</i> Run real-world long-context retrieval and multi-step agent benchmarks.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed), Qwen on Hugging Face (repo_created)</i>\n<i>AI reading by gemini/gemini-flash-lite-latest; 3 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P0",
+   "receipt": {
+    "at": "2026-12-04T10:22:54+00:00",
+    "message_id": 1164,
+    "status": "SENT"
+   },
+   "release_id": "alibaba:qwen-4",
+   "sent_at": "2026-12-04T10:22:53+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-04T10:22:53+00:00",
+     "message_id": 1162,
+     "telegram_date": 1796379773
+    },
+    "1": {
+     "at": "2026-12-04T10:22:53+00:00",
+     "message_id": 1163,
+     "telegram_date": 1796379773
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
   "alibaba:qwen-audio-3-1-live|release|8ce5a68ad0": {
    "attempts": 1,
    "category": "NEW_MODEL_RELEASE",
@@ -5282,6 +5449,17 @@
     ],
     "specs": {
      "description": "Qwen3.8-Flash is a multimodal model from the Qwen family, combining powerful reasoning and generation with remarkable speed. It natively supports a million-token context window, allowing it to process lengthy documents, entire codebases, and complex conversations in a single pass. It shines in coding assistance, agentic workflows, and visual understanding — whether it's fixing code autonomously,…"
+    },
+    "status": "active"
+   },
+   "Qwen4-35B-A3B": {
+    "first_seen": "2026-12-04T10:20:52+00:00",
+    "name": "Qwen4-35B-A3B",
+    "sources": [
+     "Alibaba Cloud Model Studio new models"
+    ],
+    "specs": {
+     "description": "Qwen4-35B-A3B is the open-source version of the latest flagship Tongyi Qianwen series, released in December 2026. It uses a sparse MoE architecture with 35 billion total parameters, approximately 3 billion activated per step, and supports a 1-million-token context window."
     },
     "status": "active"
    },
@@ -7620,6 +7798,17 @@
     ],
     "specs": {
      "description": "Supports real-time audio and video interaction with text and audio output, adding multichannel audio, video aggregation, and remote MCP tools. Supports WebSocket, WebRTC, and AOQ access."
+    },
+    "status": "active"
+   },
+   "qwen4-35b-a3b": {
+    "first_seen": "2026-12-04T10:20:52+00:00",
+    "name": "qwen4-35b-a3b",
+    "sources": [
+     "Alibaba Cloud Model Studio new models"
+    ],
+    "specs": {
+     "description": "Qwen4-35B-A3B is the open-source version of the latest flagship Tongyi Qianwen series, released in December 2026. It uses a sparse MoE architecture with 35 billion total parameters, approximately 3 billion activated per step, and supports a 1-million-token context window."
     },
     "status": "active"
    },
@@ -10391,7 +10580,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "audio, text"
     },
-    "specs_checked": "2026-11-27T02:57:01+00:00",
+    "specs_checked": "2026-12-04T10:22:52+00:00",
     "status": "active"
    },
    "gpt-live-transcribe": {
@@ -11047,6 +11236,10 @@
     },
     "Qwen3.8-Flash": {
      "h": "72173ea729f3",
+     "status": "active"
+    },
+    "Qwen4-35B-A3B": {
+     "h": "f2826f749051",
      "status": "active"
     },
     "Qwen4-Max": {
@@ -11927,6 +12120,10 @@
     },
     "qwen3.8-omni-flash-realtime": {
      "h": "b9ca65708349",
+     "status": "active"
+    },
+    "qwen4-35b-a3b": {
+     "h": "f2826f749051",
      "status": "active"
     },
     "qwen4-max": {
@@ -13636,6 +13833,7 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "5de18dfb2a3cefe5",
     "ed7fcfd5bee6b9af",
     "a1a969aa21fb158f",
     "2ce3c883f416fb2b",
@@ -13676,6 +13874,7 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "f687c3dcd4f964de",
     "44bec85fd9a20dcf",
     "d73c393ecb77ffd6",
     "a3c3122d077b12c6",
@@ -16145,6 +16344,7 @@
   "Qwen on GitHub": {
    "initialized": true,
    "seen": [
+    "QwenLM/Qwen4",
     "QwenLM/Qwen-Image-2.1",
     "QwenLM/Qwen3.8-Flash-Next",
     "QwenLM/Qwen-Image-Bench",
@@ -16158,6 +16358,7 @@
   "Qwen on Hugging Face": {
    "initialized": true,
    "seen": [
+    "Qwen/Qwen4-35B-A3B",
     "Qwen/Qwen-Image-2.1-Turbo",
     "Qwen/Qwen-Image-2.1-PE-I2I",
     "Qwen/Qwen-Image-2.1-PE-T2I",
