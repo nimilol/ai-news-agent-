@@ -2075,15 +2075,15 @@
    "channel": "discovery",
    "title": "awslabs/uaef"
   },
-  "url:https://github.com/baarai/artex": {
-   "at": "2026-11-21T11:33:38+00:00",
-   "channel": "discovery",
-   "title": "BaaRai/ARTEX"
-  },
   "url:https://github.com/bil0000/hill-climb": {
    "at": "2026-11-25T19:33:28+00:00",
    "channel": "discovery",
    "title": "Bil0000/Hill-Climb"
+  },
+  "url:https://github.com/bittersecurity/decepticon": {
+   "at": "2026-12-05T18:18:36+00:00",
+   "channel": "discovery",
+   "title": "BitterSecurity/Decepticon"
   },
   "url:https://github.com/bjarneo/shoulder": {
    "at": "2026-11-28T17:43:01+00:00",
@@ -2135,15 +2135,15 @@
    "channel": "discovery",
    "title": "caru-ini/stack-diagram"
   },
-  "url:https://github.com/clacky-ai/openclacky": {
-   "at": "2026-11-21T11:33:38+00:00",
-   "channel": "discovery",
-   "title": "clacky-ai/openclacky"
-  },
   "url:https://github.com/clay-good/openlore": {
    "at": "2026-11-29T07:50:46+00:00",
    "channel": "discovery",
    "title": "clay-good/OpenLore"
+  },
+  "url:https://github.com/clickhouse/loom": {
+   "at": "2026-12-05T18:18:36+00:00",
+   "channel": "discovery",
+   "title": "ClickHouse/loom"
   },
   "url:https://github.com/codeaholicguy/ai-devkit": {
    "at": "2026-11-21T19:40:04+00:00",
@@ -2164,6 +2164,11 @@
    "at": "2026-11-28T08:15:17+00:00",
    "channel": "discovery",
    "title": "crmne/ruby_llm"
+  },
+  "url:https://github.com/crosspaste/crosspaste-desktop": {
+   "at": "2026-12-05T18:18:36+00:00",
+   "channel": "discovery",
+   "title": "CrossPaste/crosspaste-desktop"
   },
   "url:https://github.com/dagoste/squadra": {
    "at": "2026-11-22T19:54:50+00:00",
@@ -2215,11 +2220,6 @@
    "channel": "discovery",
    "title": "DougTrajano/pydantic-ai-skills"
   },
-  "url:https://github.com/dozentwelve/papermorph": {
-   "at": "2026-11-21T11:33:38+00:00",
-   "channel": "discovery",
-   "title": "DozenTwelve/Papermorph"
-  },
   "url:https://github.com/dragon1086/prism-insight": {
    "at": "2026-12-02T03:17:45+00:00",
    "channel": "discovery",
@@ -2229,6 +2229,11 @@
    "at": "2026-11-25T08:58:31+00:00",
    "channel": "discovery",
    "title": "DUNHKpcc/Claude-Guardian"
+  },
+  "url:https://github.com/duyongan/dots-agent": {
+   "at": "2026-12-05T18:18:36+00:00",
+   "channel": "discovery",
+   "title": "duyongan/dots-agent"
   },
   "url:https://github.com/echris6/motion-video-kit": {
    "at": "2026-11-28T23:53:39+00:00",
@@ -2290,11 +2295,6 @@
    "channel": "discovery",
    "title": "evergreen-it-dev/folio"
   },
-  "url:https://github.com/fainir/most-capable-agent-system-prompt": {
-   "at": "2026-11-21T11:33:38+00:00",
-   "channel": "discovery",
-   "title": "fainir/most-capable-agent-system-prompt"
-  },
   "url:https://github.com/ffroliva/gflow-cli": {
    "at": "2026-11-25T00:04:27+00:00",
    "channel": "discovery",
@@ -2324,11 +2324,6 @@
    "at": "2026-11-27T23:38:09+00:00",
    "channel": "discovery",
    "title": "ForeactLabs/OpenExecutive"
-  },
-  "url:https://github.com/framerslab/agentos": {
-   "at": "2026-11-21T11:33:38+00:00",
-   "channel": "discovery",
-   "title": "framerslab/agentos"
   },
   "url:https://github.com/frigadehq/yogurt": {
    "at": "2026-12-04T04:42:13+00:00",
@@ -2375,6 +2370,11 @@
    "channel": "discovery",
    "title": "guardana/guardana"
   },
+  "url:https://github.com/hanzohanzhe/grandet": {
+   "at": "2026-12-05T18:18:36+00:00",
+   "channel": "discovery",
+   "title": "hanzohanzhe/Grandet"
+  },
   "url:https://github.com/haqayade25/codex-cli-rotator": {
    "at": "2026-11-27T12:56:26+00:00",
    "channel": "discovery",
@@ -2389,6 +2389,11 @@
    "at": "2026-11-24T14:05:37+00:00",
    "channel": "discovery",
    "title": "hidai25/eval-view"
+  },
+  "url:https://github.com/hmmhmmhm/daiso-mcp": {
+   "at": "2026-12-05T18:18:36+00:00",
+   "channel": "discovery",
+   "title": "hmmhmmhm/daiso-mcp"
   },
   "url:https://github.com/hovocope135-tech/dsh-projects": {
    "at": "2026-12-01T06:03:11+00:00",
@@ -2660,11 +2665,6 @@
    "channel": "discovery",
    "title": "miuuyy/Octopus-SI-OS"
   },
-  "url:https://github.com/modelengine-group/nexent": {
-   "at": "2026-11-21T11:33:38+00:00",
-   "channel": "discovery",
-   "title": "ModelEngine-Group/nexent"
-  },
   "url:https://github.com/morluto/flameox": {
    "at": "2026-11-29T07:50:46+00:00",
    "channel": "discovery",
@@ -2714,11 +2714,6 @@
    "at": "2026-11-30T14:09:45+00:00",
    "channel": "discovery",
    "title": "okf-memory/okf-agent-memory"
-  },
-  "url:https://github.com/open-mercato/cezar": {
-   "at": "2026-11-21T11:33:38+00:00",
-   "channel": "discovery",
-   "title": "open-mercato/cezar"
   },
   "url:https://github.com/open-multi-agent/open-multi-agent": {
    "at": "2026-11-25T19:33:28+00:00",
@@ -2886,6 +2881,11 @@
    "at": "2026-11-30T00:38:18+00:00",
    "channel": "discovery",
    "title": "seira-bot/seira"
+  },
+  "url:https://github.com/senguk520/dsh-multitask": {
+   "at": "2026-12-05T18:18:36+00:00",
+   "channel": "discovery",
+   "title": "Senguk520/dsh-multitask"
   },
   "url:https://github.com/shenseanchen/waku-agent": {
    "at": "2026-11-25T00:04:27+00:00",
@@ -3082,6 +3082,11 @@
    "channel": "discovery",
    "title": "WenyuChiou/awesome-agentic-ai-zh"
   },
+  "url:https://github.com/wj-sidiss/otopilot": {
+   "at": "2026-12-05T18:18:36+00:00",
+   "channel": "discovery",
+   "title": "wj-sidiss/otopilot"
+  },
   "url:https://github.com/wrong-nebula/forma": {
    "at": "2026-12-04T04:42:13+00:00",
    "channel": "discovery",
@@ -3176,11 +3181,6 @@
    "at": "2026-11-22T19:54:50+00:00",
    "channel": "discovery",
    "title": "ZiChuanLan/agent-purge"
-  },
-  "url:https://github.com/zleap-ai/sag-wiki": {
-   "at": "2026-11-21T11:33:38+00:00",
-   "channel": "discovery",
-   "title": "Zleap-AI/SAG-Wiki"
   },
   "url:https://github.com/zyphra/zonos3-mini": {
    "at": "2026-11-22T11:50:20+00:00",
