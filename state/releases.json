@@ -1420,6 +1420,156 @@
    "source_url": "https://models.dev/?search=qwen-plus-character",
    "verification": "UNCONFIRMED"
   },
+  "anthropic:claude-mythos-5": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "anthropic",
+   "comparison_summary": "OpenRouter lists Anthropic: Claude Mythos 5",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: OpenRouter model list (early signal)"
+    ],
+    "text": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity..."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-05T01:54:59+00:00",
+     "note": "only third-party sources so far: OpenRouter model list (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://openrouter.ai/anthropic/claude-mythos-5"
+   ],
+   "first_detected": "2026-12-05T01:54:59+00:00",
+   "id": "anthropic:claude-mythos-5",
+   "last_updated": "2026-12-05T01:54:59+00:00",
+   "model_ids": [
+    "claude-mythos-5"
+   ],
+   "model_name": "Claude Mythos 5",
+   "official_sources": [
+    {
+     "source": "OpenRouter model list (early signal)",
+     "url": "https://openrouter.ai/anthropic/claude-mythos-5"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://openrouter.ai/anthropic/claude-mythos-5",
+   "verification": "UNCONFIRMED"
+  },
+  "anthropic:claude-mythos-5-1": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "anthropic",
+   "comparison_summary": "OpenRouter lists Anthropic: Claude Mythos 5.1",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: OpenRouter model list (early signal)"
+    ],
+    "text": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity..."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-05T01:54:59+00:00",
+     "note": "only third-party sources so far: OpenRouter model list (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://openrouter.ai/anthropic/claude-mythos-5.1"
+   ],
+   "first_detected": "2026-12-05T01:54:59+00:00",
+   "id": "anthropic:claude-mythos-5-1",
+   "last_updated": "2026-12-05T01:54:59+00:00",
+   "model_ids": [
+    "claude-mythos-5.1"
+   ],
+   "model_name": "Claude Mythos 5.1",
+   "official_sources": [
+    {
+     "source": "OpenRouter model list (early signal)",
+     "url": "https://openrouter.ai/anthropic/claude-mythos-5.1"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://openrouter.ai/anthropic/claude-mythos-5.1",
+   "verification": "UNCONFIRMED"
+  },
+  "anthropic:claude-mythos-5-2": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "anthropic",
+   "comparison_summary": "OpenRouter lists Anthropic: Claude Mythos 5.2",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: OpenRouter model list (early signal)"
+    ],
+    "text": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity..."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-05T01:54:59+00:00",
+     "note": "only third-party sources so far: OpenRouter model list (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://openrouter.ai/anthropic/claude-mythos-5.2"
+   ],
+   "first_detected": "2026-12-05T01:54:59+00:00",
+   "id": "anthropic:claude-mythos-5-2",
+   "last_updated": "2026-12-05T01:54:59+00:00",
+   "model_ids": [
+    "claude-mythos-5.2"
+   ],
+   "model_name": "Claude Mythos 5.2",
+   "official_sources": [
+    {
+     "source": "OpenRouter model list (early signal)",
+     "url": "https://openrouter.ai/anthropic/claude-mythos-5.2"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://openrouter.ai/anthropic/claude-mythos-5.2",
+   "verification": "UNCONFIRMED"
+  },
   "anthropic:claude-opus-4-8@MAJOR_MODEL_UPGRADE:claude-opus-4-8": {
    "announcement_date": "2026-11-30",
    "availability_date": null,
@@ -3077,6 +3227,56 @@
    "source_url": "https://developers.openai.com/api/docs/changelog.md",
    "verification": "OFFICIAL_UPDATE"
   },
+  "openai:gpt-5-6-cyber": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "openai",
+   "comparison_summary": "OpenRouter lists OpenAI: GPT-5.6 Cyber",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: OpenRouter model list (early signal)"
+    ],
+    "text": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and..."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-05T01:54:59+00:00",
+     "note": "only third-party sources so far: OpenRouter model list (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://openrouter.ai/openai/gpt-5.6-cyber"
+   ],
+   "first_detected": "2026-12-05T01:54:59+00:00",
+   "id": "openai:gpt-5-6-cyber",
+   "last_updated": "2026-12-05T01:54:59+00:00",
+   "model_ids": [
+    "gpt-5.6-cyber"
+   ],
+   "model_name": "GPT-5.6 Cyber",
+   "official_sources": [
+    {
+     "source": "OpenRouter model list (early signal)",
+     "url": "https://openrouter.ai/openai/gpt-5.6-cyber"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://openrouter.ai/openai/gpt-5.6-cyber",
+   "verification": "UNCONFIRMED"
+  },
   "openai:gpt-6": {
    "announcement_date": "2026-11-24",
    "availability_date": null,
@@ -4328,6 +4528,9 @@
   "alibaba:qwen-mt-flash": "alibaba:qwen-mt-flash",
   "alibaba:qwen-mt-lite": "alibaba:qwen-mt-lite",
   "alibaba:qwen-plus-character": "alibaba:qwen-plus-character",
+  "anthropic:claude-mythos-5": "anthropic:claude-mythos-5",
+  "anthropic:claude-mythos-5-1": "anthropic:claude-mythos-5-1",
+  "anthropic:claude-mythos-5-2": "anthropic:claude-mythos-5-2",
   "anthropic:claude-opus-5-5": "anthropic:claude-opus-5-5",
   "anthropic:claude-opus-5-6": "anthropic:claude-opus-5-6",
   "google:gemini-3-6": "google:gemini-3-6",
@@ -4341,6 +4544,7 @@
   "google:gemma-4": "google:gemma-4",
   "google:genie-4": "google:genie-4",
   "google:medgemma-2": "google:medgemma-2",
+  "openai:gpt-5-6-cyber": "openai:gpt-5-6-cyber",
   "openai:gpt-6": "openai:gpt-6",
   "openai:gpt-6-1-sol-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
   "openai:gpt-6-2": "openai:gpt-6-2+gpt-6-2-astra",
@@ -14748,6 +14952,7 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "7e66901c13438289",
     "039c76ca1bf0fe29",
     "e519c0d8a1ba32ac",
     "98762fe70da64f5b",
@@ -16207,6 +16412,10 @@
   "OpenRouter model list (early signal)": {
    "initialized": true,
    "seen": [
+    "anthropic/claude-mythos-5.2",
+    "openai/gpt-5.6-cyber",
+    "anthropic/claude-mythos-5",
+    "anthropic/claude-mythos-5.1",
     "qwen/qwen4-35b-a3b",
     "google/gemini-4-neon",
     "openai/gpt-6.2-astra-pro",

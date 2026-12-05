@@ -12,6 +12,18 @@
    "priority": "P1",
    "title": "qwen-audio-3.1-live"
   },
+  "model:anthropic:claude-mythos-5": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
+  },
+  "model:anthropic:claude-mythos-5-2": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
+  },
   "model:anthropic:claude-opus-5-6": {
    "at": "2026-11-25T17:25:12+00:00",
    "channel": "alerts",
@@ -53,6 +65,12 @@
    "channel": "release",
    "priority": "P1",
    "title": "Medgemma 2"
+  },
+  "model:openai:gpt-5-6-cyber": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenRouter lists new model: OpenAI: GPT-5.6 Cyber (openai/gpt-5.6-cyber)"
   },
   "model:openai:gpt-6": {
    "at": "2026-11-24T23:11:46+00:00",
@@ -173,6 +191,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Z.AI lists GLM-5.3-FlashX-Legal model with 1M token context"
+  },
+  "title:2 3 codex completes days months sierra work": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Sierra completes 3 months of work in 2 days with Codex"
   },
   "title:2 35-year-old accelerated chatgpt chip fx hardware runs snes super tom": {
    "at": "2026-11-21T19:19:33+00:00",
@@ -347,6 +371,24 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI billing fix causes ChatGPT users to hit limits 40% faster"
+  },
+  "title:5 anthropic claude claude-mythos-5 lists model mythos openrouter": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
+  },
+  "title:5.1 anthropic claude claude-mythos-5.1 lists model mythos openrouter": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
+  },
+  "title:5.2 anthropic claude claude-mythos-5.2 lists model mythos openrouter": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
   },
   "title:5.4 glm glm-5.4 lists model openrouter z-ai z.ai": {
    "at": "2026-12-02T17:36:42+00:00",
@@ -1349,6 +1391,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
+  },
+  "title:cyber gpt-5.6 gpt-5.6-cyber lists model openai openrouter": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenRouter lists new model: OpenAI: GPT-5.6 Cyber (openai/gpt-5.6-cyber)"
   },
   "title:delayed explainx.ai glm-5.5 k4 kimi reports reuters": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -4624,6 +4672,12 @@
    "priority": "P1",
    "title": "GPT-6"
   },
+  "url:https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Sierra completes 3 months of work in 2 days with Codex"
+  },
   "url:https://openai.com/business/customer-stories/smart-biz-it-dots": {
    "at": "2026-12-01T02:36:59+00:00",
    "channel": "alerts",
@@ -4725,6 +4779,30 @@
    "channel": "digest",
    "priority": "P3",
    "title": "An agent used DNS to reach an external chatbot - OpenAI"
+  },
+  "url:https://openrouter.ai/anthropic/claude-mythos-5": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
+  },
+  "url:https://openrouter.ai/anthropic/claude-mythos-5.1": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
+  },
+  "url:https://openrouter.ai/anthropic/claude-mythos-5.2": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
+  },
+  "url:https://openrouter.ai/openai/gpt-5.6-cyber": {
+   "at": "2026-12-05T01:55:06+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenRouter lists new model: OpenAI: GPT-5.6 Cyber (openai/gpt-5.6-cyber)"
   },
   "url:https://openrouter.ai/recursive/flint-v1.1:free": {
    "at": "2026-12-03T07:20:34+00:00",
