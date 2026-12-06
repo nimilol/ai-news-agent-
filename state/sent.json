@@ -1984,25 +1984,20 @@
    "channel": "discovery",
    "title": "AgileRL/AgileRL"
   },
-  "url:https://github.com/alchaincyf/huashu-art-motion": {
-   "at": "2026-11-22T11:50:20+00:00",
-   "channel": "discovery",
-   "title": "alchaincyf/huashu-art-motion"
-  },
   "url:https://github.com/alchaincyf/huashu-motion": {
    "at": "2026-11-25T08:58:31+00:00",
    "channel": "discovery",
    "title": "alchaincyf/huashu-motion"
   },
+  "url:https://github.com/alexgaoth/awesome-reverse-engineered": {
+   "at": "2026-12-06T18:07:13+00:00",
+   "channel": "discovery",
+   "title": "alexgaoth/awesome-reverse-engineered"
+  },
   "url:https://github.com/alexturkey/dubworld": {
    "at": "2026-11-28T17:43:01+00:00",
    "channel": "discovery",
    "title": "alexturkey/dubworld"
-  },
-  "url:https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi": {
-   "at": "2026-11-22T11:50:20+00:00",
-   "channel": "discovery",
-   "title": "alexturkey/voxcpm2-turkce-ses-tasarimi"
   },
   "url:https://github.com/alibaba/qz-browser-agent": {
    "at": "2026-11-22T19:54:50+00:00",
@@ -2035,6 +2030,11 @@
    "priority": "P3",
    "title": "Claude Code v2.1.332 adds new MCP skills and PreSkillShellCommand hook"
   },
+  "url:https://github.com/antongulin/opencode-skill-creator": {
+   "at": "2026-12-06T18:07:13+00:00",
+   "channel": "discovery",
+   "title": "antongulin/opencode-skill-creator"
+  },
   "url:https://github.com/artemnovitckii/claude-animation-skills": {
    "at": "2026-12-06T07:57:20+00:00",
    "channel": "discovery",
@@ -2050,15 +2050,15 @@
    "channel": "discovery",
    "title": "assafkip/claudemy"
   },
-  "url:https://github.com/awdr74100/figwright": {
-   "at": "2026-11-22T11:50:20+00:00",
-   "channel": "discovery",
-   "title": "awdr74100/figwright"
-  },
   "url:https://github.com/awslabs/cli-agent-orchestrator": {
    "at": "2026-11-24T14:05:37+00:00",
    "channel": "discovery",
    "title": "awslabs/cli-agent-orchestrator"
+  },
+  "url:https://github.com/beenuar/aisoc": {
+   "at": "2026-12-06T18:07:13+00:00",
+   "channel": "discovery",
+   "title": "beenuar/AiSOC"
   },
   "url:https://github.com/bil0000/hill-climb": {
    "at": "2026-11-25T19:33:28+00:00",
@@ -2160,6 +2160,11 @@
    "channel": "discovery",
    "title": "dagoSte/squadra"
   },
+  "url:https://github.com/danepps/legal-research-skills": {
+   "at": "2026-12-06T18:07:13+00:00",
+   "channel": "discovery",
+   "title": "danepps/legal-research-skills"
+  },
   "url:https://github.com/daniel3303/equibles": {
    "at": "2026-11-23T13:26:43+00:00",
    "channel": "discovery",
@@ -2195,15 +2200,15 @@
    "channel": "discovery",
    "title": "Deuz-AI/Deuz-SDK"
   },
-  "url:https://github.com/didi/helixharness": {
-   "at": "2026-11-22T11:50:20+00:00",
-   "channel": "discovery",
-   "title": "didi/helixharness"
-  },
   "url:https://github.com/dodaios/ste80-humanizer": {
    "at": "2026-12-06T07:57:20+00:00",
    "channel": "discovery",
    "title": "Dodaios/ste80-humanizer"
+  },
+  "url:https://github.com/dongbumlee/ontosmith": {
+   "at": "2026-12-06T18:07:13+00:00",
+   "channel": "discovery",
+   "title": "Dongbumlee/ontosmith"
   },
   "url:https://github.com/dragon1086/prism-insight": {
    "at": "2026-12-02T03:17:45+00:00",
@@ -2475,11 +2480,6 @@
    "channel": "discovery",
    "title": "JimLiu/open-artifact"
   },
-  "url:https://github.com/jmanico/grim-prompter": {
-   "at": "2026-11-22T11:50:20+00:00",
-   "channel": "discovery",
-   "title": "jmanico/grim-prompter"
-  },
   "url:https://github.com/jonigl/mcp-client-for-ollama": {
    "at": "2026-11-23T01:59:00+00:00",
    "channel": "discovery",
@@ -2730,6 +2730,11 @@
    "channel": "discovery",
    "title": "okf-memory/okf-agent-memory"
   },
+  "url:https://github.com/omnigent-ai/omnigent": {
+   "at": "2026-12-06T18:07:13+00:00",
+   "channel": "discovery",
+   "title": "omnigent-ai/omnigent"
+  },
   "url:https://github.com/open-multi-agent/open-multi-agent": {
    "at": "2026-11-25T19:33:28+00:00",
    "channel": "discovery",
@@ -2841,6 +2846,11 @@
    "at": "2026-11-24T02:29:06+00:00",
    "channel": "discovery",
    "title": "Rikinshah787/dotpals"
+  },
+  "url:https://github.com/rocketride-org/rocketride-server": {
+   "at": "2026-12-06T18:07:13+00:00",
+   "channel": "discovery",
+   "title": "rocketride-org/rocketride-server"
   },
   "url:https://github.com/rossark0/rossark-motion-skill": {
    "at": "2026-12-04T22:41:55+00:00",
@@ -2987,11 +2997,6 @@
    "channel": "discovery",
    "title": "trpc-group/trpc-agent-go"
   },
-  "url:https://github.com/truera/trulens": {
-   "at": "2026-11-22T11:50:20+00:00",
-   "channel": "discovery",
-   "title": "truera/trulens"
-  },
   "url:https://github.com/trustabl/agent-reliability-skills": {
    "at": "2026-11-24T02:29:06+00:00",
    "channel": "discovery",
@@ -3046,6 +3051,11 @@
    "at": "2026-11-24T02:29:06+00:00",
    "channel": "discovery",
    "title": "VoxDance-Lab/VoxMel"
+  },
+  "url:https://github.com/vstorm-co/full-stack-ai-agent-template": {
+   "at": "2026-12-06T18:07:13+00:00",
+   "channel": "discovery",
+   "title": "vstorm-co/full-stack-ai-agent-template"
   },
   "url:https://github.com/w01fb0ss/pibot": {
    "at": "2026-11-25T19:33:28+00:00",
@@ -3132,11 +3142,6 @@
    "channel": "discovery",
    "title": "yologdev/yoagent"
   },
-  "url:https://github.com/yolow92/pagesift": {
-   "at": "2026-11-22T11:50:20+00:00",
-   "channel": "discovery",
-   "title": "YOLOW92/pagesift"
-  },
   "url:https://github.com/yucezerey/turkish-anti-ai-skill": {
    "at": "2026-11-27T01:56:48+00:00",
    "channel": "discovery",
@@ -3181,11 +3186,6 @@
    "at": "2026-11-22T19:54:50+00:00",
    "channel": "discovery",
    "title": "ZiChuanLan/agent-purge"
-  },
-  "url:https://github.com/zyphra/zonos3-mini": {
-   "at": "2026-11-22T11:50:20+00:00",
-   "channel": "discovery",
-   "title": "Zyphra/ZONOS3-Mini"
   },
   "url:https://gizmodo.com/openai-files-counterclaim-against-apple-in-ongoing-trade-secrets-fight-2000846263": {
    "at": "2026-11-27T21:18:11+00:00",
