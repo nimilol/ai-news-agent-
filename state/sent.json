@@ -114,6 +114,12 @@
    "priority": "P1",
    "title": "GPT-6.2 Astra Healthcare + GPT-6.2 Sol Healthcare + GPT-6 Astra Healthcare + GPT-6.1 Sol Healthcare"
   },
+  "model:xai:grok-4-8": {
+   "at": "2026-12-06T10:33:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Grok 4.8 teaser hints at December 9 release date"
+  },
   "title:0.26 1.4 4.4 free glm-5.4 limited-time pricing z.ai": {
    "at": "2026-12-02T17:36:42+00:00",
    "channel": "alerts",
@@ -365,6 +371,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic announces deprecation schedule for Claude Opus 4.5"
+  },
+  "title:4.8 9 date december grok hints release teaser": {
+   "at": "2026-12-06T10:33:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Grok 4.8 teaser hints at December 9 release date"
   },
   "title:4.8 claude opus": {
    "at": "2026-12-01T02:36:51+00:00",
@@ -5271,6 +5283,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "SpaceX unifies coding tools under Grok Build"
+  },
+  "url:https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date": {
+   "at": "2026-12-06T10:33:59+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Grok 4.8 teaser hints at December 9 release date"
   },
   "url:https://testingcatalog.com/grok-bot-to-get-local-computer-use-and-dictation-in-any-app": {
    "at": "2026-11-23T07:37:38+00:00",
