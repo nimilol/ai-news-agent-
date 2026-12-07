@@ -3891,7 +3891,7 @@
      "Background completion windows of two or eight hours offer up to 40% lower token rates in the Responses API public beta."
     ]
    },
-   "duplicates": 3,
+   "duplicates": 5,
    "events": [
     {
      "at": "2026-11-17T23:01:21+00:00",
@@ -3912,6 +3912,16 @@
      "at": "2026-11-24T02:21:12+00:00",
      "note": "TestingCatalog (early signal)",
      "type": "duplicate"
+    },
+    {
+     "at": "2026-12-07T01:21:01+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "duplicate"
+    },
+    {
+     "at": "2026-12-07T01:21:01+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -3923,7 +3933,7 @@
    ],
    "first_detected": "2026-11-17T23:01:21+00:00",
    "id": "openai:gpt-6-2+gpt-6-2-astra",
-   "last_updated": "2026-11-24T02:21:12+00:00",
+   "last_updated": "2026-12-07T01:21:01+00:00",
    "model_ids": [
     "GPT-6.2",
     "gpt-6.2-astra"
@@ -4320,6 +4330,56 @@
    "source_url": "https://openai.com/business/customer-stories/momentic",
    "verification": "OFFICIAL_UPDATE"
   },
+  "openai:gpt-6-3": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "openai",
+   "comparison_summary": "OpenAI routes some Codex users to GPT 6.3 Astra",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: TestingCatalog (early signal)"
+    ],
+    "text": "Testers say OpenAI is routing some Codex users on GPT-6.2 Astra to an unannounced model, potentially GPT-6.3 Astra that looks faster and leaner."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-07T01:21:01+00:00",
+     "note": "only third-party sources so far: TestingCatalog (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra"
+   ],
+   "first_detected": "2026-12-07T01:21:01+00:00",
+   "id": "openai:gpt-6-3",
+   "last_updated": "2026-12-07T01:21:01+00:00",
+   "model_ids": [
+    "GPT-6.3"
+   ],
+   "model_name": "GPT-6.3",
+   "official_sources": [
+    {
+     "source": "TestingCatalog (early signal)",
+     "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/",
+   "verification": "UNCONFIRMED"
+  },
   "openai:gpt-6-astra": {
    "announcement_date": null,
    "availability_date": null,
@@ -4706,6 +4766,7 @@
   "openai:gpt-6-2-sol": "openai:gpt-6-2-sol",
   "openai:gpt-6-2-sol-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
   "openai:gpt-6-2-sol-pro": "openai:gpt-6-2-sol-pro",
+  "openai:gpt-6-3": "openai:gpt-6-3",
   "openai:gpt-6-astra": "openai:gpt-6-astra",
   "openai:gpt-6-astra-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
   "openai:gpt-live-1-1": "openai:gpt-live-1-1",
@@ -16794,6 +16855,7 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "718c4d057efb7410",
     "189d4dd979e88de5",
     "a9fb153578f36f71",
     "a6df144061e98818",
