@@ -1,6 +1,26 @@
 {
  "changes": [
   {
+   "at": "2026-12-07T23:52:57+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "alibaba",
+   "model": "qwen-image-3.0",
+   "sources": [
+    "Alibaba Cloud Model Studio new models"
+   ],
+   "title": "qwen-image-3.0: details changed on Alibaba Cloud Model Studio new models"
+  },
+  {
+   "at": "2026-12-07T23:52:57+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "alibaba",
+   "model": "qwen4-max",
+   "sources": [
+    "Alibaba Cloud Model Studio new models"
+   ],
+   "title": "qwen4-max: details changed on Alibaba Cloud Model Studio new models"
+  },
+  {
    "at": "2026-12-03T19:42:52+00:00",
    "category": "DOCUMENTATION_OR_PRICING_CHANGE",
    "company": "google",
@@ -6286,7 +6306,7 @@
      "Alibaba Cloud Model Studio new models"
     ],
     "specs": {
-     "description": "Clear instruction understanding: supports up to 4.5k token input, generating complex image-text instructions in one pass. Stable text rendering: 10px small text, 12 languages, 20+ fonts clearly legible, ready for infographics and interfaces. Handy batch output: posters, web pages, interfaces and other daily tasks can be generated in bulk at lower cost, ideal for continuous creation.…"
+     "description": "Accurate Prompt Understanding: Supports up to 4.5k token inputs, accurately interpreting complex text-and-image prompts and generating dense layouts in one pass. Reliable Text Rendering: Delivers crisp 10px text across 12 languages and multiple fonts, making infographics and interfaces ready to use."
     },
     "status": "active"
    },
@@ -8273,7 +8293,7 @@
      "Alibaba Cloud Model Studio new models"
     ],
     "specs": {
-     "description": "Qwen4-Max is the next-generation flagship multimodal model in the Qwen family, combining text generation, image and video understanding, and deep reasoning. It is designed for coding, office productivity, frontend design, and complex agentic tasks. With support for web search, tool calling, and structured outputs, along with compatibility with the OpenAI and Anthropic APIs, it enables developers…"
+     "description": "Built on a mixture-of-experts (MoE) architecture, Qwen4-Max is a new-generation flagship multimodal model of Tongyi Qianwen that integrates text generation, image and video understanding, and deep thinking capabilities, and is suitable for programming development, office work, front-end design, and complex agent tasks. The model supports web search, tool calls, and structured output, and is…"
     },
     "status": "active"
    },
@@ -11833,7 +11853,7 @@
      "status": "active"
     },
     "qwen-image-3.0": {
-     "h": "7d7b2101372f",
+     "h": "aa96288ba24e",
      "status": "active"
     },
     "qwen-image-3.0-pro": {
@@ -12581,7 +12601,7 @@
      "status": "active"
     },
     "qwen4-max": {
-     "h": "e1d04c5673da",
+     "h": "93c48b37b001",
      "status": "active"
     },
     "qwen4-max-preview": {
@@ -14290,6 +14310,7 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "530a8232883a499e",
     "5de18dfb2a3cefe5",
     "ed7fcfd5bee6b9af",
     "a1a969aa21fb158f",
@@ -14331,6 +14352,7 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "206aff34d2e9d9b4",
     "f687c3dcd4f964de",
     "44bec85fd9a20dcf",
     "d73c393ecb77ffd6",
@@ -14518,6 +14540,9 @@
   "OpenAI API changelog": {
    "initialized": true,
    "seen": [
+    "051160346fec627d",
+    "48a9494b52e01cc3",
+    "acbe4429e4affa3e",
     "01b81f6b8cb2aa2c",
     "12bea027b19b6ef0",
     "b90bc4ac75646a12",

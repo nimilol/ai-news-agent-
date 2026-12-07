@@ -990,6 +990,12 @@
    "priority": "P2",
    "title": "Wizards of the Coast to distribute Anthropic settlement funds to D&D authors"
   },
+  "title:anthropic auto beta claude enterprise private router tests": {
+   "at": "2026-12-07T23:53:05+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Anthropic tests Auto router for Claude Enterprise in private beta"
+  },
   "title:anthropic automate beta claude launches pipelines pull request ship": {
    "at": "2026-11-24T09:54:17+00:00",
    "channel": "digest",
@@ -5331,6 +5337,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Claude web app introduces beta interface redesign with sidebar library and pinned items"
+  },
+  "url:https://testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta": {
+   "at": "2026-12-07T23:53:05+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Anthropic tests Auto router for Claude Enterprise in private beta"
   },
   "url:https://testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints": {
    "at": "2026-12-05T20:29:09+00:00",
