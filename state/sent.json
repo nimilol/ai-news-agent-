@@ -330,6 +330,12 @@
    "priority": "P1",
    "title": "Anthropic shares fall 28% from IPO peak as analysts cool on AI listings"
   },
+  "title:3 advertising annual billion business chatgpt rate reaches run": {
+   "at": "2026-12-07T08:10:44+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "ChatGPT advertising business reaches $3 billion annual run rate"
+  },
   "title:30 analysts anthropic buying fall peak point shares suggest": {
    "at": "2026-11-25T08:34:38+00:00",
    "channel": "digest",
@@ -497,6 +503,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "New Mexico sues Musk, xAI over sexualized AI images allegedly depicting children - WATE 6 On Your Side"
+  },
+  "title:6.3 astra codex gpt model openai routes some unannounced users": {
+   "at": "2026-12-07T08:10:44+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "OpenAI routes some Codex users to unannounced GPT‑6.3 Astra model"
   },
   "title:6.3 astra codex gpt openai routes some users": {
    "at": "2026-12-07T01:21:09+00:00",
@@ -1092,6 +1104,12 @@
    "priority": "P1",
    "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
+  "title:anthropic cryptographic disclose evaluator faces openai safety scrutiny weaknesses while": {
+   "at": "2026-12-07T08:10:44+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI and Anthropic disclose cryptographic weaknesses while OpenAI faces safety evaluator scrutiny"
+  },
   "title:anthropic cryptography lattice publishes study theoretical": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -1115,12 +1133,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic pauses model pretraining and shifts staff to safety"
-  },
-  "title:any app bot computer dictation get grok local use": {
-   "at": "2026-11-23T03:47:19+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Grok Bot to get local Computer Use and Dictation in any app"
   },
   "title:apollo evaluators executive independent openai research restricts says": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -1259,12 +1271,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Elon Musk outlines Grok Bot multi-agent orchestration and specialized company roles"
-  },
-  "title:bot computer dictation grok local macos prepares spacexsi system-wide use": {
-   "at": "2026-11-23T07:37:38+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceXSI prepares local computer use and system-wide dictation for Grok Bot on macOS"
   },
   "title:bqp claiming denies equals models openai proved rumors": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -1451,12 +1457,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Mistral Cloud serves Z.ai's GLM-5.4 with regional compliance endpoints"
-  },
-  "title:coding glm-5.4 introduces plan support users vision zhipu": {
-   "at": "2026-11-23T07:37:38+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Zhipu introduces GLM-5.4 with vision support for Coding Plan users"
   },
   "title:coding glm-5.4 launches open plan users weights without z.ai": {
    "at": "2026-11-26T08:19:48+00:00",
@@ -1788,6 +1788,12 @@
    "priority": "P1",
    "title": "Anthropic pauses model pretraining and shifts staff to safety"
   },
+  "url:https://coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request": {
+   "at": "2026-12-07T08:10:44+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI and Anthropic disclose cryptographic weaknesses while OpenAI faces safety evaluator scrutiny"
+  },
   "url:https://coinpaper.com/39476/open-ai-google-and-anthropic-gain-breathing-room-as-chinese-ai-developers-face-delays": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -1817,12 +1823,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Elon Musk’s Grok AI Predicts a Huge XRP Price Reversal: Could This Happen? - Cryptonews"
-  },
-  "url:https://cwibc.co.id/zai-releases-glm-54-vision": {
-   "at": "2026-11-23T07:37:38+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Zhipu introduces GLM-5.4 with vision support for Coding Plan users"
   },
   "url:https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration": {
    "at": "2026-12-06T20:33:24+00:00",
@@ -2293,16 +2293,6 @@
    "channel": "discovery",
    "title": "ElectronBladesmith/WhisperDesk-OfflineTranscriber"
   },
-  "url:https://github.com/entelligence-ai/agentplay": {
-   "at": "2026-11-23T01:59:00+00:00",
-   "channel": "discovery",
-   "title": "Entelligence-AI/agentplay"
-  },
-  "url:https://github.com/erensrtky/cogit": {
-   "at": "2026-11-23T01:59:00+00:00",
-   "channel": "discovery",
-   "title": "erensrtky/cogit"
-  },
   "url:https://github.com/erikdarlingdata/performancestudio": {
    "at": "2026-12-06T07:57:20+00:00",
    "channel": "discovery",
@@ -2523,11 +2513,6 @@
    "channel": "discovery",
    "title": "JimLiu/open-artifact"
   },
-  "url:https://github.com/jonigl/mcp-client-for-ollama": {
-   "at": "2026-11-23T01:59:00+00:00",
-   "channel": "discovery",
-   "title": "jonigl/mcp-client-for-ollama"
-  },
   "url:https://github.com/jpicklyk/task-orchestrator": {
    "at": "2026-11-26T03:42:08+00:00",
    "channel": "discovery",
@@ -2718,11 +2703,6 @@
    "channel": "discovery",
    "title": "morluto/flameox"
   },
-  "url:https://github.com/muaaz9329/cheap-ag": {
-   "at": "2026-11-23T01:59:00+00:00",
-   "channel": "discovery",
-   "title": "muaaz9329/cheap-ag"
-  },
   "url:https://github.com/nb-corp/gpt-with-taste": {
    "at": "2026-12-03T02:53:27+00:00",
    "channel": "discovery",
@@ -2752,11 +2732,6 @@
    "at": "2026-12-04T04:42:13+00:00",
    "channel": "discovery",
    "title": "NVIDIA-NeMo/Gym"
-  },
-  "url:https://github.com/oaslananka/kicad-mcp-pro": {
-   "at": "2026-11-23T01:59:00+00:00",
-   "channel": "discovery",
-   "title": "oaslananka/kicad-mcp-pro"
   },
   "url:https://github.com/okf-memory/okf-agent-memory": {
    "at": "2026-11-30T14:09:45+00:00",
@@ -2809,11 +2784,6 @@
    "at": "2026-12-04T15:15:19+00:00",
    "channel": "discovery",
    "title": "overmind-core/overmind"
-  },
-  "url:https://github.com/owasp/www-project-agent-memory-guard": {
-   "at": "2026-11-23T01:59:00+00:00",
-   "channel": "discovery",
-   "title": "OWASP/www-project-agent-memory-guard"
   },
   "url:https://github.com/pedromarinhodev/comfyui-drama3": {
    "at": "2026-11-25T19:33:28+00:00",
@@ -2869,11 +2839,6 @@
    "at": "2026-11-24T02:29:06+00:00",
    "channel": "discovery",
    "title": "Renakoni/Voicebox"
-  },
-  "url:https://github.com/repoprompt/repoprompt-ce": {
-   "at": "2026-11-23T01:59:00+00:00",
-   "channel": "discovery",
-   "title": "repoprompt/repoprompt-ce"
   },
   "url:https://github.com/reticlehq/reticle": {
    "at": "2026-12-04T15:15:19+00:00",
@@ -2974,11 +2939,6 @@
    "at": "2026-11-26T03:42:08+00:00",
    "channel": "discovery",
    "title": "smithersai/smithers"
-  },
-  "url:https://github.com/sonichi/sutando": {
-   "at": "2026-11-23T01:59:00+00:00",
-   "channel": "discovery",
-   "title": "sonichi/sutando"
   },
   "url:https://github.com/sonicloudtech/mouse-mcp": {
    "at": "2026-11-27T12:56:26+00:00",
@@ -3952,12 +3912,6 @@
    "priority": "P2",
    "title": "Anthropic stock joins Nasdaq-100 index early as valuation surges"
   },
-  "url:https://news.google.com/rss/articles/cbmikgfbvv95cuxnmfduannsbxjkbxd0vgheafldlw1tmtzunhnfnhbus2hyugvxcwv2mu9vbglcq3ndr3lfovlpvhlovurqshr1lthsu1y4wutnytd6nelyv1b0m1pubhb0nm5ud1bhsvjqaezzu08xv3bizveyynvtzxi3lv90rvdlvvhueezfchplnurodf9erhc1zw": {
-   "at": "2026-11-23T07:37:38+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Zhipu introduces GLM-5.4 with vision support for Coding Plan users"
-  },
   "url:https://news.google.com/rss/articles/cbmikgfbvv95cuxoawfuujnjtllhdgjyoxjqyu5nlvvzdevkalj3dkfrylnjafvpmg9rzxi1dfmxng5jef9ex1o0zzbwnljqag9nm1ozwhhxm3e4r3rslwhnbkhxsxatr2yyqv95d1bwrdjelxzizdvxekfyenazdlbyec1twfpzynfhazaznmzfwudfwkrptthrwed2qq": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -4017,12 +3971,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI preprint claims exact 9/4 exponent for matrix multiplication"
-  },
-  "url:https://news.google.com/rss/articles/cbmilgfbvv95cuxnnevotk9omutnsknpehvouefoukfgzzrmwfztz2vhrufgdgxqykd5zxdxms1bsuzbutvydut3zxpdtkrowu1buxzublfpz1hvt1hsoxnlr0zwzvjnajvawvk3ukjzduxjzlpqvutrdwm0v1ruqxjamvgxohmtq1phze5xrhnewxzxbznuqljytdvnlxfqzhc": {
-   "at": "2026-11-23T07:37:38+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceXSI prepares local computer use and system-wide dictation for Grok Bot on macOS"
   },
   "url:https://news.google.com/rss/articles/cbmilgfbvv95cuxpvzd3t0dhrufaau5bc25pmndwmupttgxxbkpmdmt2t3fpbjbqujuysxrqmxk5nmnrvvnjmlpjtvbnunrunhjnagfkegvax1rvrs1jmk1achzdbhnocumtq3rqslq3qw1sevzesl8tqwt3ak1xnxu5ynfpd1lrzmnvtfrsuc1hy1nirc1xve03ejixdne0enc": {
    "at": "2026-12-03T07:20:34+00:00",
@@ -5050,12 +4998,6 @@
    "priority": "P3",
    "title": "OpenRouter adds Recursive Flint models as free rate-limited options"
   },
-  "url:https://orcarouter.ai/blog/glm-5-4-vs-gpt-6-1-sol": {
-   "at": "2026-11-23T07:37:38+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Zhipu introduces GLM-5.4 with vision support for Coding Plan users"
-  },
   "url:https://platform.claude.com/docs/about-claude/model-deprecations": {
    "at": "2026-11-23T23:53:32+00:00",
    "channel": "digest",
@@ -5206,6 +5148,12 @@
    "priority": "P2",
    "title": "OpenAI and Cisco Announce Shirudo Security Offering"
   },
+  "url:https://sofx.com/openai-and-anthropic-say-their-ai-models-found-flaws-behind-nsa-encryption-warning": {
+   "at": "2026-12-07T08:10:44+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI and Anthropic disclose cryptographic weaknesses while OpenAI faces safety evaluator scrutiny"
+  },
   "url:https://status.claude.com/incidents/yl30wkjblcm6": {
    "at": "2026-11-25T08:34:38+00:00",
    "channel": "digest",
@@ -5314,12 +5262,6 @@
    "priority": "P1",
    "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
-  "url:https://technode.com/2026/11/23/zhipu-rolls-out-glm-5-4-with-vision-and-million-token-context": {
-   "at": "2026-11-23T07:37:38+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Zhipu introduces GLM-5.4 with vision support for Coding Plan users"
-  },
   "url:https://techtimes.com/articles/331787/20261130/anthropic-denies-claude-ai-chatbot-sabotaging-users-work-after-issue-goes-viral-online.htm": {
    "at": "2026-11-30T08:22:02+00:00",
    "channel": "digest",
@@ -5386,12 +5328,6 @@
    "priority": "P2",
    "title": "Grok 4.8 teaser image hints at December 9 release"
   },
-  "url:https://testingcatalog.com/grok-bot-to-get-local-computer-use-and-dictation-in-any-app": {
-   "at": "2026-11-23T07:37:38+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceXSI prepares local computer use and system-wide dictation for Grok Bot on macOS"
-  },
   "url:https://testingcatalog.com/openai-brings-dots-to-chatgpt-plus-and-expands-in-europe": {
    "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
@@ -5411,10 +5347,10 @@
    "title": "OpenAI prepares standalone email addresses for ChatGPT Dots"
   },
   "url:https://testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra": {
-   "at": "2026-12-07T01:21:09+00:00",
-   "channel": "alerts",
+   "at": "2026-12-07T08:10:44+00:00",
+   "channel": "digest",
    "priority": "P2",
-   "title": "OpenAI routes some Codex users to GPT 6.3 Astra"
+   "title": "OpenAI routes some Codex users to unannounced GPT‑6.3 Astra model"
   },
   "url:https://testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6": {
    "at": "2026-11-25T17:25:12+00:00",
@@ -5596,6 +5532,12 @@
    "priority": "P0",
    "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
   },
+  "url:https://theaiinsider.tech/2026/12/07/openai-faces-scrutiny-over-safety-evaluator-access-while-it-and-anthropic-disclose-weaknesses-in-internet-cryptography": {
+   "at": "2026-12-07T08:10:44+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI and Anthropic disclose cryptographic weaknesses while OpenAI faces safety evaluator scrutiny"
+  },
   "url:https://thedefiant.io/frontier/ai/anthropic-shares-claude-loss-data-to-inform-ai-speed-limits": {
    "at": "2026-12-05T07:47:17+00:00",
    "channel": "digest",
@@ -5697,6 +5639,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Opus 5.6 testing 🤖, OpenAI private Inference 🔒, Jev is probably Qwen 📝"
+  },
+  "url:https://trendingtopics.eu/openai-chatgpt-ads-cyber-monday-3-billion-run-rate": {
+   "at": "2026-12-07T08:10:44+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "ChatGPT advertising business reaches $3 billion annual run rate"
   },
   "url:https://twitter.com/elliotc1/status/2125689373337489419": {
    "at": "2026-11-26T21:39:05+00:00",
