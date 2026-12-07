@@ -6,12 +6,6 @@
    "priority": "P0",
    "title": "Qwen4-35B-A3B"
   },
-  "model:alibaba:qwen-audio-3-1-live": {
-   "at": "2026-11-23T14:56:30+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "qwen-audio-3.1-live"
-  },
   "model:anthropic:claude-mythos-5": {
    "at": "2026-12-05T01:55:06+00:00",
    "channel": "alerts",
@@ -1602,12 +1596,6 @@
    "priority": "P3",
    "title": "Grok Voice healthcare integration at Innovaccer - NeoTeo"
   },
-  "title:qwen-audio-3.1-live": {
-   "at": "2026-11-23T14:56:30+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "qwen-audio-3.1-live"
-  },
   "title:qwen4-35b-a3b": {
    "at": "2026-12-04T10:22:53+00:00",
    "channel": "release",
@@ -1992,6 +1980,11 @@
    "priority": "P3",
    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?"
   },
+  "url:https://github.com/0xtaoz/brain-recall": {
+   "at": "2026-12-07T23:09:22+00:00",
+   "channel": "discovery",
+   "title": "0xTaoZ/brain-recall"
+  },
   "url:https://github.com/5235aa-web/pebbleagent": {
    "at": "2026-11-28T08:15:17+00:00",
    "channel": "discovery",
@@ -2001,11 +1994,6 @@
    "at": "2026-11-30T14:09:45+00:00",
    "channel": "discovery",
    "title": "Aaryan1524/Visualize"
-  },
-  "url:https://github.com/abdiraimov-otabek/dashboard-design-skill": {
-   "at": "2026-11-23T13:26:43+00:00",
-   "channel": "discovery",
-   "title": "abdiraimov-otabek/dashboard-design-skill"
   },
   "url:https://github.com/abilityai/trinity": {
    "at": "2026-11-27T23:38:09+00:00",
@@ -2021,6 +2009,11 @@
    "at": "2026-11-30T14:09:45+00:00",
    "channel": "discovery",
    "title": "agentapigate/agentapigate-mcp"
+  },
+  "url:https://github.com/agentjido/jido": {
+   "at": "2026-12-07T23:09:22+00:00",
+   "channel": "discovery",
+   "title": "agentjido/jido"
   },
   "url:https://github.com/agentpit-io/hunter-community": {
    "at": "2026-11-29T18:04:53+00:00",
@@ -2212,11 +2205,6 @@
    "at": "2026-12-06T18:07:13+00:00",
    "channel": "discovery",
    "title": "danepps/legal-research-skills"
-  },
-  "url:https://github.com/daniel3303/equibles": {
-   "at": "2026-11-23T13:26:43+00:00",
-   "channel": "discovery",
-   "title": "daniel3303/Equibles"
   },
   "url:https://github.com/danielwh2/sprite-stacking": {
    "at": "2026-11-27T01:56:48+00:00",
@@ -2473,6 +2461,11 @@
    "channel": "discovery",
    "title": "jackson-cmd/risk-aware-trading-agents"
   },
+  "url:https://github.com/jackwener/opencli": {
+   "at": "2026-12-07T23:09:22+00:00",
+   "channel": "discovery",
+   "title": "jackwener/OpenCLI"
+  },
   "url:https://github.com/jakeschincariol/arena-skill": {
    "at": "2026-11-26T17:13:14+00:00",
    "channel": "discovery",
@@ -2527,11 +2520,6 @@
    "at": "2026-11-26T03:42:08+00:00",
    "channel": "discovery",
    "title": "jpicklyk/task-orchestrator"
-  },
-  "url:https://github.com/judgmentlabs/judgeval": {
-   "at": "2026-11-23T13:26:43+00:00",
-   "channel": "discovery",
-   "title": "JudgmentLabs/judgeval"
   },
   "url:https://github.com/juliobsz/skills": {
    "at": "2026-11-28T08:15:17+00:00",
@@ -2588,11 +2576,6 @@
    "channel": "discovery",
    "title": "KnockOutEZ/wigolo"
   },
-  "url:https://github.com/kostja94/bricks": {
-   "at": "2026-11-23T13:26:43+00:00",
-   "channel": "discovery",
-   "title": "kostja94/bricks"
-  },
   "url:https://github.com/krocean/pphtml-bd": {
    "at": "2026-12-03T02:53:27+00:00",
    "channel": "discovery",
@@ -2612,11 +2595,6 @@
    "at": "2026-11-27T12:56:26+00:00",
    "channel": "discovery",
    "title": "lastreload/mnemonic-proxy"
-  },
-  "url:https://github.com/laulauraluo/looks-good-to-ai": {
-   "at": "2026-11-23T13:26:43+00:00",
-   "channel": "discovery",
-   "title": "laulauraluo/looks-good-to-ai"
   },
   "url:https://github.com/lbc9168/antigravity-codex-worker": {
    "at": "2026-11-25T08:58:31+00:00",
@@ -2663,10 +2641,10 @@
    "channel": "discovery",
    "title": "Magerko/glossplay"
   },
-  "url:https://github.com/mamawai/wtfibought": {
-   "at": "2026-11-23T13:26:43+00:00",
+  "url:https://github.com/mankidev/antialgorithm": {
+   "at": "2026-12-07T23:09:22+00:00",
    "channel": "discovery",
-   "title": "mamawai/wtfibought"
+   "title": "mankidev/antialgorithm"
   },
   "url:https://github.com/masonmosen/muse-video-prompt-skill": {
    "at": "2026-12-04T04:42:13+00:00",
@@ -2840,11 +2818,6 @@
    "channel": "discovery",
    "title": "Playa-Cyrene/Cyrene-Agent"
   },
-  "url:https://github.com/praetorian-inc/julius": {
-   "at": "2026-11-23T13:26:43+00:00",
-   "channel": "discovery",
-   "title": "praetorian-inc/julius"
-  },
   "url:https://github.com/promptise-com/foundry": {
    "at": "2026-12-04T15:15:19+00:00",
    "channel": "discovery",
@@ -2885,6 +2858,11 @@
    "channel": "discovery",
    "title": "Rikinshah787/dotpals"
   },
+  "url:https://github.com/rlaope/oh-my-hermes": {
+   "at": "2026-12-07T23:09:22+00:00",
+   "channel": "discovery",
+   "title": "rlaope/oh-my-hermes"
+  },
   "url:https://github.com/rocketride-org/rocketride-server": {
    "at": "2026-12-06T18:07:13+00:00",
    "channel": "discovery",
@@ -2895,6 +2873,11 @@
    "channel": "discovery",
    "title": "rossark0/rossark-motion-skill"
   },
+  "url:https://github.com/roy3838/observer": {
+   "at": "2026-12-07T23:09:22+00:00",
+   "channel": "discovery",
+   "title": "Roy3838/Observer"
+  },
   "url:https://github.com/ruvnet/ruflo": {
    "at": "2026-11-28T23:53:39+00:00",
    "channel": "discovery",
@@ -2904,11 +2887,6 @@
    "at": "2026-11-24T02:29:06+00:00",
    "channel": "discovery",
    "title": "sahilmahendrakar/paradee"
-  },
-  "url:https://github.com/scaleapi/agentenv-framework": {
-   "at": "2026-11-23T13:26:43+00:00",
-   "channel": "discovery",
-   "title": "scaleapi/agentenv-framework"
   },
   "url:https://github.com/scarletkc/seiso": {
    "at": "2026-11-28T23:53:39+00:00",
@@ -3044,6 +3022,11 @@
    "at": "2026-11-24T02:29:06+00:00",
    "channel": "discovery",
    "title": "trustabl/agent-reliability-skills"
+  },
+  "url:https://github.com/tt-a1i/archify": {
+   "at": "2026-12-07T23:09:22+00:00",
+   "channel": "discovery",
+   "title": "tt-a1i/archify"
   },
   "url:https://github.com/tylerprogramming/ai": {
    "at": "2026-11-24T02:29:06+00:00",
@@ -3264,6 +3247,11 @@
    "channel": "digest",
    "priority": "P0",
    "title": "OpenAI adds GPT-6.2 model family and healthcare configurations to its API"
+  },
+  "url:https://huggingface.co/coherelabs/cohere-transcribe-2.0": {
+   "at": "2026-12-07T23:09:22+00:00",
+   "channel": "discovery",
+   "title": "CohereLabs/cohere-transcribe-2.0"
   },
   "url:https://huggingface.co/datasets/vinyeh/autoontologybench": {
    "at": "2026-12-03T02:53:27+00:00",
