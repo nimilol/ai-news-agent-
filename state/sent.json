@@ -378,12 +378,6 @@
    "priority": "P1",
    "title": "Gemini 4 Neon"
   },
-  "title:4.5 announces anthropic claude deprecation opus schedule": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic announces deprecation schedule for Claude Opus 4.5"
-  },
   "title:4.8 9 date december grok hints release teaser": {
    "at": "2026-12-06T10:33:59+00:00",
    "channel": "alerts",
@@ -431,6 +425,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
+  },
+  "title:5.0 java openai releases sdk": {
+   "at": "2026-12-08T02:00:00+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenAI releases Java SDK 5.0"
   },
   "title:5.1 anthropic claude claude-mythos-5.1 lists model mythos openrouter": {
    "at": "2026-12-05T01:55:06+00:00",
@@ -756,6 +756,12 @@
    "priority": "P2",
    "title": "Cisco and OpenAI deploy AI agents to protect vulnerable systems"
   },
+  "title:agents ai connect microsoft nvidia openai team up": {
+   "at": "2026-12-08T02:00:00+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "OpenAI, Nvidia, and Microsoft team up to connect AI agents"
+  },
   "title:agents al buy claude cocaine coke dark web would": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -882,6 +888,12 @@
    "priority": "P3",
    "title": "Musk Tours SpaceX’s Colossus AI Sites and Southaven Power Plant - TeslaNorth.com"
   },
+  "title:ai considers cryptography intelligence limits research us": {
+   "at": "2026-12-08T02:00:00+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "US intelligence considers new limits on AI cryptography research"
+  },
   "title:ai could cryptonews elon grok happen huge musk predicts price reversal xrp": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -996,6 +1008,12 @@
    "priority": "P2",
    "title": "Anthropic tests Auto router for Claude Enterprise in private beta"
   },
+  "title:anthropic auto claude enterprise model router tests": {
+   "at": "2026-12-08T02:00:00+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic tests Auto model router for Claude Enterprise"
+  },
   "title:anthropic automate beta claude launches pipelines pull request ship": {
    "at": "2026-11-24T09:54:17+00:00",
    "channel": "digest",
@@ -1013,12 +1031,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic rolls out beta file checks for Inference hooks in Claude Enterprise"
-  },
-  "title:anthropic beta claude code launches prs reviews ship": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic launches Claude Ship in beta for code reviews and PRs"
   },
   "title:anthropic beta claude finance out personal rolls": {
    "at": "2026-12-04T07:59:11+00:00",
@@ -1182,12 +1194,6 @@
    "priority": "P1",
    "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
   },
-  "title:astra complex gpt-6.2 invents math proof solves strategy theorem": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "GPT-6.2 Astra solves complex math theorem and invents proof strategy"
-  },
   "title:astra distant planets searching": {
    "at": "2026-11-24T23:11:59+00:00",
    "channel": "alerts",
@@ -1326,6 +1332,12 @@
    "priority": "P3",
    "title": "Study finds ChatGPT generates clinical tests but struggles as an expert scoring panel"
   },
+  "title:california chatgpt enterprise openai pilot plans six-week": {
+   "at": "2026-12-08T02:00:00+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "OpenAI plans six-week ChatGPT Enterprise pilot for California"
+  },
   "title:call cryptography frontier giants issue joint labs post-quantum tech": {
    "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
@@ -1367,12 +1379,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions - CBC"
-  },
-  "title:chat gpt-6.2 openai out rolls search sol tab web": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI rolls out GPT-6.2 Sol for chat tab and web search"
   },
   "title:chat latest": {
    "at": "2026-11-24T23:11:49+00:00",
@@ -1427,12 +1433,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "GLM-5.5 reportedly runs late as US chip curbs reach the rental counter - Digg"
-  },
-  "title:cisco ebpf introduce open-source openai runtime security shirudo": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "OpenAI and Cisco introduce Shirudo open-source eBPF security runtime"
   },
   "title:cisco ebpf launch linux open-source openai runtime security shirudo": {
    "at": "2026-11-24T09:54:17+00:00",
@@ -1500,12 +1500,6 @@
    "priority": "P1",
    "title": "OpenAI deprecates self‑serve fine‑tuning job creation"
   },
-  "title:csam deepfake generation grok oregon over spacex sue virginia": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
-  },
   "title:cyber gpt-5.6 gpt-5.6-cyber lists model openai openrouter": {
    "at": "2026-12-05T01:55:06+00:00",
    "channel": "alerts",
@@ -1554,23 +1548,11 @@
    "priority": "P3",
    "title": "OpenAI revelation rattles Wall Street - Yahoo Finance"
   },
-  "title:first glm-5.4 launches loop model transformer z.ai": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
-  },
   "title:fourth-quarter internal openai revenue targets trails": {
    "at": "2026-12-04T07:59:11+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI trails internal fourth-quarter revenue targets"
-  },
-  "title:free lists max model opencode qwen4": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "OpenCode lists Qwen4 Max Free model"
   },
   "title:gb300 grok neoteo nvidia reported request spacex": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -1877,6 +1859,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI Files Countersuit Against Apple Over Trade Secrets"
+  },
+  "url:https://edtechinnovationhub.com/news/openai-plans-six-week-chatgpt-pilot-for-californias-public-workforce": {
+   "at": "2026-12-08T02:00:00+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "OpenAI plans six-week ChatGPT Enterprise pilot for California"
   },
   "url:https://en.koreadaily.com/openai-apple-lawsuit-ai-hardware": {
    "at": "2026-11-29T07:30:03+00:00",
@@ -3574,12 +3562,6 @@
    "priority": "P1",
    "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
   },
-  "url:https://news.google.com/rss/articles/cbmic0fvx3lxte1vykn2emttnkv2dehfcnndy0hbnwtbzvhhsm04s3vqvmgwt3vmwvnxrlnmb05vbl9kdgj6mtfzzzyzzfzmq2ntchj5u0xwevu0x2phu1pty0nstwhrnlnwazmym0v0tgi3c1h2zvfrm3fpzek": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
-  },
   "url:https://news.google.com/rss/articles/cbmic0fvx3lxte93nwphb2fct2g1q05xd216dzlewvhtudvayxhysmdqtvdfu3blsljvowhfd2h3nuz4z1jkb1q4vkr5n1vjoxhdbxrrmf9yznvnsevmegwztzjjbtc5uwjrzk5qwl9xvwxsdvhycunkm1dtbtq": {
    "at": "2026-11-27T21:18:11+00:00",
    "channel": "digest",
@@ -3645,12 +3627,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Elon Musk outlines Grok Bot multi-agent orchestration and specialized company roles"
-  },
-  "url:https://news.google.com/rss/articles/cbmidefvx3lxte10aed4shj6sgl5ymd0sg0xvfftbhpnwuxmnumtrdqzekxmounyyuvncfhyykfszuvjykrqv1f0dvq0q3u0vjeym3vqqwhonmnmmv9xvhnpazaxmfcxsjrovmxncznkb0dwsmtxqu52otdjymty": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
   },
   "url:https://news.google.com/rss/articles/cbmidefvx3lxte4xtec3uufealo1b2nfampivdcty1cwy0pwwtftwhlwmvnvalpktu9lsdr1uw5mckzsv0twmwlen25tdjetqur0sefwnmdstw44wlv4wuh2ahzyzhp3emrmyzvmq1dqc0fkunpmlwo5ejdyznld": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -3766,12 +3742,6 @@
    "priority": "P3",
    "title": "Musk Tours SpaceX’s Colossus AI Sites and Southaven Power Plant - TeslaNorth.com"
   },
-  "url:https://news.google.com/rss/articles/cbmiggfbvv95cuxncu9icwxwnxo5a2zrve5uelvlt0hfyy1argfrdhnkvzdtbg9ks0tmzuhgwk95sjdgtnrztllsnhrfwtjsq01youq3d1fjelfgb1hintfwmg16ttuxveyzoue0oxp2b002vmdludnqzhvhx0puwfnsu1dnakxfde9fwl93": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
-  },
   "url:https://news.google.com/rss/articles/cbmiggfbvv95cuxqoevla3j3wezithjkbfdpnnn0stj5ewljb0hec21knzvoywtladbws19zevp4umn3sfhqetzoxzzvci00mwsywdrczfrprmryevjhenf1cvffrtjaqmdyeheynwfoewxzqnpbtzzkqnfsotvidlnjmmg0znrkbvzlsjhb": {
    "at": "2026-11-28T07:50:22+00:00",
    "channel": "digest",
@@ -3813,12 +3783,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Grok 4.8 teaser image hints at December 9 release"
-  },
-  "url:https://news.google.com/rss/articles/cbmihwfbvv95cuxpmnfpyudjntlxmw5jq0ziz0hulvlccgfjq3ywvznnrng2rvpib182utbcwfjbx2m1ajrrvk1vt1jex1i1dflmuw96bmpds3dvahrby2cwwhdqlxbxuhptlxbysujjzhmydfhoturgzlhotwxyrux5tgday25ubw5lvxdinengsda": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
   },
   "url:https://news.google.com/rss/articles/cbmihwfbvv95cuxpt2zwwurprfvmum1za1nidem5d2uxsnowzmjybkcwnwpwvflmtw5ivfk5ngvrnzfizjhdr2jucgnsbefinwvlcjbfsktmahdjalmxbnhdbu5tx0hrexi0v0d1u2tinza5cdfvn0exqllma2nlwks3v3j4wnjuvwpycnvjb3hfehc": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -3862,29 +3826,11 @@
    "priority": "P3",
    "title": "‘Musk’s Team Disbanded’ Post, Checked: ~60 Grok Imagine Cuts - FourWeekMBA"
   },
-  "url:https://news.google.com/rss/articles/cbmiigfbvv95cuxqbhnwnvzowunjlxjxql9wtkzntfdznkvtzxllr2pxslfmewxns0xendrnuxzbsencv3lybg1tsxffwf9xdwjimhvxylhwsxvkmu9ltflfr200qkg2evpor2nzre55rxhudhrnb1qztezidxfquwl2bdrvmdvxt2fqbknntxjvs1j5bgfsay8bqvvfexfmtzdxqvnetle0ogxpy0fsejh4thjeszbwq0znv1nxrwtwuee5t0hpbgs2smpymxvtdthma1bqr2xqttn2zwzqb1jkz0rfoc1kzm0yrldlx19pwwzpzupbvgxptxrywf9ktw1hsudhcenavdlqn0qtcfdnstjymel3ejngnhryc093blfaakhhs0k": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
-  },
-  "url:https://news.google.com/rss/articles/cbmiigfbvv95cuxquvhvtwfneuhqmdi1q2xjakiybvpkew0zt2jea09noec5mf8xtwxkblrydw15rwvune9iswvusgz1tvz2cwzurc00whe0cup4utdfbhvpythkmgvzoekxltiyc0hlrktddhbnbjv6v3p1mnvlvgxun1llmxkxc1mxdvdqagpwdm9aahc": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
-  },
   "url:https://news.google.com/rss/articles/cbmiiwfbvv95cuxon2jnz1fcy0tvsgp5wxrgnfjimutyv3pnzm51sen3rvh6agt2wxdib3m3chywmtn3mu5wvdzyltzocuzfr1hpuuhslvnss2tyclbmbxrzngptcdvwue80rwzqehvyavvtsnn0aunuzxg3aesxbwrzb05aber5rk1czm9qcejhwvyyzlu0": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "Perplexity vs ChatGPT: $17 vs $20, Winner by Task - shattered.io"
-  },
-  "url:https://news.google.com/rss/articles/cbmiiwfbvv95cuxox0swtkrbnwfvd1rtq0vjc0nntmtlzdi0vllzvlzxyzvowge3mnq4exv2nwvfeldialhazkxolxkydhl5dc1xeuxueg5mc1m1tkr3ujlzbnniywxbqzn3nmpkueyyrujyqnntcwzknhlwzwpwn2huykjeowjpdm91dedxmc1euffiseff": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
   },
   "url:https://news.google.com/rss/articles/cbmiiwfbvv95cuxpwl9snmhsdtjftlzjrunpuklycxg5azfkntr5cgvbbmdxbgdpuhjocxc1mfj2ateyqtj4tjczvm8yeurwqxixwghfodv0ae8wdtvvzfnkdzvqeulnyuxyx2rpaevsmvbftjrxltjmcugwtehruxe3c0vjtmjnz1e3oghknwhudfnxshdv": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -3915,12 +3861,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic publishes theoretical study on lattice cryptography"
-  },
-  "url:https://news.google.com/rss/articles/cbmijwfbvv95cuxonnnuslozd1fjn2xvmk5lqnjoy054ufroltdltkznvnb4s3jxaujsutjtzfhwsjbbcnbargfsz0v3dejfnkxkagkzbdngvghnq1zqy0m4c1iyx1axdkvtamtlwhfjlup1vgm2dnb3cgtruzetws0tnec5duzcq3hsvwfvtvfsm0tlohdbnmkxwq": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
   },
   "url:https://news.google.com/rss/articles/cbmikafbvv95cuxon3hdy2zsqwzxwulxce1nu2nsbvpmlwfimxzed09hahhkx293sedmwdvfd1vlz3mzdglheffqc0xwrgutb1hws3mzmtflmtm4q3bty3d1bnbzq1fqbdbyvnyxx0hdukvrahjvz2ytu05gmxzwblyzmgloujv5selrsznrrlfwqm1nwguydlnzqu8": {
    "at": "2026-12-02T02:29:17+00:00",
@@ -4078,12 +4018,6 @@
    "priority": "P1",
    "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
   },
-  "url:https://news.google.com/rss/articles/cbmimwfbvv95cuxpvgk3ndrpmmxiawzhcettqktcvvrsykv6bmhkmvjftdmxcxzmouxvtkk5azn3yl93mgtjqjzzsdkxqjzovdh5twppvfhwvf9lq21dym83a0m1ylfvdkniekvjykyxshbyzgfkwwl1dvbvwfh3x0x4tfrpv2lhr0xtrhrqnmitvxlfyv9urjhlbez0qxjtsxljvfhorq": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
-  },
   "url:https://news.google.com/rss/articles/cbmimwfbvv95cuxqnnhry2lqmeq0beu5vthjwgtxrzb1ruhetxhoevrqq0fgoufvyw1pdnrubxfwy0swd2tuvnhucg9wb251vjdimdvddkzvb3c4stfostrxvef4wetctg5rymkyvngtof9sctdkdk0tduvfyzfhbnexa3owzldlrfjfwe9rmhlvrzzetl9vtkppckozu3j4u1zwcjd4dw": {
    "at": "2026-12-05T07:47:17+00:00",
    "channel": "digest",
@@ -4167,12 +4101,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI builds 'Athena' semantic data platform for ChatGPT Work agents"
-  },
-  "url:https://news.google.com/rss/articles/cbminwfbvv95cuxquw42q3gysjyzdurothrgx0faq28yt1nua0letl9yvnnft3h5otdsogpabm1wzvfat1fjdutks1b4n1c4ufnzuxnlzhjgeu9ozmzbu2k0r2tscghfnknitw82t0lhtnrrx3dwb0stqnzzagnyec1mb012wlhzdwtwaejidtfduutumc04eldwadvjm1z0mlfwee9eatz2uta": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic launches Claude Ship in beta for code reviews and PRs"
   },
   "url:https://news.google.com/rss/articles/cbmioafbvv95cuxoanqycfjeajnxde50c0xgtkpdeglsaufuddjzaxhwzu1vtejsrs1zc1ppz3rrx19oufrcmvhpdhkxwf9qynl3yv9uzexboexfwxk2supznmfgd01hm3zmuwnyckhtdzc4d1rpb2g0nurnzjzmwtaztlf2qjrczw1qbzfqbhnnblh6lvfjujljduvvse5on3nzcxjmn3fgr0t00ggmaufvx3lxte54u0zavnhjdgtvltywtmxsszrqy2drdfrxze1jc0xydfvzrwnmmdgxz2tvsknzmui1t2pfagnevmxvqxbttm1ycznku1hjmg1kttbmbum5sjhxmmz2uva5su85nhd6zgzsqu1qcl9pelvdnfdnvxvxdlnsdhzkcl9mzkxrvdriejjlcgtmvenus2pbvkduzevhcgjtukp2m1rkzlj5r1e": {
    "at": "2026-11-27T21:18:11+00:00",
@@ -4288,12 +4216,6 @@
    "priority": "P1",
    "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
-  "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxoznbutghdyjfynujevdfozznja296qlpkatrqyk1ivtz1zlhpugzwtunbqw13u09pym5hrfzyzgq4wc1pymrpa1vfedhwludpauuwv1zyrzvhrznwu0m1nw9jvgfhyudiugvvqljwyxl0bnh0cujot2n5s1o5cetyr1zhs3jtvxvlu0ktwedlzs0yvnmwrgdhvwhreuqyluvatkjqaxhurgo": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI rolls out GPT-6.2 Sol for chat tab and web search"
-  },
   "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxpdwr3t1zinmxurhbudtrhegngelzon3fkwhnmv0lcauh5qwdtykt5oepuq0f6s2zfv3vhd2x4d3jkmegzx2lxbgtkmlnkaw5suk1fv0njvlv5u3r0tmlbazhxmurxegrxuuxorglry2v0cxhlzm5et2kzmddpd1pouwtoadbmmxb5auixm05tufuwn0xhstnbbmtrcuvrb185xy1lalzpaf8": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -4323,12 +4245,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic Denies Claude Sabotaging Work and Cites Overcaution"
-  },
-  "url:https://news.google.com/rss/articles/cbmiqkfvx3lxte1qcvpqwdfvvgwtdularvdfmwxtr1owmghnzjjjnnd0ekh2txnecjizyvhnnu9zeu1yamf5aflrmdfvdw": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
   },
   "url:https://news.google.com/rss/articles/cbmiqkfvx3lxte5stwq3rxvruunqnwfxa2zzoxnes0zirc1zrkwttmtzvu5bedc0mlm1dwzrawx4c1j1ykxydlgwmhrudw": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -4366,12 +4282,6 @@
    "priority": "P3",
    "title": "GLM-5.5 and Kimi K4 Delayed? What Reuters Reports - explainx.ai"
   },
-  "url:https://news.google.com/rss/articles/cbmirafbvv95cuxnvurirfnowllbmdkzlvhtnfloskdutfz2zmzwn2pmmm52cki0n1dxt3pvx0vda3nzyw1ynw5nmvlvdkjcsxvttgjvc0rxvvnndnhcdta2ddrivfiyempcd0mxtec4szjothjszgvnttndrulmn1rwb0tzrwrzx2rbzzfkltlfqkf3vllouv9rehg0vhq4cwtld3psmwpiytvdzer3uuj0cxpsewpj": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic launches Claude Ship in beta for code reviews and PRs"
-  },
   "url:https://news.google.com/rss/articles/cbmirafbvv95cuxon1uynzvum1vwyllduvb5rl9lvdywzeximwt2wfp4ewvuckvjddhqbfffsxr1b2nirm9lbfzqz2xlztnkrmtaskznb2m4ekjwvkvxbe1jdmnlazc2qumxallwb1jptwrvvk9zow12svm5mtz4rs1cqkngcw5qzlmyswjztjbknxbtzxbyr0nuvwdjzwvxww8zcwrstuf1zujxmlnvnwxem2l0vthn0ggyaufvx3lxte16t05qbedebtdcuklbu3kyx05yx2rxatzrvl9ywtetwdf4dthxofayodndtjfhty1lrmjkzejpd1e0etboawxks0nxv1biwfo0v1ztu01jmzd5bvpkmhfwtehsnevbt3e1cxd1nvjfbejtsxfurgpxmzlkowtntxg1amfkzdheowttulhku1y2umvnsugwrwzqwmjmtzdravbnm01pczfxtnh0rzyxrk02mfe": {
    "at": "2026-11-28T07:50:22+00:00",
    "channel": "digest",
@@ -4401,12 +4311,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "GLM-5.5 reportedly runs late as US chip curbs reach the rental counter - Digg"
-  },
-  "url:https://news.google.com/rss/articles/cbmirgfbvv95cuxnawpsrhqwn1u1vfrvzwnmag9rrzj0yja5nnv3vuitbljtq0fkrkjtck9qzhzzsxpiegd0blhoakj3r3vhsli2nelvzi0wqxeztujqc2g5owlqnxzkmuq1qkrzv0tivfh3wxiwy1bsmfd2cfzrt3e3tun0snhmagrqzlowr0nqetnec2deqtrhx3zod3ppexnot0fjcthmszrayzrfn25zq05rwxjyuve": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
   },
   "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxnas01yuz1yuzcyjjhltzmrzljrgzpze1dt0j6rlr2u0lubzlusgvnm3farflzandpuuluwe1jmxlievpzlxq3awplzgjrn2lrqu45a3jcexhxuvpxsujmdlk0qwh3xzyzneldcee0elvouxjsv3fxvvfir2zhcvrst05xtu5tcvhfszrrcwdwz3jvufprt2jtvdfrmtdon1p1bjbbwunxugh0azd0ykfj": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -4516,18 +4420,6 @@
    "priority": "P3",
    "title": "US computing curbs threaten delays for Z.AI and Moonshot models, Reuters reports - Superpower Daily"
   },
-  "url:https://news.google.com/rss/articles/cbmitafbvv95cuxowdr4s2hhczdmmmgxrezty1dzuxzhzmjjs1bhy3nhywnqa3hpv0jit2park5qdv9zszbhotvlx0hlmu1cmhr5z0uxyvzndldzumhytwdss1jmtdbrv2llnndjb29kwgu0zwxjz18zq2jjwejuuknwu2jnqtrbzkljq19eodbfodzfz3ntwkytduvsdmzicln4x2fim1bjegj3ugdummnqb0zlvktfcer1axn2dme": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
-  },
-  "url:https://news.google.com/rss/articles/cbmitafbvv95cuxpyjzqwxnuau95wej4ttgwuu95szaxqxuwnjzucvfsztvxcfnzc1gzemy2qzl3xzzbs05tuznqqzfmrwk5wvhncng2d1disnfondrjbfrezhz2z3rknxzwsuy4lwzbvv9dovdlsuz0mc1swfnewu1nm3rqohzfq3lyafjms2jjvehxsgdoy3lpuee2aly1wmxrd2jwd2t1n0vibufsme1mx2xqevpuvki1qxljt1i": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
-  },
   "url:https://news.google.com/rss/articles/cbmitafbvv95cuxqq2jnmhi1z0dmawxiy0xyxzqwdlpewelgzgpry3rmwnvmzu1hngdxtflsbfv0bwnvqvnfdtv3cmdwqvh0ltrhq0dtadj1a1fhugxzb09nuvhnwk9bte1rvfljlwz1umzktghewdzhsejqdlnvmwq5vzzhazi5blpjctjzzzvru0pfrehpcxjwazrntxjin2u1evpwoejhtxnhb3a4muszajfjdtjtredxmxv3dxe": {
    "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
@@ -4539,12 +4431,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic shares fall 30% from peak, analysts suggest buying point"
-  },
-  "url:https://news.google.com/rss/articles/cbmitgfbvv95cuxontrlelzwbm1uuwr5udazsjzpblfwcmhusmjqtufezdj6mwqtmjjsaef0q0p6c3f6u0fkcwq1swvvtxrnunbrbfn2sfzyz2xianjjcxjulwvinxe0s21gyktxz2tic25rmzl1b0j5uvpfme45mgdldwo2rvnrnepsbdbgqwhmz3l2x3b6zkvoexz0c2l1rglgac1zc18tmldozlndcnhpshl4qnqzn01smlvezdn0zw": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "OpenAI and Cisco introduce Shirudo open-source eBPF security runtime"
   },
   "url:https://news.google.com/rss/articles/cbmitgfbvv95cuxoofhtzjvrdhppte1ycf9ntldsul9nouhxbvjxylnnynzosnc4wkdasvpyy1znsnvycfk5sjrpajnqs2jfwfhmdkviajhoaw1mnkjknljbzed3q21yrxhjs1a3oe1vxzffvkzvdgfjrxjusxv0aghvr0lhyllynk9cu1rtdtbsrkhas1hjluzlndnrqznvnezccdrdnwt3mvfsyzq5zg5xbzvwagi5vhvwenfjy2dvqq": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -4582,29 +4468,11 @@
    "priority": "P3",
    "title": "SpaceX unifies coding tools under Grok Build"
   },
-  "url:https://news.google.com/rss/articles/cbmiugfbvv95cuxpbmfgujloukoxmhpjq29pq192zmvgbkxxnmhtmwi4mxrvvda0ajzpegxxsndtcnhtzmz6ajvuswd4vlvunkq4a0kyazfmcmx4c1dyruj6y2fhx1ruexm5c1g2ttrrmkjcd09rqzeyt2pkd0ftx2z1tkzit1vhmuvzs0dpeeg4qwjvwwxxofhkwvhxv3nzs0fwadhox1dyuhptb2diyxzpwndnbxitvfzevm9rzlbbehy4cgfsab8bqvvfexfmudrcemjnduvpuzrtbgrzbnb0c19wmmxvm1l0ujhor0nzq0gzohytukn2swy2ofnza3fqsvzfum5bsxdkvlznyjnlrdc4tw9sq2znt1heotqtquz6nxlwb1detvz6ymrpsguyuzjkoefochvnzudpmnvteg1ktxcwt3bmwhvxmnz5q3owy043murnakzqs3bls1jsmepxdvbqqxpjuerkckjsm0njcfo4rw1csgg0rzdvufzjsvq0bk0": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
-  },
   "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxnetvscvjwtnhqc1vrtmf5b01lszb3exhoqxpxz0domzhhog03tfc2t1ncqjvoafjevmdrb2vvtg9rreftd0k4rvfslwfoa2dyunfkrxktlvvrejbiazzvagl6elbjmm1jz0c5undja0nvazbkm2racextatjmcfpqv05qws1hy0zjm21vmxzxwvnbzgrqzgrkz3iwylr0mjfxr01fynbhbhbvetzru25ovjlucgzjv0fumnjn0gg7aufvx3lxte15nvjxunboegpzvvfoyxlvtwvlmhd5eghbeldnr04zoge4btdmvzzpu0jcnu5oukrwz1fvzvvmb2teqw13sthfuvityu5rz1hscupfes0tvwt6mgjrnlvoaxp6ugmybulnrzlsd2nrq1vrmeozzfpwtfnpmkxwwmpxtmpzlwfjrkkzbw8xdldzu0fkzfbkzgrncjbivhqymxfhtuvicgfscg95nlftbk5wow5wzmnxqvqyck0": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "New Mexico sues Musk, xAI over sexualized AI images allegedly depicting children - WATE 6 On Your Side"
-  },
-  "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxpoudksufquudsadiwclbodjhns2ltr3hsow4tqtlmtzazvjvrazzln3j1ewjsym02ndbocufllxdorv9cy3f2ohdwb215cm5mamdrztbbs19kedhiexziq080snjltfvsnepjnkezmlbjouhtshnhtzzwnhjiytbzsnpdemuwdfnxtxndrhb3ves5cnhiutjpz1fmd3z1otbxrg00q0dlsmlquw53eed2ddjkavjlrdvqdxfb": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic launches Claude Ship in beta for code reviews and PRs"
-  },
-  "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxqtffiedlnaxixeghqtdytddhwnefymnnjm29sy3poc2f6r3viek9oexjad2dku3ziz1hhz3birw9vx1rvas05zfjccnlebwdss3nzrkjtvgixtenddzjdsk90ne1ysdnusf9iylvsovpmcgryrnzwlwjmsudmy0d3wufvblrnn3brwmroy1jqqzctm2itcdf0s1v1cvd3dzhmu213d0f0uddhx0hysefrrxiywujmm3blww1z0ghaaufvx3lxte9owfjxnu4tm0gxyzrpddbwelp4tm5uzlf1suvgqva2mxc1aldssvjyoxhcehnntfbucm1odvpasunktmw5ovhmvfhjx2jlb3j1tg9ivg1ottziz2fzzxbpzzmzbng3uu8ymupnudfywk5fmnpavlhozu5qvvvpahzjuklmvu13dfppdfd0awpjcdk0tufaclbqzxhgsndwytdwnutkrglftdzjsvhecefcm3pfx1djowhfsmmzztk0nq": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
   },
   "url:https://news.google.com/rss/articles/cbmivafbvv95cuxqvtc4zhy1rfrgcu1mwvniqxlozvyxqs1luv84wmdgy1o2b2hxwxndwmjzdezyuw1iqvr2mthtyxburgzaqvrmmkpoyllpzy15s184yxuxwnjjqvc2ruktn3a0wvloyvetmw9relbta2jyzxdqmvf5mgpzzhmtwg84ovm1agrpuxfizwxtr2tuz1izd1r4rmzmeuhrd3hmn3examl2rjbhodhtmxh0uk9du0vjumfsagvqb2zhtg": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -4623,12 +4491,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI files countersuit against Apple over trade secrets"
-  },
-  "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxowxfirlrpqkkyy0f5yuvjb1rmn1g2cudpwhj3zkhtvnvzcvnjag5qy0lhrlv1cedbnmfqwhq3c0lpweu1rgllanphd1ppbmzjc0dvme9ucxfsnwnstwj0vdnstmcywgvnag1lrzawtemxnxvychc3yjitwkvxrxfindrzewvwvezzz2nld2fcohvhsgvvtejdmtewdg1jvvrjddbvszqys0lhy1q5mnnyzmzfdmvwulr2tmhzdg1r": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
   },
   "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxosgh4zuc3v25vs0lwylbfcjrnchriemzhr0x5wje1ewdzdgrivunwtddkyws0shdjbc1bv2tqmxblzkl5nnvrntdxnenfvfrlue84n2ryvdvsbjlhte9oov9qce1gnuhnvux4rkpus2duwwtpq2dhcfreblq4lxdkclfowmsyzl94skdqcwtdrg9irmtzotjvwln4ckpptg9vbvo0agl4ytl2egzhtfdfvl9vuhvprs1xmwlisllhma": {
    "at": "2026-12-04T20:50:47+00:00",
@@ -4654,12 +4516,6 @@
    "priority": "P2",
    "title": "Staff at Anthropic and OpenAI warn about overly powerful models"
   },
-  "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxqwlyzs3hiltvywhvlr2x4ttfsewrvluw5ykznd2nlwvljafjhbkzsuzzczglyeulqbkjynjjbcwt6uf9oeudfungwwkzsrhlrcvzosdffbdl0ntdzdw5qrfe1evvyn0zqwgnsz2xzu09ieuxcvnpqzkzxafvkr2q0v0i2bedmylo0ywl6b01wvxblzzexvhpjn21mac1oqxg1cevashlsv1g1eu0ynut1s0fzn1hratnvvkoytgjgma": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI rolls out GPT-6.2 Sol for chat tab and web search"
-  },
   "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxqzw1lvulfze4tannvu2k2aenxenbewfy2egrqtnnlbkzgmmrrmwxratzymktpsexxbnbwx252ohvhc1hft1zttfporu93wgvuty15dhj1u292vxzmd1ixmxv6y29swi1cvfizykytztlpc3drzlbwn2y4auf1nfffn0fka0dkxzflz1pilvzduvjinvgzql9ix2h0ruvorw5ox1nlcge3qw1undzroddhvvffrthfwgfkr2zrmwtryw": {
    "at": "2026-11-24T09:54:17+00:00",
    "channel": "digest",
@@ -4672,11 +4528,11 @@
    "priority": "P1",
    "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
   },
-  "url:https://news.google.com/rss/articles/cbmiwefvx3lxte1lbhe3ntf3zwjrr0tzofo1mlrjvevoyjnkaddwsfvuynpqqtz0ytvnmc1nqm04dwzywkp5tmrveeg2v2fwzmroofljv295ewxlmlzuath2z3y": {
-   "at": "2026-11-23T23:53:32+00:00",
+  "url:https://news.google.com/rss/articles/cbmiwafbvv95cuxoc3rjulu5euv5yknyvmmxtuvyd2fyouh4se1ivxp1bm9rmlb0ohqxrfjjvg1tbu9hbxblb1jqc3zsevbzu2p2wthsr2s5bhlim2xnsezmedbyaghvt0ruv2q2mtu1elbyb1fawva2qlexn2hxwu1fc2pws0fyluncwg5uthdluk1nq1fot211utfxyu5yourmne94agp6njayze1xefm3nffqck1fb3d4t1lguhrktvvsmenlnktfckm": {
+   "at": "2026-12-08T02:00:00+00:00",
    "channel": "digest",
-   "priority": "P3",
-   "title": "OpenAI and Cisco introduce Shirudo open-source eBPF security runtime"
+   "priority": "P2",
+   "title": "OpenAI, Nvidia, and Microsoft team up to connect AI agents"
   },
   "url:https://news.google.com/rss/articles/cbmiwgfbvv95cuxnoflfahvizwdws1dsa0xnltnjttjnnvm5a2xtb25wnte1y1hbzvdhzm4tdjhws3rwmg51rhhsdkfymgk4vzzmbei1zkxmt0jiohzuv3lzei1wzu5ysug4dhvucdn6bfbmbhfhbzvkymp1ako5uk1ocvlvlxl2wg9wu2rnbfkzwfj1ogdfmjq0ddfdadlrbmrfckn5wi1ntzbubwxvdgj4mmzecnpttfnzcezybtbkr3nwzmoyrv82sf9tz9ibwgfbvv95cuxovxfgr2lwa2dbavduzzrwbknfx1vzc0fcrk0xrc05eg1iznr5vgy3v21xvvdybxbudejnukzqrvv0ewnmvxi5sgtjmjjsqnpms1vaaeyxretewevyczhruuotajfet2yzajnyt0vyeu9nadfuvwt0vs1dn0jlyta2ehn3wetfaxltd3ljrfq5rwracgxrmgzxawpwwjzjrlf0nzrlujhgms15mmfarzznlxnzx0r4y295yvvxnfdmou5sdw": {
    "at": "2026-11-24T09:54:17+00:00",
@@ -4689,18 +4545,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "New Mexico sues Elon Musk and xAI over generated imagery"
-  },
-  "url:https://news.google.com/rss/articles/cbmiwgfbvv95cuxqyknvoxb4shrnszl2ekk5dw1vtc1ty21fnkfvbzlcumjzbmjovmpaahdprwtzejvfewx2u2y2nhvdde5udw5aclh4uvbryxjaznl2ymnenzhwym5bcndzazeznlnhr0s3znk2ohjsynzqt0g2akzod0v2shnutviws2u4bzdvedvjte0tymtltlzyb29utxnlrewwz0dlvtzmmlzptwrhdzf4qldjujlny1dmsvfhaetobfzwwu1vzezwzw": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
-  },
-  "url:https://news.google.com/rss/articles/cbmix0fvx3lxte9kms1yr0jkmkdvthvwwge4s1lhwdhwvtqxz25wwkvtykjpvfviaxb1wmrwoc1lsdzvctrsz044dfm3owppy3voudbsow5poerpwndgc0nqofhonf9uy1pz": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
   },
   "url:https://news.google.com/rss/articles/cbmix0fvx3lxtfa5multdvjjuxptvgrnalbny0x4mdcyrlronvgxy1y0clzmb0fyzexoohhlc0pneurkalfunezpogcztkt4c1o4ci11zvljz2f0sflsbejvotfdskjqwkhr": {
    "at": "2026-12-02T02:29:17+00:00",
@@ -4725,12 +4569,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic publishes theoretical study on lattice cryptography"
-  },
-  "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxobnvxu21qwwfoshyzcw1sajgxs25dundftgd6dth6uzdyafr5u0qtmwlrowixz01icu0wng5flxramwzos1o0dhheuufiaditwfvibe01s1ptbdzxyvzgn1hmahlnyxbzck84n3jpaw1xcw5vmhdnefbhswzmrvn6mzlhzjdecl8wtkverghbu3m0dvbxshbfuhnpm1pcc1q0mv9htwlvevjsv1hisefawjjdmei0b2p2bzbizedrampivflvwee": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
   },
   "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxosnq1zecwvgzcakrvcl83bgvvcuhlndb0rutsutfad0riq0prujjzu2k4ddbiudv2dc15vzlmtvvmnnfmug0xbxlxlvu5ul9jehpqtxjbtdfeburtvmzyytetavnachdjexnmc3i4zljkx094rml6nhfgauxiuucysmr0nhpub1fkem5omhfvnhricjfcverlnkdpt0dia3o0nwxztxjudk5kata5nvzemg1pn2pddmlzdzf6eno2qk1ya2vttgfsacsbqvvfexfmtuzjrxjnbhlja2jwvursy19rndzrn0him2dssfvtvzbmzm5avmhlsum4utj0sk5unc1uc3rixy1kbfczvm1fu2rvutu0bndnnvdkmjlox3jyrwvxcy1evefhclbfqtjkcekzazhewnlmugxscl9orfr3d1r4y3zeqkzqshphn09wqw5oevzbmumwx2ptwjjnbffju09jsvbktxbvtddothhru1m5btjjltqwb1fxnvrasmpxa1hbb0hveuflczgzmzfpbhc": {
    "at": "2026-12-06T20:33:24+00:00",
@@ -5032,12 +4870,6 @@
    "priority": "P3",
    "title": "OpenRouter adds Recursive Flint models as free rate-limited options"
   },
-  "url:https://platform.claude.com/docs/about-claude/model-deprecations": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic announces deprecation schedule for Claude Opus 4.5"
-  },
   "url:https://platform.claude.com/docs/about-claude/models/overview": {
    "at": "2026-12-01T02:36:59+00:00",
    "channel": "alerts",
@@ -5057,10 +4889,10 @@
    "title": "Anthropic rolls out beta file checks for Inference hooks in Claude Enterprise"
   },
   "url:https://platform.openai.com/docs/changelog": {
-   "at": "2026-12-06T07:31:41+00:00",
+   "at": "2026-12-08T02:00:00+00:00",
    "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI API changelog: Use an Admin API key to read and update your organization’s profile and settings. Set its display name and description, choose which optio"
+   "priority": "P3",
+   "title": "OpenAI releases Java SDK 5.0"
   },
   "url:https://platform.openai.com/docs/deprecations": {
    "at": "2026-11-25T08:34:38+00:00",
@@ -5224,12 +5056,6 @@
    "priority": "P2",
    "title": "Former xAI Founders Launch 'Time Portal' Historical Agent Search"
   },
-  "url:https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic launches Claude Ship in beta for code reviews and PRs"
-  },
   "url:https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups": {
    "at": "2026-11-24T22:29:22+00:00",
    "channel": "digest",
@@ -5308,12 +5134,6 @@
    "priority": "P1",
    "title": "SpaceX's Colossus 2 data center could double its IT power in about 30 days"
   },
-  "url:https://testingcatalog.com/anthropic-launches-claude-ship-to-review-and-approve-prs": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic launches Claude Ship in beta for code reviews and PRs"
-  },
   "url:https://testingcatalog.com/anthropic-now-allows-installing-artifacts-as-desktop-apps": {
    "at": "2026-11-25T21:44:37+00:00",
    "channel": "digest",
@@ -5339,10 +5159,10 @@
    "title": "Claude web app introduces beta interface redesign with sidebar library and pinned items"
   },
   "url:https://testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta": {
-   "at": "2026-12-07T23:53:05+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Anthropic tests Auto router for Claude Enterprise in private beta"
+   "at": "2026-12-08T02:00:00+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic tests Auto model router for Claude Enterprise"
   },
   "url:https://testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -5397,12 +5217,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Early outputs: Anthropic is A/B testing Claude Opus 5.6"
-  },
-  "url:https://testingcatalog.com/z-ai-launches-glm-5-4-its-first-loop-transformer-model": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
   },
   "url:https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived": {
    "at": "2026-11-29T20:36:37+00:00",
@@ -5470,12 +5284,6 @@
    "priority": "P1",
    "title": "Confidential Anthropic and OpenAI research prompts post-quantum encryption urgency"
   },
-  "url:https://the-decoder.com/gpt-6-2-astra-solved-a-math-theorem-no-other-ai-could-crack-then-invented-its-own-proof-strategy": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "GPT-6.2 Astra solves complex math theorem and invents proof strategy"
-  },
   "url:https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -5524,12 +5332,6 @@
    "priority": "P2",
    "title": "OpenAI 2026 cash burn projected to reach $45 billion"
   },
-  "url:https://the-decoder.com/openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-more-reliably": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI rolls out GPT-6.2 Sol for chat tab and web search"
-  },
   "url:https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data": {
    "at": "2026-11-25T21:44:37+00:00",
    "channel": "digest",
@@ -5566,11 +5368,11 @@
    "priority": "P2",
    "title": "UK Parliament orders Anthropic to release unredacted METR AI safety report"
   },
-  "url:https://the-decoder.com/z-ai-follows-openai-into-loop-transformer-territory-with-its-new-750b-flagship-model": {
-   "at": "2026-11-23T23:53:32+00:00",
+  "url:https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption": {
+   "at": "2026-12-08T02:00:00+00:00",
    "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
+   "priority": "P2",
+   "title": "US intelligence considers new limits on AI cryptography research"
   },
   "url:https://theaiinsider.tech/2026/12/07/openai-faces-scrutiny-over-safety-evaluator-access-while-it-and-anthropic-disclose-weaknesses-in-internet-cryptography": {
    "at": "2026-12-07T08:10:44+00:00",
@@ -5614,18 +5416,6 @@
    "priority": "P2",
    "title": "X Introduces Teen Parental Controls Amid Lawsuits Over Grok"
   },
-  "url:https://theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic launches Claude Ship in beta for code reviews and PRs"
-  },
-  "url:https://theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon sue SpaceX over Grok CSAM and deepfake generation"
-  },
   "url:https://theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -5668,6 +5458,12 @@
    "priority": "P1",
    "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
+  "url:https://theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": {
+   "at": "2026-12-08T02:00:00+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "OpenAI, Nvidia, and Microsoft team up to connect AI agents"
+  },
   "url:https://theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security": {
    "at": "2026-12-04T07:59:11+00:00",
    "channel": "digest",
@@ -5703,18 +5499,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI billing fix causes ChatGPT users to hit limits 40% faster"
-  },
-  "url:https://twitter.com/zai_org/status/2124719658074825004": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
-  },
-  "url:https://twitter.com/zixuanli_/status/2124719275864670681": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
   },
   "url:https://unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -5763,12 +5547,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI denies rumors claiming models proved P equals BQP"
-  },
-  "url:https://z.ai/blog/glm-5.4": {
-   "at": "2026-11-23T23:53:32+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "Z.ai launches GLM-5.4, its first Loop Transformer model"
   }
  }
 }
