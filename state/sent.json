@@ -24,12 +24,6 @@
    "priority": "P2",
    "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
   },
-  "model:anthropic:claude-opus-5-6": {
-   "at": "2026-11-25T17:25:12+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Early outputs: Anthropic is A/B testing Claude Opus 5.6"
-  },
   "model:anthropic:claude-sonnet-4-5": {
    "at": "2026-12-01T02:36:59+00:00",
    "channel": "alerts",
@@ -37,7 +31,7 @@
    "title": "Claude models page: Claude Sonnet 4.5  200K tokens 64K tokens $3 / MTok $15 / MTok"
   },
   "model:google:gemini-4": {
-   "at": "2026-12-04T19:19:03+00:00",
+   "at": "2026-12-09T23:32:48+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 4"
@@ -331,7 +325,7 @@
    "title": "Gemini 4 Carbon"
   },
   "title:4 gemini": {
-   "at": "2026-12-04T19:19:03+00:00",
+   "at": "2026-12-09T23:32:48+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 4"
@@ -431,12 +425,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Simon Willison uses Claude Opus 5.5 to build experimental datasette-charts plugins"
-  },
-  "title:5.6 anthropic claude early opus outputs testing": {
-   "at": "2026-11-25T17:25:12+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Early outputs: Anthropic is A/B testing Claude Opus 5.6"
   },
   "title:5.6 inference jev openai opus private probably qwen testing": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -624,12 +612,6 @@
    "priority": "P1",
    "title": "OpenAI adds Private Inference pricing"
   },
-  "title:adoption ai anthropic barriers highlights study workplace": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic study highlights workplace AI adoption barriers"
-  },
   "title:ads but chatgpt decides gets hospitals ignite land openai ppc runs webmd who": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -726,6 +708,12 @@
    "priority": "P3",
    "title": "Anthropic launches workload authorization grants for Claude Managed Agents"
   },
+  "title:agents api claude managed pricing": {
+   "at": "2026-12-09T23:32:58+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Claude API pricing: Claude Managed Agents pricing"
+  },
   "title:agents athena builds chatgpt data openai platform semantic work": {
    "at": "2026-11-27T21:18:11+00:00",
    "channel": "digest",
@@ -737,12 +725,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "AI:AM: Number Must Go Up? Christiano's Warning, Jensen's Return, GiveDirectly's Pitch for the Poor"
-  },
-  "title:ai amodei claims dario governance handing over rejects": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Dario Amodei rejects claims of handing governance over to AI"
   },
   "title:ai anthropic breathing chinese coinpaper delays developers face gain google openai room": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -846,6 +828,12 @@
    "priority": "P3",
    "title": "Elon Musk’s Grok AI Predicts a Huge XRP Price Reversal: Could This Happen? - Cryptonews"
   },
+  "title:ai does electricity much use water": {
+   "at": "2026-12-09T23:32:58+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How much water and electricity does AI use?"
+  },
   "title:alerts api chatgpt checkup health openai releases tax": {
    "at": "2026-12-04T07:59:11+00:00",
    "channel": "digest",
@@ -869,18 +857,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Musk, xAI ignored warnings that Grok could generate sexual images of children, lawsuit alleges - The Cool Down"
-  },
-  "title:allows anthropic apps artifacts desktop installing": {
-   "at": "2026-11-25T17:25:12+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Anthropic now allows installing artifacts as desktop apps"
-  },
-  "title:alpha begins business inference openai private prompts protect testing": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI begins alpha testing Private Inference to protect business prompts"
   },
   "title:alpha huge openai opportunity oracle panic seeking": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -923,12 +899,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Donald Knuth reflects on Claude in annual Christmas lecture"
-  },
-  "title:anthropic app artifacts beta claude install out rolls": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic rolls out Install as app beta for Claude artifacts"
   },
   "title:anthropic apps artifacts claude into lets mashable turn you": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -1128,6 +1098,12 @@
    "priority": "P1",
    "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
   },
+  "title:astra automotive design mazda openai rethinking": {
+   "at": "2026-12-09T23:32:58+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
+  },
   "title:attorneys filters general grok image oregon over sue virginia xai": {
    "at": "2026-11-26T08:19:48+00:00",
    "channel": "digest",
@@ -1278,12 +1254,6 @@
    "priority": "P3",
    "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions - CBC"
   },
-  "title:chat limits openai out rolls unified usage work": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI rolls out unified Chat and Work usage limits"
-  },
   "title:chat logs must openai release ridge tumbler": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -1331,6 +1301,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Hacker News Discussion Links Claude and Rubin Observatory to Dwarf Planet Discovery"
+  },
+  "title:cli codex dots openai preparing release support": {
+   "at": "2026-12-09T23:32:58+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenAI preparing to release Dots support for Codex CLI"
   },
   "title:cloud colossus compressor gas ii methane natural near powering reported station": {
    "at": "2026-12-04T07:59:11+00:00",
@@ -1415,6 +1391,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Quoting Jack Despain Zhou"
+  },
+  "title:earlier harm help interventions introduce moonshot openai partner prevent violence-related": {
+   "at": "2026-12-09T23:32:58+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
   },
   "title:elon generated imagery mexico musk over sues xai": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -1614,6 +1596,12 @@
    "priority": "P1",
    "title": "Gemini 4 Live + Gemini 4 Live Translate"
   },
+  "url:https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
+   "at": "2026-12-09T23:32:48+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini 4"
+  },
   "url:https://broadbandbreakfast.com/pentagon-hand-caroline-zier-now-leads-openais-limits-on-military-artificial-intelligence": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -1751,12 +1739,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
-  "url:https://fastcompany.com/91649055/workers-hoard-ai-knowledge-to-stay-competitive-anthropic-report-says": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic study highlights workplace AI adoption barriers"
   },
   "url:https://finance.biggo.com/news/13738f0b-1c0e-40c7-904d-8a420e3d7109": {
    "at": "2026-11-27T08:31:20+00:00",
@@ -1949,11 +1931,6 @@
    "channel": "discovery",
    "title": "BichengWang/ai-decision-system"
   },
-  "url:https://github.com/bil0000/hill-climb": {
-   "at": "2026-11-25T19:33:28+00:00",
-   "channel": "discovery",
-   "title": "Bil0000/Hill-Climb"
-  },
   "url:https://github.com/bittersecurity/decepticon": {
    "at": "2026-12-05T18:18:36+00:00",
    "channel": "discovery",
@@ -1963,11 +1940,6 @@
    "at": "2026-11-28T17:43:01+00:00",
    "channel": "discovery",
    "title": "bjarneo/shoulder"
-  },
-  "url:https://github.com/blackbelttechnology/pi-agent-dashboard": {
-   "at": "2026-11-25T19:33:28+00:00",
-   "channel": "discovery",
-   "title": "BlackBeltTechnology/pi-agent-dashboard"
   },
   "url:https://github.com/blueandhack/keepmum": {
    "at": "2026-11-30T00:38:18+00:00",
@@ -2194,11 +2166,6 @@
    "channel": "discovery",
    "title": "FrigadeHQ/yogurt"
   },
-  "url:https://github.com/geonodecom/integration-n8n": {
-   "at": "2026-11-25T19:33:28+00:00",
-   "channel": "discovery",
-   "title": "geonodecom/integration-n8n"
-  },
   "url:https://github.com/gianlucabave/murmury": {
    "at": "2026-11-28T17:43:01+00:00",
    "channel": "discovery",
@@ -2343,11 +2310,6 @@
    "at": "2026-12-04T15:15:19+00:00",
    "channel": "discovery",
    "title": "jfarcand/mirroir-mcp"
-  },
-  "url:https://github.com/jimliu/open-artifact": {
-   "at": "2026-11-25T19:33:28+00:00",
-   "channel": "discovery",
-   "title": "JimLiu/open-artifact"
   },
   "url:https://github.com/joasasantos/rea-prompts": {
    "at": "2026-12-08T23:42:46+00:00",
@@ -2599,11 +2561,6 @@
    "channel": "discovery",
    "title": "omnigent-ai/omnigent"
   },
-  "url:https://github.com/open-multi-agent/open-multi-agent": {
-   "at": "2026-11-25T19:33:28+00:00",
-   "channel": "discovery",
-   "title": "open-multi-agent/open-multi-agent"
-  },
   "url:https://github.com/openai/codex/releases/tag/rust-v0.175.0": {
    "at": "2026-12-09T11:22:13+00:00",
    "channel": "digest",
@@ -2642,20 +2599,10 @@
    "channel": "discovery",
    "title": "overmind-core/overmind"
   },
-  "url:https://github.com/pedromarinhodev/comfyui-drama3": {
-   "at": "2026-11-25T19:33:28+00:00",
-   "channel": "discovery",
-   "title": "PedroMarinhoDev/ComfyUI-Drama3"
-  },
   "url:https://github.com/petergyang/video-explainer": {
    "at": "2026-11-28T08:15:17+00:00",
    "channel": "discovery",
    "title": "petergyang/video-explainer"
-  },
-  "url:https://github.com/piebald-ai/tweakcc": {
-   "at": "2026-11-25T19:33:28+00:00",
-   "channel": "discovery",
-   "title": "Piebald-AI/tweakcc"
   },
   "url:https://github.com/playa-cyrene/cyrene-agent": {
    "at": "2026-11-30T00:38:18+00:00",
@@ -2901,11 +2848,6 @@
    "at": "2026-12-06T18:07:13+00:00",
    "channel": "discovery",
    "title": "vstorm-co/full-stack-ai-agent-template"
-  },
-  "url:https://github.com/w01fb0ss/pibot": {
-   "at": "2026-11-25T19:33:28+00:00",
-   "channel": "discovery",
-   "title": "w01fb0ss/PiBot"
   },
   "url:https://github.com/wainmann/agent-manager": {
    "at": "2026-12-06T00:23:36+00:00",
@@ -4422,6 +4364,12 @@
    "priority": "P1",
    "title": "OpenAI and Salesforce expand partnership to integrate workflows into ChatGPT"
   },
+  "url:https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+   "at": "2026-12-09T23:32:58+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How much water and electricity does AI use?"
+  },
   "url:https://openai.com/index/how-we-measure-alignment": {
    "at": "2026-12-03T19:43:10+00:00",
    "channel": "alerts",
@@ -4439,6 +4387,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
+  },
+  "url:https://openai.com/index/mazda-openai-automotive-design-astra": {
+   "at": "2026-12-09T23:32:58+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
   },
   "url:https://openai.com/index/millennium-expands-openai-access": {
    "at": "2026-12-08T18:24:19+00:00",
@@ -4463,6 +4417,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "The demand for frontier intelligence"
+  },
+  "url:https://openai.com/index/violence-interventions-in-chatgpt": {
+   "at": "2026-12-09T23:32:58+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
   },
   "url:https://openai.com/index/vulnerability-response-with-ai": {
    "at": "2026-12-08T22:34:11+00:00",
@@ -4535,6 +4495,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Claude models page: Claude Sonnet 4.5  200K tokens 64K tokens $3 / MTok $15 / MTok"
+  },
+  "url:https://platform.claude.com/docs/about-claude/pricing": {
+   "at": "2026-12-09T23:32:58+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Claude API pricing: Claude Managed Agents pricing"
   },
   "url:https://platform.claude.com/docs/release-notes/overview": {
    "at": "2026-12-08T18:24:19+00:00",
@@ -4698,18 +4664,6 @@
    "priority": "P2",
    "title": "Former xAI Founders Launch 'Time Portal' Historical Agent Search"
   },
-  "url:https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Dario Amodei rejects claims of handing governance over to AI"
-  },
-  "url:https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI rolls out unified Chat and Work usage limits"
-  },
   "url:https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": {
    "at": "2026-11-29T07:30:03+00:00",
    "channel": "digest",
@@ -4782,12 +4736,6 @@
    "priority": "P1",
    "title": "SpaceX's Colossus 2 data center could double its IT power in about 30 days"
   },
-  "url:https://testingcatalog.com/anthropic-now-allows-installing-artifacts-as-desktop-apps": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic rolls out Install as app beta for Claude artifacts"
-  },
   "url:https://testingcatalog.com/anthropic-prepares-google-drive-file-browser-for-claude": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -4848,17 +4796,17 @@
    "priority": "P3",
    "title": "OpenAI launches Dotmail to give ChatGPT Dots their own email addresses"
   },
+  "url:https://testingcatalog.com/openai-preparing-to-release-dots-support-for-codex-cli": {
+   "at": "2026-12-09T23:32:58+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenAI preparing to release Dots support for Codex CLI"
+  },
   "url:https://testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra": {
    "at": "2026-12-07T08:10:44+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI routes some Codex users to unannounced GPT‑6.3 Astra model"
-  },
-  "url:https://testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6": {
-   "at": "2026-11-25T17:25:12+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Early outputs: Anthropic is A/B testing Claude Opus 5.6"
   },
   "url:https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived": {
    "at": "2026-11-29T20:36:37+00:00",
@@ -4871,12 +4819,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic updates policy to prohibit using Claude for cryptography research"
-  },
-  "url:https://the-decoder.com/anthropic-ceo-dario-amodei-says-letting-ai-govern-society-would-be-a-bad-idea": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Dario Amodei rejects claims of handing governance over to AI"
   },
   "url:https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation": {
    "at": "2026-12-01T02:01:19+00:00",
@@ -4895,12 +4837,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic Denies Claude Sabotaging Work and Cites Overcaution"
-  },
-  "url:https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic study highlights workplace AI adoption barriers"
   },
   "url:https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography": {
    "at": "2026-12-04T20:50:47+00:00",
@@ -4980,12 +4916,6 @@
    "priority": "P2",
    "title": "OpenAI 2026 cash burn projected to reach $45 billion"
   },
-  "url:https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI begins alpha testing Private Inference to protect business prompts"
-  },
   "url:https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -5051,12 +4981,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
-  },
-  "url:https://thenextweb.com/news/openai-private-inference-testing-customers": {
-   "at": "2026-11-25T21:44:37+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI begins alpha testing Private Inference to protect business prompts"
   },
   "url:https://therundown.ai/news/x-teen-parental-controls-grok-safety": {
    "at": "2026-11-29T07:30:03+00:00",

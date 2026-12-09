@@ -2170,9 +2170,9 @@
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "google:gemini-4": {
-   "announcement_date": "2026-12-04",
+   "announcement_date": "2026-12-09",
    "availability_date": null,
-   "availability_status": "Not stated in the official sources",
+   "availability_status": "pilot",
    "classification": "NEW_MODEL_RELEASE",
    "company": "google",
    "comparison_summary": "compared with Gemini 3.8 Flash",
@@ -2180,21 +2180,31 @@
     "attempts": 1,
     "last_error": null,
     "message_ids": [
-     1170
+     1321
     ],
-    "notification": "google:gemini-4|review|d90f91f626",
-    "sent_at": "2026-12-04T19:19:03+00:00",
+    "notification": "google:gemini-4|review|a5df0bba66",
+    "sent_at": "2026-12-09T23:32:48+00:00",
     "status": "SENT"
    },
    "details": {
     "ai_model": "gemini/gemini-flash-latest",
-    "api_access": "Not stated in the official sources",
+    "api_access": "Inside an eligible coding agent's settings, connect personal Google AI Ultra plan or connect a Gemini API key",
     "benchmarks": [],
     "claims": [
      {
-      "quote": "to increase cache hit rates, at no extra storage fee.",
+      "quote": "Gemini 4 Carbon: Our most capable reasoning model for the hardest long-horizon projects, deep debugging, and complex research.",
       "source": 1,
-      "text": "Durable implicit caching on SSD increases cache hit rates at no extra storage fee."
+      "text": "Gemini 4 Carbon is Google's most capable reasoning model for hard long-horizon projects, debugging, and complex research."
+     },
+     {
+      "quote": "Gemini 4 Neon: Deep reasoning with fast end-to-end completion across software engineering, knowledge work, and science.",
+      "source": 1,
+      "text": "Gemini 4 Neon provides deep reasoning with fast end-to-end completion across software engineering, knowledge work, and science."
+     },
+     {
+      "quote": "Gemini 4 Hydrogen: Speed and efficiency for everyday interactive coding and agentic workflows.",
+      "source": 1,
+      "text": "Gemini 4 Hydrogen offers speed and efficiency for everyday interactive coding and agentic workflows."
      }
     ],
     "comparison": {
@@ -2224,14 +2234,14 @@
      }
     },
     "explain": {
-     "care": "Higher cache hit rates directly translate to reduced prompt latency and lower token costs without added storage fees.",
-     "different": "Prefixes persist on SSD for up to 12 hours instead of solely relying on volatile memory, except for zero data retention setups.",
-     "does": "Stores evicted implicit cache prefixes in encrypted durable storage for up to 12 hours.",
-     "introduced": "Durable implicit caching on encrypted SSD storage for Gemini 4 models.",
-     "problem": "Cache prefixes being lost quickly upon in-memory eviction, lowering cache hit rates.",
-     "who": "Developers building with Gemini 4 who do not have zero data retention exceptions."
+     "care": "It lets developers harness Gemini 4's reasoning and coding capabilities directly in third-party tooling at no extra platform fee from Google.",
+     "different": "It provides dedicated third-party allowance limits officially supported without reusing Antigravity logins or unapproved plugins.",
+     "does": "Connects a personal Google AI Ultra plan to eligible tools to grant inference-only access to Gemini 4 models with a separate monthly allowance.",
+     "introduced": "A 30-day pilot allowing Google AI Ultra subscribers to use Gemini 4 models inside eligible third-party coding agents.",
+     "problem": "Previously, subscribers could not use their personal Ultra tier allowance directly inside external third-party coding tools without impacting existing usage limits or using paid API keys.",
+     "who": "Individual Google AI Ultra subscribers and family plan managers developing in supported coding agents like Amp, OpenCode, and Pi."
     },
-    "flagship": false,
+    "flagship": true,
     "improved": [],
     "previous_specs": {
      "context_tokens": 1048576,
@@ -2255,7 +2265,8 @@
     },
     "unchanged": [],
     "whats_new": [
-     "Gemini 4 models can store evicted implicit cache prefixes in encrypted SSD storage for up to 12 hours at no extra fee."
+     "Google AI Ultra subscribers get a dedicated monthly allowance to use Gemini 4 models directly in third-party coding agents.",
+     "The integration unlocks access to Gemini 4 Neon, Carbon, and Hydrogen, alongside Gemini 3.5 Flash-Lite."
     ]
    },
    "duplicates": 0,
@@ -2269,23 +2280,29 @@
      "at": "2026-12-04T19:19:03+00:00",
      "note": "REQUIRES_MANUAL_REVIEW → REQUIRES_MANUAL_REVIEW",
      "type": "updated"
+    },
+    {
+     "at": "2026-12-09T23:32:47+00:00",
+     "note": "REQUIRES_MANUAL_REVIEW → REQUIRES_MANUAL_REVIEW",
+     "type": "updated"
     }
    ],
    "fingerprints": [
-    "8e034dccdd05fb04"
+    "632ea6d40b1d4490",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"
    ],
    "first_detected": "2026-12-03T19:42:51+00:00",
    "id": "google:gemini-4",
-   "last_updated": "2026-12-04T19:19:03+00:00",
+   "last_updated": "2026-12-09T23:32:48+00:00",
    "model_ids": [
     "Gemini 4"
    ],
    "model_name": "Gemini 4",
    "official_sources": [
     {
-     "kind": "changelog",
-     "source": "Gemini API release notes",
-     "url": "https://aistudio.google.com/docs/changelog.md"
+     "kind": "announcement",
+     "source": "Google Gemini blog",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     }
    ],
    "previous_model": {
@@ -2294,7 +2311,7 @@
     "name": "Gemini 3.8 Flash"
    },
    "priority": "P1",
-   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "google:gemini-4-carbon": {
@@ -5743,6 +5760,36 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-4|review|a5df0bba66": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-09T23:32:47+00:00",
+   "id": "google:gemini-4|review|a5df0bba66",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-09T23:32:48+00:00 SENT: Telegram confirmed message id(s) [1321]"
+   ],
+   "model_name": "Gemini 4",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: Gemini 4</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 9 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> An official Google source points to Gemini 4 (Gemini 4), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/\">Google Gemini blog</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-4",
+   "sent_at": "2026-12-09T23:32:48+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-09T23:32:48+00:00",
+     "message_id": 1321,
+     "telegram_date": 1796859168
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "google:gemini-4|review|ad93420ec0": {
    "attempts": 1,
@@ -11835,7 +11882,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-02T17:36:29+00:00",
+    "specs_checked": "2026-12-09T23:32:47+00:00",
     "status": "active"
    },
    "gpt-oss-120b": {
@@ -12015,7 +12062,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-02T17:36:29+00:00",
+    "specs_checked": "2026-12-09T23:32:47+00:00",
     "status": "active"
    },
    "o1": {
@@ -12139,7 +12186,7 @@
      "input_modalities": "text, image",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-02T17:36:30+00:00",
+    "specs_checked": "2026-12-09T23:32:47+00:00",
     "status": "active"
    },
    "text-embedding-3-large": {
@@ -12153,7 +12200,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-02T17:36:30+00:00",
+    "specs_checked": "2026-12-09T23:32:47+00:00",
     "status": "active"
    },
    "text-embedding-3-small": {
@@ -12167,7 +12214,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-02T17:36:30+00:00",
+    "specs_checked": "2026-12-09T23:32:47+00:00",
     "status": "active"
    },
    "text-embedding-ada-002": {
@@ -12181,7 +12228,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-02T17:36:30+00:00",
+    "specs_checked": "2026-12-09T23:32:47+00:00",
     "status": "active"
    },
    "text-moderation-latest": {
@@ -13430,6 +13477,16 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "665d49a82a6745e9",
+    "7fb1eb73ca8d9910",
+    "dd88dd11d75d1ad8",
+    "927fb474af43e05d",
+    "85caba55b431c373",
+    "618b21ed7bf72ec2",
+    "35f2a404a28e9be2",
+    "fc66b1f2cc9ee443",
+    "0d9e87291d857e5f",
+    "3171e1cac6bc9998",
     "aa164f37401506b1",
     "6d64fac1d6726ae0",
     "e984cc96acd7320a",
@@ -15105,6 +15162,8 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "3e25bec98490f0da",
+    "23c75d7a82a8793a",
     "96037ee787891e05",
     "c18ca3ff4f9001b9",
     "415fac621adb1714",
@@ -15151,6 +15210,8 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "8b63d2e711cecb22",
+    "78a1306a80196a0d",
     "4f3f6c1e684e8347",
     "a6a16f20166d0338",
     "206feb63168ecaf8",
@@ -15998,6 +16059,9 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "7b9f9debf1252707",
+    "b5269906995c775f",
+    "d4ac955a2d1e48cb",
     "cae52c45d8cd71c0",
     "9f42913fb9b48b65",
     "5b2babc5f46ae43c",
