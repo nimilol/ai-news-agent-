@@ -84,6 +84,18 @@
    "priority": "P1",
    "title": "GPT-6"
   },
+  "model:openai:gpt-6-3": {
+   "at": "2026-12-10T14:36:17+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option"
+  },
+  "model:openai:gpt-6-3-astra": {
+   "at": "2026-12-10T14:36:17+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option"
+  },
   "model:xai:grok-4-8": {
    "at": "2026-12-06T10:33:59+00:00",
    "channel": "alerts",
@@ -197,12 +209,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Perplexity vs ChatGPT: $17 vs $20, Winner by Task - shattered.io"
-  },
-  "title:1m alpha context free lists model opencode seaglass token": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "OpenCode lists Seaglass Alpha Free model with 1M token context"
   },
   "title:1m alpha context free released tinsel window": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -330,12 +336,6 @@
    "priority": "P1",
    "title": "GPT-6.2 Astra Solves Historical Puzzle in 22 Minutes"
   },
-  "title:28 ai analysts anthropic cool fall ipo listings peak shares": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic shares fall 28% from IPO peak as analysts cool on AI listings"
-  },
   "title:3 advertising annual billion business chatgpt rate reaches run": {
    "at": "2026-12-07T08:10:44+00:00",
    "channel": "digest",
@@ -419,12 +419,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug - BleepingComputer"
-  },
-  "title:40 billing causes chatgpt faster fix hit limits openai users": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI billing fix causes ChatGPT users to hit limits 40% faster"
   },
   "title:47.94 bleap bstocks stock tokenized z.ai zhipub": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -1188,6 +1182,12 @@
    "priority": "P1",
    "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
   },
+  "title:artifacts claude explore launches remixing sharing": {
+   "at": "2026-12-10T14:36:17+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Claude launches Explore for sharing and remixing artifacts"
+  },
   "title:artificial breakfast broadband caroline hand intelligence leads limits military openai pentagon zier": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -1212,11 +1212,11 @@
    "priority": "P2",
    "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
   },
-  "title:attorneys filters general grok image oregon over sue virginia xai": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
+  "title:astra gpt-6.3 openai option persistent preps reasoning": {
+   "at": "2026-12-10T14:36:17+00:00",
+   "channel": "alerts",
    "priority": "P2",
-   "title": "Virginia and Oregon attorneys general sue xAI over Grok image filters"
+   "title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option"
   },
   "title:australia co corporate finance latest ltd news o5c.f press releases yahoo z.ai": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -1452,12 +1452,6 @@
    "priority": "P2",
    "title": "Mistral Cloud serves Z.ai's GLM-5.4 with regional compliance endpoints"
   },
-  "title:coding glm-5.4 launches open plan users weights without z.ai": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Z.ai launches GLM-5.4 for Coding Plan users without open weights"
-  },
   "title:computing curbs daily delays models moonshot reports reuters superpower threaten us z.ai": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -1499,6 +1493,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "OpenRouter lists new model: OpenAI: GPT-5.6 Cyber (openai/gpt-5.6-cyber)"
+  },
+  "title:defenders honoring human rights": {
+   "at": "2026-12-10T14:36:17+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Honoring human rights defenders"
   },
   "title:delayed explainx.ai glm-5.5 k4 kimi reports reuters": {
    "at": "2026-11-26T21:39:05+00:00",
@@ -1902,29 +1902,11 @@
    "priority": "P1",
    "title": "OpenAI and Anthropic accelerate quantum-resistant encryption plans to 2027"
   },
-  "url:https://finance.yahoo.com/markets/stocks/articles/free-pop-over-openai-anthropic-044149243.html": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic shares fall 28% from IPO peak as analysts cool on AI listings"
-  },
   "url:https://finance.yahoo.com/markets/stocks/articles/heres-why-anthropic-stock-rallied-021524348.html": {
    "at": "2026-11-28T07:50:22+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
-  },
-  "url:https://finance.yahoo.com/technology/ai/articles/2-ways-anthropics-ipo-pays-052002893.html": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic shares fall 28% from IPO peak as analysts cool on AI listings"
-  },
-  "url:https://fool.com/investing/2026/11/26/2-ways-anthropic-s-ipo-pays-off-for-alphabet-investors": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic shares fall 28% from IPO peak as analysts cool on AI listings"
   },
   "url:https://foro3d.com/2026/diciembre/mistral-cloud-sirve-glm-54-con-dos-endpoints-y-solo-uno-es-europeo.html": {
    "at": "2026-12-06T20:33:24+00:00",
@@ -2457,11 +2439,6 @@
    "channel": "discovery",
    "title": "Jakeschincariol/arena-skill"
   },
-  "url:https://github.com/jaredchu/context-docs": {
-   "at": "2026-11-26T03:42:08+00:00",
-   "channel": "discovery",
-   "title": "jaredchu/context-docs"
-  },
   "url:https://github.com/jasoncolapietro/suede-creator-skills": {
    "at": "2026-11-27T01:56:48+00:00",
    "channel": "discovery",
@@ -2497,11 +2474,6 @@
    "channel": "discovery",
    "title": "Johnson-Durui/ApexCluster"
   },
-  "url:https://github.com/jpicklyk/task-orchestrator": {
-   "at": "2026-11-26T03:42:08+00:00",
-   "channel": "discovery",
-   "title": "jpicklyk/task-orchestrator"
-  },
   "url:https://github.com/juliobsz/skills": {
    "at": "2026-11-28T08:15:17+00:00",
    "channel": "discovery",
@@ -2526,11 +2498,6 @@
    "at": "2026-11-29T18:04:53+00:00",
    "channel": "discovery",
    "title": "keanu77/htmlpptskill"
-  },
-  "url:https://github.com/kevinpbuckley/vibeue": {
-   "at": "2026-11-26T03:42:08+00:00",
-   "channel": "discovery",
-   "title": "kevinpbuckley/VibeUE"
   },
   "url:https://github.com/khoavd18/hr-ats": {
    "at": "2026-12-04T04:42:13+00:00",
@@ -2566,11 +2533,6 @@
    "at": "2026-12-08T11:09:28+00:00",
    "channel": "discovery",
    "title": "kubai087/kubai-icons"
-  },
-  "url:https://github.com/lacs-project/sysknife": {
-   "at": "2026-11-26T03:42:08+00:00",
-   "channel": "discovery",
-   "title": "lacs-project/sysknife"
   },
   "url:https://github.com/langbot-app/langbot": {
    "at": "2026-12-10T03:29:44+00:00",
@@ -2631,11 +2593,6 @@
    "at": "2026-11-28T23:53:39+00:00",
    "channel": "discovery",
    "title": "maximhq/bifrost"
-  },
-  "url:https://github.com/mcp-use/mcp-use": {
-   "at": "2026-11-26T03:42:08+00:00",
-   "channel": "discovery",
-   "title": "mcp-use/mcp-use"
   },
   "url:https://github.com/mdalamin5/end-to-end-agentic-ai-automation-lab": {
    "at": "2026-12-02T03:17:45+00:00",
@@ -2910,11 +2867,6 @@
    "channel": "discovery",
    "title": "smart-mcp-proxy/mcpproxy-go"
   },
-  "url:https://github.com/smithersai/smithers": {
-   "at": "2026-11-26T03:42:08+00:00",
-   "channel": "discovery",
-   "title": "smithersai/smithers"
-  },
   "url:https://github.com/sonicloudtech/mouse-mcp": {
    "at": "2026-11-27T12:56:26+00:00",
    "channel": "discovery",
@@ -2954,11 +2906,6 @@
    "at": "2026-11-30T00:38:18+00:00",
    "channel": "discovery",
    "title": "sybil-solutions/skill-distill"
-  },
-  "url:https://github.com/sylphxai/anymd": {
-   "at": "2026-11-26T03:42:08+00:00",
-   "channel": "discovery",
-   "title": "SylphxAI/anymd"
   },
   "url:https://github.com/talsiach/take-one": {
    "at": "2026-11-26T17:13:14+00:00",
@@ -3134,11 +3081,6 @@
    "at": "2026-12-07T00:30:44+00:00",
    "channel": "discovery",
    "title": "zeekk0/OpenAmika"
-  },
-  "url:https://github.com/zhayujie/cowagent": {
-   "at": "2026-11-26T03:42:08+00:00",
-   "channel": "discovery",
-   "title": "zhayujie/CowAgent"
   },
   "url:https://github.com/zhouxiaoka/autoclip": {
    "at": "2026-12-01T06:03:11+00:00",
@@ -3336,12 +3278,6 @@
    "priority": "P1",
    "title": "Anthropic Denies Claude Sabotaging Work and Cites Overcaution"
   },
-  "url:https://mezha.net/eng/news/mezha-abc7e70d6b6ed104128f8cce_chatgpt_users_hit": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI billing fix causes ChatGPT users to hit limits 40% faster"
-  },
   "url:https://michaelparekh.substack.com/p/ai-feeding-the-geese-again-anthropic": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -3461,12 +3397,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
-  "url:https://news.google.com/rss/articles/cbmibefvx3lxtfa3rhd3qvrsbfrts1fovm5imnpjs0xumtq0cgrxnk1qrtkyenbvmfhvymcxrzbay1jhugvuav9onepzalfhtuw1aec0ms1iuevxevdisji3uxpqs2zrn2lqnxjwoxkxuznpnglfua": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon attorneys general sue xAI over Grok image filters"
   },
   "url:https://news.google.com/rss/articles/cbmic0fvx3lxte1ud29mx0jzmlzxdezqvuutbjhurxqzcut1rlzwnud1mgzwbnffqutrwdm4afzaukvoqmxizfbjvu9rr0dkvjfxvkzkvmdblwfqlxq3b0pyn3owb1rtee5qcxuxzdfqbfvpvdyxctlyufrirzq": {
    "at": "2026-12-03T07:20:34+00:00",
@@ -4488,12 +4418,6 @@
    "priority": "P3",
    "title": "Z.AI (bStocks Tokenized Stock) (ZHIPUB) - $47.94 - Bleap"
   },
-  "url:https://news.google.com/rss/articles/cbmiykfvx3lxte92txfrczv3x2txuxdtrkqztjlyx3nayxbpvw0wvxv2awi3be1kb3vud1cxoegtzxjyav9vakjfmmzmqs15mzrragtsmudnamdoqnrez3dxc25sctgzzktha2lr0gfiqvvfexfmt3zncvfznxdfa3frd21grdnooxjfc1phcglvbtbvdxzpyjdstupvdw53vze4sc1lcnjpx29qqkuyzmzblxkzngtoa2wxr2dqz2hcdernd3fzbmxxodnms0drave": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Virginia and Oregon attorneys general sue xAI over Grok image filters"
-  },
   "url:https://news.google.com/rss/articles/cbmiywfbvv95cuxqn3piamhbbutrb2djwvptntrzyjzcrhnltlhoalhslu5usjz6rwz6nulisgtxbnvicwpsywjlde0zsfndx1q5qlrxvldmnmjxbhdbmv9kbfdrmdverlitoejhdnbjtlkwu2e0uenmyujjuwvsa1pbb3z1xzi2u2vft0ptbgxaejjxwu85nzgwvnzhc0hlr2w2zmftzzcwzxvtuvkzn2rix0l1tg5tvnfeyy1py1djbthpbxzpqzdewhzutllyatdccxfcqq": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -4625,6 +4549,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI and Salesforce expand partnership to integrate workflows into ChatGPT"
+  },
+  "url:https://openai.com/index/honoring-human-rights-defenders": {
+   "at": "2026-12-10T14:36:17+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Honoring human rights defenders"
   },
   "url:https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -4800,18 +4730,6 @@
    "priority": "P1",
    "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
-  "url:https://scanx.trade/stock-market-news/ipo/anthropic-shares-drop-28-analysts-warn-tougher-openai-ipo/57214150": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic shares fall 28% from IPO peak as analysts cool on AI listings"
-  },
-  "url:https://scmp.com/business/china-business/article/3375856/chinese-ai-trade-turns-cautious-after-wall-street-volatility-anthropics-rocky-debut": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic shares fall 28% from IPO peak as analysts cool on AI listings"
-  },
   "url:https://searchengineland.com/chatgpt-ads-adds-audience-metrics-and-expands-business-agents-503051": {
    "at": "2026-11-26T21:39:05+00:00",
    "channel": "digest",
@@ -4829,12 +4747,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
-  },
-  "url:https://shattered.io/glm-5-4-vs-glm-5-3-no-open-weights-coding-plan-from-18-nov-26": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Z.ai launches GLM-5.4 for Coding Plan users without open weights"
   },
   "url:https://shattered.io/openai-anthropic-cryptography-weaknesses-post-quantum-migration-h1-2027-dec-6": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -5040,6 +4952,12 @@
    "priority": "P2",
    "title": "ChatGPT adds live event search, movie showtimes, and gift cards"
   },
+  "url:https://testingcatalog.com/claude-launches-explore-for-sharing-and-remixing-artifacts": {
+   "at": "2026-12-10T14:36:17+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Claude launches Explore for sharing and remixing artifacts"
+  },
   "url:https://testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -5069,6 +4987,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI preparing to release Dots support for Codex CLI"
+  },
+  "url:https://testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option": {
+   "at": "2026-12-10T14:36:17+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option"
   },
   "url:https://testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra": {
    "at": "2026-12-07T08:10:44+00:00",
@@ -5345,12 +5269,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic publishes theoretical study on lattice cryptography"
-  },
-  "url:https://twitter.com/thsottiaux/status/2125784147889393806": {
-   "at": "2026-11-26T08:19:48+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI billing fix causes ChatGPT users to hit limits 40% faster"
   },
   "url:https://unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture": {
    "at": "2026-12-05T07:47:17+00:00",
