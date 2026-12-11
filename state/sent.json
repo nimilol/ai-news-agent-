@@ -504,12 +504,6 @@
    "priority": "P3",
    "title": "Simon Willison uses Claude Opus 5.5 to build experimental datasette-charts plugins"
   },
-  "title:50 bot grok increases limits routine run up users xai": {
-   "at": "2026-11-27T08:31:20+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "xAI Increases Routine Run Limits for Grok Bot Users by Up to 50%"
-  },
   "title:6 6.2 ai astra breach complex finds gpt help human institute network security simulated uk without": {
    "at": "2026-12-05T20:29:09+00:00",
    "channel": "digest",
@@ -1020,12 +1014,6 @@
    "priority": "P1",
    "title": "Anthropic Denies Viral Claims That Claude Sabotages Users"
   },
-  "title:anthropic claude cloud gains scheduled tasks": {
-   "at": "2026-11-27T08:31:20+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic's Claude Gains Scheduled Cloud Tasks"
-  },
   "title:anthropic claude controls memory prepares": {
    "at": "2026-12-01T02:36:59+00:00",
    "channel": "alerts",
@@ -1446,12 +1434,6 @@
    "priority": "P2",
    "title": "Mistral Cloud serves Z.ai's GLM-5.4 with regional compliance endpoints"
   },
-  "title:confirms december delay disputes executive glm-5.5 launch reports zhipu": {
-   "at": "2026-11-27T08:31:20+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu Executive Disputes Reports of GLM-5.5 Delay, Confirms December Launch"
-  },
   "title:consistency deepmind everyday exam fail frontier models repeated shows tasks": {
    "at": "2026-11-28T20:03:45+00:00",
    "channel": "digest",
@@ -1643,12 +1625,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
-  },
-  "url:https://app.dealroom.co/news/note/distilling-us-ai-models-gets-harder-as-z-ai-s-glm-5-5-slips-and-moonshot-turns-to-google-and-meta-models-reuters-reports": {
-   "at": "2026-11-27T08:31:20+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu Executive Disputes Reports of GLM-5.5 Delay, Confirms December Launch"
   },
   "url:https://app.dealroom.co/news/note/openai-countersues-apple-accusing-it-of-stealing-device-secrets-and-pressuring-shared-suppliers": {
    "at": "2026-11-28T07:50:22+00:00",
@@ -1859,12 +1835,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
-  "url:https://finance.biggo.com/news/13738f0b-1c0e-40c7-904d-8a420e3d7109": {
-   "at": "2026-11-27T08:31:20+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic's Claude Gains Scheduled Cloud Tasks"
   },
   "url:https://finance.yahoo.com/markets/crypto/articles/cryptography-fears-mount-openai-anthropic-162600999.html": {
    "at": "2026-12-06T20:33:24+00:00",
@@ -2130,6 +2100,11 @@
    "channel": "discovery",
    "title": "clipy-recorder/clipy"
   },
+  "url:https://github.com/cloudflare/security-audit-skill": {
+   "at": "2026-12-11T11:01:19+00:00",
+   "channel": "discovery",
+   "title": "cloudflare/security-audit-skill"
+  },
   "url:https://github.com/cortexkit/aft": {
    "at": "2026-12-04T22:41:55+00:00",
    "channel": "discovery",
@@ -2190,6 +2165,11 @@
    "channel": "discovery",
    "title": "Deuz-AI/Deuz-SDK"
   },
+  "url:https://github.com/dietrichgebert/ponytail": {
+   "at": "2026-12-11T11:01:19+00:00",
+   "channel": "discovery",
+   "title": "DietrichGebert/ponytail"
+  },
   "url:https://github.com/dodaios/ste80-humanizer": {
    "at": "2026-12-06T07:57:20+00:00",
    "channel": "discovery",
@@ -2219,6 +2199,11 @@
    "at": "2026-11-28T23:53:39+00:00",
    "channel": "discovery",
    "title": "echris6/motion-video-kit"
+  },
+  "url:https://github.com/el4cteo/rust-blender-mcp": {
+   "at": "2026-12-11T11:01:19+00:00",
+   "channel": "discovery",
+   "title": "EL4CTEO/rust-blender-mcp"
   },
   "url:https://github.com/electronbladesmith/whisperdesk-offlinetranscriber": {
    "at": "2026-12-03T02:53:27+00:00",
@@ -2325,6 +2310,11 @@
    "channel": "discovery",
    "title": "guardana/guardana"
   },
+  "url:https://github.com/haiderfarooq3/paper-reel": {
+   "at": "2026-12-11T11:01:19+00:00",
+   "channel": "discovery",
+   "title": "haiderfarooq3/paper-reel"
+  },
   "url:https://github.com/hamsanders/soundbox": {
    "at": "2026-12-07T00:30:44+00:00",
    "channel": "discovery",
@@ -2355,6 +2345,11 @@
    "channel": "discovery",
    "title": "Heyvhuang/copybook-skills"
   },
+  "url:https://github.com/himanshumohanty-git24/gitaviswa": {
+   "at": "2026-12-11T11:01:19+00:00",
+   "channel": "discovery",
+   "title": "HimanshuMohanty-Git24/gitaviswa"
+  },
   "url:https://github.com/hmmhmmhm/daiso-mcp": {
    "at": "2026-12-05T18:18:36+00:00",
    "channel": "discovery",
@@ -2369,6 +2364,11 @@
    "at": "2026-12-01T06:03:11+00:00",
    "channel": "discovery",
    "title": "hovocope135-tech/DSH-projects"
+  },
+  "url:https://github.com/huggingface/pi-swarm": {
+   "at": "2026-12-11T11:01:19+00:00",
+   "channel": "discovery",
+   "title": "huggingface/pi-swarm"
   },
   "url:https://github.com/ichikuruma22-star/agent-hub": {
    "at": "2026-12-08T11:09:28+00:00",
@@ -2460,6 +2460,11 @@
    "channel": "discovery",
    "title": "kitfunso/hippo-memory"
   },
+  "url:https://github.com/kkkkhazix/khazix-skills": {
+   "at": "2026-12-11T11:01:19+00:00",
+   "channel": "discovery",
+   "title": "KKKKhazix/khazix-skills"
+  },
   "url:https://github.com/kneelinghorse/reasonbook": {
    "at": "2026-11-29T18:04:53+00:00",
    "channel": "discovery",
@@ -2469,6 +2474,11 @@
    "at": "2026-12-07T08:50:06+00:00",
    "channel": "discovery",
    "title": "KnockOutEZ/wigolo"
+  },
+  "url:https://github.com/koala73/worldmonitor": {
+   "at": "2026-12-11T11:01:19+00:00",
+   "channel": "discovery",
+   "title": "koala73/worldmonitor"
   },
   "url:https://github.com/krocean/pphtml-bd": {
    "at": "2026-12-03T02:53:27+00:00",
@@ -3706,12 +3716,6 @@
    "priority": "P1",
    "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
   },
-  "url:https://news.google.com/rss/articles/cbmikwfbvv95cuxos3jwskdmcwdvngfyn3c5eenlzlkxn0jlt0zdquvycuczatdvng9fbu9tcg1zstlrtfb0ymdoczawvxd6u1u1wenfbjh2dfz5butxzljtnxjqshi3vmxitwt2ckxovfnqoc1xagnwwelmdhlorerezvbezuv2wvitofq5wkzjefdsrtvbcnjvcmlxdxm": {
-   "at": "2026-11-27T08:31:20+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "xAI Increases Routine Run Limits for Grok Bot Users by Up to 50%"
-  },
   "url:https://news.google.com/rss/articles/cbmilafbvv95cuxoanhfu19twhbycxlitke4wuvtenjzwva2m3rdy3zrz1lfamz3wlbbu2f3udnfazvjsgyyuthmtjizduzdq0pydwjjsfhlmvnnmf9oti00q0d6cwhht1psdf95sxk0r25zzhk5x01wmhy1rllxm3vrzwh2rnjytwhmbe1mrmvcrwpaowf6ng1lzdetcfdt": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -3723,12 +3727,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
-  },
-  "url:https://news.google.com/rss/articles/cbmilafbvv95cuxqcjlnnnfjdws3ehmtqmrza2fyowrut1hrqjnlz3dwdlo2vtktqm1rbxfqwhewv0pvx3nktezhukhxrzzwc3zpawdzrk92bvn0svh1ufvpc3p4mkr4ehjucmlretnicuxuvefsbc1gmxfmbwngvhjtz29ormizt1vadnoyq3vucdnkwutiehnrbhl2cfhi": {
-   "at": "2026-11-27T08:31:20+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu Executive Disputes Reports of GLM-5.5 Delay, Confirms December Launch"
   },
   "url:https://news.google.com/rss/articles/cbmilafbvv95cuxqz2tqsnvzn3zcm2mtanztsndkrhdvwgfstk5tquvybtj3wtdqzzv0cejsqmf5qv9yrevvwgvov1kweezoyui1vnvlmfhtvnloddv6ttdyrvmtb29jnezwc2r2nzjaehzhethpszuzt0dycndlywvubhbja0nqclriemfzue9psutjn3f1qvu4sedtquj2": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -3760,23 +3758,11 @@
    "priority": "P3",
    "title": "SpaceX unifies coding tools under Grok Build"
   },
-  "url:https://news.google.com/rss/articles/cbmimafbvv95cuxorujzvl8ysxfwb24zaznvlxb6uw9gul9ou3bwnufka0o5tzywdkfudnnjddq4egczrwmxam5kvfkxuzdkbeyxv0zblu5swkdxvutqq2tysv9fuwmztmixbgl2n1f3y2u4zuzkzzntnmkzoglrvzhoze5xtdh5tg1fd0gxavhrz2zhqne4wtzwbdfjekpybhrjcg": {
-   "at": "2026-11-27T08:31:20+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu Executive Disputes Reports of GLM-5.5 Delay, Confirms December Launch"
-  },
   "url:https://news.google.com/rss/articles/cbmimafbvv95cuxovwpgtnphyzjczfzwzdfmaznunldyrurgehrtts05eeftbvpqouy4vvvhntrpbgjtmlpndkzcudzkngnfrws2dnhjcwzyqjdnemtzrxrkrl9jv2vmazzclwduqvpiwfdhmvfezkjqmgpknc1kv1gysu42mfmyzwszdnfzznn5vddgd1rfv1brv3hxrhryyvzwuq": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI calls for superintelligence safety limits"
-  },
-  "url:https://news.google.com/rss/articles/cbmimafbvv95cuxqthzorvjvrfbrmu1wyujqvhbusmjermnumkxptw0xrwdmrddqz0rvsmrkrwffchfqmkduruhzmvrzv0tlt2hlx2i1y21rcl95clvmrm56dhfhyxj1djntqmfyqmhjblfhdwrfsvl0s1nuql8yvgzlynrtrgr2owitv25irtltlxrcm3nxywdzzdg3enyxevzqcw": {
-   "at": "2026-11-27T08:31:20+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu Executive Disputes Reports of GLM-5.5 Delay, Confirms December Launch"
   },
   "url:https://news.google.com/rss/articles/cbmimgfbvv95cuxndgk4bw1rzlzfcfj0mmzsc2n0qnrxes12rvfutk45nepocw5wak1dcknpcexmlxrxx0zrc1p6b2v6rnhov2flwf9pd0lmzuvvvgd0uw1sc2jvwk5nnne3tgn3b2hprs04uxllrhditklsmerjmk00tnflawdqmw1tvulozgpfrxd0awl2mu5jzuzicme1uedgqxjn": {
    "at": "2026-12-04T07:59:11+00:00",
@@ -3831,12 +3817,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "SpaceX unifies coding tools under Grok Build"
-  },
-  "url:https://news.google.com/rss/articles/cbmingfbvv95cuxovhpxutvacvznwnbnbjvwnvzmdnrpm09pvwtyt283b3pjte9qclv6b3dkof9uthzeanrmvxpgz1hmawdpt1k4m3y3ulzsczl1n01yexlqnjfss0tfs0tyvej4a0e2vmzob3nzvc1sag1stvjjwesxbl9xn1d6vwhrvkgtmnp6mda4uxhcmunawdnuzeppwtbgqnjbcgrfdw": {
-   "at": "2026-11-27T08:31:20+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu Executive Disputes Reports of GLM-5.5 Delay, Confirms December Launch"
   },
   "url:https://news.google.com/rss/articles/cbmingfbvv95cuxpruhxde5katrcvljywi00tzl4z2npafnvqxjhempydwdrc1dusmr4bevxblrwtvpkd2tati1tvwfundnvwvlnwmpedwe5di1quvr6zlrbs0tfbgxteuk5n3fnzwnmzldft0hhbndfov9vrzlzwjbibxzolu8xtdd6uw16ywozag5usuxindzzlxh4dvbfufnpa1d5wudxqq": {
    "at": "2026-12-04T07:59:11+00:00",
@@ -4641,12 +4621,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI adds Private Inference pricing"
-  },
-  "url:https://reddit.com/r/localllama/comments/1y6260i/zai_clarifies_glm55_has_not_been_delayed": {
-   "at": "2026-11-27T08:31:20+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu Executive Disputes Reports of GLM-5.5 Delay, Confirms December Launch"
   },
   "url:https://reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27": {
    "at": "2026-11-27T21:18:11+00:00",
