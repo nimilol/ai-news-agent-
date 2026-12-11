@@ -60,6 +60,18 @@
    "priority": "P1",
    "title": "Gemini Nano Banana 3"
   },
+  "model:google:gemini-transcribe-1": {
+   "at": "2026-12-11T07:41:40+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini Transcribe 1"
+  },
+  "model:google:gemini-transcribe-live-1": {
+   "at": "2026-12-11T07:41:42+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini Transcribe Live 1"
+  },
   "model:google:gemma-2": {
    "at": "2026-12-08T22:33:58+00:00",
    "channel": "release",
@@ -144,6 +156,18 @@
    "priority": "P1",
    "title": "Anthropic reveals pretraining loss curve from Claude 1 to unreleased models"
   },
+  "title:1 gemini live transcribe": {
+   "at": "2026-12-11T07:41:42+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini Transcribe Live 1"
+  },
+  "title:1 gemini transcribe": {
+   "at": "2026-12-11T07:41:40+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini Transcribe 1"
+  },
   "title:1.1 available ember free meta model muse opencode openrouter": {
    "at": "2026-12-08T18:24:19+00:00",
    "channel": "digest",
@@ -215,6 +239,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Perplexity vs ChatGPT: $17 vs $20, Winner by Task - shattered.io"
+  },
+  "title:186 7 aeci anthropic model names paper unreleased": {
+   "at": "2026-12-11T07:41:52+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Anthropic paper names unreleased Model 7 at 186 AECI"
   },
   "title:1m alpha context free released tinsel window": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -353,6 +383,18 @@
    "channel": "release",
    "priority": "P1",
    "title": "Gemini Nano Banana 3"
+  },
+  "title:3.5 gemini live transcribe": {
+   "at": "2026-12-11T07:41:44+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini 3.5 Transcribe Live"
+  },
+  "title:3.5 gemini transcribe": {
+   "at": "2026-12-11T07:41:43+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini 3.5 Transcribe"
   },
   "title:3.7 approaches beigene billion buy-in capital china hk holdings increased land net reduced resources southbound stake tracker zhipu": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -737,6 +779,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "How coding agents like Codex are expanding Netlify’s audience"
+  },
+  "title:ai alignment assessments august our report risk updating": {
+   "at": "2026-12-11T07:41:52+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
   },
   "title:ai anthropic change emphasizes high-value organizational study": {
    "at": "2026-11-30T08:22:02+00:00",
@@ -1555,16 +1603,16 @@
    "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
   "url:https://aistudio.google.com/docs/changelog.md": {
-   "at": "2026-12-08T22:34:03+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "Nano Banana 2.1"
-  },
-  "url:https://aistudio.google.com/docs/models.md": {
-   "at": "2026-12-08T22:34:00+00:00",
+   "at": "2026-12-11T07:41:44+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "Gemini Nano Banana 3"
+   "title": "Gemini 3.5 Transcribe Live"
+  },
+  "url:https://aistudio.google.com/docs/models.md": {
+   "at": "2026-12-11T07:41:43+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini 3.5 Transcribe"
   },
   "url:https://alibabacloud.com/help/model-studio/newly-released-models": {
    "at": "2026-12-08T22:34:02+00:00",
@@ -1589,6 +1637,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Tech giants and frontier labs issue joint call for post-quantum cryptography"
+  },
+  "url:https://anthropic.com/news/risk-report-updates": {
+   "at": "2026-12-11T07:41:52+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
   },
   "url:https://app.dealroom.co/news/note/distilling-us-ai-models-gets-harder-as-z-ai-s-glm-5-5-slips-and-moonshot-turns-to-google-and-meta-models-reuters-reports": {
    "at": "2026-11-27T08:31:20+00:00",
@@ -1837,10 +1891,10 @@
    "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
   },
   "url:https://generativelanguage.googleapis.com/v1beta/models": {
-   "at": "2026-12-08T22:34:00+00:00",
+   "at": "2026-12-11T07:41:42+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "Gemini Nano Banana 3"
+   "title": "Gemini Transcribe Live 1"
   },
   "url:https://ghollbeck.github.io/claude-coke-blog": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -2101,11 +2155,6 @@
    "channel": "discovery",
    "title": "danepps/legal-research-skills"
   },
-  "url:https://github.com/danielwh2/sprite-stacking": {
-   "at": "2026-11-27T01:56:48+00:00",
-   "channel": "discovery",
-   "title": "danielwh2/sprite-stacking"
-  },
   "url:https://github.com/data-goblin/claude-code-filetree": {
    "at": "2026-11-27T12:56:26+00:00",
    "channel": "discovery",
@@ -2226,11 +2275,6 @@
    "channel": "discovery",
    "title": "fishmingyu/agent-infra-cookbook"
   },
-  "url:https://github.com/flow-steward/flow-steward-app": {
-   "at": "2026-11-27T01:56:48+00:00",
-   "channel": "discovery",
-   "title": "Flow-Steward/flow-steward-app"
-  },
   "url:https://github.com/flyhero/antumi": {
    "at": "2026-12-04T22:41:55+00:00",
    "channel": "discovery",
@@ -2336,11 +2380,6 @@
    "channel": "discovery",
    "title": "infinitary-labs/infinitary-apps"
   },
-  "url:https://github.com/instructa/constructa-starter": {
-   "at": "2026-11-27T01:56:48+00:00",
-   "channel": "discovery",
-   "title": "instructa/constructa-starter"
-  },
   "url:https://github.com/jackson-cmd/risk-aware-trading-agents": {
    "at": "2026-11-28T17:43:01+00:00",
    "channel": "discovery",
@@ -2355,11 +2394,6 @@
    "at": "2026-12-07T23:09:22+00:00",
    "channel": "discovery",
    "title": "jackwener/OpenCLI"
-  },
-  "url:https://github.com/jasoncolapietro/suede-creator-skills": {
-   "at": "2026-11-27T01:56:48+00:00",
-   "channel": "discovery",
-   "title": "JasonColapietro/suede-creator-skills"
   },
   "url:https://github.com/jay201368/codex-castor": {
    "at": "2026-12-05T08:13:58+00:00",
@@ -2410,11 +2444,6 @@
    "at": "2026-11-29T18:04:53+00:00",
    "channel": "discovery",
    "title": "KaelLee335/enterprise-support-agent-v2"
-  },
-  "url:https://github.com/katherineleroy/codex-unlimited": {
-   "at": "2026-11-27T01:56:48+00:00",
-   "channel": "discovery",
-   "title": "katherineleroy/codex-unlimited"
   },
   "url:https://github.com/keanu77/htmlpptskill": {
    "at": "2026-11-29T18:04:53+00:00",
@@ -2480,11 +2509,6 @@
    "at": "2026-12-04T04:42:13+00:00",
    "channel": "discovery",
    "title": "liyupi/ai-promo-video-maker"
-  },
-  "url:https://github.com/lobu-ai/lobu": {
-   "at": "2026-11-27T01:56:48+00:00",
-   "channel": "discovery",
-   "title": "lobu-ai/lobu"
   },
   "url:https://github.com/magerko/glossplay": {
    "at": "2026-12-07T08:50:06+00:00",
@@ -2911,11 +2935,6 @@
    "channel": "discovery",
    "title": "video-db/Director"
   },
-  "url:https://github.com/vladkens/wavo": {
-   "at": "2026-11-27T01:56:48+00:00",
-   "channel": "discovery",
-   "title": "vladkens/wavo"
-  },
   "url:https://github.com/vmoranv/jshookmcp": {
    "at": "2026-12-09T11:50:54+00:00",
    "channel": "discovery",
@@ -2995,11 +3014,6 @@
    "at": "2026-12-04T22:41:55+00:00",
    "channel": "discovery",
    "title": "yologdev/yoagent"
-  },
-  "url:https://github.com/yucezerey/turkish-anti-ai-skill": {
-   "at": "2026-11-27T01:56:48+00:00",
-   "channel": "discovery",
-   "title": "yucezerey/turkish-anti-ai-skill"
   },
   "url:https://github.com/yzsind/mydb": {
    "at": "2026-11-27T12:56:26+00:00",
@@ -4819,6 +4833,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "SpaceX's Colossus 2 data center could double its IT power in about 30 days"
+  },
+  "url:https://testingcatalog.com/anthropic-paper-names-unreleased-model-7-at-186-aeci": {
+   "at": "2026-12-11T07:41:52+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Anthropic paper names unreleased Model 7 at 186 AECI"
   },
   "url:https://testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude": {
    "at": "2026-12-01T02:36:59+00:00",

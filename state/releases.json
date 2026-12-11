@@ -1,6 +1,86 @@
 {
  "changes": [
   {
+   "at": "2026-12-11T07:41:39+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini Omni 1.2 Flash",
+   "sources": [
+    "Gemini API release notes"
+   ],
+   "title": "Gemini Omni 1.1 Flash deprecation"
+  },
+  {
+   "at": "2026-12-11T07:41:39+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini Omni 1.1 Flash",
+   "sources": [
+    "Gemini API release notes"
+   ],
+   "title": "Gemini Omni 1.1 Flash deprecation"
+  },
+  {
+   "at": "2026-12-11T07:41:39+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "o3",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "o3: details changed on OpenAI model catalog"
+  },
+  {
+   "at": "2026-12-11T07:41:39+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "o3-pro",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "o3-pro: details changed on OpenAI model catalog"
+  },
+  {
+   "at": "2026-12-11T07:41:39+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "GPT-5 pro",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "GPT-5 pro: details changed on OpenAI model catalog"
+  },
+  {
+   "at": "2026-12-11T07:41:39+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "GPT-5 nano",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "GPT-5 nano: details changed on OpenAI model catalog"
+  },
+  {
+   "at": "2026-12-11T07:41:39+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "GPT-5 mini",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "GPT-5 mini: details changed on OpenAI model catalog"
+  },
+  {
+   "at": "2026-12-11T07:41:39+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "openai",
+   "model": "GPT-5",
+   "sources": [
+    "OpenAI model catalog"
+   ],
+   "title": "GPT-5: details changed on OpenAI model catalog"
+  },
+  {
    "at": "2026-12-08T22:33:57+00:00",
    "category": "PRODUCT_OR_FEATURE_ANNOUNCEMENT",
    "company": "alibaba",
@@ -2044,6 +2124,125 @@
    "source_url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/",
    "verification": "UNCONFIRMED"
   },
+  "google:gemini-3-5-transcribe-live@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe-live": {
+   "announcement_date": "2026-12-10",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MAJOR_MODEL_UPGRADE",
+   "company": "google",
+   "comparison_summary": "Gemini Transcribe Live 1 (gemini-transcribe-live-1)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1357
+    ],
+    "notification": "google:gemini-3-5-transcribe-live@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe-live|update|1745d95c98",
+    "receipt": {
+     "at": "2026-12-11T07:41:45+00:00",
+     "message_id": 1358,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-11T07:41:44+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "official update to an existing model"
+    ],
+    "text": "Released Gemini Transcribe Live 1 on the Gemini Live API as a drop-in upgrade from gemini-3.5-transcribe-live. Delivers lower turn-taking latency, improved 8 kHz (audio/pcm;rate=8000) and 16 kHz (audio/pcm;rate=16000) telephony and noisy-environment accuracy, 1,000-term custom vocabulary, 88 languages, and Smart transcription with multi-turn voice editing across sessions up to 10 minutes. See the Live transcription guide, Pricing, and rate limits."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-11T07:41:39+00:00",
+     "note": "official update to an existing model",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "dd9d197e2342eaf6"
+   ],
+   "first_detected": "2026-12-11T07:41:39+00:00",
+   "id": "google:gemini-3-5-transcribe-live@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe-live",
+   "last_updated": "2026-12-11T07:41:44+00:00",
+   "model_ids": [
+    "gemini-3.5-transcribe-live"
+   ],
+   "model_name": "Gemini 3.5 Transcribe Live",
+   "official_sources": [
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:gemini-3-5-transcribe@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe": {
+   "announcement_date": "2026-12-10",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MAJOR_MODEL_UPGRADE",
+   "company": "google",
+   "comparison_summary": "Gemini Transcribe 1 (gemini-transcribe-1)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1355
+    ],
+    "notification": "google:gemini-3-5-transcribe@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe|update|72a04e8d68",
+    "receipt": {
+     "at": "2026-12-11T07:41:44+00:00",
+     "message_id": 1356,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-11T07:41:43+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "official update to an existing model"
+    ],
+    "text": "Released Gemini Transcribe 1 on the Interactions API and generateContent API as a drop-in upgrade from gemini-3.5-transcribe. Supports up to 8 hours of audio and word-level timestamps, 8-speaker diarization (up to 15 minutes), 1,000-term custom vocabulary, up to 93 languages, and Smart transcription with voice editing (source_text). Paid-tier pricing is 37% lower than gemini-3.5-transcribe ($1.25 audio input / $7.50 text output per 1M tokens, ~$0.0032/min). See the Audio transcription guide,…"
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-11T07:41:39+00:00",
+     "note": "official update to an existing model",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "4527f8bef48d7ed2",
+    "https://aistudio.google.com/docs/models.md#gemini-3.5-transcribe"
+   ],
+   "first_detected": "2026-12-11T07:41:39+00:00",
+   "id": "google:gemini-3-5-transcribe@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe",
+   "last_updated": "2026-12-11T07:41:43+00:00",
+   "model_ids": [
+    "gemini-3.5-transcribe"
+   ],
+   "model_name": "Gemini 3.5 Transcribe",
+   "official_sources": [
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "source": "Gemini API models",
+     "url": "https://aistudio.google.com/docs/models.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "google:gemini-3-6": {
    "announcement_date": "2026-11-19",
    "availability_date": null,
@@ -3399,6 +3598,322 @@
     "id": "gemini-nano-banana-2.1",
     "method": "named in the official sources (read by AI, quote checked)",
     "name": "Nano Banana 2.1"
+   },
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-transcribe-1": {
+   "announcement_date": "2026-12-10",
+   "availability_date": "2026-12-10",
+   "availability_status": "released",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "google",
+   "comparison_summary": "Context window grows from 98,304 tokens to 1,048,576 tokens; Output limit grows from 32,768 tokens to 262,144 tokens; Input types no longer listed: audio (up to 1 hour)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1349,
+     1350
+    ],
+    "notification": "google:gemini-transcribe-1|release|42367359c1",
+    "receipt": {
+     "at": "2026-12-11T07:41:41+00:00",
+     "message_id": 1351,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-11T07:41:40+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-lite-latest",
+    "api_access": "Interactions API and generateContent API",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "Paid-tier pricing is 37% lower than gemini-3.5-transcribe ($1.25 audio input / $7.50 text output per 1M tokens, ~$0.0032/min).",
+      "source": 1,
+      "text": "Paid-tier pricing is 37% lower than gemini-3.5-transcribe ($1.25 audio input / $7.50 text output per 1M tokens, ~$0.0032/min)."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "1,048,576 tokens",
+      "previous": "98,304 tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": "in: Audio (up to 8 hours) · out: Text, Word annotations (timestamps and speaker labels)",
+      "previous": "in: Audio (up to 1 hour) · out: Text, Word annotations",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "262,144 tokens",
+      "previous": "32,768 tokens",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "It lowers operational costs while providing advanced audio features like word-level timestamps and voice editing.",
+     "different": "It acts as a drop-in upgrade from gemini-3.5-transcribe with 37% lower paid-tier pricing and supports up to 8 hours of audio, 8-speaker diarization, 1,000-term custom vocabulary, and up to 93 languages.",
+     "does": "Serves as a speech-to-text model for pre-recorded audio up to 8 hours with word-level timestamps, speaker diarization, custom vocabulary, and smart transcription.",
+     "introduced": "Gemini Transcribe 1",
+     "problem": "High costs and limitations in processing long-form audio and speaker attribution accurately.",
+     "who": "Developers and creators building audio transcription applications."
+    },
+    "flagship": false,
+    "improved": [
+     "Context window grows from 98,304 tokens to 1,048,576 tokens",
+     "Output limit grows from 32,768 tokens to 262,144 tokens",
+     "New input types: audio (up to 8 hours)"
+    ],
+    "previous_specs": {
+     "context_tokens": 98304,
+     "description": "Gemini 3.5 Transcribe",
+     "input_modalities": "Audio (up to 1 hour)",
+     "latest_update": "August 2026",
+     "max_output_tokens": 32768,
+     "output_modalities": "Text, Word annotations"
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)"
+    ],
+    "regressed": [
+     "Input types no longer listed: audio (up to 1 hour)"
+    ],
+    "specs": {
+     "gemini-transcribe-1": {
+      "name": "Gemini Transcribe 1",
+      "specs": {
+       "context_tokens": 1048576,
+       "description": "Gemini Transcribe 1",
+       "input_modalities": "Audio (up to 8 hours)",
+       "latest_update": "December 2026",
+       "max_output_tokens": 262144,
+       "output_modalities": "Text, Word annotations (timestamps and speaker labels)"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "Supports up to 8 hours of audio and word-level timestamps, 8-speaker diarization (up to 15 minutes), 1,000-term custom vocabulary, up to 93 languages, and Smart transcription with voice editing."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-11T07:41:15+00:00",
+     "note": "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "4527f8bef48d7ed2",
+    "https://aistudio.google.com/docs/models.md#gemini-transcribe-1",
+    "https://generativelanguage.googleapis.com/v1beta/models#gemini-transcribe-1"
+   ],
+   "first_detected": "2026-12-11T07:41:15+00:00",
+   "id": "google:gemini-transcribe-1",
+   "last_updated": "2026-12-11T07:41:40+00:00",
+   "model_ids": [
+    "gemini-transcribe-1"
+   ],
+   "model_name": "Gemini Transcribe 1",
+   "official_sources": [
+    {
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API models",
+     "url": "https://aistudio.google.com/docs/models.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API model list",
+     "url": "https://generativelanguage.googleapis.com/v1beta/models"
+    }
+   ],
+   "previous_model": {
+    "id": "gemini-3.5-transcribe",
+    "method": "named by the company in the announcement",
+    "name": "Gemini 3.5 Transcribe"
+   },
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-transcribe-live-1": {
+   "announcement_date": "2026-12-10",
+   "availability_date": "2026-12-10",
+   "availability_status": "Released",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "google",
+   "comparison_summary": "Context window shrinks from 131,072 tokens to 32,768 tokens",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1352,
+     1353
+    ],
+    "notification": "google:gemini-transcribe-live-1|release|c50fcd8875",
+    "receipt": {
+     "at": "2026-12-11T07:41:42+00:00",
+     "message_id": 1354,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-11T07:41:42+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Gemini Live API",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "drop-in upgrade from gemini-3.5-transcribe-live",
+      "source": 1,
+      "text": "Functions as a drop-in upgrade from gemini-3.5-transcribe-live."
+     },
+     {
+      "quote": "Delivers lower turn-taking latency, improved 8 kHz (audio/pcm;rate=8000) and 16 kHz (audio/pcm;rate=16000) telephony and noisy-environment accuracy",
+      "source": 1,
+      "text": "Delivers lower turn-taking latency and improved accuracy in telephony and noisy environments."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "32,768 tokens",
+      "previous": "131,072 tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": "in: Streaming audio (raw 16-bit PCM, including 8 kHz and 16 kHz) · out: Streaming text transcripts (interim and finalized)",
+      "previous": null,
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "8,192 tokens",
+      "previous": "65,536 tokens",
+      "quote": ""
+     },
+     "speed": {
+      "basis": "company statement",
+      "new": "lower turn-taking latency",
+      "previous": null,
+      "quote": "Delivers lower turn-taking latency"
+     }
+    },
+    "explain": {
+     "care": "It serves as a drop-in upgrade that immediately enhances streaming voice experiences without requiring major architectural rewrites.",
+     "different": "Compared to gemini-3.5-transcribe-live, it offers lower turn-taking latency, better accuracy on noisy/telephony audio, a 1,000-term custom vocabulary, and voice editing capabilities.",
+     "does": "Streams text transcripts from raw audio input with support for 88 languages, 8 kHz and 16 kHz telephony audio, 1,000 custom vocabulary terms, and multi-turn voice editing for up to 10 minutes.",
+     "introduced": "Gemini Transcribe Live 1, a real-time streaming speech-to-text model on the Gemini Live API.",
+     "problem": "High turn-taking latency and low speech recognition accuracy in noisy conditions or standard telephone line audio.",
+     "who": "Developers building live audio assistants, customer service telephony bots, and real-time transcription tools."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 131072,
+     "description": "Gemini 3.5 Transcribe Live",
+     "max_output_tokens": 65536
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)"
+    ],
+    "regressed": [
+     "Context window shrinks from 131,072 tokens to 32,768 tokens",
+     "Output limit shrinks from 65,536 tokens to 8,192 tokens"
+    ],
+    "specs": {
+     "gemini-transcribe-live-1": {
+      "name": "Gemini Transcribe Live 1",
+      "specs": {
+       "context_tokens": 32768,
+       "description": "Gemini Transcribe Live 1",
+       "input_modalities": "Streaming audio (raw 16-bit PCM, including 8 kHz and 16 kHz)",
+       "latest_update": "December 2026",
+       "max_output_tokens": 8192,
+       "output_modalities": "Streaming text transcripts (interim and finalized)"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "Provides lower turn-taking latency.",
+     "Improves 8 kHz and 16 kHz telephony and noisy-environment accuracy.",
+     "Supports a 1,000-term custom vocabulary.",
+     "Includes coverage across 88 languages."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-11T07:41:39+00:00",
+     "note": "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "dd9d197e2342eaf6",
+    "https://aistudio.google.com/docs/models.md#gemini-transcribe-live-1",
+    "https://generativelanguage.googleapis.com/v1beta/models#gemini-transcribe-live-1"
+   ],
+   "first_detected": "2026-12-11T07:41:39+00:00",
+   "id": "google:gemini-transcribe-live-1",
+   "last_updated": "2026-12-11T07:41:42+00:00",
+   "model_ids": [
+    "gemini-transcribe-live-1"
+   ],
+   "model_name": "Gemini Transcribe Live 1",
+   "official_sources": [
+    {
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API models",
+     "url": "https://aistudio.google.com/docs/models.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API model list",
+     "url": "https://generativelanguage.googleapis.com/v1beta/models"
+    }
+   ],
+   "previous_model": {
+    "id": "gemini-3.5-transcribe-live",
+    "method": "named by the company in the announcement",
+    "name": "Gemini 3.5 Transcribe Live"
    },
    "priority": "P1",
    "source_url": "https://aistudio.google.com/docs/changelog.md",
@@ -4890,12 +5405,17 @@
     ],
     "text": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
    },
-   "duplicates": 0,
+   "duplicates": 1,
    "events": [
     {
      "at": "2026-12-03T19:42:52+00:00",
      "note": "new snapshot or variant of a known model: GPT-6.2",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-11T07:41:39+00:00",
+     "note": "OpenAI news",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -4904,7 +5424,7 @@
    ],
    "first_detected": "2026-12-03T19:42:52+00:00",
    "id": "openai:gpt-6-2@MAJOR_MODEL_UPGRADE:gpt-6-2",
-   "last_updated": "2026-12-03T19:42:55+00:00",
+   "last_updated": "2026-12-11T07:41:39+00:00",
    "model_ids": [
     "GPT-6.2"
    ],
@@ -5401,6 +5921,8 @@
   "google:gemini-4-live-translate": "google:gemini-4-live+gemini-4-live-translate",
   "google:gemini-4-neon": "google:gemini-4-neon",
   "google:gemini-nano-banana-3": "google:gemini-nano-banana-3",
+  "google:gemini-transcribe-1": "google:gemini-transcribe-1",
+  "google:gemini-transcribe-live-1": "google:gemini-transcribe-live-1",
   "google:gemma-2": "google:gemma-2",
   "google:gemma-4": "google:gemma-4",
   "google:genie-4": "google:genie-4",
@@ -5582,6 +6104,72 @@
      "at": "2026-12-01T02:36:51+00:00",
      "message_id": 1096,
      "telegram_date": 1796092610
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:gemini-3-5-transcribe-live@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe-live|update|1745d95c98": {
+   "attempts": 1,
+   "category": "MAJOR_MODEL_UPGRADE",
+   "created": "2026-12-11T07:41:39+00:00",
+   "id": "google:gemini-3-5-transcribe-live@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe-live|update|1745d95c98",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-11T07:41:44+00:00 SENT: Telegram confirmed message id(s) [1357]",
+    "2026-12-11T07:41:45+00:00 delivery receipt SENT (message id 1358)"
+   ],
+   "model_name": "Gemini 3.5 Transcribe Live",
+   "parts": [
+    "<b>🔄 MAJOR MODEL UPGRADE</b>\n<b>Gemini 3.5 Transcribe Live: Gemini Transcribe Live 1 (gemini-transcribe-live-1)</b>\n<i>🟠 P1 High · OFFICIAL UPDATE · 📅 10 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> Released Gemini Transcribe Live 1 on the Gemini Live API as a drop-in upgrade from gemini-3.5-transcribe-live. Delivers lower turn-taking latency, improved 8 kHz (audio/pcm;rate=8000) and 16 kHz (audio/pcm;rate=16000) telephony and noisy-environment accuracy, 1,000-term custom vocabulary, 88 languages, and Smart transcription with multi-turn voice editing across sessions up to 10 minutes. See the Live transcription guide, Pricing, and rate limits.\n<b>Why it matters:</b> A new version of a model people already use: behaviour, quality or price may change.\n<b>Details:</b> gemini-3.5-transcribe-live\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<i>official update to an existing model</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-11T07:41:45+00:00",
+    "message_id": 1358,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-3-5-transcribe-live@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe-live",
+   "sent_at": "2026-12-11T07:41:44+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-11T07:41:44+00:00",
+     "message_id": 1357,
+     "telegram_date": 1796974904
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:gemini-3-5-transcribe@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe|update|72a04e8d68": {
+   "attempts": 1,
+   "category": "MAJOR_MODEL_UPGRADE",
+   "created": "2026-12-11T07:41:39+00:00",
+   "id": "google:gemini-3-5-transcribe@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe|update|72a04e8d68",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-11T07:41:43+00:00 SENT: Telegram confirmed message id(s) [1355]",
+    "2026-12-11T07:41:44+00:00 delivery receipt SENT (message id 1356)"
+   ],
+   "model_name": "Gemini 3.5 Transcribe",
+   "parts": [
+    "<b>🔄 MAJOR MODEL UPGRADE</b>\n<b>Gemini 3.5 Transcribe: Gemini Transcribe 1 (gemini-transcribe-1)</b>\n<i>🟠 P1 High · OFFICIAL UPDATE · 📅 10 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> Released Gemini Transcribe 1 on the Interactions API and generateContent API as a drop-in upgrade from gemini-3.5-transcribe. Supports up to 8 hours of audio and word-level timestamps, 8-speaker diarization (up to 15 minutes), 1,000-term custom vocabulary, up to 93 languages, and Smart transcription with voice editing (source_text). Paid-tier pricing is 37% lower than gemini-3.5-transcribe ($1.25 audio input / $7.50 text output per 1M tokens, ~$0.0032/min). See the Audio transcription guide,…\n<b>Why it matters:</b> A new version of a model people already use: behaviour, quality or price may change.\n<b>Details:</b> gemini-3.5-transcribe\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a> · <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n<i>official update to an existing model</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-11T07:41:44+00:00",
+    "message_id": 1356,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-3-5-transcribe@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe",
+   "sent_at": "2026-12-11T07:41:43+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-11T07:41:43+00:00",
+     "message_id": 1355,
+     "telegram_date": 1796974903
     }
    },
    "status": "SENT",
@@ -5978,6 +6566,84 @@
      "at": "2026-12-08T22:34:00+00:00",
      "message_id": 1295,
      "telegram_date": 1796769240
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-transcribe-1|release|42367359c1": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-11T07:41:15+00:00",
+   "id": "google:gemini-transcribe-1|release|42367359c1",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-11T07:41:40+00:00 SENT: Telegram confirmed message id(s) [1349, 1350]",
+    "2026-12-11T07:41:41+00:00 delivery receipt SENT (message id 1351)"
+   ],
+   "model_name": "Gemini Transcribe 1",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nGoogle (Gemini)\n\n<b>NEW MODEL:</b>\nGemini Transcribe 1\n<code>gemini-transcribe-1</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 10 December 2026\n• Availability date: 10 December 2026\n• Model category: New model release\n• Availability status: released\n• API access: Interactions API and generateContent API\n\n<b>WHAT'S NEW:</b>\n• Supports up to 8 hours of audio and word-level timestamps, 8-speaker diarization (up to 15 minutes), 1,000-term custom vocabulary, up to 93 languages, and Smart transcription with voice editing.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Gemini Transcribe 1\n<b>What it actually does:</b> Serves as a speech-to-text model for pre-recorded audio up to 8 hours with word-level timestamps, speaker diarization, custom vocabulary, and smart transcription.\n<b>What problem it solves:</b> High costs and limitations in processing long-form audio and speaker attribution accurately.\n<b>How it differs from before:</b> It acts as a drop-in upgrade from gemini-3.5-transcribe with 37% lower paid-tier pricing and supports up to 8 hours of audio, 8-speaker diarization, 1,000-term custom vocabulary, and up to 93 languages.\n<b>Who benefits:</b> Developers and creators building audio transcription applications.\n<b>Why creators and developers should care:</b> It lowers operational costs while providing advanced audio features like word-level timestamps and voice editing.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Gemini 3.5 Transcribe (<code>gemini-3.5-transcribe</code>)\nNew model: Gemini Transcribe 1 (<code>gemini-transcribe-1</code>)\n<i>How the previous model was chosen: named by the company in the announcement — \"tions API and generateContent API as a drop-in upgrade from gemini-3.5-transcribe. Supports up to 8 h\"</i>\n\n<b>🖼 Multimodal</b> <i>(official specs)</i>\n• Previous: in: Audio (up to 1 hour) · out: Text, Word annotations\n• New: in: Audio (up to 8 hours) · out: Text, Word annotations (timestamps and speaker labels)\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 98,304 tokens\n• New: 1,048,576 tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: 32,768 tokens\n• New: 262,144 tokens\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Paid-tier pricing is 37% lower than gemini-3.5-transcribe ($1.25 audio input / $7.50 text output per 1M tokens, ~$0.0032/min).\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Context window grows from 98,304 tokens to 1,048,576 tokens <i>(official specs)</i>\n• Output limit grows from 32,768 tokens to 262,144 tokens <i>(official specs)</i>\n• New input types: audio (up to 8 hours) <i>(official specs)</i>\n• Input types no longer listed: audio (up to 1 hour) <i>(official specs, worse)</i>\n• Gemini Transcribe 1 was released as a drop-in upgrade from gemini-3.5-transcribe on the Interactions API and generateContent API. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n• It supports up to 8 hours of audio, word-level timestamps, 8-speaker diarization, 1,000-term custom vocabulary, up to 93 languages, and Smart transcription with voice editing. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n• Paid-tier pricing is 37% lower than the predecessor. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n<i>(1/2)</i>",
+    "<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n• Model information / API page: <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n\n<b>WHY THIS MATTERS:</b>\nGemini Transcribe 1 offers developers a drop-in upgrade for long-form audio processing with lower costs and new features like smart transcription and custom vocabulary. As an AI creator, you can leverage these capabilities for building more accurate voice applications and teaching advanced audio workflows.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Gemini Transcribe 1</i>\n<blockquote expandable><b>A. NEWS: Google Releases Gemini Transcribe 1</b>\n<i>Angle:</i> Covering the release of Gemini Transcribe 1, its API availability, and pricing changes.\n<i>Why it's interesting:</i> It&#x27;s a major model update for audio workloads with significant price drops.\n<i>Research or testing needed:</i> Verify the exact cost savings and benchmark it against gemini-3.5-transcribe on long audio files.\n\n<b>B. EDUCATION: How to Use Gemini Transcribe 1 for Long Audio and Diarization</b>\n<i>Angle:</i> A tutorial on implementing the Interactions API and generateContent API for transcription.\n<i>Why it's interesting:</i> Teaches developers how to integrate 8-hour audio support and speaker diarization.\n<i>Research or testing needed:</i> Test code snippets for the Interactions API and verify speaker diarization limits up to 15 minutes.\n\n<b>C. ANALYSIS: Gemini Transcribe 1 vs. Predecessors: Cost and Feature Breakdown</b>\n<i>Angle:</i> Analyzing the 37% price reduction and new features like custom vocabulary and smart transcription.\n<i>Why it's interesting:</i> Helps developers decide if migrating from gemini-3.5-transcribe makes financial and technical sense.\n<i>Research or testing needed:</i> Compare output quality and latency between Gemini Transcribe 1 and gemini-3.5-transcribe.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)</i>\n<i>AI reading by gemini/gemini-flash-lite-latest; 1 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-11T07:41:41+00:00",
+    "message_id": 1351,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-transcribe-1",
+   "sent_at": "2026-12-11T07:41:40+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-11T07:41:40+00:00",
+     "message_id": 1349,
+     "telegram_date": 1796974899
+    },
+    "1": {
+     "at": "2026-12-11T07:41:40+00:00",
+     "message_id": 1350,
+     "telegram_date": 1796974900
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-transcribe-live-1|release|c50fcd8875": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-11T07:41:39+00:00",
+   "id": "google:gemini-transcribe-live-1|release|c50fcd8875",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-11T07:41:42+00:00 SENT: Telegram confirmed message id(s) [1352, 1353]",
+    "2026-12-11T07:41:42+00:00 delivery receipt SENT (message id 1354)"
+   ],
+   "model_name": "Gemini Transcribe Live 1",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nGoogle (Gemini)\n\n<b>NEW MODEL:</b>\nGemini Transcribe Live 1\n<code>gemini-transcribe-live-1</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 10 December 2026\n• Availability date: 10 December 2026\n• Model category: New model release\n• Availability status: Released\n• API access: Gemini Live API\n\n<b>WHAT'S NEW:</b>\n• Provides lower turn-taking latency.\n• Improves 8 kHz and 16 kHz telephony and noisy-environment accuracy.\n• Supports a 1,000-term custom vocabulary.\n• Includes coverage across 88 languages.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Gemini Transcribe Live 1, a real-time streaming speech-to-text model on the Gemini Live API.\n<b>What it actually does:</b> Streams text transcripts from raw audio input with support for 88 languages, 8 kHz and 16 kHz telephony audio, 1,000 custom vocabulary terms, and multi-turn voice editing for up to 10 minutes.\n<b>What problem it solves:</b> High turn-taking latency and low speech recognition accuracy in noisy conditions or standard telephone line audio.\n<b>How it differs from before:</b> Compared to gemini-3.5-transcribe-live, it offers lower turn-taking latency, better accuracy on noisy/telephony audio, a 1,000-term custom vocabulary, and voice editing capabilities.\n<b>Who benefits:</b> Developers building live audio assistants, customer service telephony bots, and real-time transcription tools.\n<b>Why creators and developers should care:</b> It serves as a drop-in upgrade that immediately enhances streaming voice experiences without requiring major architectural rewrites.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Gemini 3.5 Transcribe Live (<code>gemini-3.5-transcribe-live</code>)\nNew model: Gemini Transcribe Live 1 (<code>gemini-transcribe-live-1</code>)\n<i>How the previous model was chosen: named by the company in the announcement — \"ibe Live 1 on the Gemini Live API as a drop-in upgrade from gemini-3.5-transcribe-live. Delivers lower tur\"</i>\n\n<b>🖼 Multimodal</b> <i>(official specs)</i>\n• Previous: <i>not established</i>\n• New: in: Streaming audio (raw 16-bit PCM, including 8 kHz and 16 kHz) · out: Streaming text transcripts (interim and finalized)\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 131,072 tokens\n• New: 32,768 tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: 65,536 tokens\n• New: 8,192 tokens\n\n<b>⚡ Speed &amp; latency</b> <i>(company statement)</i>\n• Previous: <i>not established</i>\n• New: lower turn-taking latency\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Functions as a drop-in upgrade from gemini-3.5-transcribe-live.\n• Delivers lower turn-taking latency and improved accuracy in telephony and noisy environments.\n<i>(1/2)</i>",
+    "<b>WHAT ACTUALLY IMPROVED:</b>\n• Context window shrinks from 131,072 tokens to 32,768 tokens <i>(official specs, worse)</i>\n• Output limit shrinks from 65,536 tokens to 8,192 tokens <i>(official specs, worse)</i>\n• Gemini Transcribe Live 1 focuses on improving live speech recognition in difficult conditions like noisy backgrounds and 8 kHz or 16 kHz phone calls. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• Turn-taking latency has been reduced, and sessions can now leverage a 1,000-word custom vocabulary across 88 supported languages. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• Multi-turn voice editing allows users to modify live transcripts interactively across sessions lasting up to 10 minutes. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Tool use &amp; agents, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n• Model information / API page: <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n\n<b>WHY THIS MATTERS:</b>\nFor developers creating real-time voice agents, this release promises lower turn-taking latency and better accuracy on telephony audio. The inclusion of custom vocabulary and multi-turn voice editing makes live transcription far more adaptable to specialized domains and interactive workflows.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Gemini Transcribe Live 1</i>\n<blockquote expandable><b>A. NEWS: Google Drops Gemini Transcribe Live 1 for Real-Time Audio</b>\n<i>Angle:</i> Coverage of the newly released real-time transcription model on the Gemini Live API and its key upgrades.\n<i>Why it's interesting:</i> Developers building voice agents need to know about drop-in upgrades that reduce latency and boost telephony transcription accuracy.\n<i>Research or testing needed:</i> Check API pricing, rate limits, and documentation for the Live transcription guide.\n\n<b>B. EDUCATION: How to Use Custom Vocabularies and Voice Editing in Gemini Live API</b>\n<i>Angle:</i> A technical tutorial on setting up Gemini Transcribe Live 1, configuring the 1,000-term vocabulary, and implementing multi-turn voice editing.\n<i>Why it's interesting:</i> Shows developers practically how to adapt the speech model to domain-specific jargon and enable interactive correction.\n<i>Research or testing needed:</i> Test implementation details for the 1,000-term custom vocabulary format and examine how multi-turn voice editing commands are handled.\n\n<b>C. ANALYSIS: Testing Gemini Transcribe Live 1: Telephony Audio and Turn Latency</b>\n<i>Angle:</i> Hands-on benchmark evaluating real-world latency reductions and transcription accuracy on noisy 8 kHz phone calls.\n<i>Why it's interesting:</i> Telephony audio has historically been challenging for speech models; verifying accuracy and latency improvements helps developers decide whether to upgrade.\n<i>Research or testing needed:</i> Run side-by-side audio tests comparing gemini-3.5-transcribe-live and gemini-transcribe-live-1 on 8 kHz audio and noisy recordings.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 2 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-11T07:41:42+00:00",
+    "message_id": 1354,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-transcribe-live-1",
+   "sent_at": "2026-12-11T07:41:42+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-11T07:41:41+00:00",
+     "message_id": 1352,
+     "telegram_date": 1796974901
+    },
+    "1": {
+     "at": "2026-12-11T07:41:42+00:00",
+     "message_id": 1353,
+     "telegram_date": 1796974902
     }
    },
    "status": "SENT",
@@ -10548,6 +11214,34 @@
     },
     "status": "active"
    },
+   "gemini-transcribe-1": {
+    "first_seen": "2026-12-11T07:40:43+00:00",
+    "name": "Gemini Transcribe 1",
+    "sources": [
+     "Gemini API models",
+     "Gemini API model list"
+    ],
+    "specs": {
+     "context_tokens": 1048576,
+     "description": "Gemini Transcribe 1",
+     "max_output_tokens": 262144
+    },
+    "status": "active"
+   },
+   "gemini-transcribe-live-1": {
+    "first_seen": "2026-12-11T07:40:43+00:00",
+    "name": "Gemini Transcribe Live 1",
+    "sources": [
+     "Gemini API models",
+     "Gemini API model list"
+    ],
+    "specs": {
+     "context_tokens": 32768,
+     "description": "Gemini Transcribe Live 1",
+     "max_output_tokens": 8192
+    },
+    "status": "active"
+   },
    "gemma-4-26b-a4b-it": {
     "first_seen": "2026-11-16T22:18:58+00:00",
     "name": "Gemma 4 26B A4B IT",
@@ -11200,7 +11894,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Deprecated. Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort"
+     "description": "Shut down. Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort"
     },
     "status": "deprecated"
    },
@@ -11233,7 +11927,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Deprecated. Strong intelligence for cost sensitive, low latency, high volume workloads"
+     "description": "Shut down. Strong intelligence for cost sensitive, low latency, high volume workloads"
     },
     "status": "deprecated"
    },
@@ -11244,7 +11938,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Deprecated. Fastest, most cost-efficient version of GPT-5"
+     "description": "Shut down. Fastest, most cost-efficient version of GPT-5"
     },
     "status": "deprecated"
    },
@@ -11255,7 +11949,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Deprecated. Version of GPT-5 that produces smarter and more precise responses"
+     "description": "Shut down. Version of GPT-5 that produces smarter and more precise responses"
     },
     "status": "deprecated"
    },
@@ -12179,7 +12873,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Deprecated. Reasoning model for complex tasks, succeeded by GPT-5"
+     "description": "Shut down. Reasoning model for complex tasks, succeeded by GPT-5"
     },
     "status": "deprecated"
    },
@@ -12212,7 +12906,7 @@
      "OpenAI model catalog"
     ],
     "specs": {
-     "description": "Deprecated. Version of o3 with more compute for better responses"
+     "description": "Shut down. Version of o3 with more compute for better responses"
     },
     "status": "deprecated"
    },
@@ -13506,6 +14200,7 @@
   "Anthropic news": {
    "initialized": true,
    "seen": [
+    "f3aeaa0e2754fc81",
     "8f7014774c0b612e",
     "aedf24f613811afa",
     "a1658c10303bb081",
@@ -13540,6 +14235,9 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "fdee4d000abe758d",
+    "e7772ba5799e5b92",
+    "44078e035164c2ee",
     "84957caf9e3ef4dc",
     "665d49a82a6745e9",
     "7fb1eb73ca8d9910",
@@ -14440,6 +15138,14 @@
      "h": "e23defe5d24d",
      "status": "active"
     },
+    "gemini-transcribe-1": {
+     "h": "834724ec3a43",
+     "status": "active"
+    },
+    "gemini-transcribe-live-1": {
+     "h": "07fc72644ab4",
+     "status": "active"
+    },
     "gemma-4-26b-a4b-it": {
      "h": "445391490e1d",
      "status": "active"
@@ -14570,7 +15276,7 @@
      "status": "preview"
     },
     "gemini-3.5-transcribe": {
-     "h": "dd2103b01421",
+     "h": "08da39108583",
      "status": "active"
     },
     "gemini-3.5-transcribe-live": {
@@ -14669,6 +15375,14 @@
      "h": "6093bb863b65",
      "status": "active"
     },
+    "gemini-transcribe-1": {
+     "h": "0dffb824d42c",
+     "status": "active"
+    },
+    "gemini-transcribe-live-1": {
+     "h": "37e369a56505",
+     "status": "active"
+    },
     "genie-4": {
      "h": "9bcf9230953a",
      "status": "active"
@@ -14678,6 +15392,10 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "bc1359749d6b21a1",
+    "48950d64c8f1a696",
+    "1a05b8c741307230",
+    "6b2b071a12daadfa",
     "5360ea41ee54d12f",
     "3718d087ac7daf76",
     "4e13b0b177e7ab2b",
@@ -15113,6 +15831,7 @@
   "Google DeepMind blog": {
    "initialized": true,
    "seen": [
+    "d6ccfa7957bdead9",
     "9fbb4c04e4dfcd0f",
     "e3da2f20a54e8e85",
     "7288d660e4f5d962",
@@ -15227,6 +15946,7 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "78f1e64f79296b15",
     "3e25bec98490f0da",
     "23c75d7a82a8793a",
     "96037ee787891e05",
@@ -15275,6 +15995,9 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "488e0917c4e99e6f",
+    "7d00cf7d380b48a0",
+    "153cbec051fc6e51",
     "8b63d2e711cecb22",
     "78a1306a80196a0d",
     "4f3f6c1e684e8347",
@@ -15796,7 +16519,7 @@
      "status": "deprecated"
     },
     "gpt-5": {
-     "h": "83af196a20d6",
+     "h": "16006cdaac8a",
      "status": "deprecated"
     },
     "gpt-5-chat-latest": {
@@ -15808,15 +16531,15 @@
      "status": "deprecated"
     },
     "gpt-5-mini": {
-     "h": "dd6336e3e805",
+     "h": "9c530a902e6e",
      "status": "deprecated"
     },
     "gpt-5-nano": {
-     "h": "2e4bd4a1a800",
+     "h": "408e6109cf22",
      "status": "deprecated"
     },
     "gpt-5-pro": {
-     "h": "c45848ea117c",
+     "h": "b96eccc041a8",
      "status": "deprecated"
     },
     "gpt-5.1": {
@@ -16060,7 +16783,7 @@
      "status": "deprecated"
     },
     "o3": {
-     "h": "5576220d2c2a",
+     "h": "06b37de1c320",
      "status": "deprecated"
     },
     "o3-deep-research": {
@@ -16072,7 +16795,7 @@
      "status": "deprecated"
     },
     "o3-pro": {
-     "h": "bd74bf3deb75",
+     "h": "e6ee2713da65",
      "status": "deprecated"
     },
     "o4-mini": {
@@ -16124,6 +16847,9 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "5bec448482bdc2bc",
+    "c0eb7a214de30f73",
+    "bfba7765b567fd0b",
     "10f2ca6440b0144b",
     "7b9f9debf1252707",
     "b5269906995c775f",
