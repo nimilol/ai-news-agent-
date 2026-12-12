@@ -660,12 +660,6 @@
    "priority": "P3",
    "title": "Is Grok responsible for smog and acid rain? - GovTech"
   },
-  "title:across benchmark claims claude code coding complex sabotage tests workflows": {
-   "at": "2026-11-28T20:03:45+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Benchmark tests Claude Code sabotage claims across complex coding workflows"
-  },
   "title:activist al deepfakes elon hijab jazeera musk muslim over removing sues xai": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -786,12 +780,6 @@
    "priority": "P1",
    "title": "Tech giants and government agencies urge post-quantum cryptography migration"
   },
-  "title:agent ai effectiveness institute monitors questions security study uk": {
-   "at": "2026-11-28T20:03:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "UK AI Security Institute study questions effectiveness of AI agent monitors"
-  },
   "title:agent autonomous freehand harness microsoft release researchers": {
    "at": "2026-12-05T20:29:09+00:00",
    "channel": "digest",
@@ -887,12 +875,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic pauses some AI work and warns its technology has gotten riskier - The Washington Post"
-  },
-  "title:ai anthropic metr orders parliament release report safety uk unredacted": {
-   "at": "2026-11-28T20:03:45+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "UK Parliament orders Anthropic to release unredacted METR AI safety report"
   },
   "title:ai anthropic metr parliament refuses report safety uk unredacted": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -1410,12 +1392,6 @@
    "priority": "P3",
    "title": "Grok Bot Can Now Help With Whatever You Point at on Your Mac - TeslaNorth.com"
   },
-  "title:bot citing constraints defends grok gross limits margin musk negative rate": {
-   "at": "2026-11-28T20:03:45+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Musk defends Grok Bot rate limits citing negative gross margin constraints"
-  },
   "title:bot collaborative google grok meet projects recognition tests": {
    "at": "2026-12-11T15:07:27+00:00",
    "channel": "digest",
@@ -1601,12 +1577,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Mistral Cloud serves Z.ai's GLM-5.4 with regional compliance endpoints"
-  },
-  "title:consistency deepmind everyday exam fail frontier models repeated shows tasks": {
-   "at": "2026-11-28T20:03:45+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "DeepMind exam shows frontier models fail consistency on repeated everyday tasks"
   },
   "title:coordinated critical response scaling vulnerabilities": {
    "at": "2026-12-08T22:34:11+00:00",
@@ -2073,11 +2043,6 @@
    "channel": "discovery",
    "title": "alexgaoth/awesome-reverse-engineered"
   },
-  "url:https://github.com/alexturkey/dubworld": {
-   "at": "2026-11-28T17:43:01+00:00",
-   "channel": "discovery",
-   "title": "alexturkey/dubworld"
-  },
   "url:https://github.com/alibaba/spring-ai-alibaba": {
    "at": "2026-11-29T07:50:46+00:00",
    "channel": "discovery",
@@ -2177,11 +2142,6 @@
    "channel": "discovery",
    "title": "BitterSecurity/Decepticon"
   },
-  "url:https://github.com/bjarneo/shoulder": {
-   "at": "2026-11-28T17:43:01+00:00",
-   "channel": "discovery",
-   "title": "bjarneo/shoulder"
-  },
   "url:https://github.com/blueandhack/keepmum": {
    "at": "2026-11-30T00:38:18+00:00",
    "channel": "discovery",
@@ -2261,6 +2221,11 @@
    "at": "2026-12-01T06:03:11+00:00",
    "channel": "discovery",
    "title": "CoWork-OS/CoWork-OS"
+  },
+  "url:https://github.com/crestalnetwork/intentkit": {
+   "at": "2026-12-12T22:34:56+00:00",
+   "channel": "discovery",
+   "title": "crestalnetwork/intentkit"
   },
   "url:https://github.com/crosspaste/crosspaste-desktop": {
    "at": "2026-12-05T18:18:36+00:00",
@@ -2382,11 +2347,6 @@
    "channel": "discovery",
    "title": "ethanplusai/sellbird"
   },
-  "url:https://github.com/eust-w/open-robotics-plugin": {
-   "at": "2026-11-28T17:43:01+00:00",
-   "channel": "discovery",
-   "title": "eust-w/open-robotics-plugin"
-  },
   "url:https://github.com/evaleval/every_eval_ever": {
    "at": "2026-12-10T03:29:44+00:00",
    "channel": "discovery",
@@ -2432,10 +2392,10 @@
    "channel": "discovery",
    "title": "FrigadeHQ/yogurt"
   },
-  "url:https://github.com/gianlucabave/murmury": {
-   "at": "2026-11-28T17:43:01+00:00",
+  "url:https://github.com/gethrbr/harbor": {
+   "at": "2026-12-12T22:34:56+00:00",
    "channel": "discovery",
-   "title": "GianlucaBave/murmury"
+   "title": "gethrbr/harbor"
   },
   "url:https://github.com/goodnight000/api-anything": {
    "at": "2026-12-06T00:23:36+00:00",
@@ -2492,6 +2452,11 @@
    "channel": "discovery",
    "title": "HimanshuMohanty-Git24/gitaviswa"
   },
+  "url:https://github.com/hkuds/nanobot": {
+   "at": "2026-12-12T22:34:56+00:00",
+   "channel": "discovery",
+   "title": "HKUDS/nanobot"
+  },
   "url:https://github.com/hmmhmmhm/daiso-mcp": {
    "at": "2026-12-05T18:18:36+00:00",
    "channel": "discovery",
@@ -2521,11 +2486,6 @@
    "at": "2026-12-06T00:23:36+00:00",
    "channel": "discovery",
    "title": "infinitary-labs/infinitary-apps"
-  },
-  "url:https://github.com/jackson-cmd/risk-aware-trading-agents": {
-   "at": "2026-11-28T17:43:01+00:00",
-   "channel": "discovery",
-   "title": "jackson-cmd/risk-aware-trading-agents"
   },
   "url:https://github.com/jackulau/coding.sh": {
    "at": "2026-12-08T23:42:46+00:00",
@@ -2591,6 +2551,11 @@
    "at": "2026-11-29T18:04:53+00:00",
    "channel": "discovery",
    "title": "KaelLee335/enterprise-support-agent-v2"
+  },
+  "url:https://github.com/kdd0419/work-manualizer": {
+   "at": "2026-12-12T22:34:56+00:00",
+   "channel": "discovery",
+   "title": "kdd0419/work-manualizer"
   },
   "url:https://github.com/keanu77/htmlpptskill": {
    "at": "2026-11-29T18:04:53+00:00",
@@ -2691,11 +2656,6 @@
    "at": "2026-12-10T18:47:23+00:00",
    "channel": "discovery",
    "title": "meka-im/google-trends-for-agent"
-  },
-  "url:https://github.com/microsoft/hybrid-computer-use": {
-   "at": "2026-11-28T17:43:01+00:00",
-   "channel": "discovery",
-   "title": "microsoft/Hybrid-Computer-Use"
   },
   "url:https://github.com/minglink/dsh-workflows": {
    "at": "2026-12-05T08:13:58+00:00",
@@ -2823,6 +2783,11 @@
    "priority": "P1",
    "title": "OpenAI claims internal model disproved smooth 4D Poincaré conjecture"
   },
+  "url:https://github.com/openai/mcpfs": {
+   "at": "2026-12-12T22:34:56+00:00",
+   "channel": "discovery",
+   "title": "openai/mcpfs"
+  },
   "url:https://github.com/openwong2kim/wmux": {
    "at": "2026-12-06T00:23:36+00:00",
    "channel": "discovery",
@@ -2918,6 +2883,11 @@
    "channel": "discovery",
    "title": "ruvnet/ruflo"
   },
+  "url:https://github.com/sailry/sailry-harness": {
+   "at": "2026-12-12T22:34:56+00:00",
+   "channel": "discovery",
+   "title": "sailry/sailry-harness"
+  },
   "url:https://github.com/scarletkc/seiso": {
    "at": "2026-11-28T23:53:39+00:00",
    "channel": "discovery",
@@ -2987,11 +2957,6 @@
    "at": "2026-12-07T00:30:44+00:00",
    "channel": "discovery",
    "title": "starlinghq/starling"
-  },
-  "url:https://github.com/stoyan-stoyanov/wavefunction": {
-   "at": "2026-11-28T17:43:01+00:00",
-   "channel": "discovery",
-   "title": "stoyan-stoyanov/wavefunction"
   },
   "url:https://github.com/sybil-solutions/skill-distill": {
    "at": "2026-11-30T00:38:18+00:00",
@@ -3063,6 +3028,11 @@
    "channel": "discovery",
    "title": "wainmann/agent-manager"
   },
+  "url:https://github.com/weave-os/router": {
+   "at": "2026-12-12T22:34:56+00:00",
+   "channel": "discovery",
+   "title": "weave-os/router"
+  },
   "url:https://github.com/weftcut/weftcut": {
    "at": "2026-11-29T18:04:53+00:00",
    "channel": "discovery",
@@ -3072,6 +3042,11 @@
    "at": "2026-12-01T06:03:11+00:00",
    "channel": "discovery",
    "title": "WenyuChiou/awesome-agentic-ai-zh"
+  },
+  "url:https://github.com/whitebr1ck/agy-powertools": {
+   "at": "2026-12-12T22:34:56+00:00",
+   "channel": "discovery",
+   "title": "WhiteBr1ck/agy-powertools"
   },
   "url:https://github.com/withqwerty/football-docs": {
    "at": "2026-12-10T03:29:44+00:00",
@@ -3107,11 +3082,6 @@
    "at": "2026-12-04T04:42:13+00:00",
    "channel": "discovery",
    "title": "yanstd888/humanizer-lint"
-  },
-  "url:https://github.com/yijiejiang/kaogong-school": {
-   "at": "2026-11-28T17:43:01+00:00",
-   "channel": "discovery",
-   "title": "yijiejiang/kaogong-school"
   },
   "url:https://github.com/yologdev/yoagent": {
    "at": "2026-12-04T22:41:55+00:00",
@@ -4079,12 +4049,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic publishes theoretical study on lattice cryptography"
-  },
-  "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxnev9qywxmn05onfcztkdlc1dqrvhznkl6ou9lwugttnpjb0o4s2c5tvjbajrvy21kzv9qyu5wws1qmldnltz0au9saglttvc0v0jxddbhre5em1l5qklasxhyc25wmlpzbe5wc2nsvm1udknnohdvz2nna1limvvxmmtnodixeu5wmwlectzmchroahzfzk9smhc3rvjybtgzvg1it01rrezkqm0wbxlb": {
-   "at": "2026-11-28T20:03:45+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Musk defends Grok Bot rate limits citing negative gross margin constraints"
   },
   "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxpnwduq0lnrjfhznhst1pozjnxuwrlsgz5ttfpoxliluhree1crmtws2vdrvdjdnfrovvlulrfq0hmec1idfe5nw9qn3b0cxj0c1lfexj1wkpxmdiws0jiatdpmgnxywtfetrsszfmmvrem2vjsxdmetmtyly4ze1qs1vcafv2z3pgtfzxnkdqtdllt1psqw10luvua3ndyti0mvfpu3vpahhznfl0qmxv": {
    "at": "2026-12-03T07:20:34+00:00",
@@ -5058,23 +5022,11 @@
    "priority": "P1",
    "title": "Tech giants and government agencies urge post-quantum cryptography migration"
   },
-  "url:https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs": {
-   "at": "2026-11-28T20:03:45+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "DeepMind exam shows frontier models fail consistency on repeated everyday tasks"
-  },
   "url:https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings": {
    "at": "2026-12-04T20:50:47+00:00",
    "channel": "digest",
    "priority": "P1",
    "title": "Confidential Anthropic and OpenAI research prompts post-quantum encryption urgency"
-  },
-  "url:https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check": {
-   "at": "2026-11-28T20:03:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "UK AI Security Institute study questions effectiveness of AI agent monitors"
   },
   "url:https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -5123,12 +5075,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Microsoft researchers release Freehand autonomous agent harness"
-  },
-  "url:https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence": {
-   "at": "2026-11-28T20:03:45+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "UK Parliament orders Anthropic to release unredacted METR AI safety report"
   },
   "url:https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption": {
    "at": "2026-12-08T02:00:00+00:00",
@@ -5273,12 +5219,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Grok Bot Adds Apple Health Connection on iPhone - Wisevoter"
-  },
-  "url:https://xinyadu.github.io/blog/claude-code-sabotage.html": {
-   "at": "2026-11-28T20:03:45+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Benchmark tests Claude Code sabotage claims across complex coding workflows"
   },
   "url:https://yahoo.com/news/us/article/using-muse-chatgpts-dots-or-grok-bot-on-cyber-monday-how-to-let-an-ai-agent-shop-without-getting-burned-173553106.html": {
    "at": "2026-11-29T20:36:37+00:00",
