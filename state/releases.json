@@ -1,6 +1,27 @@
 {
  "changes": [
   {
+   "at": "2026-12-12T01:46:09+00:00",
+   "category": "PRODUCT_OR_FEATURE_ANNOUNCEMENT",
+   "company": "openai",
+   "model": "GPT-6 Cyber",
+   "sources": [
+    "OpenAI news"
+   ],
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+  },
+  {
+   "at": "2026-12-12T01:46:09+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "alibaba",
+   "model": "qwen-audio-3.0-asr-flash-streaming",
+   "sources": [
+    "Alibaba Cloud Model Studio new models",
+    "Alibaba Cloud Model Studio new models"
+   ],
+   "title": "qwen-audio-3.0-asr-flash-streaming: details changed on Alibaba Cloud Model Studio new models"
+  },
+  {
    "at": "2026-12-11T07:41:39+00:00",
    "category": "DOCUMENTATION_OR_PRICING_CHANGE",
    "company": "google",
@@ -496,7 +517,9 @@
    "title": "GPT-6 Astra: details changed on OpenAI model catalog"
   }
  ],
- "failures": {},
+ "failures": {
+  "Google Gemini blog": 1
+ },
  "health": {},
  "history": {
   "alibaba:glm-5-2": {
@@ -2369,9 +2392,9 @@
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "google:gemini-4": {
-   "announcement_date": "2026-12-09",
+   "announcement_date": "2026-12-11",
    "availability_date": null,
-   "availability_status": "pilot",
+   "availability_status": "Not stated in the official sources",
    "classification": "NEW_MODEL_RELEASE",
    "company": "google",
    "comparison_summary": "compared with Gemini 3.8 Flash",
@@ -2379,31 +2402,21 @@
     "attempts": 1,
     "last_error": null,
     "message_ids": [
-     1321
+     1376
     ],
-    "notification": "google:gemini-4|review|a5df0bba66",
-    "sent_at": "2026-12-09T23:32:48+00:00",
+    "notification": "google:gemini-4|review|8f34c0ba9d",
+    "sent_at": "2026-12-12T01:46:14+00:00",
     "status": "SENT"
    },
    "details": {
     "ai_model": "gemini/gemini-flash-latest",
-    "api_access": "Inside an eligible coding agent's settings, connect personal Google AI Ultra plan or connect a Gemini API key",
+    "api_access": "Not stated in the official sources",
     "benchmarks": [],
     "claims": [
      {
-      "quote": "Gemini 4 Carbon: Our most capable reasoning model for the hardest long-horizon projects, deep debugging, and complex research.",
+      "quote": "prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x).",
       "source": 1,
-      "text": "Gemini 4 Carbon is Google's most capable reasoning model for hard long-horizon projects, debugging, and complex research."
-     },
-     {
-      "quote": "Gemini 4 Neon: Deep reasoning with fast end-to-end completion across software engineering, knowledge work, and science.",
-      "source": 1,
-      "text": "Gemini 4 Neon provides deep reasoning with fast end-to-end completion across software engineering, knowledge work, and science."
-     },
-     {
-      "quote": "Gemini 4 Hydrogen: Speed and efficiency for everyday interactive coding and agentic workflows.",
-      "source": 1,
-      "text": "Gemini 4 Hydrogen offers speed and efficiency for everyday interactive coding and agentic workflows."
+      "text": "Prompt caching becomes more predictable."
      }
     ],
     "comparison": {
@@ -2433,14 +2446,14 @@
      }
     },
     "explain": {
-     "care": "It lets developers harness Gemini 4's reasoning and coding capabilities directly in third-party tooling at no extra platform fee from Google.",
-     "different": "It provides dedicated third-party allowance limits officially supported without reusing Antigravity logins or unapproved plugins.",
-     "does": "Connects a personal Google AI Ultra plan to eligible tools to grant inference-only access to Gemini 4 models with a separate monthly allowance.",
-     "introduced": "A 30-day pilot allowing Google AI Ultra subscribers to use Gemini 4 models inside eligible third-party coding agents.",
-     "problem": "Previously, subscribers could not use their personal Ultra tier allowance directly inside external third-party coding tools without impacting existing usage limits or using paid API keys.",
-     "who": "Individual Google AI Ultra subscribers and family plan managers developing in supported coding agents like Amp, OpenCode, and Pi."
+     "care": "Prompt caching adjustments directly affect operational costs and API budget planning for cached context.",
+     "different": "Establishes a 1.25x base input rate for writes and a default minimum 5-minute TTL.",
+     "does": "Sets cache write pricing to 1.25x the base input rate while applying a default minimum 5-minute TTL with a 95% read discount.",
+     "introduced": "Prompt caching updates and pricing changes for Gemini 4 models.",
+     "problem": "Unpredictability in prompt caching behavior.",
+     "who": "Developers and organizations running Gemini 4 models via the Gemini API."
     },
-    "flagship": true,
+    "flagship": false,
     "improved": [],
     "previous_specs": {
      "context_tokens": 1048576,
@@ -2464,8 +2477,8 @@
     },
     "unchanged": [],
     "whats_new": [
-     "Google AI Ultra subscribers get a dedicated monthly allowance to use Gemini 4 models directly in third-party coding agents.",
-     "The integration unlocks access to Gemini 4 Neon, Carbon, and Hydrogen, alongside Gemini 3.5 Flash-Lite."
+     "Cache writes on all Gemini 4 models will cost 1.25x the base input rate.",
+     "Prompt caching introduces a default minimum 5-minute TTL for a 95% read discount."
     ]
    },
    "duplicates": 0,
@@ -2489,25 +2502,28 @@
      "at": "2026-12-10T14:36:06+00:00",
      "note": "TestingCatalog (early signal)",
      "type": "signal"
+    },
+    {
+     "at": "2026-12-12T01:46:09+00:00",
+     "note": "REQUIRES_MANUAL_REVIEW → REQUIRES_MANUAL_REVIEW",
+     "type": "updated"
     }
    ],
    "fingerprints": [
-    "632ea6d40b1d4490",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-    "https://testingcatalog.com/google-brings-ai-ultra-plans-to-third-party-coding-agents"
+    "ad375daa4e99a529"
    ],
    "first_detected": "2026-12-03T19:42:51+00:00",
    "id": "google:gemini-4",
-   "last_updated": "2026-12-10T14:36:06+00:00",
+   "last_updated": "2026-12-12T01:46:14+00:00",
    "model_ids": [
     "Gemini 4"
    ],
    "model_name": "Gemini 4",
    "official_sources": [
     {
-     "kind": "announcement",
-     "source": "Google Gemini blog",
-     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
     }
    ],
    "previous_model": {
@@ -2516,7 +2532,7 @@
     "name": "Gemini 3.8 Flash"
    },
    "priority": "P1",
-   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "google:gemini-4-carbon": {
@@ -4476,7 +4492,7 @@
    "verification": "UNCONFIRMED"
   },
   "openai:gpt-6": {
-   "announcement_date": "2026-12-08",
+   "announcement_date": "2026-12-11",
    "availability_date": null,
    "availability_status": "Not stated in the official sources",
    "classification": "NEW_MODEL_RELEASE",
@@ -4486,21 +4502,26 @@
     "attempts": 1,
     "last_error": null,
     "message_ids": [
-     1292
+     1371
     ],
-    "notification": "openai:gpt-6|review|afce39a438",
-    "sent_at": "2026-12-08T22:33:57+00:00",
+    "notification": "openai:gpt-6|review|5859bcede1",
+    "sent_at": "2026-12-12T01:46:10+00:00",
     "status": "SENT"
    },
    "details": {
     "ai_model": "gemini/gemini-flash-latest",
-    "api_access": "Not stated in the official sources",
+    "api_access": "Codex SDK orchestration",
     "benchmarks": [],
     "claims": [
      {
-      "quote": "Our goal is to help users get to done, even with very complex, long-range work that may take hours and days",
+      "quote": "Between those two gates, we actually have an extremely low false positive rate",
       "source": 1,
-      "text": "The models assist with complex, long-range tasks taking hours and days."
+      "text": "The validation gates maintain an extremely low false positive rate."
+     },
+     {
+      "quote": "GPT‑6 Cyber helps us prioritize the vulnerabilities that matter most and identify where we can strengthen Firefox’s layered defenses",
+      "source": 1,
+      "text": "GPT-6 Cyber aids in prioritizing critical vulnerabilities and strengthening layered defenses."
      }
     ],
     "comparison": {
@@ -4536,12 +4557,11 @@
      }
     },
     "explain": {
-     "care": "It demonstrates how emerging frontier model tiers are integrated into real-world agent platforms to automate end-to-end knowledge and engineering workflows.",
-     "different": "Offers variants tailored for specific demands alongside an ultrafast mode for performance-critical workflows.",
-     "does": "Coordinates across tasks ranging from writing software to creating documents over long operational horizons.",
-     "introduced": "GPT-6 models including GPT-6 Astra, GPT-6 Sol, and GPT-6.1 Sol referenced within Perplexity's Computer platform.",
-     "problem": "Handling very complex, long-range work that takes hours or days to complete.",
-     "who": "Enterprise knowledge workers, software engineers, and domain specialists in finance and legal."
+     "care": "It illustrates how an agentic workflow can achieve low false-positive rates by forcing model outputs to pass deterministic sandbox execution tests.",
+     "does": "It inspects codebases, formulates vulnerability theories, tests them using fuzzing tools in virtual machines, and produces reproducible crashing test cases with suggested patches.",
+     "introduced": "OpenAI showcased a customer story highlighting GPT-6 Cyber in an agentic vulnerability-hunting pipeline.",
+     "problem": "Finding hidden vulnerabilities in heavily hardened, complex codebases and prioritizing low-profile bugs that might bypass existing defenses.",
+     "who": "Software security teams, browser maintainers, and organizations managing large, complex codebases."
     },
     "flagship": true,
     "improved": [],
@@ -4569,8 +4589,9 @@
     },
     "unchanged": [],
     "whats_new": [
-     "GPT-6 Astra and GPT-6 Sol enable users to complete long-horizon work.",
-     "An ultrafast mode is available to improve user performance in intensive workflows."
+     "Mozilla deployed an agentic workflow using GPT-6 Cyber that discovered 146 bugs in Firefox, including 17 high-severity issues.",
+     "GPT-6 Cyber bypassed existing security protections to reveal that low-risk vulnerabilities were actually high-severity.",
+     "GPT-6 Cyber is used to conduct variant scans across codebases searching for patterns linked to known bugs."
     ]
    },
    "duplicates": 0,
@@ -4604,24 +4625,29 @@
      "at": "2026-12-08T22:29:24+00:00",
      "note": "REQUIRES_MANUAL_REVIEW → REQUIRES_MANUAL_REVIEW",
      "type": "updated"
+    },
+    {
+     "at": "2026-12-12T01:40:33+00:00",
+     "note": "REQUIRES_MANUAL_REVIEW → REQUIRES_MANUAL_REVIEW",
+     "type": "updated"
     }
    ],
    "fingerprints": [
-    "234567af8e486413",
-    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    "99f8661c28771bce",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security"
    ],
    "first_detected": "2026-11-17T23:04:02+00:00",
    "id": "openai:gpt-6",
-   "last_updated": "2026-12-08T22:33:57+00:00",
+   "last_updated": "2026-12-12T01:46:10+00:00",
    "model_ids": [
     "GPT-6"
    ],
-   "model_name": "GPT-6",
+   "model_name": "GPT-6 Cyber",
    "official_sources": [
     {
      "kind": "announcement",
      "source": "OpenAI news",
-     "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     }
    ],
    "previous_model": {
@@ -4630,7 +4656,7 @@
     "name": "GPT-5.5"
    },
    "priority": "P1",
-   "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare": {
@@ -4819,6 +4845,155 @@
    "source_url": "https://developers.openai.com/api/docs/changelog.md",
    "verification": "OFFICIAL_CONFIRMED"
   },
+  "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare": {
+   "announcement_date": "2026-12-11",
+   "availability_date": "2026-12-11",
+   "availability_status": "available",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "openai",
+   "comparison_summary": "compared with GPT-6.2 Astra",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1375
+    ],
+    "notification": "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare|review|541ffaf53a",
+    "sent_at": "2026-12-12T01:46:13+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-lite-latest",
+    "api_access": "Responses API",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "When these models use web search, they search a dedicated index of medical sources.",
+      "source": 1,
+      "text": "When these models use web search, they search a dedicated index of medical sources."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "1.05M tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "in: text, image · out: text",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "128K tokens",
+      "quote": ""
+     },
+     "pricing": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "$8 input / $40 output per 1M tokens",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "introduced": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare, a new GPT model from OpenAI."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 1050000,
+     "description": "A reasoning model for coding, computer use, and document editing.",
+     "input_modalities": "text, image",
+     "input_price": 8.0,
+     "knowledge_cutoff": "May 18, 2026",
+     "max_output_tokens": 128000,
+     "output_modalities": "text",
+     "output_price": 40.0
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: OpenAI API changelog (changelog)",
+     "the AI reading found the official text describes an existing model: Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API."
+    ],
+    "regressed": [],
+    "specs": {
+     "gpt-6-luna-healthcare": {
+      "name": null,
+      "specs": {},
+      "status": null
+     },
+     "gpt-6.1-terra-healthcare": {
+      "name": null,
+      "specs": {},
+      "status": null
+     },
+     "gpt-6.3-astra-healthcare": {
+      "name": null,
+      "specs": {},
+      "status": null
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-12T01:45:23+00:00",
+     "note": "not seen in any official catalog before; introduced by: OpenAI API changelog (changelog); the AI reading found the official text describes an existing model: Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API.",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "bde8cfd182a81c3e"
+   ],
+   "first_detected": "2026-12-12T01:45:23+00:00",
+   "id": "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare",
+   "last_updated": "2026-12-12T01:46:13+00:00",
+   "model_ids": [
+    "gpt-6.3-astra-healthcare",
+    "gpt-6.1-terra-healthcare",
+    "gpt-6-luna-healthcare"
+   ],
+   "model_name": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare",
+   "official_sources": [
+    {
+     "kind": "changelog",
+     "source": "OpenAI API changelog",
+     "url": "https://developers.openai.com/api/docs/changelog.md"
+    },
+    {
+     "kind": "changelog",
+     "source": "OpenAI API changelog",
+     "url": "https://developers.openai.com/api/docs/changelog.md"
+    },
+    {
+     "kind": "changelog",
+     "source": "OpenAI API changelog",
+     "url": "https://developers.openai.com/api/docs/changelog.md"
+    }
+   ],
+   "previous_model": {
+    "id": "gpt-6.2-astra",
+    "method": "model lineage: same family, previous version (different tier, lower confidence)",
+    "name": "GPT-6.2 Astra"
+   },
+   "priority": "P1",
+   "source_url": "https://developers.openai.com/api/docs/changelog.md",
+   "verification": "REQUIRES_MANUAL_REVIEW"
+  },
   "openai:gpt-6-1-terra@MODEL_AVAILABILITY:2026-11": {
    "announcement_date": "2026-11-17",
    "availability_date": null,
@@ -4996,7 +5171,7 @@
      "Background completion windows of two or eight hours offer up to 40% lower token rates in the Responses API public beta."
     ]
    },
-   "duplicates": 5,
+   "duplicates": 6,
    "events": [
     {
      "at": "2026-11-17T23:01:21+00:00",
@@ -5027,6 +5202,11 @@
      "at": "2026-12-07T01:21:01+00:00",
      "note": "TestingCatalog (early signal)",
      "type": "duplicate"
+    },
+    {
+     "at": "2026-12-12T01:46:09+00:00",
+     "note": "OpenAI model catalog",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -5038,7 +5218,7 @@
    ],
    "first_detected": "2026-11-17T23:01:21+00:00",
    "id": "openai:gpt-6-2+gpt-6-2-astra",
-   "last_updated": "2026-12-07T01:21:01+00:00",
+   "last_updated": "2026-12-12T01:46:09+00:00",
    "model_ids": [
     "GPT-6.2",
     "gpt-6.2-astra"
@@ -5472,15 +5652,22 @@
      "at": "2026-12-10T14:36:06+00:00",
      "note": "TestingCatalog (early signal)",
      "type": "signal"
+    },
+    {
+     "at": "2026-12-12T01:46:09+00:00",
+     "note": "TestingCatalog (early signal); TestingCatalog (early signal)",
+     "type": "signal"
     }
    ],
    "fingerprints": [
+    "https://testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt",
+    "https://testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode",
     "https://testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option",
     "https://testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra"
    ],
    "first_detected": "2026-12-07T01:21:01+00:00",
    "id": "openai:gpt-6-3",
-   "last_updated": "2026-12-10T14:36:06+00:00",
+   "last_updated": "2026-12-12T01:46:09+00:00",
    "model_ids": [
     "GPT-6.3"
    ],
@@ -5497,25 +5684,114 @@
    "verification": "UNCONFIRMED"
   },
   "openai:gpt-6-3-astra": {
-   "announcement_date": null,
-   "availability_date": null,
-   "availability_status": null,
-   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "announcement_date": "2026-12-11",
+   "availability_date": "2026-12-11",
+   "availability_status": "available",
+   "classification": "NEW_MODEL_RELEASE",
    "company": "openai",
-   "comparison_summary": "OpenAI preps GPT-6.3 Astra with persistent reasoning option",
+   "comparison_summary": "compared with GPT-6.2",
    "delivery": {
-    "attempts": 0,
+    "attempts": 1,
     "last_error": null,
-    "message_ids": [],
-    "notification": null,
-    "sent_at": null,
-    "status": "NOT_SENT"
+    "message_ids": [
+     1372,
+     1373
+    ],
+    "notification": "openai:gpt-6-3-astra|release|f43863e8ea",
+    "receipt": {
+     "at": "2026-12-12T01:46:12+00:00",
+     "message_id": 1374,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-12T01:46:11+00:00",
+    "status": "SENT"
    },
    "details": {
-    "reasons": [
-     "only third-party sources so far: TestingCatalog (early signal)"
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Responses API and Chat Completions",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "Our flagship model for your hardest projects",
+      "source": 4,
+      "text": "Flagship model for hardest projects."
+     },
+     {
+      "quote": "available in the Responses API and Chat Completions for complex coding, visual design, and research.",
+      "source": 1,
+      "text": "Suited for complex coding, visual design, and research."
+     }
     ],
-    "text": "GPT-6.3 Astra entries with a new persistent reasoning option appeared on OpenAI's Codex enterprise page as staff hint at something big."
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": null,
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "1.05M tokens",
+      "previous": null,
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": "in: text, image, audio · out: text",
+      "previous": null,
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "128K tokens",
+      "previous": null,
+      "quote": ""
+     },
+     "pricing": {
+      "basis": "official specs",
+      "new": "$8 input / $40 output per 1M tokens",
+      "previous": null,
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "Developers can build long-running agents that self-correct over 24-hour execution windows and interact directly with raw audio and video streams.",
+     "different": "It supports direct audio input without preprocessing, autonomous video frame inspection, and 24-hour persistent turns.",
+     "does": "It handles complex coding, visual design, and research, processes audio directly, inspects video segments via the `video_read` tool, and performs persistent reasoning up to 24 hours per turn.",
+     "introduced": "OpenAI introduced GPT-6.3 Astra, available through the Responses API and Chat Completions.",
+     "problem": "It removes the need to transcribe audio before querying sound details and enables models to tackle multi-step problems that take hours of iterative tool usage.",
+     "who": "Developers and researchers building complex coding, multimodal video/audio systems, or autonomous agent workflows."
+    },
+    "flagship": true,
+    "improved": [],
+    "previous_specs": {},
+    "priority": "P0",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: OpenAI API changelog (changelog), OpenAI model catalog (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "gpt-6.3-astra": {
+      "name": "GPT-6.3 Astra",
+      "specs": {
+       "context_tokens": 1050000,
+       "description": "Our flagship model for your hardest projects",
+       "input_modalities": "text, image, audio",
+       "input_price": 8.0,
+       "knowledge_cutoff": "May 18, 2026",
+       "max_output_tokens": 128000,
+       "output_modalities": "text",
+       "output_price": 40.0
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "Direct audio input is supported in the Responses API without requiring prior transcription.",
+     "A video understanding tool allows the model to selectively inspect parts of a video, sample frames, or listen to audio.",
+     "Persistent reasoning is available in beta with up to 24 hours per turn to use tools and iterate."
+    ]
    },
    "duplicates": 0,
    "events": [
@@ -5523,28 +5799,56 @@
      "at": "2026-12-10T14:36:06+00:00",
      "note": "only third-party sources so far: TestingCatalog (early signal)",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-12T01:41:31+00:00",
+     "note": "UNCONFIRMED → OFFICIAL_CONFIRMED",
+     "type": "confirmed"
     }
    ],
    "fingerprints": [
-    "https://testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option"
+    "24800f54d64e6ab6",
+    "a00b25fb15e18b1f",
+    "e1865c3fa47c2abe",
+    "https://developers.openai.com/api/docs/models/all.md#gpt-6.3-astra"
    ],
    "first_detected": "2026-12-10T14:36:06+00:00",
    "id": "openai:gpt-6-3-astra",
-   "last_updated": "2026-12-10T14:36:06+00:00",
+   "last_updated": "2026-12-12T01:46:11+00:00",
    "model_ids": [
-    "GPT-6.3 Astra"
+    "gpt-6.3-astra"
    ],
    "model_name": "GPT-6.3 Astra",
    "official_sources": [
     {
-     "source": "TestingCatalog (early signal)",
-     "url": "https://www.testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option/"
+     "kind": "changelog",
+     "source": "OpenAI API changelog",
+     "url": "https://developers.openai.com/api/docs/changelog.md"
+    },
+    {
+     "kind": "changelog",
+     "source": "OpenAI API changelog",
+     "url": "https://developers.openai.com/api/docs/changelog.md"
+    },
+    {
+     "kind": "changelog",
+     "source": "OpenAI API changelog",
+     "url": "https://developers.openai.com/api/docs/changelog.md"
+    },
+    {
+     "kind": "listed",
+     "source": "OpenAI model catalog",
+     "url": "https://developers.openai.com/api/docs/models/all.md"
     }
    ],
-   "previous_model": null,
-   "priority": "P2",
-   "source_url": "https://www.testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option/",
-   "verification": "UNCONFIRMED"
+   "previous_model": {
+    "id": null,
+    "method": "named by the company in the announcement",
+    "name": "GPT-6.2"
+   },
+   "priority": "P0",
+   "source_url": "https://developers.openai.com/api/docs/changelog.md",
+   "verification": "OFFICIAL_CONFIRMED"
   },
   "openai:gpt-6-astra": {
    "announcement_date": null,
@@ -5930,6 +6234,7 @@
   "openai:gpt-5-6-cyber": "openai:gpt-5-6-cyber",
   "openai:gpt-6": "openai:gpt-6",
   "openai:gpt-6-1-sol-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
+  "openai:gpt-6-1-terra-healthcare": "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare",
   "openai:gpt-6-2": "openai:gpt-6-2+gpt-6-2-astra",
   "openai:gpt-6-2-astra": "openai:gpt-6-2+gpt-6-2-astra",
   "openai:gpt-6-2-astra-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
@@ -5939,8 +6244,10 @@
   "openai:gpt-6-2-sol-pro": "openai:gpt-6-2-sol-pro",
   "openai:gpt-6-3": "openai:gpt-6-3",
   "openai:gpt-6-3-astra": "openai:gpt-6-3-astra",
+  "openai:gpt-6-3-astra-healthcare": "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare",
   "openai:gpt-6-astra": "openai:gpt-6-astra",
   "openai:gpt-6-astra-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
+  "openai:gpt-6-luna-healthcare": "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare",
   "openai:gpt-live-1-1": "openai:gpt-live-1-1",
   "xai:grok-4-8": "xai:grok-4-8"
  },
@@ -6412,6 +6719,36 @@
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
   },
+  "google:gemini-4|review|8f34c0ba9d": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-12T01:46:09+00:00",
+   "id": "google:gemini-4|review|8f34c0ba9d",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-12T01:46:14+00:00 SENT: Telegram confirmed message id(s) [1376]"
+   ],
+   "model_name": "Gemini 4",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: Gemini 4</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 11 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> An official Google source points to Gemini 4 (Gemini 4), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-4",
+   "sent_at": "2026-12-12T01:46:14+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-12T01:46:14+00:00",
+     "message_id": 1376,
+     "telegram_date": 1797039974
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
+  },
   "google:gemini-4|review|a5df0bba66": {
    "attempts": 1,
    "category": "NEW_MODEL_RELEASE",
@@ -6856,6 +7193,36 @@
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
   },
+  "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare|review|541ffaf53a": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-12T01:45:23+00:00",
+   "id": "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare|review|541ffaf53a",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-12T01:46:13+00:00 SENT: Telegram confirmed message id(s) [1375]"
+   ],
+   "model_name": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 11 Dec 2026</i>\n🏢 OpenAI\n<b>What happened:</b> An official OpenAI source points to GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare (gpt-6.3-astra-healthcare, gpt-6.1-terra-healthcare, gpt-6-luna-healthcare), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> not seen in any official catalog before; introduced by: OpenAI API changelog (changelog) · the AI reading found the official text describes an existing model: Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1…\n🔗 <a href=\"https://developers.openai.com/api/docs/changelog.md\">OpenAI API changelog</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare",
+   "sent_at": "2026-12-12T01:46:13+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-12T01:46:13+00:00",
+     "message_id": 1375,
+     "telegram_date": 1797039973
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
+  },
   "openai:gpt-6-1-terra@MODEL_AVAILABILITY:2026-11|update|14b19be9e5": {
    "attempts": 1,
    "category": "MODEL_AVAILABILITY",
@@ -6997,6 +7364,45 @@
    "status": "SENT",
    "verification": "OFFICIAL_UPDATE"
   },
+  "openai:gpt-6-3-astra|release|f43863e8ea": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-12T01:41:31+00:00",
+   "id": "openai:gpt-6-3-astra|release|f43863e8ea",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-12T01:46:11+00:00 SENT: Telegram confirmed message id(s) [1372, 1373]",
+    "2026-12-12T01:46:12+00:00 delivery receipt SENT (message id 1374)"
+   ],
+   "model_name": "GPT-6.3 Astra",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🔴 P0 Critical · flagship</i>\n\n<b>COMPANY:</b>\nOpenAI (GPT)\n\n<b>NEW MODEL:</b>\nGPT-6.3 Astra\n<code>gpt-6.3-astra</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 11 December 2026\n• Availability date: 11 December 2026\n• Model category: New model release\n• Availability status: available\n• API access: Responses API and Chat Completions\n\n<b>WHAT'S NEW:</b>\n• Direct audio input is supported in the Responses API without requiring prior transcription.\n• A video understanding tool allows the model to selectively inspect parts of a video, sample frames, or listen to audio.\n• Persistent reasoning is available in beta with up to 24 hours per turn to use tools and iterate.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> OpenAI introduced GPT-6.3 Astra, available through the Responses API and Chat Completions.\n<b>What it actually does:</b> It handles complex coding, visual design, and research, processes audio directly, inspects video segments via the `video_read` tool, and performs persistent reasoning up to 24 hours per turn.\n<b>What problem it solves:</b> It removes the need to transcribe audio before querying sound details and enables models to tackle multi-step problems that take hours of iterative tool usage.\n<b>How it differs from before:</b> It supports direct audio input without preprocessing, autonomous video frame inspection, and 24-hour persistent turns.\n<b>Who benefits:</b> Developers and researchers building complex coding, multimodal video/audio systems, or autonomous agent workflows.\n<b>Why creators and developers should care:</b> Developers can build long-running agents that self-correct over 24-hour execution windows and interact directly with raw audio and video streams.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: GPT-6.2\nNew model: GPT-6.3 Astra (<code>gpt-6.3-astra</code>)\n<i>How the previous model was chosen: named by the company in the announcement — \"t transcribing the recording first. See how to migrate from GPT-6.2 Astra.\"</i>\n\n<b>🖼 Multimodal</b> <i>(official specs)</i>\n• Previous: <i>not established</i>\n• New: in: text, image, audio · out: text\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: <i>not established</i>\n• New: 1.05M tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: <i>not established</i>\n• New: 128K tokens\n\n<b>💰 API pricing</b> <i>(official specs)</i>\n• Previous: <i>not established</i>\n• New: $8 input / $40 output per 1M tokens\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: <i>not established</i>\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Flagship model for hardest projects.\n• Suited for complex coding, visual design, and research.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• GPT-6.3 Astra adds native audio comprehension to the Responses API without separate transcription steps. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• The model can interactively navigate video by choosing segments to inspect, sampling frames, and listening to audio. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• Persistent reasoning allows long-horizon execution of up to 24 hours per turn to autonomously test tools and self-correct. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Tool use &amp; agents, Speed &amp; latency\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n<i>(1/2)</i>",
+    "<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: <a href=\"https://developers.openai.com/api/docs/changelog.md\">OpenAI API changelog</a>\n• Model information / API page: <a href=\"https://developers.openai.com/api/docs/models/all.md\">OpenAI model catalog</a>\n\n<b>WHY THIS MATTERS:</b>\nGPT-6.3 Astra introduces 24-hour persistent reasoning turns that let autonomous agents iteratively build, test, and correct complex code and research tasks. It also eliminates audio transcription middleware and provides dynamic video frame sampling directly in the API.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: GPT-6.3 Astra</i>\n<blockquote expandable><b>A. NEWS: GPT-6.3 Astra Released: 24-Hour Persistent Reasoning and Direct Audio API</b>\n<i>Angle:</i> Cover the launch of GPT-6.3 Astra in the Responses API and Chat Completions, highlighting persistent reasoning and video inspection.\n<i>Why it's interesting:</i> It shows a major shift toward long-running autonomous agent turns and direct multimodal tool use.\n<i>Research or testing needed:</i> Verify API pricing, rate limits, and latency implications of the 24-hour persistent reasoning beta.\n\n<b>B. EDUCATION: How GPT-6.3 Astra&#x27;s video_read and Direct Audio Work</b>\n<i>Angle:</i> Explain how the model dynamically inspects video frames and queries audio without transcription pipelines.\n<i>Why it's interesting:</i> Developers currently build complex preprocessing pipelines for audio and video that this API simplifies.\n<i>Research or testing needed:</i> Test code examples using `video_read` and direct audio inputs within the Responses API.\n\n<b>C. ANALYSIS: 24-Hour Autonomous Turns: What Persistent Reasoning Changes for AI Agents</b>\n<i>Angle:</i> Analyze the practical implications of giving a model 24 hours per turn to test tools, verify work, and retry approaches.\n<i>Why it's interesting:</i> It shifts AI development from immediate prompt-response exchanges to asynchronous, goal-oriented agent execution.\n<i>Research or testing needed:</i> Design a benchmark task that tests whether the model effectively self-corrects and uses tool retries over extended reasoning periods.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: OpenAI API changelog (changelog), OpenAI model catalog (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 2 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P0",
+   "receipt": {
+    "at": "2026-12-12T01:46:12+00:00",
+    "message_id": 1374,
+    "status": "SENT"
+   },
+   "release_id": "openai:gpt-6-3-astra",
+   "sent_at": "2026-12-12T01:46:11+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-12T01:46:11+00:00",
+     "message_id": 1372,
+     "telegram_date": 1797039970
+    },
+    "1": {
+     "at": "2026-12-12T01:46:11+00:00",
+     "message_id": 1373,
+     "telegram_date": 1797039971
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
   "openai:gpt-6-astra@MAJOR_MODEL_UPGRADE:gpt-6-astra|update|da4b8ffb75": {
    "attempts": 1,
    "category": "MAJOR_MODEL_UPGRADE",
@@ -7059,6 +7465,36 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_UPDATE"
+  },
+  "openai:gpt-6|review|5859bcede1": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-12T01:40:33+00:00",
+   "id": "openai:gpt-6|review|5859bcede1",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-12T01:46:10+00:00 SENT: Telegram confirmed message id(s) [1371]"
+   ],
+   "model_name": "GPT-6 Cyber",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: GPT-6 Cyber</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 11 Dec 2026</i>\n🏢 OpenAI\n<b>What happened:</b> An official OpenAI source points to GPT-6 Cyber (GPT-6), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://openai.com/business/customer-stories/mozilla-firefox-security\">OpenAI news</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "openai:gpt-6",
+   "sent_at": "2026-12-12T01:46:10+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-12T01:46:09+00:00",
+     "message_id": 1371,
+     "telegram_date": 1797039969
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "openai:gpt-6|review|91db9bd4d7": {
    "attempts": 1,
@@ -7222,6 +7658,17 @@
  },
  "registry": {
   "alibaba": {
+   "Qwen-Audio-3.0-ASR-Flash-Streaming": {
+    "first_seen": "2026-12-12T01:40:00+00:00",
+    "name": "Qwen-Audio-3.0-ASR-Flash-Streaming",
+    "sources": [
+     "Alibaba Cloud Model Studio new models"
+    ],
+    "specs": {
+     "description": "Qwen-Audio-3.0-ASR-Flash-Streaming is designed for low-latency, high-concurrency real-time interactions. It supports real-time transcription and context enhancement and is trained on specialized industry vocabulary."
+    },
+    "status": "active"
+   },
    "Qwen-Audio-3.0-TTS-Plus": {
     "first_seen": "2026-11-16T22:18:58+00:00",
     "name": "Qwen-Audio-3.0-TTS-Plus",
@@ -7490,7 +7937,9 @@
     "sources": [
      "Alibaba Cloud Model Studio new models"
     ],
-    "specs": {},
+    "specs": {
+     "description": "Deployment scope: European Union"
+    },
     "status": "active"
    },
    "qwen-audio-3.0-realtime-flash": {
@@ -12398,7 +12847,7 @@
     ],
     "specs": {
      "context_tokens": 1050000,
-     "description": "Our most capable model for your hardest projects, from start to finish.",
+     "description": "A reasoning model for coding, computer use, and document editing.",
      "input_modalities": "text, image",
      "input_price": 8.0,
      "knowledge_cutoff": "May 18, 2026",
@@ -12426,6 +12875,25 @@
      "output_price": 10.0
     },
     "specs_checked": "2026-11-18T04:33:03+00:00",
+    "status": "active"
+   },
+   "gpt-6.3-astra": {
+    "first_seen": "2026-12-12T01:40:00+00:00",
+    "name": "GPT-6.3 Astra",
+    "sources": [
+     "OpenAI model catalog"
+    ],
+    "specs": {
+     "context_tokens": 1050000,
+     "description": "Our flagship model for your hardest projects",
+     "input_modalities": "text, image, audio",
+     "input_price": 8.0,
+     "knowledge_cutoff": "May 18, 2026",
+     "max_output_tokens": 128000,
+     "output_modalities": "text",
+     "output_price": 40.0
+    },
+    "specs_checked": "2026-12-12T01:46:09+00:00",
     "status": "active"
    },
    "gpt-audio": {
@@ -12625,7 +13093,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "audio, text"
     },
-    "specs_checked": "2026-12-04T10:22:52+00:00",
+    "specs_checked": "2026-12-12T01:46:09+00:00",
     "status": "active"
    },
    "gpt-live-transcribe": {
@@ -13211,6 +13679,10 @@
   "Alibaba Cloud Model Studio new models": {
    "initialized": true,
    "models": {
+    "Qwen-Audio-3.0-ASR-Flash-Streaming": {
+     "h": "bf09b145a160",
+     "status": "active"
+    },
     "Qwen-Audio-3.0-TTS-Plus": {
      "h": "5a839b771433",
      "status": "active"
@@ -13308,7 +13780,7 @@
      "status": "active"
     },
     "qwen-audio-3.0-asr-flash-streaming": {
-     "h": "6093bb863b65",
+     "h": "336f7655580b",
      "status": "active"
     },
     "qwen-audio-3.0-realtime-flash": {
@@ -14235,6 +14707,7 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "596d1d1cadfe9850",
     "fdee4d000abe758d",
     "e7772ba5799e5b92",
     "44078e035164c2ee",
@@ -15392,6 +15865,7 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "15386f84192435b2",
     "bc1359749d6b21a1",
     "48950d64c8f1a696",
     "1a05b8c741307230",
@@ -15831,6 +16305,7 @@
   "Google DeepMind blog": {
    "initialized": true,
    "seen": [
+    "82ccf4c4c3dfa6ac",
     "d6ccfa7957bdead9",
     "9fbb4c04e4dfcd0f",
     "e3da2f20a54e8e85",
@@ -16191,6 +16666,11 @@
   "OpenAI API changelog": {
    "initialized": true,
    "seen": [
+    "1f6895e7c96cc844",
+    "c5e5f617812af4c0",
+    "c807bcd9ecc84054",
+    "9b22c09354e60b03",
+    "57258c1a410c650f",
     "051160346fec627d",
     "48a9494b52e01cc3",
     "acbe4429e4affa3e",
@@ -16651,11 +17131,15 @@
      "status": "active"
     },
     "gpt-6.2-astra": {
-     "h": "7780088eef78",
+     "h": "4366b4039c25",
      "status": "active"
     },
     "gpt-6.2-sol": {
      "h": "848273931de1",
+     "status": "active"
+    },
+    "gpt-6.3-astra": {
+     "h": "922fb2831dd5",
      "status": "active"
     },
     "gpt-audio": {
@@ -16847,6 +17331,8 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "8d9f740d6b355736",
+    "c4e40039a6477c86",
     "5bec448482bdc2bc",
     "c0eb7a214de30f73",
     "bfba7765b567fd0b",
@@ -18318,6 +18804,7 @@
   "OpenRouter model list (early signal)": {
    "initialized": true,
    "seen": [
+    "openai/gpt-6.3-astra",
     "google/gemini-nano-banana-3",
     "anthropic/claude-mythos-5.2",
     "openai/gpt-5.6-cyber",
@@ -18542,6 +19029,8 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "f36a12b39804f5d2",
+    "723fcb25c7c9f87a",
     "ff4dfd0674fd1dbe",
     "b34eeaf2e7a5c6cf",
     "718c4d057efb7410",
@@ -18592,6 +19081,7 @@
   "models.dev listings (early signal)": {
    "initialized": true,
    "seen": [
+    "openai/gpt-6.3-astra",
     "alibaba/glm-5.4",
     "alibaba/qwen4-35b-a3b",
     "alibaba/qwen3.5-omni-plus",

@@ -31,7 +31,7 @@
    "title": "Claude models page: Claude Sonnet 4.5  200K tokens 64K tokens $3 / MTok $15 / MTok"
   },
   "model:google:gemini-4": {
-   "at": "2026-12-09T23:32:48+00:00",
+   "at": "2026-12-12T01:46:14+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 4"
@@ -91,10 +91,16 @@
    "title": "OpenRouter lists new model: OpenAI: GPT-5.6 Cyber (openai/gpt-5.6-cyber)"
   },
   "model:openai:gpt-6": {
-   "at": "2026-12-08T22:33:58+00:00",
+   "at": "2026-12-12T01:46:10+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "GPT-6"
+   "title": "GPT-6 Cyber"
+  },
+  "model:openai:gpt-6-1-terra-healthcare": {
+   "at": "2026-12-12T01:46:13+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
   },
   "model:openai:gpt-6-3": {
    "at": "2026-12-10T14:36:17+00:00",
@@ -103,10 +109,22 @@
    "title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option"
   },
   "model:openai:gpt-6-3-astra": {
-   "at": "2026-12-10T14:36:17+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option"
+   "at": "2026-12-12T01:46:11+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "GPT-6.3 Astra"
+  },
+  "model:openai:gpt-6-3-astra-healthcare": {
+   "at": "2026-12-12T01:46:13+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
+  },
+  "model:openai:gpt-6-luna-healthcare": {
+   "at": "2026-12-12T01:46:13+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
   },
   "model:xai:grok-4-8": {
    "at": "2026-12-06T10:33:59+00:00",
@@ -409,7 +427,7 @@
    "title": "Gemini 4 Carbon"
   },
   "title:4 gemini": {
-   "at": "2026-12-09T23:32:48+00:00",
+   "at": "2026-12-12T01:46:14+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 4"
@@ -527,6 +545,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "OpenAI routes some Codex users to GPT 6.3 Astra"
+  },
+  "title:6.3 astra gpt introducing": {
+   "at": "2026-12-12T01:46:23+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Introducing GPT‑6.3 Astra"
   },
   "title:7 claude every google past pucks rubberducking six unbricking wall wifi": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -768,12 +792,6 @@
    "priority": "P1",
    "title": "Claude API pricing: Claude Managed Agents pricing"
   },
-  "title:agents athena builds chatgpt data openai platform semantic work": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "OpenAI builds 'Athena' semantic data platform for ChatGPT Work agents"
-  },
   "title:agents audience codex coding expanding like netlify": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -839,12 +857,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "SpaceX's AI business, including xAI, shown in key numbers - qz.com"
-  },
-  "title:ai chinese distillation google labs meta model pivot": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Chinese AI labs pivot model distillation to Google and Meta"
   },
   "title:ai claims copyright grok over spacex sues techrepublic times york": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -1158,12 +1170,6 @@
    "priority": "P1",
    "title": "ChatGPT release notes: Connect your lab results and find healthcare appointments in ChatGPT"
   },
-  "title:architecture bot details grok multi-model musk orchestration routing": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Musk details Grok Bot orchestration architecture and multi-model routing"
-  },
   "title:architecture flagship glm-5.4 launches loop model transformer z.ai": {
    "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
@@ -1193,6 +1199,18 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
+  },
+  "title:astra gpt-6 gpt-6.1 gpt-6.3 healthcare luna terra": {
+   "at": "2026-12-12T01:46:13+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
+  },
+  "title:astra gpt-6.3": {
+   "at": "2026-12-12T01:46:11+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "GPT-6.3 Astra"
   },
   "title:astra gpt-6.3 hidden level openai persistent reasoning tests": {
    "at": "2026-12-11T15:07:27+00:00",
@@ -1488,6 +1506,12 @@
    "priority": "P2",
    "title": "OpenRouter lists new model: OpenAI: GPT-5.6 Cyber (openai/gpt-5.6-cyber)"
   },
+  "title:cyber gpt-6": {
+   "at": "2026-12-12T01:46:10+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6 Cyber"
+  },
   "title:defenders honoring human rights": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -1615,10 +1639,10 @@
    "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
   "url:https://aistudio.google.com/docs/changelog.md": {
-   "at": "2026-12-11T07:41:44+00:00",
+   "at": "2026-12-12T01:46:14+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "Gemini 3.5 Transcribe Live"
+   "title": "Gemini 4"
   },
   "url:https://aistudio.google.com/docs/models.md": {
    "at": "2026-12-11T07:41:43+00:00",
@@ -1662,12 +1686,6 @@
    "priority": "P1",
    "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
-  "url:https://appleinsider.com/articles/26/11/27/openai-counter-sues-apple-over-trade-secret-theft": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
   "url:https://artificiallawyer.com/2026/11/30/anthropic-high-value-ai-demands-organisational-change": {
    "at": "2026-11-30T08:22:02+00:00",
    "channel": "digest",
@@ -1679,18 +1697,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "The New York Times sues SpaceX over Grok copyright infringement"
-  },
-  "url:https://basenor.com/blogs/news/grok-gets-build-upgrades-and-a-multi-model-strategy": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Musk details Grok Bot orchestration architecture and multi-model routing"
-  },
-  "url:https://basenor.com/blogs/news/musk-lays-out-four-rules-for-getting-grok-bots-to-work-at-scale": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Musk details Grok Bot orchestration architecture and multi-model routing"
   },
   "url:https://bbc.com/news/articles/c6wy48yv4xw7o": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -1818,6 +1824,18 @@
    "priority": "P1",
    "title": "MedGemma 2"
   },
+  "url:https://developers.openai.com/api/docs/changelog.md": {
+   "at": "2026-12-12T01:46:13+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
+  },
+  "url:https://developers.openai.com/api/docs/models/all.md": {
+   "at": "2026-12-12T01:46:11+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "GPT-6.3 Astra"
+  },
   "url:https://digg.com/ai/1bvvao5r": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -1865,12 +1883,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI Files 12 Counterclaims Against Apple in Trade Secret Dispute"
-  },
-  "url:https://engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
   "url:https://finance.yahoo.com/markets/crypto/articles/cryptography-fears-mount-openai-anthropic-162600999.html": {
    "at": "2026-12-06T20:33:24+00:00",
@@ -1923,11 +1935,6 @@
    "channel": "discovery",
    "title": "Aaryan1524/Visualize"
   },
-  "url:https://github.com/abilityai/trinity": {
-   "at": "2026-11-27T23:38:09+00:00",
-   "channel": "discovery",
-   "title": "Abilityai/trinity"
-  },
   "url:https://github.com/acquisity/skills": {
    "at": "2026-12-08T11:09:28+00:00",
    "channel": "discovery",
@@ -1957,11 +1964,6 @@
    "at": "2026-11-29T18:04:53+00:00",
    "channel": "discovery",
    "title": "agentpit-io/hunter-community"
-  },
-  "url:https://github.com/agilerl/agilerl": {
-   "at": "2026-11-27T23:38:09+00:00",
-   "channel": "discovery",
-   "title": "AgileRL/AgileRL"
   },
   "url:https://github.com/alexgaoth/awesome-reverse-engineered": {
    "at": "2026-12-06T18:07:13+00:00",
@@ -2171,11 +2173,6 @@
    "channel": "discovery",
    "title": "datamllab/HarborRL"
   },
-  "url:https://github.com/db-lyon/ue-mcp": {
-   "at": "2026-11-27T23:38:09+00:00",
-   "channel": "discovery",
-   "title": "db-lyon/ue-mcp"
-  },
   "url:https://github.com/deadinternetstudios/100x-engineer-skill": {
    "at": "2026-12-07T08:50:06+00:00",
    "channel": "discovery",
@@ -2296,11 +2293,6 @@
    "channel": "discovery",
    "title": "flyhero/antumi"
   },
-  "url:https://github.com/foreactlabs/openexecutive": {
-   "at": "2026-11-27T23:38:09+00:00",
-   "channel": "discovery",
-   "title": "ForeactLabs/OpenExecutive"
-  },
   "url:https://github.com/fradser/mcp-server-apple-events": {
    "at": "2026-12-09T11:50:54+00:00",
    "channel": "discovery",
@@ -2320,11 +2312,6 @@
    "at": "2026-12-06T00:23:36+00:00",
    "channel": "discovery",
    "title": "goodnight000/api-anything"
-  },
-  "url:https://github.com/google-labs-code/stitch-skills": {
-   "at": "2026-11-27T23:38:09+00:00",
-   "channel": "discovery",
-   "title": "google-labs-code/stitch-skills"
   },
   "url:https://github.com/google/adk-js": {
    "at": "2026-12-07T08:50:06+00:00",
@@ -2576,11 +2563,6 @@
    "channel": "discovery",
    "title": "meka-im/google-trends-for-agent"
   },
-  "url:https://github.com/mervinpraison/praisonai": {
-   "at": "2026-11-27T23:38:09+00:00",
-   "channel": "discovery",
-   "title": "MervinPraison/PraisonAI"
-  },
   "url:https://github.com/microsoft/hybrid-computer-use": {
    "at": "2026-11-28T17:43:01+00:00",
    "channel": "discovery",
@@ -2640,11 +2622,6 @@
    "at": "2026-12-06T07:57:20+00:00",
    "channel": "discovery",
    "title": "NetX-lab/Libra"
-  },
-  "url:https://github.com/nexu-io/opengame": {
-   "at": "2026-11-27T23:38:09+00:00",
-   "channel": "discovery",
-   "title": "nexu-io/opengame"
   },
   "url:https://github.com/nocobase/nocobase": {
    "at": "2026-11-30T14:09:45+00:00",
@@ -2916,11 +2893,6 @@
    "channel": "discovery",
    "title": "ucsandman/DashClaw"
   },
-  "url:https://github.com/uditakhourii/quicksilver": {
-   "at": "2026-11-27T23:38:09+00:00",
-   "channel": "discovery",
-   "title": "UditAkhourii/quicksilver"
-  },
   "url:https://github.com/ukanwat/overtime": {
    "at": "2026-12-10T18:47:23+00:00",
    "channel": "discovery",
@@ -3045,12 +3017,6 @@
    "at": "2026-12-04T22:41:55+00:00",
    "channel": "discovery",
    "title": "zhtyyx/codex-seo"
-  },
-  "url:https://gizmodo.com/openai-files-counterclaim-against-apple-in-ongoing-trade-secrets-fight-2000846263": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
   "url:https://grok.com/news/cursor-is-now-grok-build": {
    "at": "2026-12-01T02:01:19+00:00",
@@ -3256,12 +3222,6 @@
    "priority": "P1",
    "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
   },
-  "url:https://news.google.com/rss/articles/cbmi0afbvv95cuxpbutnqndhnu1wbxv6r25powhhqtrfel95xzjaltlwrwvvevdomnfucuxan2itulh5wgn1skvfvfdzck00be1yudvhnzvft0jtrgt5qxbxwngwemy5ekfvsnljqs13n0neai1gdtf6bu5fa1lyees0rvdku3firjfua0t4y1qzmtlrqlbwzi15x3o0nwrcodnbxzfmaupecvf0as1qytliendutm5ks1eyqklta0nlqkvtzulgsuftvxpaulrewkhzdvjrs203b2dq": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Chinese AI labs pivot model distillation to Google and Meta"
-  },
   "url:https://news.google.com/rss/articles/cbmi0wfbvv95cuxoaxjosg9gahhinhp1r25owglgce1sqwy3ofnfn3r4lwdxq2gytutsq21smm1rcdf3v1p6zmv4axhvnugzowhkdmjjy3lcbm1kvny4dgh2b3yyrtr4wi1xvfgzvfjomxpfngnishrzwvphv25zclzwqvr6cmwysmw4cnlqsnrbzjfvtg5yejjbcmh2v2zrrupna0htuxlinxqtoedxutfsbujdegzsmuzjtxhmsvfxn2tnvdvqymtsohhtazroa3yxulrqog5mbmh0svlj": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -3364,12 +3324,6 @@
    "priority": "P2",
    "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
   },
-  "url:https://news.google.com/rss/articles/cbmibefvx3lxte5xtw11wi1qv2lsnzvvrlyyvklerhdsukxklxdrbjrjbdk2ec1uymm1lxnzn2fpdedhrc1lci1syu56m3zsowmxm3p6oxb0c2h0dtfvvjbhswnvsezjsnnusnbjmu5hzgd6sty3sg": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
   "url:https://news.google.com/rss/articles/cbmic0fvx3lxte1ud29mx0jzmlzxdezqvuutbjhurxqzcut1rlzwnud1mgzwbnffqutrwdm4afzaukvoqmxizfbjvu9rr0dkvjfxvkzkvmdblwfqlxq3b0pyn3owb1rtee5qcxuxzdfqbfvpvdyxctlyufrirzq": {
    "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
@@ -3381,12 +3335,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "DeepSeek Wants a $250 Billion I.P.O. Z.ai Is Worth a Tenth of That. - www.trendingtopics.eu"
-  },
-  "url:https://news.google.com/rss/articles/cbmic0fvx3lxte93nwphb2fct2g1q05xd216dzlewvhtudvayxhysmdqtvdfu3blsljvowhfd2h3nuz4z1jkb1q4vkr5n1vjoxhdbxrrmf9yznvnsevmegwztzjjbtc5uwjrzk5qwl9xvwxsdvhycunkm1dtbtq": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Musk details Grok Bot orchestration architecture and multi-model routing"
   },
   "url:https://news.google.com/rss/articles/cbmic0fvx3lxte9qm2nxm2zhttnun0c1cmdlmkxsn3juzf9ix2huc0dzntgynfhusffdrdhzdg1uvefyqtv5tlkxmvnqdljsn2jkdjdsafpycvqwckfmbkdrqlq5egzvcgtwu1q1n2zrvzczrenfyv9msgxrze0": {
    "at": "2026-12-04T07:59:11+00:00",
@@ -3465,12 +3413,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "SpaceX unifies coding tools under Grok Build"
-  },
-  "url:https://news.google.com/rss/articles/cbmie0fvx3lxtfbed3lfb0noeuxmn1vfanjyz1hmu0vkek9nc1ztuhp0a3o5curnbwdwrlfrmjn5nxhmstrguvdqbjnsskxabkrzruq3nkdumvbmzgs1r3ywqtrwrfbfwmxengnirnrycmvbvgxqzu9axzrmnzvzykpnchhscw": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Chinese AI labs pivot model distillation to Google and Meta"
   },
   "url:https://news.google.com/rss/articles/cbmieefvx3lxte1kvuf1vgw1uvpaqxnmsmvztzlome5nbvpaawlitey1cvhwwtvxugpszjrumuncawe3bwdrt1zmy2qzmwn6cgjprtzluljxzevemmnmduhtcurxvnk3ujh5qnzlelhkzwfzmla4rtdnvy1kn2rmsk1btnibfkfvx3lxte94awpts3ixrnj0ckwwr0htehf0qjjfa04zmhnoajqzued4dld4z2fvzwf0vuwwdmrzoelyt3nxdjjzbdhvnmcyeuvly3dzsfc4r0zwblzvrepmum50qup6z3fwzg9kwkteeunknehttnpxvnrksnrfa2vhsl9nzw": {
    "at": "2026-12-09T11:22:13+00:00",
@@ -3555,12 +3497,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic researchers clarify 2048-bit RSA encryption security study"
-  },
-  "url:https://news.google.com/rss/articles/cbmihafbvv95cuxnafnnmvlyzkzkoxb1sk41m093uxdvmnbdzfzqmffkqxhwefvyznldyjvfnlj1nfbvyna4ywp2yjdtewxecglad2rrb3pcd0jlvu5hnvzxrmlytlvbnxvzslk5turyyxpbzernmmuztuzlvff4zdhyy3e2eme3mwtmzeziy3a": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
   "url:https://news.google.com/rss/articles/cbmihafbvv95cuxnredsyljfdtjsx1lytvd5d0rvudqwqwh6r0uwamznbzu1azhnbwzuuxrftglbchbvavhgltewtmw1mle1whn5y0m4mhlkvmo2t3dstffjtvj5tuxsrmkznjkwwklkbzzjoehnvgr6evrfx2x6d0ffm3i2y0lsve5gzurmbwc": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -3874,23 +3810,11 @@
    "priority": "P3",
    "title": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028 - Yahoo Finance"
   },
-  "url:https://news.google.com/rss/articles/cbminwfbvv95cuxotk85rfhoavq1uzz5zmn5cjd1zwhgsxlfr1hezeytelmzb3m3a3b2rwlfawlxmuytbnlwshzwdvhjmwr2cxbivmtatgutbzrhvvrbwff2vdlvagh4oxvjvvlsdfjbn1kwvej3qxpjevnywlbjqmjksvfrx0f5cufwvk9mdxzdctjlnxjrogfpevjpef9fbxzxynzbofbed2c": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "OpenAI builds 'Athena' semantic data platform for ChatGPT Work agents"
-  },
   "url:https://news.google.com/rss/articles/cbminwfbvv95cuxpwkp1dfztdvzex2rnnfu2z1zjvxlurl9lm1blzgppodfjsjn2veffbtrdshlluwxydudtqxfwemvazus3bw9kn3m0bs1qyy1yc25vdudtmjhvdnk3berwx2fum2w1rgnnv2psu1v6n3bvqv81ewdfztfengrkzmkwrlhvym92qk9pwjrny2hznzzidu5fcddvz1dwstrnqta": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "Hang Seng opens down but swings higher as Baidu, MINIMAX and Zhipu rise - Dimsum Daily"
-  },
-  "url:https://news.google.com/rss/articles/cbmioafbvv95cuxoanqycfjeajnxde50c0xgtkpdeglsaufuddjzaxhwzu1vtejsrs1zc1ppz3rrx19oufrcmvhpdhkxwf9qynl3yv9uzexboexfwxk2supznmfgd01hm3zmuwnyckhtdzc4d1rpb2g0nurnzjzmwtaztlf2qjrczw1qbzfqbhnnblh6lvfjujljduvvse5on3nzcxjmn3fgr0t00ggmaufvx3lxte54u0zavnhjdgtvltywtmxsszrqy2drdfrxze1jc0xydfvzrwnmmdgxz2tvsknzmui1t2pfagnevmxvqxbttm1ycznku1hjmg1kttbmbum5sjhxmmz2uva5su85nhd6zgzsqu1qcl9pelvdnfdnvxvxdlnsdhzkcl9mzkxrvdriejjlcgtmvenus2pbvkduzevhcgjtukp2m1rkzlj5r1e": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
   "url:https://news.google.com/rss/articles/cbmiogfbvv95cuxomfpanda5zzrscdhdmxyzz1l1sxfytvflvnphvflrnhztejreenztmelhck5ra3hbmkzuv1uwv3rsbmhsvw9ptkret25am0y3azj5z1i2blgwnufuoucyofnsyjvoejnrqmhrx3zitvo0wgfmehjqwuvcwfd3q0juvlnieevktzl4by03axgtbwtdvkdxaez3u3ftt04xow5kdgc": {
    "at": "2026-12-11T15:07:27+00:00",
@@ -3975,12 +3899,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - ABC News - Breaking News, Latest News and Videos"
-  },
-  "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxnzzh2tm5vugrfa3n6rvznctfpbnhrywkwa3baq3juag5fznnscmvqyzjea2cyzzy0umruu2wzm0dpnllid1psn3y0endbwvyxru5gtmp4zexlwxn0uzhsrllulwhrc2fqts1nb0hzutzlzhj1oxzzujqwsjjtngjkwllxcepvajm4ekjzaxvvtxjjdvfqwetvwwlwvdzqqv9pvdvxrxi0ako": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
   "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxosgpsakhuy2neb2ztnwhtamdobkdhvuq3ru5qwuriyvletur5owzwszjuogn5mvjmnlrfvm16odbymtrrlxnewlziq3vfaxg4oudnmvfqtgyzmnradxpnchuychzvefz4cg1ongpizvjbcu1itk1ommpjwg45zjhide1arglgb1znq2l5duvzavixy1dmqw5lq1rzbi00x1pps2p4m0p4yuu": {
    "at": "2026-12-08T18:24:19+00:00",
@@ -4438,6 +4356,12 @@
    "priority": "P1",
    "title": "GPT-6.2"
   },
+  "url:https://openai.com/business/customer-stories/mozilla-firefox-security": {
+   "at": "2026-12-12T01:46:10+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6 Cyber"
+  },
   "url:https://openai.com/business/customer-stories/netomi-2026": {
    "at": "2026-12-01T02:36:59+00:00",
    "channel": "alerts",
@@ -4509,6 +4433,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "How we measure alignment"
+  },
+  "url:https://openai.com/index/introducing-gpt-6-3-astra": {
+   "at": "2026-12-12T01:46:23+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Introducing GPT‑6.3 Astra"
   },
   "url:https://openai.com/index/investing-in-san-francisco-housing": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -4677,12 +4607,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI adds Private Inference pricing"
-  },
-  "url:https://reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
   "url:https://seekingalpha.com/article/4975149-oracle-the-openai-panic-is-a-huge-opportunity": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -5038,12 +4962,6 @@
    "priority": "P1",
    "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
-  "url:https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
   "url:https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption": {
    "at": "2026-12-05T20:29:09+00:00",
    "channel": "digest",
@@ -5055,12 +4973,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
-  },
-  "url:https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork": {
-   "at": "2026-11-27T21:18:11+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "OpenAI builds 'Athena' semantic data platform for ChatGPT Work agents"
   },
   "url:https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss": {
    "at": "2026-12-02T02:29:17+00:00",
