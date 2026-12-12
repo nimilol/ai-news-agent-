@@ -517,9 +517,7 @@
    "title": "GPT-6 Astra: details changed on OpenAI model catalog"
   }
  ],
- "failures": {
-  "Google Gemini blog": 1
- },
+ "failures": {},
  "health": {},
  "history": {
   "alibaba:glm-5-2": {
@@ -4954,14 +4952,30 @@
      "at": "2026-12-12T01:45:23+00:00",
      "note": "not seen in any official catalog before; introduced by: OpenAI API changelog (changelog); the AI reading found the official text describes an existing model: Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API.",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-12T17:00:45+00:00",
+     "note": "models.dev listings (early signal)",
+     "type": "signal"
+    },
+    {
+     "at": "2026-12-12T17:00:45+00:00",
+     "note": "models.dev listings (early signal)",
+     "type": "signal"
+    },
+    {
+     "at": "2026-12-12T17:00:45+00:00",
+     "note": "models.dev listings (early signal)",
+     "type": "signal"
     }
    ],
    "fingerprints": [
-    "bde8cfd182a81c3e"
+    "bde8cfd182a81c3e",
+    "https://models.dev/"
    ],
    "first_detected": "2026-12-12T01:45:23+00:00",
    "id": "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare",
-   "last_updated": "2026-12-12T01:46:13+00:00",
+   "last_updated": "2026-12-12T17:00:45+00:00",
    "model_ids": [
     "gpt-6.3-astra-healthcare",
     "gpt-6.1-terra-healthcare",
@@ -16470,6 +16484,7 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "b8741290dd13d756",
     "488e0917c4e99e6f",
     "7d00cf7d380b48a0",
     "153cbec051fc6e51",
@@ -19081,6 +19096,9 @@
   "models.dev listings (early signal)": {
    "initialized": true,
    "seen": [
+    "openai/gpt-6.3-astra-healthcare",
+    "openai/gpt-6.1-terra-healthcare",
+    "openai/gpt-6-luna-healthcare",
     "openai/gpt-6.3-astra",
     "alibaba/glm-5.4",
     "alibaba/qwen4-35b-a3b",
