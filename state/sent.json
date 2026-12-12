@@ -144,6 +144,12 @@
    "priority": "P1",
    "title": "0.176.0"
   },
+  "title:0.177.3": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "0.177.3"
+  },
   "title:0.1a0 datasette-llama-server": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -167,6 +173,18 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Solana Price Prediction: Grok AI Predicts SOL’s Price if Bitcoin Reclaims $100,000 - 24/7 Wall St."
+  },
+  "title:02513 13.7k 405.0 5.548m aastocks block bullish shares trade turnover z.ai": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Bullish block trade of Z.AI(02513) 13.7K shares at $405.0, $5.548M turnover - AAstocks"
+  },
+  "title:1 4x 5.2 astra behind claude cost fable gpt-6.3 lower per point task": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
   },
   "title:1 anthropic claude curve loss models pretraining reveals unreleased": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -216,17 +234,23 @@
    "priority": "P1",
    "title": "Claude Platform release notes — December 10, 2026"
   },
+  "title:100 21 anthropic december heavyweights join nasdaq reuters tech": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 - Reuters"
+  },
   "title:100 claude drone gave instructions some": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "I gave Claude a $100 drone and some instructions"
   },
-  "title:100m 80 anthropic despite hires meta pushes recent recruitment retains": {
-   "at": "2026-11-28T07:50:22+00:00",
+  "title:11 2026 claude december notes platform release": {
+   "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
+   "priority": "P1",
+   "title": "Claude Platform release notes — December 11, 2026"
   },
   "title:12 against apple counterclaims dispute files openai secret trade": {
    "at": "2026-11-29T07:30:03+00:00",
@@ -354,6 +378,12 @@
    "priority": "P3",
    "title": "OpenAI, Anthropic Pull Encryption Fix Up to H1 2027 - shattered.io"
   },
+  "title:2027 anthropic end fool motley much prediction stock will worth": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Motley Fool"
+  },
   "title:2027 anthropic fortune openai out plans security several speed up years": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -377,6 +407,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic researchers clarify 2048-bit RSA encryption security study"
+  },
+  "title:210 above ai buy dealroom grok jefferies software spacex starlink starts target valuing": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Jefferies starts SpaceX at Buy with $210 target, valuing Grok and AI software above Starlink - Dealroom"
   },
   "title:22 astra gpt-6.2 historical minutes puzzle solves": {
    "at": "2026-11-29T20:36:37+00:00",
@@ -516,12 +552,6 @@
    "priority": "P2",
    "title": "OpenRouter lists new model: Z.ai: GLM 5.4 (z-ai/glm-5.4)"
   },
-  "title:5.5 build claude datasette-charts experimental opus plugins simon uses willison": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Simon Willison uses Claude Opus 5.5 to build experimental datasette-charts plugins"
-  },
   "title:6 6.2 ai astra breach complex finds gpt help human institute network security simulated uk without": {
    "at": "2026-12-05T20:29:09+00:00",
    "channel": "digest",
@@ -552,6 +582,12 @@
    "priority": "P2",
    "title": "Introducing GPT‑6.3 Astra"
   },
+  "title:64-foot around building center complaints data spacex stop wall will": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+  },
   "title:7 claude every google past pucks rubberducking six unbricking wall wifi": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -569,6 +605,18 @@
    "channel": "digest",
    "priority": "P3",
    "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - ABC News - Breaking News, Latest News and Videos"
+  },
+  "title:about api ask astra audio available can changelog chat coding completions complex design directly first gpt-6.3 openai other recording research responses send sounds speech transcribing visual without you": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI API changelog: GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research. In the Responses API"
+  },
+  "title:about concerns democrat government grok nevada raises u.s use yahoo": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Nevada democrat raises concerns about U.S. Government’s use of Grok - Yahoo"
   },
   "title:access agreement expands expertise millennium models multiyear openai": {
    "at": "2026-12-08T18:24:19+00:00",
@@ -599,6 +647,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI API changelog: Use an Admin API key to read and update your organization’s profile and settings. Set its display name and description, choose which optio"
+  },
+  "title:accounts anthropic co-founder company his people.com personal pledge shares trump wife": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic Co-Founder and His Wife Pledge Personal Shares in Company to Trump Accounts - People.com"
   },
   "title:acid govtech grok rain responsible smog": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -695,6 +749,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI adds Private Inference pricing"
+  },
+  "title:advanced chatgpt gpt-6.3 models plans pricing reasoning": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "ChatGPT plans and pricing: Advanced reasoning models with GPT-6.3"
   },
   "title:advances anthropic cryptography joint openai recent statement": {
    "at": "2026-12-05T19:23:57+00:00",
@@ -822,6 +882,12 @@
    "priority": "P3",
    "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - New Haven Register"
   },
+  "title:ai anthropic gotten has pauses post riskier some technology warns washington work": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic pauses some AI work and warns its technology has gotten riskier - The Washington Post"
+  },
   "title:ai anthropic metr orders parliament release report safety uk unredacted": {
    "at": "2026-11-28T20:03:45+00:00",
    "channel": "digest",
@@ -833,6 +899,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic refuses UK Parliament unredacted METR AI safety report"
+  },
+  "title:ai apple bot can comes grok here iphone ndtv profit so talk watch without you your": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Bot Comes To Apple Watch, So You Can Talk To AI Without Your iPhone; Here's How - NDTV Profit"
   },
   "title:ai bbc calls jaan moratorium tallinn training": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -846,6 +918,18 @@
    "priority": "P2",
    "title": "Reports link blacklisted Zhipu AI training to Nvidia-backed cloud"
   },
+  "title:ai book grok over publisher reuters spacexsi sues training": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Book publisher sues SpaceXSI over Grok AI training - Reuters"
+  },
+  "title:ai book grok over publisher spacexsi sues tradingview training": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Book publisher sues SpaceXSI over Grok AI training - TradingView"
+  },
   "title:ai briefing crypto data grok over spacex sues times training unit york": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -857,6 +941,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "SpaceX's AI business, including xAI, shown in key numbers - qz.com"
+  },
+  "title:ai can grok images mashable uh-oh understand": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Uh-oh, X's Grok AI can now 'understand' images - Mashable"
   },
   "title:ai claims copyright grok over spacex sues techrepublic times york": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -972,12 +1062,6 @@
    "priority": "P3",
    "title": "Donald Knuth reflects on Claude in annual Christmas lecture"
   },
-  "title:anthropic authors coast distribute funds settlement wizards": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Wizards of the Coast to distribute Anthropic settlement funds to D&D authors"
-  },
   "title:anthropic auto beta claude enterprise private router tests": {
    "at": "2026-12-07T23:53:05+00:00",
    "channel": "alerts",
@@ -996,11 +1080,11 @@
    "priority": "P1",
    "title": "Anthropic updates risk report, warning automated R&D risk is uncertain"
   },
-  "title:anthropic behavior cautious clarifies claude employee long not sabotage tasks": {
-   "at": "2026-11-28T07:50:22+00:00",
+  "title:anthropic axios children co-founder gifts shares u.s": {
+   "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic employee clarifies Claude's cautious behavior on long tasks is not sabotage"
+   "priority": "P3",
+   "title": "Anthropic co-founder gifts shares to U.S. children - Axios"
   },
   "title:anthropic beta checks claude enterprise file hooks inference out rolls": {
    "at": "2026-12-04T20:50:47+00:00",
@@ -1116,6 +1200,18 @@
    "priority": "P1",
    "title": "Anthropic pauses model pretraining and shifts staff to safety"
   },
+  "title:anton astra biryukov first gpt-6.3 impressions ramp": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp"
+  },
+  "title:api astra gpt-6.3 model notes openai release": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI model release notes: GPT-6.3 Astra in the OpenAI API"
+  },
   "title:api build decision decisions workflows": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -1158,12 +1254,6 @@
    "priority": "P2",
    "title": "Claude web app introduces beta interface redesign with sidebar library and pinned items"
   },
-  "title:apple coercion countersues openai over secret supplier theft trade": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
   "title:appointments chatgpt connect find healthcare lab notes release results your": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -1200,6 +1290,18 @@
    "priority": "P2",
    "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
   },
+  "title:astra balance choose coding complex cost cost-sensitive flagship gpt-6 gpt-6.2 gpt-6.3 high-volume if intelligence luna model models not openai our page re reasoning sol start sure use where workloads you": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI models page: If you're not sure where to start, use GPT-6.3 Astra , our flagship model for complex reasoning and coding. Choose GPT-6.2 Sol to balance in"
+  },
+  "title:astra chatgpt gpt-6.3 notes release": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "ChatGPT release notes: GPT-6.3 Astra in ChatGPT"
+  },
   "title:astra gpt-6 gpt-6.1 gpt-6.3 healthcare luna terra": {
    "at": "2026-12-12T01:46:13+00:00",
    "channel": "release",
@@ -1207,9 +1309,9 @@
    "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
   },
   "title:astra gpt-6.3": {
-   "at": "2026-12-12T01:46:11+00:00",
-   "channel": "release",
-   "priority": "P0",
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
    "title": "GPT-6.3 Astra"
   },
   "title:astra gpt-6.3 hidden level openai persistent reasoning tests": {
@@ -1223,6 +1325,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option"
+  },
+  "title:astra gpt-6.3 work": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "GPT-6.3 Astra at work"
   },
   "title:australia co corporate finance latest ltd news o5c.f press releases yahoo z.ai": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -1290,6 +1398,18 @@
    "priority": "P2",
    "title": "Smart Biz iT builds a cyber coach for small businesses with dots"
   },
+  "title:books claude down drm itself kindle own removing shut suspected was": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down"
+  },
+  "title:bot can grok help mac point teslanorth.com whatever you your": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Bot Can Now Help With Whatever You Point at on Your Mac - TeslaNorth.com"
+  },
   "title:bot citing constraints defends grok gross limits margin musk negative rate": {
    "at": "2026-11-28T20:03:45+00:00",
    "channel": "digest",
@@ -1301,12 +1421,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Grok Bot tests collaborative Projects and Google Meet recognition"
-  },
-  "title:bot company elon grok multi-agent musk orchestration outlines roles specialized": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Elon Musk outlines Grok Bot multi-agent orchestration and specialized company roles"
   },
   "title:bot dots gizmodo google grok minis muse response unveils": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -1350,12 +1464,6 @@
    "priority": "P2",
    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
   },
-  "title:but chatgpt clinical expert finds generates panel scoring struggles study tests": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Study finds ChatGPT generates clinical tests but struggles as an expert scoring panel"
-  },
   "title:california chatgpt enterprise openai pilot plans six-week": {
    "at": "2026-12-08T02:00:00+00:00",
    "channel": "digest",
@@ -1397,6 +1505,18 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions - CBC"
+  },
+  "title:cdr data grok news over spacexsi sues times training york": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "New York Times sues SpaceXSI over Grok training data - CDR News"
+  },
+  "title:center data describe living ms near residents toll torture xai": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "'This is torture': MS residents describe toll of living near xAI data center"
   },
   "title:change claude contracts likes silently your": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -1530,6 +1650,12 @@
    "priority": "P1",
    "title": "OpenAI deprecations: Feature and endpoint deprecations"
   },
+  "title:deprecations fine-tuning openai self-serve update": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI deprecations: Update to OpenAI’s self-serve fine-tuning"
+  },
   "title:dot you": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -1632,11 +1758,11 @@
    "priority": "P1",
    "title": "v2.1.345"
   },
-  "url:https://aa.com.tr/science-technology/openai-files-countersuit-against-apple-in-dispute-over-alleged-trade-secret-theft/4141145": {
-   "at": "2026-11-28T07:50:22+00:00",
+  "title:v2.1.346": {
+   "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
    "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
+   "title": "v2.1.346"
   },
   "url:https://aistudio.google.com/docs/changelog.md": {
    "at": "2026-12-12T01:46:14+00:00",
@@ -1680,11 +1806,11 @@
    "priority": "P1",
    "title": "Anthropic updates risk report, warning automated R&D risk is uncertain"
   },
-  "url:https://app.dealroom.co/news/note/openai-countersues-apple-accusing-it-of-stealing-device-secrets-and-pressuring-shared-suppliers": {
-   "at": "2026-11-28T07:50:22+00:00",
+  "url:https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
+   "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
+   "priority": "P3",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
   },
   "url:https://artificiallawyer.com/2026/11/30/anthropic-high-value-ai-demands-organisational-change": {
    "at": "2026-11-30T08:22:02+00:00",
@@ -1709,12 +1835,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI Files 12 Counterclaims Against Apple in Trade Secret Dispute"
-  },
-  "url:https://bioengineer.org/chatgpt-generates-clinical-tests-but-fails-as-an-expert-scoring-panel": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Study finds ChatGPT generates clinical tests but struggles as an expert scoring panel"
   },
   "url:https://blog.datadesk.eco/p/xai-data-centre-methane": {
    "at": "2026-12-04T07:59:11+00:00",
@@ -1787,12 +1907,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Future OpenAI and Anthropic AI models Worry the Crypto Market - Cointribune"
-  },
-  "url:https://cryptobriefing.com/anthropic-claude-fable-5-sabotage-claims": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic employee clarifies Claude's cautious behavior on long tasks is not sabotage"
   },
   "url:https://cryptobriefing.com/grok-bot-collaborative-projects-feature": {
    "at": "2026-12-11T15:07:27+00:00",
@@ -1890,12 +2004,6 @@
    "priority": "P1",
    "title": "OpenAI and Anthropic accelerate quantum-resistant encryption plans to 2027"
   },
-  "url:https://finance.yahoo.com/markets/stocks/articles/heres-why-anthropic-stock-rallied-021524348.html": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
-  },
   "url:https://foro3d.com/2026/diciembre/mistral-cloud-sirve-glm-54-con-dos-endpoints-y-solo-uno-es-europeo.html": {
    "at": "2026-12-06T20:33:24+00:00",
    "channel": "digest",
@@ -1924,11 +2032,6 @@
    "at": "2026-12-07T23:09:22+00:00",
    "channel": "discovery",
    "title": "0xTaoZ/brain-recall"
-  },
-  "url:https://github.com/5235aa-web/pebbleagent": {
-   "at": "2026-11-28T08:15:17+00:00",
-   "channel": "discovery",
-   "title": "5235aa-web/pebbleagent"
   },
   "url:https://github.com/aaryan1524/visualize": {
    "at": "2026-11-30T14:09:45+00:00",
@@ -2022,6 +2125,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "v2.1.345"
+  },
+  "url:https://github.com/anthropics/claude-code/releases/tag/v2.1.346": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "v2.1.346"
   },
   "url:https://github.com/antongulin/opencode-skill-creator": {
    "at": "2026-12-06T18:07:13+00:00",
@@ -2152,11 +2261,6 @@
    "at": "2026-12-01T06:03:11+00:00",
    "channel": "discovery",
    "title": "CoWork-OS/CoWork-OS"
-  },
-  "url:https://github.com/crmne/ruby_llm": {
-   "at": "2026-11-28T08:15:17+00:00",
-   "channel": "discovery",
-   "title": "crmne/ruby_llm"
   },
   "url:https://github.com/crosspaste/crosspaste-desktop": {
    "at": "2026-12-05T18:18:36+00:00",
@@ -2468,11 +2572,6 @@
    "channel": "discovery",
    "title": "juinwei7/Shiyin"
   },
-  "url:https://github.com/juliobsz/skills": {
-   "at": "2026-11-28T08:15:17+00:00",
-   "channel": "discovery",
-   "title": "juliobsz/skills"
-  },
   "url:https://github.com/jundot/omlx": {
    "at": "2026-12-12T06:01:25+00:00",
    "channel": "discovery",
@@ -2527,11 +2626,6 @@
    "at": "2026-12-03T02:53:27+00:00",
    "channel": "discovery",
    "title": "Krocean/PPHTML-BD"
-  },
-  "url:https://github.com/ktwu01/benchmark-radar": {
-   "at": "2026-11-28T08:15:17+00:00",
-   "channel": "discovery",
-   "title": "ktwu01/benchmark-radar"
   },
   "url:https://github.com/kubai087/kubai-icons": {
    "at": "2026-12-08T11:09:28+00:00",
@@ -2711,6 +2805,12 @@
    "priority": "P1",
    "title": "rust-v0.177.0"
   },
+  "url:https://github.com/openai/codex/releases/tag/rust-v0.177.3": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "0.177.3"
+  },
   "url:https://github.com/openai/math/blob/main/preprints/exotic-four-spheres-detected-by-khovanov-homology-december-4-2026/paper.pdf": {
    "at": "2026-12-05T07:47:17+00:00",
    "channel": "digest",
@@ -2747,11 +2847,6 @@
    "at": "2026-12-12T06:01:25+00:00",
    "channel": "discovery",
    "title": "paulfxyz/cheap-inference"
-  },
-  "url:https://github.com/petergyang/video-explainer": {
-   "at": "2026-11-28T08:15:17+00:00",
-   "channel": "discovery",
-   "title": "petergyang/video-explainer"
   },
   "url:https://github.com/playa-cyrene/cyrene-agent": {
    "at": "2026-11-30T00:38:18+00:00",
@@ -2843,11 +2938,6 @@
    "channel": "discovery",
    "title": "Senguk520/dsh-multitask"
   },
-  "url:https://github.com/shibing624/agentica": {
-   "at": "2026-11-28T08:15:17+00:00",
-   "channel": "discovery",
-   "title": "shibing624/agentica"
-  },
   "url:https://github.com/shuxiachai/academic-commercialization-agent": {
    "at": "2026-12-04T15:15:19+00:00",
    "channel": "discovery",
@@ -2938,11 +3028,6 @@
    "channel": "discovery",
    "title": "ukanwat/overtime"
   },
-  "url:https://github.com/umair/stalemap": {
-   "at": "2026-11-28T08:15:17+00:00",
-   "channel": "discovery",
-   "title": "Umair/stalemap"
-  },
   "url:https://github.com/umutyesildal/berlin-job-search": {
    "at": "2026-12-03T02:53:27+00:00",
    "channel": "discovery",
@@ -3028,11 +3113,6 @@
    "channel": "discovery",
    "title": "yijiejiang/kaogong-school"
   },
-  "url:https://github.com/yjid/kensaku": {
-   "at": "2026-11-28T08:15:17+00:00",
-   "channel": "discovery",
-   "title": "yjid/kensaku"
-  },
   "url:https://github.com/yologdev/yoagent": {
    "at": "2026-12-04T22:41:55+00:00",
    "channel": "discovery",
@@ -3071,10 +3151,16 @@
    "title": "SpaceX unifies coding tools under Grok Build"
   },
   "url:https://help.openai.com/articles/6825453-chatgpt-release-notes": {
-   "at": "2026-12-11T15:07:27+00:00",
+   "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
-   "priority": "P2",
-   "title": "ChatGPT adds custom image merchandise printing"
+   "priority": "P1",
+   "title": "ChatGPT release notes: GPT-6.3 Astra in ChatGPT"
+  },
+  "url:https://help.openai.com/articles/9624314-model-release-notes": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI model release notes: GPT-6.3 Astra in the OpenAI API"
   },
   "url:https://huggingface.co/coherelabs/cohere-transcribe-2.0": {
    "at": "2026-12-07T23:09:22+00:00",
@@ -3124,12 +3210,6 @@
    "priority": "P0",
    "title": "Qwen4-35B-A3B"
   },
-  "url:https://icv2.com/articles/news/view/63980/wizards-coast-give-anthropic-settlement-d-d-authors": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Wizards of the Coast to distribute Anthropic settlement funds to D&D authors"
-  },
   "url:https://inc.com/jason-aten/anthropic-and-openai-just-revealed-what-spooked-the-nsa/91447746": {
    "at": "2026-12-05T20:29:09+00:00",
    "channel": "digest",
@@ -3141,12 +3221,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic Denies Claude Sabotages Work and Cites Overcaution"
-  },
-  "url:https://indiatoday.in/technology/news/story/elon-musk-says-grok-bot-is-like-human-employee-stop-overloading-one-with-all-the-work-3048900-2026-11-28": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Elon Musk outlines Grok Bot multi-agent orchestration and specialized company roles"
   },
   "url:https://institute.anthropic.com/your-thoughts-on-ai": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -3160,23 +3234,11 @@
    "priority": "P1",
    "title": "OpenAI Files Countersuit Against Apple Over Trade Secrets"
   },
-  "url:https://japantimes.co.jp/business/2026/11/28/tech/openai-apple-pressured-suppliers": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
   "url:https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": {
    "at": "2026-11-30T08:22:02+00:00",
    "channel": "digest",
    "priority": "P1",
    "title": "Hacker News Discussion Links Claude and Rubin Observatory to Dwarf Planet Discovery"
-  },
-  "url:https://kcentv.com/video/news/national/openai-countersues-apple/500-454125f4-de2e-422c-b4a6-445665ae8f70": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
   },
   "url:https://kxly.com/video/openai-is-countersuing-apple/video_2c46480e-96f8-58bf-ab79-4fffe2242df8.html": {
    "at": "2026-11-29T07:30:03+00:00",
@@ -3358,17 +3420,17 @@
    "priority": "P3",
    "title": "The New York Times sues SpaceX AI unit over Grok training data - Crypto Briefing"
   },
-  "url:https://news.google.com/rss/articles/cbmib0fvx3lxtfbwvgnwq1b6tfdsylg5venxz3djc2fxtjrvnkrlofvorgfhlwnfn1lqu1ztalpvbe41d0rwrvl5alk1cxk2rhhzvejknjizeg90amxtuu9bdnzhdwpotjndz21fderqsuhkbndjqkxnoa": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
-  },
   "url:https://news.google.com/rss/articles/cbmic0fvx3lxte1ud29mx0jzmlzxdezqvuutbjhurxqzcut1rlzwnud1mgzwbnffqutrwdm4afzaukvoqmxizfbjvu9rr0dkvjfxvkzkvmdblwfqlxq3b0pyn3owb1rtee5qcxuxzdfqbfvpvdyxctlyufrirzq": {
    "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
+  },
+  "url:https://news.google.com/rss/articles/cbmic0fvx3lxte5qcflhu0xwynlwejjfmwl4we9cltrkee54vl9tvy1ilxbcemrod28wmxfrz09fnjzks3hsofzmeufndmr4thzfuhg4uen2rwlnufrty1jkzddwzwlrzfbpmthemkz3vtvocurfrkw5rzviyza": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Bullish block trade of Z.AI(02513) 13.7K shares at $405.0, $5.548M turnover - AAstocks"
   },
   "url:https://news.google.com/rss/articles/cbmic0fvx3lxte5xmjy4qxcwduvut3qzakt4mmp3bm9sx3pingxovfrkzkgtovvcs19pnkrxrez0wnvjwhbrwm4zqk9ns25xs1pkzzzrckz0yzjkcf9fc195ugxct2f6ckjzwgwtce55qk55bhlqstfxyufkeuk": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -3388,6 +3450,12 @@
    "priority": "P1",
    "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
   },
+  "url:https://news.google.com/rss/articles/cbmickfvx3lxte53ovbjs1zzq194s09ja3jtx29omllcmlbwcxu0bhv1atbtchfjtfnjwmjuohlretdyt2pluxhsuklbqlzpzmr3a3dnahnruuy4wg5zlw9mwvllze1eb0lzqlhmovvaltbfnwj4ttlgc0n5uq": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic co-founder gifts shares to U.S. children - Axios"
+  },
   "url:https://news.google.com/rss/articles/cbmickfvx3lxte9kznpgt3kzcvq0rln5ympvanfjsvlhaf9yweczr3barlnovhpuahvwefjerktsuvq3a01xanbroe1lblllazazz0vrqu15mfjctg01ngfkvfbea01wnxrhngdfdxzwrf84c3hfquveb1ztqq": {
    "at": "2026-11-29T20:36:37+00:00",
    "channel": "digest",
@@ -3400,6 +3468,12 @@
    "priority": "P2",
    "title": "OpenAI trails internal fourth-quarter revenue targets"
   },
+  "url:https://news.google.com/rss/articles/cbmid0fvx3lxte1ibu5qz1vzwhpfq1lmx3pounlkzdvjshjsruvfuuxnc3fhyljrexpcvun2mv9sm1nidulna1nswurenu1msfjznlfonm5vudy2rxdjcvnuyjbuvzhcnuthylzubjfubfqya292effbq1j4ujlztkvn": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Uh-oh, X's Grok AI can now 'understand' images - Mashable"
+  },
   "url:https://news.google.com/rss/articles/cbmid0fvx3lxte5ummy4y19zcurza3nsu0utyzndty1rwwput1e2bvzksmp3mvowvmffstnbrxlux1nlvfzgqwpzy190wxv4tgjaxzfyqtzltlznsm9sblfsug1mt1jndhntotlylwhgchz3evvqmurprjjkb1fnb1zv": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -3411,12 +3485,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic stock joins Nasdaq-100 index early as valuation surges"
-  },
-  "url:https://news.google.com/rss/articles/cbmid0fvx3lxtfbox05aewrcbu85tmzflvuyu25vdg9weed3zwg4b25eumjqzw5zem9mdnu2akm1ofhcnvnmm0jhzkhyvjllq0rhmjvrdvnsc1rhsetiq0vlv09evhvpwk5sbwhrbhrmqljfwmfvztnmwuu2yup1y2xf": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Elon Musk outlines Grok Bot multi-agent orchestration and specialized company roles"
   },
   "url:https://news.google.com/rss/articles/cbmidefvx3lxte4xtec3uufealo1b2nfampivdcty1cwy0pwwtftwhlwmvnvalpktu9lsdr1uw5mckzsv0twmwlen25tdjetqur0sefwnmdstw44wlv4wuh2ahzyzhp3emrmyzvmq1dqc0fkunpmlwo5ejdyznld": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -3441,12 +3509,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Musk Issues Public Call for Live Nvidia GB300 Capacity as SpaceX Seeks Grok Inference Compute - BigGo Finance"
-  },
-  "url:https://news.google.com/rss/articles/cbmie0fvx3lxte1vtgducjnrmjvgdljsehbqr1vnztm1ylnmwv9szkvetwhysf9dt2pyyxy3sjk2r1npcktlqllzejf2rvzxczgwc2hdqza0y28xc2jmek51zflpyujjaudochnzotvitnmyb05wtnnulwy5ekxbv2lrsmtorq": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Elon Musk outlines Grok Bot multi-agent orchestration and specialized company roles"
   },
   "url:https://news.google.com/rss/articles/cbmie0fvx3lxtfbau3ffzzd1etnebnnqdnq0d1rfqxrvtwzzzxdcczrsnjatvhvadxlazvpkqwxseef3veettwg4vxdyadf3zmi0tjhxetrhz1fyagdebndgn0lydkw0bepyms1fr19hqlfvlvj5vtk4vgjwd084v0u0x1zbdw": {
    "at": "2026-12-01T02:01:19+00:00",
@@ -3526,12 +3588,6 @@
    "priority": "P2",
    "title": "Tesla bundles Grok voice assistant for older Intel vehicles in holiday update"
   },
-  "url:https://news.google.com/rss/articles/cbmiggfbvv95cuxqoevla3j3wezithjkbfdpnnn0stj5ewljb0hec21knzvoywtladbws19zevp4umn3sfhqetzoxzzvci00mwsywdrczfrprmryevjhenf1cvffrtjaqmdyeheynwfoewxzqnpbtzzkqnfsotvidlnjmmg0znrkbvzlsjhb": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
   "url:https://news.google.com/rss/articles/cbmigwfbvv95cuxnqvlxbmxldwddvflsrtm3s0pcbjh0m3dzdxhxtlbhcmc5dznjlxppszlxyy1lrnnfwgdbszvbczfcvmjyqvbjdlzpskczvuvedwutum5omfqtylg0sfpwak1mrehnrlbfqkdzm3vfann2nufvsm1owjdazxpnohngdfposq": {
    "at": "2026-12-02T02:29:17+00:00",
    "channel": "digest",
@@ -3592,6 +3648,12 @@
    "priority": "P1",
    "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
   },
+  "url:https://news.google.com/rss/articles/cbmiigfbvv95cuxpsgizsgxlbwt3nunrdkniamc5btuzzhzuawvxuvnluhpqzxdjuvloszfzmnpsbze4cktwwndoegtgtudwdem3agw2nzvhzeppchpkmkcwzey5ajfhn3vjdhjprhvrak8yrgfjnnvid2tnwxfgyuraahbnsgltn3bnz3k3tmhqsg53nwc": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Nevada democrat raises concerns about U.S. Government’s use of Grok - Yahoo"
+  },
   "url:https://news.google.com/rss/articles/cbmiigfbvv95cuxqcwnowdfvwvzlexh3n09dugvlt0lysu15tnbodgvxlu5oy2vmanduczvcny1iymctvus2bxfuyu5xtkzxsk9uedjkv0vzvxnwzhrsunltqxo2twqweu96deh6betpdl9yv0dps0vbytr2cllare1ku3lenu54x3fun3zqbux0bkhxumc": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -3609,6 +3671,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Musk, xAI ignored warnings that Grok could generate sexual images of children, lawsuit alleges - The Cool Down"
+  },
+  "url:https://news.google.com/rss/articles/cbmijafbvv95cuxnlxpyuzrirwpxdu85zwxzow1lzhzxnk1nsxnqyxpnyjvueu1pv2pfrndysuewowrmmzk2cwd2mznnulf5rnrxtgdpsmk2bnhyb1kttjfgsufhuk0xyl9fwk5lyufrtmpkvgtpage4ohb2btfkd1ytyxnangl3qkp6txnzwi16a1rvbu5rra": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Bot Can Now Help With Whatever You Point at on Your Mac - TeslaNorth.com"
   },
   "url:https://news.google.com/rss/articles/cbmijafbvv95cuxpnfftn0jhbtf5b1blr1dyskvmzurucgoysmzzz2ljttlkqxfqn1lmehrpv0frckvtakreuhjnvu0ybzkyagniagrzzni3vl9qu1doty1jvvjfz3rbluhjlwtyns1ca2vvmho3zni3eucysvlgog0xmkm4ce1vs1dhu01htzizaefyy25xdq": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -3730,12 +3798,6 @@
    "priority": "P2",
    "title": "Anthropic Denies Claude Sabotages Work and Cites Overcaution"
   },
-  "url:https://news.google.com/rss/articles/cbmilwfbvv95cuxqwmroekpxetbpr2fqd2xtbjhktwrqcm5lzvetcfjjzlrhmgloqxfby1cttw5lx1jeodlornrkytjusvrnru9pq1rlrjdlofi3ewjbsfbmatdnnxn5vuz6vvhrx1h6ctf0s3vtmfvfazvgn21fvzvrufnra3c3u2szs3fptmxwvlhhaejnafi0evc1djdpy0zz": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
   "url:https://news.google.com/rss/articles/cbmimafbvv95cuxnztbttvbotndsvjf1avzfcknuvlpfwue1cy1wm1uzylrnn2pdm0f4axfirkpdtek5auhndu81rwhpqzlknkx0tmpeefk2wut4zg1wwup0txl6rejmr0vkmhexewh1sm8xuwxhauhys1zqtkrkszzfovqtnwjya2rkrfr5re1iuvriohpxdmhdvvfcelrmuxdwyq": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -3820,12 +3882,6 @@
    "priority": "P2",
    "title": "New Mexico sues xAI over Grok image generation safeguards"
   },
-  "url:https://news.google.com/rss/articles/cbminwfbvv95cuxnbeh4ugzwaxpkafpyrwn0amxqd1ljx3atd2vkzex2c3dkwjnumulfa19hdlewytc0mg44dkitdnfznhzuumtnrhlyofpwnxvkwdlfuzv3culju0dit0i3qm1nwetbt0lvafnps2vfnc1vvwv1ovuzq2vpv3z6vxo1shzfnjzyb0dhmgtwoxhkvudex1dpt19aenv1tmq2qjq": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
-  },
   "url:https://news.google.com/rss/articles/cbminwfbvv95cuxnnf9vv0hhaeu4c0nirwrcbdjbthj1mjhkowpzuthtbgxfc2raq3g3wmvnmnlvzmv6r3fivtfzr2xccflnrlhwylm2aedxrfhwnfdmuzc3rutor3psn09sduxuekhslvk1smnjvlbeduvuzjhmvg1qtkv1eth3tupgdkyyujbishnkuduxr09znnbfyzhnnmu5n3zythzidle": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -3867,6 +3923,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI brings Dots proactive assistants to ChatGPT Plus worldwide"
+  },
+  "url:https://news.google.com/rss/articles/cbmiogfbvv95cuxpnku4odr6z2c2z2jru1dnouvgodz3rw5cd0y4q2xktvbzm3liq3r5cvjmzmvit3fnmjcxve9lvelqrja3rkf6z3zreul4wu5uujnlweh6tnpuwtlqaexenfb3yjb2vknvq0fzc1nhvvzpd3kzdwv6efi4a1vxbtdrnek2ndf5wlvks0dftkh0uzfaywrizet1v2dtsmjtdy1jb3c": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "New York Times sues SpaceXSI over Grok training data - CDR News"
   },
   "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxnsxq2lvlsz1liedrqmexzuuzsofrvovjcthhywxi1zs1ldvjirvvwaxnraklzetdheffwy2x3s2l6vvh0q2vnutryae55b0pzohl2enc5uk1ybjrubmlddhrqm0f1xzhrbnnwrnlrzg9jdu16bkjxahbpt3jowfk1b0dsvjd6r3n1dvndmvjpewrcoxlym2f5dzbpawpcbl9wbdhn": {
    "at": "2026-12-04T20:50:47+00:00",
@@ -3958,6 +4020,12 @@
    "priority": "P1",
    "title": "OpenAI and Anthropic accelerate quantum-resistant encryption plans to 2027"
   },
+  "url:https://news.google.com/rss/articles/cbmiqgfbvv95cuxozjjsbwfvnm5nrzfkckrpeerbqja5ctjybwlganvjbklszey0cgtiv0h3lxhkrdnnuvnoltm3mlhnc1vqulh5bnhcn0nfdtfou3dobgrxaxbroxz0vluyr2l1d3ktqnrtuxhyvlu1bhlqy3bvnm9nx05tbhdym3hurnzzy3d2cu5zmmdvszlrytj3be9nutq1cjmwohlpr3zvu3jnr2tuau5vuq": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Book publisher sues SpaceXSI over Grok AI training - Reuters"
+  },
   "url:https://news.google.com/rss/articles/cbmiqgfbvv95cuxpc3lgtjdit19xnf9fnu9fuvzoclpmtmvnaxbpr0u4etduumxsn2hidmhwb0h0atyxctjqa0jfdflseetjd2yyr3hrlurqvtbloetmdwpirnvvmviymvlkvlfzawngoufwdzlcdm5twlbfsknmwmhkzl9uanjtmgjyrfhasxjrxzhacldsee0zs1bkehfpbm94cuxzcfhnueytaez6zwdrqjhfqq": {
    "at": "2026-11-29T20:36:37+00:00",
    "channel": "digest",
@@ -3988,35 +4056,11 @@
    "priority": "P3",
    "title": "SpaceX unifies coding tools under Grok Build"
   },
-  "url:https://news.google.com/rss/articles/cbmiqkfvx3lxtfbgzmxfanbhc3vaehzjuwyxowo4ug90zvhwmepwtm9uoxnwcwlnmkfeymtmxzl0nkuxauzitw10rtq4zw": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Elon Musk outlines Grok Bot multi-agent orchestration and specialized company roles"
-  },
   "url:https://news.google.com/rss/articles/cbmirafbvv95cuxnmjc0wu9degrkbg4wrw1wy2hkb1lqvmdkum1ksgfzemxqmvywcg5nsmzpsvetskxfne9ssehnutvxvla5wednunjqnmnirxd2ogtbnljpdzqtavvmwufcbjhgvjfynfi5sneztzbjqvkxcxhhtgl0etncufflbmjrvnbqm2vsdef6exlithvkexjtcmffeldjqxjlduiyzepcuutqvnj1nlnrvktl": {
    "at": "2026-12-08T18:24:19+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "The New York Times sues SpaceX over Grok copyright infringement"
-  },
-  "url:https://news.google.com/rss/articles/cbmirafbvv95cuxon1uynzvum1vwyllduvb5rl9lvdywzeximwt2wfp4ewvuckvjddhqbfffsxr1b2nirm9lbfzqz2xlztnkrmtaskznb2m4ekjwvkvxbe1jdmnlazc2qumxallwb1jptwrvvk9zow12svm5mtz4rs1cqkngcw5qzlmyswjztjbknxbtzxbyr0nuvwdjzwvxww8zcwrstuf1zujxmlnvnwxem2l0vthn0ggyaufvx3lxte16t05qbedebtdcuklbu3kyx05yx2rxatzrvl9ywtetwdf4dthxofayodndtjfhty1lrmjkzejpd1e0etboawxks0nxv1biwfo0v1ztu01jmzd5bvpkmhfwtehsnevbt3e1cxd1nvjfbejtsxfurgpxmzlkowtntxg1amfkzdheowttulhku1y2umvnsugwrwzqwmjmtzdravbnm01pczfxtnh0rzyxrk02mfe": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
-  "url:https://news.google.com/rss/articles/cbmirafbvv95cuxpv0xawxjomk5isnr5qtzls2zuewnxzlvmqu9nzes4tnpyvwrgywdoew1ywvdlnluxrdz2qmztbvjncgxjuw5hcjbrbzfisujkykxgvzjmn2nvww9qewtmnkvothbpnkzbyxrwdjboujryedbhmwplzmq4yux0cjnmce9navv4bzzuslvbztb4whg0rulszkrxlvdobwpuuflubmnvykxmx3zpqlqw": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI countersues Apple over trade secret theft and supplier coercion"
-  },
-  "url:https://news.google.com/rss/articles/cbmirafbvv95cuxqbnbjrvgzx3zitknruee4vhp6ww80wgdjtvvra1ppwnq3zuf3c0qwodzpvkjbsfiwntjtmhnpsufddek2mmxinldgrtzdnkzvmvb4vhbqngt3vgfzekffuwpbnxe5mm9pczvoaertltluovpfefnmvf9mbgqybgndtupwdtzkts1asll2ukpfqnqxv204cwndqnbaudi4s1bnxzy1bw1adfrys2na": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Elon Musk outlines Grok Bot multi-agent orchestration and specialized company roles"
   },
   "url:https://news.google.com/rss/articles/cbmirafbvv95cuxqmuxwtfc1ujdob1b1vum2c2lpt3brsjfhrho0rdnylvfhbml1bnmwc01ontvqduhsegnquwlxbfdgbnjezwtrmwnwak02zuvybuy2udjqn3bya2dgn0nete5moxc4rzc4mwixavliszviwhvcqnz2umn6een2oufznudsbwrwnew1b1p5swfyndd1v3ffs0zxlwrrzvkzznz6vxd5vfvczdjnwlf4": {
    "at": "2026-12-04T07:59:11+00:00",
@@ -4084,6 +4128,12 @@
    "priority": "P1",
    "title": "OpenAI files countersuit against Apple over trade secrets"
   },
+  "url:https://news.google.com/rss/articles/cbmisgfbvv95cuxpwtfiagrxzc1dcjnvrvbzsfn6efp6dhbftmr4nwx6t2s5twtideljehb0btbebfiyztvsm1lmvko1czbvutdzyupsbwzwmtrzvks3y2zvuzfnnhjxsvoxb0liavzyov9hnhdulwlucvrjyniwr1u0b2txdmproehsrtl0dw9tvlflutzhd1jhevhoyujswtjod0nqdmyyagludzfysjnmnhi5mmf0eeq5shv3": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Motley Fool"
+  },
   "url:https://news.google.com/rss/articles/cbmisgfbvv95cuxqnjdolxfxvnjzow1ssxdrcknzruxjb3q0nu51zxlkoepna2vnbvltm09ym1ljs0hjqkpvrvm5me1oswvkc08tr1znrfjqwvvjzlvmm2nic1rzbxdbre1kees2uvzpds1uqznnwgpbzgzyagezwv9kdwnhekzxzlpnune0adliwkpjyudqtwlovw9juuxjrfryexyyvgfiew0zoth6mkv3ulfrn29yuvf1n1nr": {
    "at": "2026-12-09T11:22:13+00:00",
    "channel": "digest",
@@ -4138,12 +4188,6 @@
    "priority": "P3",
    "title": "Anthropic and OpenAI speed up plans for new security to 2027 'from several years out' - Fortune"
   },
-  "url:https://news.google.com/rss/articles/cbmitgfbvv95cuxpevhwm1d4vgtcx3prulbucwljb2jsoenmbhhncw9wrdfcnnbrd2i5mzdklvdoskvivwfxehnpq1lwn0rwd1kwr19xdgs0ykd2nzblnuvoaumyvw5grhfwytl5mhlpq0diburnukc5al8xczvnmmluv1ptwuhdvkqtnm9vyl9rwu1vwnvtqll3a0zmqjferhq0t3f4ek80mje4bwzwche0mf9eb1zzszvuzk9evhnsuq": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
-  },
   "url:https://news.google.com/rss/articles/cbmitwfbvv95cuxorxh3be1xymt4ati4nji1z2h1rdb4ylrnudlrbjdsouy1ngrqeu50tk9zzmv5bhjcd0iytlpxqk1wrzhfb196lth0me5vmvzdoee4wxd3uhpxuvvzcghhzfdtzfpmbge4axj4m2o0wdjrdwrwcklmx2ftx0fjwhbneefzrfdwa25ebedgclzvnmi5mhfscfnvv241c0rxdtdrywtjs3nkn09zyjztago4wg9voeyyc2vsabwbqvvfexfmt2pmowdtdk91x3hjmm04rkxrzdbnmhvftwnmwtn4chzawmfmsey2svzteedlrjhrb2kwdwjfte00smzju1bfltrmq28xnuvnyw9lcte0wna1wlzmeflnd3f6b210suroyzrtnxj5eth2cwfmsdezb05mvmlny3o5b0k5evfywdvrvkf6bmhivzdmtjr0qxjwuhnhogxvn1brbnjtbwttn2jwz1zyc2pluvpnmv9jafpgwgz0c0c": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -4192,6 +4236,12 @@
    "priority": "P2",
    "title": "The New York Times sues SpaceX over Grok copyright infringement"
   },
+  "url:https://news.google.com/rss/articles/cbmivafbvv95cuxnd1oty0njsmjlsw1dohblvlqxu3hsq0ytr0pfnhbwctvrnwewngh3tdlzuhzon1jiofzxvg8zafy2zlbhzwvlzzlktvkyvem3m3v5zjziagloumixlve0dtfjzk5uofi2mu1qthnsvthory1fqmpivjc5mut5ym1nehznowl1uznnetjwtvrcvgzymxrqoexwzzhxrhrfrvi2mzblq21zbutlym5delhask4yrfn6txhxnjk0zq": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Book publisher sues SpaceXSI over Grok AI training - TradingView"
+  },
   "url:https://news.google.com/rss/articles/cbmivafbvv95cuxqvtc4zhy1rfrgcu1mwvniqxlozvyxqs1luv84wmdgy1o2b2hxwxndwmjzdezyuw1iqvr2mthtyxburgzaqvrmmkpoyllpzy15s184yxuxwnjjqvc2ruktn3a0wvloyvetmw9relbta2jyzxdqmvf5mgpzzhmtwg84ovm1agrpuxfizwxtr2tuz1izd1r4rmzmeuhrd3hmn3examl2rjbhodhtmxh0uk9du0vjumfsagvqb2zhtg": {
    "at": "2026-12-05T20:29:09+00:00",
    "channel": "digest",
@@ -4203,6 +4253,18 @@
    "channel": "digest",
    "priority": "P3",
    "title": "GLM-5.4: Launches, Pricing, Benchmarks and Updates - Superpower Daily"
+  },
+  "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxnd05pdgf0ajnbm1rackvyynr1chfgsdztagrfdlbqwjq1ngtvswlywlcwanphy2xvym1irtvunnfxb2ewbglpdmtweevmbkp6sff4uxe5qvd2nv9bsxbwsnl6b3pyotzcmejjogrhufdpreztsw16bwt5wlv1a2nrodrywtbmagrvc05irmcxykpqtmfbuzrkbhpgrkrtt2jiu1nat3rtefnquhbeulbnbgy4ughkbdvlx3v6nv9r": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 - Reuters"
+  },
+  "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxns2mzsnbgvlvka3vtymllogk4n0k4tnzfykzhdeltcfd1oxl5djzsevvscxdtnllyvzm2b1dnem13wgf1ndrvwwrjcuxjwkgtnelmnzfdrvlycfi2umizrfa1rujoufp6zxniwwjtx1ppwknnbjdsqnoymfnzs01nsmz5vwwzahhxbknnnuuzmwnmn1drrws3v010b3dxltdtsxlkykruwtbes3p2x29vylvksedjtklvlwvswvv3": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic Co-Founder and His Wife Pledge Personal Shares in Company to Trump Accounts - People.com"
   },
   "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxodzlwlu1asmjqaedwt0j4b2ntsfblswv3ctbnshb6sezkcnjrou5nulbjvjjkrfkwtwpcujz2vkzuwu1pwmy1b2i3ovhwuenxq0dpvhf3nwxque8zmkpaa1lxczn4vkxtync5cnbkcxluvwfslvlrvznmdc04ttv1zlnoev82qmhvtew2ylhhtepyswjzwdzlx2xnb0zyukhkcnayv1psz1diyw9eztvjzvhezg0wb2cwbhb4mmvn": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -4222,12 +4284,6 @@
    "priority": "P1",
    "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
   },
-  "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxowde4dv9uukriqlfuzkvqogrlt0jiv2ndsgpmclbyugm2enn5skzytmpxb1dfz2jjnurrulmzx05bx0fzvethsgzrd2hiefm3t1qxylv1zwhvaelor1piuuxruf9yznlomwhozk84z2pynutwttfhu2ztvwxuvdrisjiyu0xstkp1uthhlv9soc0wow9zufdzwmdewnawajbpadlznvdhowrzenvcuelxejvvvjdqsjvjoxpmtnl0dw": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
-  },
   "url:https://news.google.com/rss/articles/cbmiw0fvx3lxte9orglzrndjdgdzzdi4d3l3ec1yzgj1ylpybhhzu3ndatbsakizelj2tu94djlsmgxia1lgs1rot3pavxhlodnrdxk5umc2qmw5b3nsty1owgk3tta": {
    "at": "2026-12-09T11:22:13+00:00",
    "channel": "digest",
@@ -4246,11 +4302,23 @@
    "priority": "P2",
    "title": "OpenAI, Nvidia, and Microsoft team up to connect AI agents"
   },
+  "url:https://news.google.com/rss/articles/cbmiwgfbvv95cuxnqjdtdldst0i1ltflwkfsluo5atdku0jnmkfez0ryyje1cedfeljts0uwu1vhy2zpclnnb2lqwe82z09ldi0xadfmcm5edhduujhtqxpkmwi3anczemo3qwtqsmq2ak90mglgsdfrtmzxuvpsb2darjzizfrhc2lszfgtndrzzuezngpsr0zualk2qnfsaklimw16rutqykd0nfa3r1rrbm9jszlqznrsrmnpwgotyvhsrmzobjbnourizw": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic pauses some AI work and warns its technology has gotten riskier - The Washington Post"
+  },
   "url:https://news.google.com/rss/articles/cbmiwgfbvv95cuxpb25lq0hkuki2shp6nvnrme1hcujjouviajhodm9lrutlqnbzvk1lckjfshdxtfpbavzwowsydhhoejn3qvjiswthb3vnttjedeotbmnuwnk1cunrmza2tu9gbdvitwlautrzbhbyrw5nrfnwwxz6vkzlb29wafjyvkruuljzegduszrxrhnstxzzzei3tkjoltbwdc1nuzb0adzsvktunedtrs03dza5slrhbux3vghmz19tckhjmjz4d9ibwgfbvv95cuxpb25lq0hkuki2shp6nvnrme1hcujjouviajhodm9lrutlqnbzvk1lckjfshdxtfpbavzwowsydhhoejn3qvjiswthb3vnttjedeotbmnuwnk1cunrmza2tu9gbdvitwlautrzbhbyrw5nrfnwwxz6vkzlb29wafjyvkruuljzegduszrxrhnstxzzzei3tkjoltbwdc1nuzb0adzsvktunedtrs03dza5slrhbux3vghmz19tckhjmjz4dw": {
    "at": "2026-12-05T07:47:17+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "New Mexico sues Elon Musk and xAI over generated imagery"
+  },
+  "url:https://news.google.com/rss/articles/cbmiwgfbvv95cuxpmwlrvmnmslpglvdsr2jkowfnz2lna3m5cdjfzwzjbdnddullvxq0rfzqdvjxqnpjmzv0t0xmwupmvehmbnzkd3hqukfjqu9hyjb0vm95vwrobghlwjjfbkvvvlfidhh5vdi0ulvnufdaum5ice83njdiowxqujbnqzc0zhpilurzlwdxzhzwrwvzuvljt3vovm12bu83aehktklcmgdnsnc3rwf5wvvtrxvzxzzpaws0mxbxzwftvercdw": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Jefferies starts SpaceX at Buy with $210 target, valuing Grok and AI software above Starlink - Dealroom"
   },
   "url:https://news.google.com/rss/articles/cbmix0fvx3lxtfa5multdvjjuxptvgrnalbny0x4mdcyrlronvgxy1y0clzmb0fyzexoohhlc0pneurkalfunezpogcztkt4c1o4ci11zvljz2f0sflsbejvotfdskjqwkhr": {
    "at": "2026-12-02T02:29:17+00:00",
@@ -4293,6 +4361,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
+  },
+  "url:https://news.google.com/rss/articles/cbmixwfbvv95cuxnx0jyrljjshvmsljpvzrkrgxwdxjgtldktgcya19uefh0n1lzx2vfznnheti1lwdoyklkzelbcnpmn3lulvhlt2jssgzuwxvzq01isfh2avvsvmpdvkdzs1nrcg85vnfta2hor3psmv9qztu4sufxxzvvvdbhdnnkejnjnfhwbupos1bqy2dxuzhosudpnnbmr0dmrvzqci1weg5fc0e0bxraownidv9hm21hthrhvur1c2pjndfjbxd6sze2vtfr": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Bot Comes To Apple Watch, So You Can Talk To AI Without Your iPhone; Here's How - NDTV Profit"
   },
   "url:https://news.google.com/rss/articles/cbmiyafbvv95cuxnwhdqtznox2zuvwtbddfbqwrzwfpza2hzaw9oddnwdxddwghkylkyc2c5z0hoy2rxu1pfwktzyy12zgn2x21qd2lvmehizzdxms1ctg5xbg40nen3ymzsz0hqx0roujhdrwwysuhqu1hna0viqlvna00xqzvtcxfawlvmaus4rwz5ndhqzkz3x09qu2vxz21vv0j6ws1ulxzgsvg1bhroc2jdmxbjodzit2pnvkkxvvbqww9btdlynnlnvfzgwf8zea": {
    "at": "2026-12-04T20:50:47+00:00",
@@ -4347,12 +4421,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
-  },
-  "url:https://newsbytesapp.com/news/science/elon-musk-says-assign-roles-and-manager-to-grok-bots/tldr": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Elon Musk outlines Grok Bot multi-agent orchestration and specialized company roles"
   },
   "url:https://nhregister.com/business/article/ai-models-from-anthropic-and-openai-found-22566423.php": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -4433,10 +4501,10 @@
    "title": "Smart Biz iT builds a cyber coach for small businesses with dots"
   },
   "url:https://openai.com/chatgpt/pricing": {
-   "at": "2026-12-08T18:24:19+00:00",
+   "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
    "priority": "P1",
-   "title": "OpenAI makes always-on 'Dots' agents available on ChatGPT Business"
+   "title": "ChatGPT plans and pricing: Advanced reasoning models with GPT-6.3"
   },
   "url:https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
    "at": "2026-12-03T07:20:34+00:00",
@@ -4612,6 +4680,12 @@
    "priority": "P3",
    "title": "OpenRouter adds Recursive Flint models as free rate-limited options"
   },
+  "url:https://pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "'This is torture': MS residents describe toll of living near xAI data center"
+  },
   "url:https://platform.claude.com/docs/about-claude/models/overview": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -4625,22 +4699,28 @@
    "title": "Claude API pricing: Cost optimization strategies"
   },
   "url:https://platform.claude.com/docs/release-notes/overview": {
-   "at": "2026-12-10T22:42:16+00:00",
+   "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
    "priority": "P1",
-   "title": "Claude Platform release notes — December 10, 2026"
+   "title": "Claude Platform release notes — December 11, 2026"
   },
   "url:https://platform.openai.com/docs/changelog": {
-   "at": "2026-12-08T02:00:00+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "OpenAI releases Java SDK 5.0"
-  },
-  "url:https://platform.openai.com/docs/deprecations": {
-   "at": "2026-12-10T22:42:16+00:00",
+   "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
    "priority": "P1",
-   "title": "OpenAI deprecations: Feature and endpoint deprecations"
+   "title": "OpenAI API changelog: GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research. In the Responses API"
+  },
+  "url:https://platform.openai.com/docs/deprecations": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI deprecations: Update to OpenAI’s self-serve fine-tuning"
+  },
+  "url:https://platform.openai.com/docs/models": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI models page: If you're not sure where to start, use GPT-6.3 Astra , our flagship model for complex reasoning and coding. Choose GPT-6.2 Sol to balance in"
   },
   "url:https://platform.openai.com/docs/pricing": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -4654,12 +4734,6 @@
    "priority": "P3",
    "title": "Oracle: The OpenAI Panic Is A Huge Opportunity - Seeking Alpha"
   },
-  "url:https://shattered.io/anthropic-retains-80-percent-recent-hires-meta-100-million-offers-nov-28": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
-  },
   "url:https://shattered.io/openai-anthropic-cryptography-weaknesses-post-quantum-migration-h1-2027-dec-6": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -4671,6 +4745,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Why OpenAI Must Release Tumbler Ridge Chat Logs"
+  },
+  "url:https://simonwillison.net/2026/dec/11/gpt-63-astra": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "GPT-6.3 Astra"
   },
   "url:https://simonwillison.net/2026/dec/3/matthew-prince": {
    "at": "2026-12-03T07:20:34+00:00",
@@ -4701,12 +4781,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "datasette-llama-server 0.1a0"
-  },
-  "url:https://simonwillison.net/2026/nov/27/datasette-charts": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Simon Willison uses Claude Opus 5.5 to build experimental datasette-charts plugins"
   },
   "url:https://smallbiztrends.com/openai-and-cisco-introduce-shirudo-for-ai-security": {
    "at": "2026-11-29T07:30:03+00:00",
@@ -4815,6 +4889,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "The New York Times sues SpaceX over Grok copyright infringement"
+  },
+  "url:https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
   },
   "url:https://techtimes.com/articles/331787/20261130/anthropic-denies-claude-ai-chatbot-sabotaging-users-work-after-issue-goes-viral-online.htm": {
    "at": "2026-11-30T08:22:02+00:00",
@@ -5170,6 +5250,12 @@
    "priority": "P1",
    "title": "ChatGPT advertising business reaches $3 billion annual run rate"
   },
+  "url:https://twitter.com/jcenters/status/2131159012800626885": {
+   "at": "2026-12-12T09:35:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down"
+  },
   "url:https://twitter.com/justalexoki/status/2127397764250456277": {
    "at": "2026-12-01T02:01:19+00:00",
    "channel": "digest",
@@ -5187,18 +5273,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Grok Bot Adds Apple Health Connection on iPhone - Wisevoter"
-  },
-  "url:https://wsj.com/finance/investing/anthropic-lives-up-to-wall-street-hype-but-ai-doubts-linger-d6a4519b": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic retains 80% of recent hires despite Meta's $100M recruitment pushes"
-  },
-  "url:https://x.com/marionawfal/status/2126579345699619094/video/1": {
-   "at": "2026-11-28T07:50:22+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Elon Musk outlines Grok Bot multi-agent orchestration and specialized company roles"
   },
   "url:https://xinyadu.github.io/blog/claude-code-sabotage.html": {
    "at": "2026-11-28T20:03:45+00:00",
@@ -5225,10 +5299,10 @@
    "title": "OpenAI expands AWS partnership at re:Invent with Cyber models"
   },
   "url:https://youtube.com/watch": {
-   "at": "2026-12-10T22:42:16+00:00",
+   "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
    "priority": "P1",
-   "title": "Getting started with ChatGPT Space"
+   "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp"
   }
  }
 }
