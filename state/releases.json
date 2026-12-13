@@ -2505,14 +2505,20 @@
      "at": "2026-12-12T01:46:09+00:00",
      "note": "REQUIRES_MANUAL_REVIEW → REQUIRES_MANUAL_REVIEW",
      "type": "updated"
+    },
+    {
+     "at": "2026-12-13T06:54:55+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "signal"
     }
    ],
    "fingerprints": [
-    "ad375daa4e99a529"
+    "ad375daa4e99a529",
+    "https://testingcatalog.com/gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations"
    ],
    "first_detected": "2026-12-03T19:42:51+00:00",
    "id": "google:gemini-4",
-   "last_updated": "2026-12-12T01:46:14+00:00",
+   "last_updated": "2026-12-13T06:54:55+00:00",
    "model_ids": [
     "Gemini 4"
    ],
@@ -19049,6 +19055,7 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "036aecd3cd9951a4",
     "f36a12b39804f5d2",
     "723fcb25c7c9f87a",
     "ff4dfd0674fd1dbe",
