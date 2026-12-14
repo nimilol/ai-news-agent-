@@ -2215,11 +2215,6 @@
    "channel": "discovery",
    "title": "animeapi-ai/animeapi-mcp"
   },
-  "url:https://github.com/ankimcp/anki-mcp-server": {
-   "at": "2026-11-30T00:38:18+00:00",
-   "channel": "discovery",
-   "title": "ankimcp/anki-mcp-server"
-  },
   "url:https://github.com/anthropics/claude-code/releases/tag/v2.1.340": {
    "at": "2026-12-09T11:22:13+00:00",
    "channel": "digest",
@@ -2248,6 +2243,11 @@
    "at": "2026-12-06T18:07:13+00:00",
    "channel": "discovery",
    "title": "antongulin/opencode-skill-creator"
+  },
+  "url:https://github.com/apogeegit/apogee-mcp": {
+   "at": "2026-12-14T05:49:54+00:00",
+   "channel": "discovery",
+   "title": "ApogeeGIT/apogee-mcp"
   },
   "url:https://github.com/artemnovitckii/claude-animation-skills": {
    "at": "2026-12-06T07:57:20+00:00",
@@ -2288,11 +2288,6 @@
    "at": "2026-12-05T18:18:36+00:00",
    "channel": "discovery",
    "title": "BitterSecurity/Decepticon"
-  },
-  "url:https://github.com/blueandhack/keepmum": {
-   "at": "2026-11-30T00:38:18+00:00",
-   "channel": "discovery",
-   "title": "blueandhack/keepmum"
   },
   "url:https://github.com/boned-q/contextbridge": {
    "at": "2026-12-01T06:03:11+00:00",
@@ -2383,11 +2378,6 @@
    "at": "2026-12-10T18:47:23+00:00",
    "channel": "discovery",
    "title": "debpalash/VoiceStudio"
-  },
-  "url:https://github.com/deuz-ai/deuz-sdk": {
-   "at": "2026-11-30T00:38:18+00:00",
-   "channel": "discovery",
-   "title": "Deuz-AI/Deuz-SDK"
   },
   "url:https://github.com/dicseek/gemlatch": {
    "at": "2026-12-12T06:01:25+00:00",
@@ -2509,6 +2499,11 @@
    "channel": "discovery",
    "title": "gethrbr/harbor"
   },
+  "url:https://github.com/gogoymh/ontology-anything": {
+   "at": "2026-12-14T05:49:54+00:00",
+   "channel": "discovery",
+   "title": "gogoymh/ontology-anything"
+  },
   "url:https://github.com/goodnight000/api-anything": {
    "at": "2026-12-06T00:23:36+00:00",
    "channel": "discovery",
@@ -2553,6 +2548,11 @@
    "at": "2026-12-06T07:57:20+00:00",
    "channel": "discovery",
    "title": "haziqahmedqasmi/PeakCut"
+  },
+  "url:https://github.com/helicone/helicone": {
+   "at": "2026-12-14T05:49:54+00:00",
+   "channel": "discovery",
+   "title": "Helicone/helicone"
   },
   "url:https://github.com/heyvhuang/copybook-skills": {
    "at": "2026-12-10T18:47:23+00:00",
@@ -2689,6 +2689,11 @@
    "channel": "discovery",
    "title": "koala73/worldmonitor"
   },
+  "url:https://github.com/komako-workshop/stringers": {
+   "at": "2026-12-14T05:49:54+00:00",
+   "channel": "discovery",
+   "title": "komako-workshop/stringers"
+  },
   "url:https://github.com/krocean/pphtml-bd": {
    "at": "2026-12-03T02:53:27+00:00",
    "channel": "discovery",
@@ -2698,6 +2703,11 @@
    "at": "2026-12-08T11:09:28+00:00",
    "channel": "discovery",
    "title": "kubai087/kubai-icons"
+  },
+  "url:https://github.com/kvsdileep/company-brain-starter-kit": {
+   "at": "2026-12-14T05:49:54+00:00",
+   "channel": "discovery",
+   "title": "kvsdileep/company-brain-starter-kit"
   },
   "url:https://github.com/langbot-app/langbot": {
    "at": "2026-12-10T03:29:44+00:00",
@@ -2718,6 +2728,11 @@
    "at": "2026-12-04T04:42:13+00:00",
    "channel": "discovery",
    "title": "liyupi/ai-promo-video-maker"
+  },
+  "url:https://github.com/lumtekvn/lumreels": {
+   "at": "2026-12-14T05:49:54+00:00",
+   "channel": "discovery",
+   "title": "lumtekvn/lumreels"
   },
   "url:https://github.com/magerko/glossplay": {
    "at": "2026-12-07T08:50:06+00:00",
@@ -2921,15 +2936,15 @@
    "channel": "discovery",
    "title": "overmind-core/overmind"
   },
+  "url:https://github.com/ozguradmin/ahenk-turkish-tts": {
+   "at": "2026-12-14T05:49:54+00:00",
+   "channel": "discovery",
+   "title": "ozguradmin/ahenk-turkish-tts"
+  },
   "url:https://github.com/paulfxyz/cheap-inference": {
    "at": "2026-12-12T06:01:25+00:00",
    "channel": "discovery",
    "title": "paulfxyz/cheap-inference"
-  },
-  "url:https://github.com/playa-cyrene/cyrene-agent": {
-   "at": "2026-11-30T00:38:18+00:00",
-   "channel": "discovery",
-   "title": "Playa-Cyrene/Cyrene-Agent"
   },
   "url:https://github.com/promptfoo/promptfoo": {
    "at": "2026-12-08T23:42:46+00:00",
@@ -2996,11 +3011,6 @@
    "channel": "discovery",
    "title": "scenario-labs/skills"
   },
-  "url:https://github.com/seira-bot/seira": {
-   "at": "2026-11-30T00:38:18+00:00",
-   "channel": "discovery",
-   "title": "seira-bot/seira"
-  },
   "url:https://github.com/senguk520/dsh-multitask": {
    "at": "2026-12-05T18:18:36+00:00",
    "channel": "discovery",
@@ -3020,11 +3030,6 @@
    "at": "2026-12-04T22:41:55+00:00",
    "channel": "discovery",
    "title": "sitor-ai/frametell"
-  },
-  "url:https://github.com/smart-mcp-proxy/mcpproxy-go": {
-   "at": "2026-11-30T00:38:18+00:00",
-   "channel": "discovery",
-   "title": "smart-mcp-proxy/mcpproxy-go"
   },
   "url:https://github.com/spacering-net/codeg": {
    "at": "2026-12-07T08:50:06+00:00",
@@ -3051,10 +3056,10 @@
    "channel": "discovery",
    "title": "starlinghq/starling"
   },
-  "url:https://github.com/sybil-solutions/skill-distill": {
-   "at": "2026-11-30T00:38:18+00:00",
+  "url:https://github.com/sybil-solutions/inference-optimisation-skill": {
+   "at": "2026-12-14T05:49:54+00:00",
    "channel": "discovery",
-   "title": "sybil-solutions/skill-distill"
+   "title": "sybil-solutions/inference-optimisation-skill"
   },
   "url:https://github.com/tannermidd/pi-pocket": {
    "at": "2026-11-30T14:09:45+00:00",
@@ -3085,11 +3090,6 @@
    "at": "2026-12-08T11:09:28+00:00",
    "channel": "discovery",
    "title": "TykTechnologies/tyk"
-  },
-  "url:https://github.com/ucsandman/dashclaw": {
-   "at": "2026-11-30T00:38:18+00:00",
-   "channel": "discovery",
-   "title": "ucsandman/DashClaw"
   },
   "url:https://github.com/ukanwat/overtime": {
    "at": "2026-12-10T18:47:23+00:00",
