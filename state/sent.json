@@ -852,12 +852,6 @@
    "priority": "P2",
    "title": "Appeals court reinstates news publishers' copyright suit against OpenAI"
   },
-  "title:against apple countersuit files openai over secrets trade": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI files countersuit against Apple over trade secrets"
-  },
   "title:age ban checks digest exchangewire grok media over plans social strict sues times uk under-16 xai york": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -1296,12 +1290,6 @@
    "priority": "P1",
    "title": "OpenAI and Anthropic disclose cryptographic weaknesses while OpenAI faces safety evaluator scrutiny"
   },
-  "title:anthropic cryptography lattice publishes study theoretical": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic publishes theoretical study on lattice cryptography"
-  },
   "title:anthropic decoder finds forget ll people survey themselves they think worry": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -1331,12 +1319,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic is not living up to its ideals"
-  },
-  "title:anthropic model pauses pretraining safety shifts staff": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic pauses model pretraining and shifts staff to safety"
   },
   "title:anton astra biryukov first gpt-6.3 impressions ramp": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -1590,12 +1572,6 @@
    "priority": "P2",
    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work"
   },
-  "title:build coding grok spacex tools under unifies": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
-  },
   "title:build complex intuit nightfalcon openai secure workflows": {
    "at": "2026-12-03T19:43:10+00:00",
    "channel": "alerts",
@@ -1620,23 +1596,11 @@
    "priority": "P2",
    "title": "Grok rolls out phone calling for verified US users"
   },
-  "title:calls limits openai safety superintelligence": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI calls for superintelligence safety limits"
-  },
   "title:can grok read send tesla texts vehicles": {
    "at": "2026-12-14T14:09:24+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "Grok can read and send texts in Tesla vehicles"
-  },
-  "title:capabilities coding glm-5.4 releases vision z.ai": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Z.ai releases GLM-5.4 with coding and vision capabilities"
   },
   "title:caught cio dot his leave nest outdated slide": {
    "at": "2026-12-03T19:43:10+00:00",
@@ -2022,12 +1986,6 @@
    "priority": "P1",
    "title": "Gemini 4"
   },
-  "url:https://cirg.org/statements/1": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic publishes theoretical study on lattice cryptography"
-  },
   "url:https://claude.com/pricing": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -2051,12 +2009,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Analysts initiate coverage of Anthropic, stock reacts"
-  },
-  "url:https://cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic pauses model pretraining and shifts staff to safety"
   },
   "url:https://coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request": {
    "at": "2026-12-07T08:10:44+00:00",
@@ -2207,11 +2159,6 @@
    "channel": "discovery",
    "title": "0xTaoZ/brain-recall"
   },
-  "url:https://github.com/aaryan1524/visualize": {
-   "at": "2026-11-30T14:09:45+00:00",
-   "channel": "discovery",
-   "title": "Aaryan1524/Visualize"
-  },
   "url:https://github.com/acquisity/skills": {
    "at": "2026-12-08T11:09:28+00:00",
    "channel": "discovery",
@@ -2221,11 +2168,6 @@
    "at": "2026-12-10T03:29:44+00:00",
    "channel": "discovery",
    "title": "aden-hive/hive"
-  },
-  "url:https://github.com/agentapigate/agentapigate-mcp": {
-   "at": "2026-11-30T14:09:45+00:00",
-   "channel": "discovery",
-   "title": "agentapigate/agentapigate-mcp"
   },
   "url:https://github.com/agentjido/jido": {
    "at": "2026-12-07T23:09:22+00:00",
@@ -2296,6 +2238,11 @@
    "channel": "discovery",
    "title": "artemnovitckii/claude-animation-skills"
   },
+  "url:https://github.com/artokun/comfyui-mcp": {
+   "at": "2026-12-15T02:25:10+00:00",
+   "channel": "discovery",
+   "title": "artokun/comfyui-mcp"
+  },
   "url:https://github.com/aryandinakaran/epochgo": {
    "at": "2026-12-04T15:15:19+00:00",
    "channel": "discovery",
@@ -2306,10 +2253,10 @@
    "channel": "discovery",
    "title": "AsoBeast/asobeast"
   },
-  "url:https://github.com/assafkip/claudemy": {
-   "at": "2026-11-30T14:09:45+00:00",
+  "url:https://github.com/b-editor/beutl": {
+   "at": "2026-12-15T02:25:10+00:00",
    "channel": "discovery",
-   "title": "assafkip/claudemy"
+   "title": "b-editor/beutl"
   },
   "url:https://github.com/beenuar/aisoc": {
    "at": "2026-12-06T18:07:13+00:00",
@@ -2506,11 +2453,6 @@
    "channel": "discovery",
    "title": "EvolvingLMMs-Lab/the-harness"
   },
-  "url:https://github.com/fishaudio/fish-audio-hermes": {
-   "at": "2026-11-30T14:09:45+00:00",
-   "channel": "discovery",
-   "title": "fishaudio/fish-audio-hermes"
-  },
   "url:https://github.com/fishmingyu/agent-infra-cookbook": {
    "at": "2026-12-06T07:57:20+00:00",
    "channel": "discovery",
@@ -2555,6 +2497,11 @@
    "at": "2026-12-07T08:50:06+00:00",
    "channel": "discovery",
    "title": "google/adk-js"
+  },
+  "url:https://github.com/google/adk-python": {
+   "at": "2026-12-15T02:25:10+00:00",
+   "channel": "discovery",
+   "title": "google/adk-python"
   },
   "url:https://github.com/googlecloudplatform/knowledge-compiler": {
    "at": "2026-12-05T08:13:58+00:00",
@@ -2781,6 +2728,11 @@
    "channel": "discovery",
    "title": "Magerko/glossplay"
   },
+  "url:https://github.com/majiayu000/spellbook": {
+   "at": "2026-12-15T02:25:10+00:00",
+   "channel": "discovery",
+   "title": "majiayu000/spellbook"
+  },
   "url:https://github.com/mankidev/antialgorithm": {
    "at": "2026-12-07T23:09:22+00:00",
    "channel": "discovery",
@@ -2810,6 +2762,11 @@
    "at": "2026-12-10T18:47:23+00:00",
    "channel": "discovery",
    "title": "meka-im/google-trends-for-agent"
+  },
+  "url:https://github.com/microsoft/dira": {
+   "at": "2026-12-15T02:25:10+00:00",
+   "channel": "discovery",
+   "title": "microsoft/DIRA"
   },
   "url:https://github.com/mikutyan4/p-accept": {
    "at": "2026-12-13T13:43:26+00:00",
@@ -2876,10 +2833,10 @@
    "channel": "discovery",
    "title": "NetX-lab/Libra"
   },
-  "url:https://github.com/nocobase/nocobase": {
-   "at": "2026-11-30T14:09:45+00:00",
+  "url:https://github.com/nirholas/xactions": {
+   "at": "2026-12-15T02:25:10+00:00",
    "channel": "discovery",
-   "title": "nocobase/nocobase"
+   "title": "nirholas/XActions"
   },
   "url:https://github.com/nrslib/takt": {
    "at": "2026-12-06T00:23:36+00:00",
@@ -2890,11 +2847,6 @@
    "at": "2026-12-04T04:42:13+00:00",
    "channel": "discovery",
    "title": "NVIDIA-NeMo/Gym"
-  },
-  "url:https://github.com/okf-memory/okf-agent-memory": {
-   "at": "2026-11-30T14:09:45+00:00",
-   "channel": "discovery",
-   "title": "okf-memory/okf-agent-memory"
   },
   "url:https://github.com/old-friends-gathering/sedimem": {
    "at": "2026-12-07T00:30:44+00:00",
@@ -3008,6 +2960,11 @@
    "channel": "discovery",
    "title": "rapidaai/voice-ai"
   },
+  "url:https://github.com/razzant/claudexor": {
+   "at": "2026-12-15T02:25:10+00:00",
+   "channel": "discovery",
+   "title": "razzant/claudexor"
+  },
   "url:https://github.com/reticlehq/reticle": {
    "at": "2026-12-04T15:15:19+00:00",
    "channel": "discovery",
@@ -3103,11 +3060,6 @@
    "channel": "discovery",
    "title": "sybil-solutions/inference-optimisation-skill"
   },
-  "url:https://github.com/tannermidd/pi-pocket": {
-   "at": "2026-11-30T14:09:45+00:00",
-   "channel": "discovery",
-   "title": "TannerMidd/pi-pocket"
-  },
   "url:https://github.com/tiger-ai-lab/clawbench": {
    "at": "2026-12-13T13:43:26+00:00",
    "channel": "discovery",
@@ -3168,6 +3120,11 @@
    "channel": "discovery",
    "title": "wainmann/agent-manager"
   },
+  "url:https://github.com/warmsum/web2cli": {
+   "at": "2026-12-15T02:25:10+00:00",
+   "channel": "discovery",
+   "title": "warmsum/web2cli"
+  },
   "url:https://github.com/weave-os/router": {
    "at": "2026-12-12T22:34:56+00:00",
    "channel": "discovery",
@@ -3203,11 +3160,6 @@
    "channel": "discovery",
    "title": "wrong-nebula/forma"
   },
-  "url:https://github.com/wssfk12138/trace-to-practice": {
-   "at": "2026-11-30T14:09:45+00:00",
-   "channel": "discovery",
-   "title": "wssfk12138/trace-to-practice"
-  },
   "url:https://github.com/yagobski/agentleak": {
    "at": "2026-12-10T18:47:23+00:00",
    "channel": "discovery",
@@ -3237,18 +3189,6 @@
    "at": "2026-12-04T22:41:55+00:00",
    "channel": "discovery",
    "title": "zhtyyx/codex-seo"
-  },
-  "url:https://grok.com/news/cursor-is-now-grok-build": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
-  },
-  "url:https://grok.com/product/build": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
   },
   "url:https://help.openai.com/articles/6825453-chatgpt-release-notes": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -3442,12 +3382,6 @@
    "priority": "P3",
    "title": "AI-powered calls from your wrist: Grok hacks the Apple Watch without needing an iPhone - صوت الإمارات"
   },
-  "url:https://news.google.com/rss/articles/cbmi5gfbvv95cuxovjrkovo2vi02ajfkbgy3u0m5xzjrckhnq1y2ovlqylhoegd6cg1vqkrovjjtnvbhcnpizncytky1z0ozmvfomfjmmljfwg44ekv3btzov0libwp1vdnvc21xoffqsnqyseu2wddmrm1pa2hcqulhyxdhx2lktm5czdjiae9odvf5cmdbtdrwctvfawzhehvxstfhltbxrxnednnswnd6ehzhowrmujv5wjbrexn1bk44oufmtuo3t012rdexmzdpawd4nwpqeep5me1vcevftvb4evpqvwo5egdwnvjydw": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic publishes theoretical study on lattice cryptography"
-  },
   "url:https://news.google.com/rss/articles/cbmi5wfbvv95cuxqwlnxqvetczd3swpeafbhdfhieflaoxkzm1bzsfbnuwzuee1xuurknffrrmvwv3jky1rsahvhdzrbq3njbfd5tgjvvg5nsjdwbhzquec2vgvmdtr6u3vbyxbhvkjbzhk0r3q3sev3uk15s2vjlw5iy2zbs2vov1zzdgzxmgxzwnhkrlpjdjdnvjrfbjrsys1wbhn3t2jpywv2ajzyqlfwnwzyeni1su5ozzhfqtribv9wzjuwr3luq0o1t1jzru1ocwlrbdfvcezqvhlvmezjwflrskotzwvndzb5tjnxuw8": {
    "at": "2026-12-04T20:50:47+00:00",
    "channel": "digest",
@@ -3592,23 +3526,11 @@
    "priority": "P3",
    "title": "Musk Issues Public Call for Live Nvidia GB300 Capacity as SpaceX Seeks Grok Inference Compute - BigGo Finance"
   },
-  "url:https://news.google.com/rss/articles/cbmie0fvx3lxtfbau3ffzzd1etnebnnqdnq0d1rfqxrvtwzzzxdcczrsnjatvhvadxlazvpkqwxseef3veettwg4vxdyadf3zmi0tjhxetrhz1fyagdebndgn0lydkw0bepyms1fr19hqlfvlvj5vtk4vgjwd084v0u0x1zbdw": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
-  },
   "url:https://news.google.com/rss/articles/cbmieefvx3lxte1kvuf1vgw1uvpaqxnmsmvztzlome5nbvpaawlitey1cvhwwtvxugpszjrumuncawe3bwdrt1zmy2qzmwn6cgjprtzluljxzevemmnmduhtcurxvnk3ujh5qnzlelhkzwfzmla4rtdnvy1kn2rmsk1btnibfkfvx3lxte94awpts3ixrnj0ckwwr0htehf0qjjfa04zmhnoajqzued4dld4z2fvzwf0vuwwdmrzoelyt3nxdjjzbdhvnmcyeuvly3dzsfc4r0zwblzvrepmum50qup6z3fwzg9kwkteeunknehttnpxvnrksnrfa2vhsl9nzw": {
    "at": "2026-12-09T11:22:13+00:00",
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic updates policy to prohibit using Claude for cryptography research"
-  },
-  "url:https://news.google.com/rss/articles/cbmieefvx3lxte5xwtluswvvae9usgtkswlfzddvz0yzuxbmv25tqlbaymnrytbjsxptvm4zmeqzdmzxanhnvza4r183m1lsaupau2vnwtzxaxvqothqbfhiawl6mk42akzhznbht2dky3zirew0ter4metcec15wvpszg": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI calls for superintelligence safety limits"
   },
   "url:https://news.google.com/rss/articles/cbmiekfvx3lxte0wsmctq2dfexpzcuttofrmr0y2t21pszjcbmnjsnptrfnywfkxwkmtvem4azrzluhhndrwnllasjdgoufqs3fncw9xrlrizuyyenjwamqyzkp6sdrfnmffdjdnsgzzttfcvfjhcg5pzuj1avfcamnplwv3": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -3645,18 +3567,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic updates policy to prohibit using Claude for cryptography research"
-  },
-  "url:https://news.google.com/rss/articles/cbmifkfvx3lxte9tsgdrdzr1es1arhnpylrqoudqyuznukfvq0nwx0fywhdvsvf2dzl2sevurm5swjhfstjfzvfynvzeqxlazuvtqnqtmgrienhoohrmrkddvtbrrlpizzu0znphqtjbnzrlevywrhjkvmrqevzymxpdmgxknm5yqq": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Z.ai releases GLM-5.4 with coding and vision capabilities"
-  },
-  "url:https://news.google.com/rss/articles/cbmifkfvx3lxtfbcu3rcdxvjx204qs00bnfjvlfvdfrwr28xze9uymjimwtlszflwg92r1zscfdkcfduszrnvzzvahnez09edhrjdud4b0lasy1us2dvnmxotuq4swdpm0dkogdbodzlyjbjcl9lugv2ztv6skp1tjvkbxb0sgpjdw": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI calls for superintelligence safety limits"
   },
   "url:https://news.google.com/rss/articles/cbmigafbvv95cuxounnpwtazu2dldi03zdvzamzltfn6vu5mt0jiv3ljouxmlvpgu25ymho5nxozevltnvjqwhvrtgoyberjz1nkatr0cnpnzko3rzdjtfy1qzbin21mlxdisle5r2jcbvvxstluu3dnetdjt1fdehu3dw5rovp2b0nqta": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -3826,12 +3736,6 @@
    "priority": "P3",
    "title": "Xinyang Minggang (XAI) (ZHXY) live departures - Flightradar24"
   },
-  "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxnoez3uxo2mfdmqu5ddk9lnlpsqmhmdhbccndwsutiafhywen2bu9odlr1vk5sblhwdnffqnfld3l5amljbffozko1v1m2u0dirul3z3f2q1jkb3g4ze0xmzbctznnavhmemzqsennx3zvrkg4anrfmxhub2nuzwfhz0nrz1npzna2um9qtdd3": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic publishes theoretical study on lattice cryptography"
-  },
   "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxomtdlb0vurvhsu3bjmdbxn3dzoxrpd2f3a3bwu2hvamw3nk4tuwp2ddziqtzia0xzn2rteghbnzbvb3jtufnxajzxrepcclexqjlprm5veghyu0tqm3lbd3dqcwdsry1otjdur1ljuuyzqkrsvmi0ee5davh1exr2txdftkuxz1pioen1mfb3": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -3880,12 +3784,6 @@
    "priority": "P2",
    "title": "Anthropic stock joins Nasdaq-100 index early as valuation surges"
   },
-  "url:https://news.google.com/rss/articles/cbmikgfbvv95cuxoawfuujnjtllhdgjyoxjqyu5nlvvzdevkalj3dkfrylnjafvpmg9rzxi1dfmxng5jef9ex1o0zzbwnljqag9nm1ozwhhxm3e4r3rslwhnbkhxsxatr2yyqv95d1bwrdjelxzizdvxekfyenazdlbyec1twfpzynfhazaznmzfwudfwkrptthrwed2qq": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
-  },
   "url:https://news.google.com/rss/articles/cbmikgfbvv95cuxox0ffsfdnu2jkrflryvrlrdz0dkriulhpclrkbhv2b1z2mknsmg44x1vtdmdbbzj0skzqufboq2yznvjizlvdunfxdgz6bfbqq1ozwg9pwhhgb3jeevvpbwpnv1d6tujoa1gtdmpkx1mzsg1potjpwktiuwvidgptzeryazg1v3jkmhlfa3ztbu9zzw": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -3909,12 +3807,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI reverses Cursor cutoff and restores GPT-6 access for Grok Build"
-  },
-  "url:https://news.google.com/rss/articles/cbmilafbvv95cuxoanhfu19twhbycxlitke4wuvtenjzwva2m3rdy3zrz1lfamz3wlbbu2f3udnfazvjsgyyuthmtjizduzdq0pydwjjsfhlmvnnmf9oti00q0d6cwhht1psdf95sxk0r25zzhk5x01wmhy1rllxm3vrzwh2rnjytwhmbe1mrmvcrwpaowf6ng1lzdetcfdt": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
   },
   "url:https://news.google.com/rss/articles/cbmilafbvv95cuxpmnpkdtyybe1zzdjkcuhgdjnbaenldwytv21eyxzmsjzovurcrfi2evllsw1jzji0qwpwuxfhrexycennbxz0awzjeuppov9qt2jovkowb3rjdehntujmbgv0wennakuzngywy25zam5pykjza1rnc2vxstq1bxpgemnietzmcu85xy1ttedtmm5lyw5r": {
    "at": "2026-12-03T07:20:34+00:00",
@@ -3951,18 +3843,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon - Yahoo Finance"
-  },
-  "url:https://news.google.com/rss/articles/cbmimafbvv95cuxnztbttvbotndsvjf1avzfcknuvlpfwue1cy1wm1uzylrnn2pdm0f4axfirkpdtek5auhndu81rwhpqzlknkx0tmpeefk2wut4zg1wwup0txl6rejmr0vkmhexewh1sm8xuwxhauhys1zqtkrkszzfovqtnwjya2rkrfr5re1iuvriohpxdmhdvvfcelrmuxdwyq": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
-  },
-  "url:https://news.google.com/rss/articles/cbmimafbvv95cuxovwpgtnphyzjczfzwzdfmaznunldyrurgehrtts05eeftbvpqouy4vvvhntrpbgjtmlpndkzcudzkngnfrws2dnhjcwzyqjdnemtzrxrkrl9jv2vmazzclwduqvpiwfdhmvfezkjqmgpknc1kv1gysu42mfmyzwszdnfzznn5vddgd1rfv1brv3hxrhryyvzwuq": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI calls for superintelligence safety limits"
   },
   "url:https://news.google.com/rss/articles/cbmimgfbvv95cuxndgk4bw1rzlzfcfj0mmzsc2n0qnrxes12rvfutk45nepocw5wak1dcknpcexmlxrxx0zrc1p6b2v6rnhov2flwf9pd0lmzuvvvgd0uw1sc2jvwk5nnne3tgn3b2hprs04uxllrhditklsmerjmk00tnflawdqmw1tvulozgpfrxd0awl2mu5jzuzicme1uedgqxjn": {
    "at": "2026-12-04T07:59:11+00:00",
@@ -4017,12 +3897,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI 2026 cash burn projected to reach $45 billion"
-  },
-  "url:https://news.google.com/rss/articles/cbmingfbvv95cuxnve5runjar1j3sna1d0y5tktxwxpluldqdkhlaexuuwdrctfqadrtudffs25hu0rcykpmwhzqrm9cdevktdvpylhlde9oykh6owhxa3jyqkw3bthsvmdtempzotlvbje4dwluufztbujubho1x0h5ohlhqmxvmgnwc1fsn2f2ufvilwdpuju4skvjqlljdklja3hbx05suq": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
   },
   "url:https://news.google.com/rss/articles/cbmingfbvv95cuxpruhxde5katrcvljywi00tzl4z2npafnvqxjhempydwdrc1dusmr4bevxblrwtvpkd2tati1tvwfundnvwvlnwmpedwe5di1quvr6zlrbs0tfbgxteuk5n3fnzwnmzldft0hhbndfov9vrzlzwjbibxzolu8xtdd6uw16ywozag5usuxindzzlxh4dvbfufnpa1d5wudxqq": {
    "at": "2026-12-04T07:59:11+00:00",
@@ -4114,12 +3988,6 @@
    "priority": "P3",
    "title": "OpenAI revelation rattles Wall Street - Yahoo Finance"
   },
-  "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxpq1n3ck82cvzjtdllbndkdddpzddnx2v0quxzaursa0ztejzinlr5uf9jck01cwlxmwjyx285ttfoyu5lwk95ttb1mgh6lwkzug9ueuzpx2hgrwpqunfqazjgs0nmc0r3nm5vnmhwctjxvldzwu12r1a5dzvlu1dza3dpnzvpt0p1nzjowgs2be40y1hqtei3zhnhselbqty1vkuw": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic publishes theoretical study on lattice cryptography"
-  },
   "url:https://news.google.com/rss/articles/cbmipafbvv95cuxpv1ngt3pprwn0x2flawjicelpevzovgplderrcncxsnqxwjrlq090qw5mslq3otlxbjg4tmjvz21wnc1rwxpzznbdqkhzm0v6nvjtzjzwcty1amdkc2c2yujjzedluxm5tfrkzwotmvg1mwxatwr0vfrfwugwtkfpsvdmvjc1shdqd2u3zjjnog56sg1zlxfrymlizk00dvfrqwrouq": {
    "at": "2026-12-02T02:29:17+00:00",
    "channel": "digest",
@@ -4137,12 +4005,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Z.ai launches flagship GLM-5.4 model with Loop Transformer architecture"
-  },
-  "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxpltq0zefztknycu9eb0dhstndmkk3yu5lrmlwnzcwc2fwsuyzcnjzcfrhblowcm16n1pkmvh0owy4umdxbgpwuxdqykhjd3rfndy3m1bza2fhowjtzvfvyzdaovnjvnjhmllktgnpzwvay0f0bdz0bfa0c3dpb25ucup2q1pgegp0dhzrsxqytlplagzaavllnfa0z3runevkd1zhszl3": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
   },
   "url:https://news.google.com/rss/articles/cbmipwfbvv95cuxocna3ywrmemxiajnsdwtvdu04ajffbg9ta010uufaeelwdux3txf0ykrra0hvn1jyaglwc3ffzejhq1fjeuyxlwfpnellx19qefbluktprlrjtkhjcnrdelbllutuvmvqufb3nddzmc13qxjwrkvwnkg3sw9ernhod0c0owsysu1xcgtbcgv2y0xub3j1zfzpn2j0ukdjz1g2ddjiswzevq": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -4198,12 +4060,6 @@
    "priority": "P3",
    "title": "Posts discuss model efficiency, including GLM-5.4 layer-reuse designs and cheaper Gemini Neon pricing - Digg"
   },
-  "url:https://news.google.com/rss/articles/cbmiqkfvx3lxtfaxyw9novjwdeitlxvztejjtmm1edhpamfkovdiemjnutnodmfss3kyalhdwjrkttixd1biuzzfu2hbzw": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
-  },
   "url:https://news.google.com/rss/articles/cbmirafbvv95cuxnmjc0wu9degrkbg4wrw1wy2hkb1lqvmdkum1ksgfzemxqmvywcg5nsmzpsvetskxfne9ssehnutvxvla5wednunjqnmnirxd2ogtbnljpdzqtavvmwufcbjhgvjfynfi5sneztzbjqvkxcxhhtgl0etncufflbmjrvnbqm2vsdef6exlithvkexjtcmffeldjqxjlduiyzepcuutqvnj1nlnrvktl": {
    "at": "2026-12-08T18:24:19+00:00",
    "channel": "digest",
@@ -4228,12 +4084,6 @@
    "priority": "P2",
    "title": "OpenAI trails internal fourth-quarter revenue targets"
   },
-  "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxneg1wber1nkphehpqr25wq2thwvran1nkbne4uki1zvy5wvdjynzrndfprvk3rkjnwdjqdfdvqulvseg4tddjyzn5uzjnuxhznllnauldeknfr19mwu5ksxbqay1dbw12ndrgv05wcnhrukpvx0m3oe0za1o3oxvntthud2ltcetocg9vx2fxsflubnlbb1itethtywzvnfr2eu5tqnfnu2tuzdzjwglv": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic publishes theoretical study on lattice cryptography"
-  },
   "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxpnwduq0lnrjfhznhst1pozjnxuwrlsgz5ttfpoxliluhree1crmtws2vdrvdjdnfrovvlulrfq0hmec1idfe5nw9qn3b0cxj0c1lfexj1wkpxmdiws0jiatdpmgnxywtfetrsszfmmvrem2vjsxdmetmtyly4ze1qs1vcafv2z3pgtfzxnkdqtdllt1psqw10luvua3ndyti0mvfpu3vpahhznfl0qmxv": {
    "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
@@ -4245,12 +4095,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "xAI seeks external GPU rental compute to supplement Colossus 2"
-  },
-  "url:https://news.google.com/rss/articles/cbmisafbvv95cuxodw56dv9xn2zlmtdomg1oltdcwm55yzfrwxctukjaykzta2hoy0hybujacxvuc3b5akw0utv1m1l2vtzsz0h6yznhnu13whvvtmlsukjeufvwcku4tw80dlc4owpab2m3nhffvmjlb0ddzmhqzjf6vwhsvnjvmmjsawhfnfneqm1vb244djffbnjvtzbztwrjbdrcvdl3cmhqbtmwv2z1tlq1z2zscmvnwa": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic publishes theoretical study on lattice cryptography"
   },
   "url:https://news.google.com/rss/articles/cbmisafbvv95cuxprmr6smrnsxq4welovgozmhnmwefsx214lxnsstvwrhjbrkyzs2jvatyxc0cynnnrlvnjlxbsuu5nswc0nvy4yutkuxftnzffc0xandheuun2t3pxzmx1nudcvwcynvdfrld3wfvaaulvztjszzfuow85ew1hbkjctexlbkpfvldeb0j6m1dtx2pmedfrwmtzwk44cc00mutrohozltbqqxfud2pyemjvtw": {
    "at": "2026-12-02T02:29:17+00:00",
@@ -4269,12 +4113,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Appeals court reinstates news publishers' copyright suit against OpenAI"
-  },
-  "url:https://news.google.com/rss/articles/cbmisgfbvv95cuxpoe9wrnnvt1hjwfvyznytoghnltdhlwpvtunacc1kwkhpv0q1bgdvrdrmcdrndwhldmfotgvnnxbrnvhwvllattvhcktdcxhomxq2exvtvjjxatlhmhpgvhfiyxkythzqzjjmmlvsd3k0qjdfskkzewdadlq0udq2umhhtwtmqlvqwjd2befgykhynmuyczv4ym5ntvfewfk5lvnmtkm2s1dudkfttui4awhr": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI files countersuit against Apple over trade secrets"
   },
   "url:https://news.google.com/rss/articles/cbmisgfbvv95cuxpwtfiagrxzc1dcjnvrvbzsfn6efp6dhbftmr4nwx6t2s5twtideljehb0btbebfiyztvsm1lmvko1czbvutdzyupsbwzwmtrzvks3y2zvuzfnnhjxsvoxb0liavzyov9hnhdulwlucvrjyniwr1u0b2txdmproehsrtl0dw9tvlflutzhd1jhevhoyujswtjod0nqdmyyagludzfysjnmnhi5mmf0eeq5shv3": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -4366,12 +4204,6 @@
    "priority": "P1",
    "title": "Anthropic updates policy to prohibit using Claude for cryptography research"
   },
-  "url:https://news.google.com/rss/articles/cbmiugfbvv95cuxnng5kefe1cfhkls1iqv9nt29jwms1tdbhz2kxdl9prkffakfadxrtskhyakl6se80mmi1awxlngjcmgtxqmpsdetilu1vlthlau1dawf2m3axzwhztvdkdwfrsjrcelg2r1p0ls1sb0l6te83y200zgtmwlnxvnfan2jlv3hgwfjargx1r09pddjsz0d3rupqlwzyvke2b3dkcky3z1r2umdpq2nktgcty1utexiwndg3owc": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
-  },
   "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxnetvscvjwtnhqc1vrtmf5b01lszb3exhoqxpxz0domzhhog03tfc2t1ncqjvoafjevmdrb2vvtg9rreftd0k4rvfslwfoa2dyunfkrxktlvvrejbiazzvagl6elbjmm1jz0c5undja0nvazbkm2racextatjmcfpqv05qws1hy0zjm21vmxzxwvnbzgrqzgrkz3iwylr0mjfxr01fynbhbhbvetzru25ovjlucgzjv0fumnjn0gg7aufvx3lxte15nvjxunboegpzvvfoyxlvtwvlmhd5eghbeldnr04zoge4btdmvzzpu0jcnu5oukrwz1fvzvvmb2teqw13sthfuvityu5rz1hscupfes0tvwt6mgjrnlvoaxp6ugmybulnrzlsd2nrq1vrmeozzfpwtfnpmkxwwmpxtmpzlwfjrkkzbw8xdldzu0fkzfbkzgrncjbivhqymxfhtuvicgfscg95nlftbk5wow5wzmnxqvqyck0": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -4425,12 +4257,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions - CBC"
-  },
-  "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxoofhpu1bynudvyu1jsuzuwc14sllscmoyc0s4vwvec2x1n2tuc2rmdw8yrwnwznvsrji4ckvptdbouwjjchzoekmyogu0bldcas1jdgpuawxruzjgtwnxdk5hr1dmtwcxv3ffsedxm2fpov85qzlavklex1rsoxlfvxdczhpjbjn3bvrjtw1kn2d3ajdnatvevzndaep3qzlochituzngcnotaxq2odvvmxf0wxdau0hjqxvyavb3": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI files countersuit against Apple over trade secrets"
   },
   "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxosgh4zuc3v25vs0lwylbfcjrnchriemzhr0x5wje1ewdzdgrivunwtddkyws0shdjbc1bv2tqmxblzkl5nnvrntdxnenfvfrlue84n2ryvdvsbjlhte9oov9qce1gnuhnvux4rkpus2duwwtpq2dhcfreblq4lxdkclfowmsyzl94skdqcwtdrg9irmtzotjvwln4ckpptg9vbvo0agl4ytl2egzhtfdfvl9vuhvprs1xmwlisllhma": {
    "at": "2026-12-04T20:50:47+00:00",
@@ -4503,12 +4329,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic extends core alignment principles to physical robots"
-  },
-  "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxoaehxmel2bxhstnfxbtrrq3jqblzbn0q2odi5vdfca0g5yll4bzzhnuhut0vvtmh0zdjsmuv4rdvmu2plnlzvdhrwzdjqovjxnhjnwi1rt1fhrzv5vwx2ws0wtgdkem5svxp4zvrlneraq0pmm29nzwvwvzjtd0fyel9ydhu2v0fjq1phbjjjevczwlu4tnnfsey4r19tylrjzklyzejdexrkngjylvpjuzvfbs1pmenxs1livvjpm3lgtjm1zwc": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic publishes theoretical study on lattice cryptography"
   },
   "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxosnq1zecwvgzcakrvcl83bgvvcuhlndb0rutsutfad0riq0prujjzu2k4ddbiudv2dc15vzlmtvvmnnfmug0xbxlxlvu5ul9jehpqtxjbtdfeburtvmzyytetavnachdjexnmc3i4zljkx094rml6nhfgauxiuucysmr0nhpub1fkem5omhfvnhricjfcverlnkdpt0dia3o0nwxztxjudk5kata5nvzemg1pn2pddmlzdzf6eno2qk1ya2vttgfsacsbqvvfexfmtuzjrxjnbhlja2jwvursy19rndzrn0him2dssfvtvzbmzm5avmhlsum4utj0sk5unc1uc3rixy1kbfczvm1fu2rvutu0bndnnvdkmjlox3jyrwvxcy1evefhclbfqtjkcekzazhewnlmugxscl9orfr3d1r4y3zeqkzqshphn09wqw5oevzbmumwx2ptwjjnbffju09jsvbktxbvtddothhru1m5btjjltqwb1fxnvrasmpxa1hbb0hveuflczgzmzfpbhc": {
    "at": "2026-12-06T20:33:24+00:00",
@@ -4743,12 +4563,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI expands AWS partnership at re:Invent with Cyber models"
-  },
-  "url:https://openai.com/index/people-must-remain-in-control-of-the-future": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI calls for superintelligence safety limits"
   },
   "url:https://openai.com/index/reconstructing-molecular-structures-with-ai": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -5026,18 +4840,6 @@
    "priority": "P2",
    "title": "Claude apps add Apple Watch voice integration and monthly recap upgrades"
   },
-  "url:https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic pauses model pretraining and shifts staff to safety"
-  },
-  "url:https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI calls for superintelligence safety limits"
-  },
   "url:https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch": {
    "at": "2026-12-02T02:29:17+00:00",
    "channel": "digest",
@@ -5164,12 +4966,6 @@
    "priority": "P2",
    "title": "Claude launches Explore for sharing and remixing artifacts"
   },
-  "url:https://testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
-  },
   "url:https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date": {
    "at": "2026-12-06T20:33:24+00:00",
    "channel": "digest",
@@ -5223,12 +5019,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic updates policy to prohibit using Claude for cryptography research"
-  },
-  "url:https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic pauses model pretraining and shifts staff to safety"
   },
   "url:https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold": {
    "at": "2026-12-11T15:07:27+00:00",
@@ -5296,12 +5086,6 @@
    "priority": "P2",
    "title": "OpenAI 2026 cash burn projected to reach $45 billion"
   },
-  "url:https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI calls for superintelligence safety limits"
-  },
   "url:https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help": {
    "at": "2026-12-05T20:29:09+00:00",
    "channel": "digest",
@@ -5313,12 +5097,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "People worry they'll forget how to think for themselves, Anthropic survey finds"
-  },
-  "url:https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "SpaceX unifies coding tools under Grok Build"
   },
   "url:https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -5356,12 +5134,6 @@
    "priority": "P1",
    "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
   },
-  "url:https://theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic publishes theoretical study on lattice cryptography"
-  },
   "url:https://theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards": {
    "at": "2026-12-05T20:29:09+00:00",
    "channel": "digest",
@@ -5373,24 +5145,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Claude likes to silently change your contracts"
-  },
-  "url:https://theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic pauses model pretraining and shifts staff to safety"
-  },
-  "url:https://theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI files countersuit against Apple over trade secrets"
-  },
-  "url:https://theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic publishes theoretical study on lattice cryptography"
   },
   "url:https://theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped": {
    "at": "2026-12-02T02:29:17+00:00",
@@ -5463,12 +5217,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down"
-  },
-  "url:https://twitter.com/justalexoki/status/2127397764250456277": {
-   "at": "2026-12-01T02:01:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic publishes theoretical study on lattice cryptography"
   },
   "url:https://unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture": {
    "at": "2026-12-05T07:47:17+00:00",
