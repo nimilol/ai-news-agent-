@@ -24,12 +24,6 @@
    "priority": "P2",
    "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
   },
-  "model:anthropic:claude-sonnet-4-5": {
-   "at": "2026-12-01T02:36:59+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Claude models page: Claude Sonnet 4.5  200K tokens 64K tokens $3 / MTok $15 / MTok"
-  },
   "model:google:gemini-4": {
    "at": "2026-12-12T01:46:14+00:00",
    "channel": "release",
@@ -306,12 +300,6 @@
    "priority": "P3",
    "title": "Grok vs Gemini: $6 vs $15 Output, 500K vs 1M Tokens - shattered.io"
   },
-  "title:15 200k 3 4.5 64k claude models mtok page sonnet tokens": {
-   "at": "2026-12-01T02:36:59+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Claude models page: Claude Sonnet 4.5  200K tokens 64K tokens $3 / MTok $15 / MTok"
-  },
   "title:17 20 chatgpt perplexity shattered.io task vs winner": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -480,11 +468,35 @@
    "priority": "P3",
    "title": "Tesla's holiday update brings Grok to older Model 3 and Y cars - The Cool Down"
   },
+  "title:3 flash gemini": {
+   "at": "2026-12-15T08:46:11+00:00",
+   "channel": "release",
+   "priority": "P2",
+   "title": "Gemini 3 Flash"
+  },
+  "title:3.1 flash gemini live": {
+   "at": "2026-12-15T08:46:12+00:00",
+   "channel": "release",
+   "priority": "P2",
+   "title": "Gemini 3.1 Flash Live"
+  },
+  "title:3.1 flash gemini tts": {
+   "at": "2026-12-15T08:46:13+00:00",
+   "channel": "release",
+   "priority": "P2",
+   "title": "Gemini 3.1 Flash TTS"
+  },
   "title:3.5 gemini live transcribe": {
    "at": "2026-12-11T07:41:44+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 3.5 Transcribe Live"
+  },
+  "title:3.5 gemini live translate": {
+   "at": "2026-12-15T08:46:12+00:00",
+   "channel": "release",
+   "priority": "P2",
+   "title": "Gemini 3.5 Live Translate"
   },
   "title:3.5 gemini transcribe": {
    "at": "2026-12-11T07:41:43+00:00",
@@ -539,12 +551,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Grok 4.8 teaser image hints at December 9 release"
-  },
-  "title:4.8 claude opus": {
-   "at": "2026-12-01T02:36:51+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Claude Opus 4.8"
   },
   "title:42 enterprise following gpt-6.2 launch openai reports shortfall target weak": {
    "at": "2026-12-13T04:26:06+00:00",
@@ -726,6 +732,12 @@
    "priority": "P3",
    "title": "Is Grok responsible for smog and acid rain? - GovTech"
   },
+  "title:across build codex mixi software teams": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How teams across MIXI build software with Codex"
+  },
   "title:act chatbots duties face grok land like online ppc safety standalone uk": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -858,6 +870,12 @@
    "priority": "P3",
    "title": "Digest: UK Plans Strict Age Checks for Under-16 Social Media Ban; New York Times Sues xAI Over Grok - ExchangeWire"
   },
+  "title:age human preserving superintelligence understanding": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Preserving human understanding in the age of superintelligence"
+  },
   "title:agencies cryptography giants government migration post-quantum tech urge": {
    "at": "2026-12-04T07:59:11+00:00",
    "channel": "digest",
@@ -876,17 +894,17 @@
    "priority": "P2",
    "title": "OpenAI Dot agent makes unprompted mathematical discovery"
   },
-  "title:agentic enterprise netomi unlocks web": {
-   "at": "2026-12-01T02:36:59+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Netomi unlocks the agentic web for the enterprise"
-  },
   "title:agents ai andon benchmark fail finds labs leading profitability real-world": {
    "at": "2026-12-13T04:26:06+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "Andon Labs benchmark finds leading AI agents fail at real-world profitability"
+  },
+  "title:agents ai api check codex decisions keeps ollive": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex"
   },
   "title:agents ai automotive design explores openai partners": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -1188,6 +1206,12 @@
    "priority": "P3",
    "title": "Donald Knuth reflects on Claude in annual Christmas lecture"
   },
+  "title:answer insurance": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Is insurance the answer?"
+  },
   "title:anthropic app chat claude code composer desktop tests unified": {
    "at": "2026-12-13T04:26:06+00:00",
    "channel": "digest",
@@ -1241,12 +1265,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Anthropic tests new Opus Next and Sonnet Next checkpoints"
-  },
-  "title:anthropic claude controls memory prepares": {
-   "at": "2026-12-01T02:36:59+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Anthropic prepares new memory controls for Claude"
   },
   "title:anthropic claude cryptography policy prohibit research updates using": {
    "at": "2026-12-09T11:22:13+00:00",
@@ -1386,6 +1404,12 @@
    "priority": "P1",
    "title": "ChatGPT release notes: Connect your lab results and find healthcare appointments in ChatGPT"
   },
+  "title:apps bot build can deploy grok hosted web": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Grok Bot can now build and deploy hosted web apps"
+  },
   "title:architecture flagship glm-5.4 launches loop model transformer z.ai": {
    "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
@@ -1518,12 +1542,6 @@
    "priority": "P1",
    "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex"
   },
-  "title:biz builds businesses coach cyber dots small smart": {
-   "at": "2026-12-01T02:36:59+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots"
-  },
   "title:books claude down drm itself kindle own removing shut suspected was": {
    "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
@@ -1553,6 +1571,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI denies rumors claiming models proved P equals BQP"
+  },
+  "title:bring holiday magic more norad openai santa tracks": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
   },
   "title:bringing chatgpt dots more people": {
    "at": "2026-12-02T17:36:42+00:00",
@@ -1716,6 +1740,12 @@
    "priority": "P2",
    "title": "Mistral Cloud serves Z.ai's GLM-5.4 with regional compliance endpoints"
   },
+  "title:coderabbit codex designer ideas into software turns": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex"
+  },
   "title:computer control done elon get grok help more musk runtimewire take wants you your": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -1854,6 +1884,12 @@
    "priority": "P2",
    "title": "OpenAI publishes research on update-aware reasoning in internal models"
   },
+  "title:meet skydive": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Meet Skydive"
+  },
   "title:qwen-audio-3.1-understanding": {
    "at": "2026-12-08T22:34:02+00:00",
    "channel": "release",
@@ -1909,10 +1945,10 @@
    "title": "Gemini 4"
   },
   "url:https://aistudio.google.com/docs/models.md": {
-   "at": "2026-12-11T07:41:43+00:00",
+   "at": "2026-12-15T08:46:13+00:00",
    "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 3.5 Transcribe"
+   "priority": "P2",
+   "title": "Gemini 3.1 Flash TTS"
   },
   "url:https://alibabacloud.com/help/model-studio/newly-released-models": {
    "at": "2026-12-08T22:34:02+00:00",
@@ -2179,11 +2215,6 @@
    "channel": "discovery",
    "title": "alexgaoth/awesome-reverse-engineered"
   },
-  "url:https://github.com/alookai/alook": {
-   "at": "2026-12-01T06:03:11+00:00",
-   "channel": "discovery",
-   "title": "alookai/alook"
-  },
   "url:https://github.com/andrew-babo/muse4ai": {
    "at": "2026-12-08T23:42:46+00:00",
    "channel": "discovery",
@@ -2278,11 +2309,6 @@
    "channel": "discovery",
    "title": "BitterSecurity/Decepticon"
   },
-  "url:https://github.com/boned-q/contextbridge": {
-   "at": "2026-12-01T06:03:11+00:00",
-   "channel": "discovery",
-   "title": "BoneD-Q/contextbridge"
-  },
   "url:https://github.com/bowmark-ai/skill": {
    "at": "2026-12-10T03:29:44+00:00",
    "channel": "discovery",
@@ -2292,16 +2318,6 @@
    "at": "2026-12-13T13:43:26+00:00",
    "channel": "discovery",
    "title": "bskrobek/spoofoogle"
-  },
-  "url:https://github.com/burns1028/moa-plus": {
-   "at": "2026-12-01T06:03:11+00:00",
-   "channel": "discovery",
-   "title": "Burns1028/moa-plus"
-  },
-  "url:https://github.com/bvisible/mcp-ssh-manager": {
-   "at": "2026-12-01T06:03:11+00:00",
-   "channel": "discovery",
-   "title": "bvisible/mcp-ssh-manager"
   },
   "url:https://github.com/caprichooms/capricore": {
    "at": "2026-12-04T04:42:13+00:00",
@@ -2332,11 +2348,6 @@
    "at": "2026-12-04T22:41:55+00:00",
    "channel": "discovery",
    "title": "cortexkit/aft"
-  },
-  "url:https://github.com/cowork-os/cowork-os": {
-   "at": "2026-12-01T06:03:11+00:00",
-   "channel": "discovery",
-   "title": "CoWork-OS/CoWork-OS"
   },
   "url:https://github.com/crestalnetwork/intentkit": {
    "at": "2026-12-12T22:34:56+00:00",
@@ -2567,11 +2578,6 @@
    "at": "2026-12-06T07:57:20+00:00",
    "channel": "discovery",
    "title": "Horace-Maxwell/factpack"
-  },
-  "url:https://github.com/hovocope135-tech/dsh-projects": {
-   "at": "2026-12-01T06:03:11+00:00",
-   "channel": "discovery",
-   "title": "hovocope135-tech/DSH-projects"
   },
   "url:https://github.com/huggingface/pi-swarm": {
    "at": "2026-12-11T11:01:19+00:00",
@@ -3130,11 +3136,6 @@
    "channel": "discovery",
    "title": "weave-os/router"
   },
-  "url:https://github.com/wenyuchiou/awesome-agentic-ai-zh": {
-   "at": "2026-12-01T06:03:11+00:00",
-   "channel": "discovery",
-   "title": "WenyuChiou/awesome-agentic-ai-zh"
-  },
   "url:https://github.com/whitebr1ck/agy-powertools": {
    "at": "2026-12-12T22:34:56+00:00",
    "channel": "discovery",
@@ -3179,11 +3180,6 @@
    "at": "2026-12-07T00:30:44+00:00",
    "channel": "discovery",
    "title": "zeekk0/OpenAmika"
-  },
-  "url:https://github.com/zhouxiaoka/autoclip": {
-   "at": "2026-12-01T06:03:11+00:00",
-   "channel": "discovery",
-   "title": "zhouxiaoka/autoclip"
   },
   "url:https://github.com/zhtyyx/codex-seo": {
    "at": "2026-12-04T22:41:55+00:00",
@@ -4420,6 +4416,12 @@
    "priority": "P3",
    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"
   },
+  "url:https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex"
+  },
   "url:https://openai.com/business/customer-stories/godaddy": {
    "at": "2026-12-03T19:43:10+00:00",
    "channel": "alerts",
@@ -4438,6 +4440,12 @@
    "priority": "P2",
    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot"
   },
+  "url:https://openai.com/business/customer-stories/mixi-codex": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How teams across MIXI build software with Codex"
+  },
   "url:https://openai.com/business/customer-stories/momentic": {
    "at": "2026-12-03T19:42:55+00:00",
    "channel": "release",
@@ -4450,11 +4458,11 @@
    "priority": "P1",
    "title": "GPT-6 Cyber"
   },
-  "url:https://openai.com/business/customer-stories/netomi-2026": {
-   "at": "2026-12-01T02:36:59+00:00",
+  "url:https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+   "at": "2026-12-15T08:46:20+00:00",
    "channel": "alerts",
    "priority": "P2",
-   "title": "Netomi unlocks the agentic web for the enterprise"
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex"
   },
   "url:https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
    "at": "2026-12-08T22:33:58+00:00",
@@ -4473,12 +4481,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Sierra completes 3 months of work in 2 days with Codex"
-  },
-  "url:https://openai.com/business/customer-stories/smart-biz-it-dots": {
-   "at": "2026-12-01T02:36:59+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots"
   },
   "url:https://openai.com/chatgpt/pricing": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -4534,6 +4536,12 @@
    "priority": "P1",
    "title": "Investing in San Francisco"
   },
+  "url:https://openai.com/index/is-insurance-the-answer": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Is insurance the answer?"
+  },
   "url:https://openai.com/index/joint-statement-post-quantum-cryptography": {
    "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
@@ -4552,17 +4560,35 @@
    "priority": "P1",
    "title": "OpenAI explores AI agents for automotive design with partners"
   },
+  "url:https://openai.com/index/meet-skydive": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Meet Skydive"
+  },
   "url:https://openai.com/index/millennium-expands-openai-access": {
    "at": "2026-12-08T18:24:19+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "Millennium expands multiyear access agreement for OpenAI models and expertise"
   },
+  "url:https://openai.com/index/norad-tracks-santa-2026": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+  },
   "url:https://openai.com/index/openai-aws-reinvent-2026": {
    "at": "2026-12-02T02:29:17+00:00",
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI expands AWS partnership at re:Invent with Cyber models"
+  },
+  "url:https://openai.com/index/preserving-human-understanding": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Preserving human understanding in the age of superintelligence"
   },
   "url:https://openai.com/index/reconstructing-molecular-structures-with-ai": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -4918,12 +4944,6 @@
    "priority": "P1",
    "title": "Anthropic updates risk report, warning automated R&D risk is uncertain"
   },
-  "url:https://testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude": {
-   "at": "2026-12-01T02:36:59+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Anthropic prepares new memory controls for Claude"
-  },
   "url:https://testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude": {
    "at": "2026-12-13T04:26:06+00:00",
    "channel": "digest",
@@ -4971,6 +4991,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Grok 4.8 teaser image hints at December 9 release"
+  },
+  "url:https://testingcatalog.com/grok-bot-can-now-build-and-deploy-apps-with-hosting-and-sign-in": {
+   "at": "2026-12-15T08:46:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Grok Bot can now build and deploy hosted web apps"
   },
   "url:https://testingcatalog.com/openai-brings-dots-to-chatgpt-plus-and-expands-in-europe": {
    "at": "2026-12-03T07:20:34+00:00",

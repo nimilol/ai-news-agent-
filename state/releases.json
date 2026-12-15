@@ -1,6 +1,136 @@
 {
  "changes": [
   {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 3.5 Transcribe",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "Gemini 3.5 Transcribe: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Nano Banana Pro",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "Nano Banana Pro: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Nano Banana 2 Lite",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "Nano Banana 2 Lite: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Nano Banana 2",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "Nano Banana 2: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Nano Banana 2.1",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "Nano Banana 2.1: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 3.1 Flash-Lite",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "Gemini 3.1 Flash-Lite: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 3.5 Flash-Lite",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "`gemini-3.5-flash-lite`: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 3.6 Flash",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "Gemini 3.6 Flash: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 3.8 Flash-Lite TTS",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "Gemini 3.8 Flash-Lite TTS: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 3.8 Flash TTS",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "Gemini 3.8 Flash TTS: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 3.8 Live Extended Thinking",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "Gemini 3.8 Live Extended Thinking: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 3.8 Live",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "Gemini 3.8 Live: details changed on Gemini API models"
+  },
+  {
+   "at": "2026-12-15T08:46:11+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 3.8 Flash",
+   "sources": [
+    "Gemini API models"
+   ],
+   "title": "`gemini-3.8-flash`: details changed on Gemini API models"
+  },
+  {
    "at": "2026-12-12T01:46:09+00:00",
    "category": "PRODUCT_OR_FEATURE_ANNOUNCEMENT",
    "company": "openai",
@@ -2145,6 +2275,162 @@
    "source_url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/",
    "verification": "UNCONFIRMED"
   },
+  "google:gemini-3-1-flash-live@MODEL_AVAILABILITY:2026-12": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MODEL_AVAILABILITY",
+   "company": "google",
+   "comparison_summary": "Gemini 3.1 Flash Live: preview → active (Gemini API models)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1446
+    ],
+    "notification": "google:gemini-3-1-flash-live@MODEL_AVAILABILITY:2026-12|update|e1b54b4289",
+    "sent_at": "2026-12-15T08:46:12+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "an existing model reaches more users, APIs or regions"
+    ],
+    "text": ""
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-15T08:46:11+00:00",
+     "note": "an existing model reaches more users, APIs or regions",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://aistudio.google.com/docs/models.md#gemini-3.1-flash-live-preview"
+   ],
+   "first_detected": "2026-12-15T08:46:11+00:00",
+   "id": "google:gemini-3-1-flash-live@MODEL_AVAILABILITY:2026-12",
+   "last_updated": "2026-12-15T08:46:12+00:00",
+   "model_ids": [
+    "gemini-3.1-flash-live-preview"
+   ],
+   "model_name": "Gemini 3.1 Flash Live",
+   "official_sources": [
+    {
+     "source": "Gemini API models",
+     "url": "https://aistudio.google.com/docs/models.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://aistudio.google.com/docs/models.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:gemini-3-1-flash-tts@MODEL_AVAILABILITY:2026-12": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MODEL_AVAILABILITY",
+   "company": "google",
+   "comparison_summary": "Gemini 3.1 Flash TTS: preview → active (Gemini API models)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1447
+    ],
+    "notification": "google:gemini-3-1-flash-tts@MODEL_AVAILABILITY:2026-12|update|8b6e4d143b",
+    "sent_at": "2026-12-15T08:46:13+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "an existing model reaches more users, APIs or regions"
+    ],
+    "text": ""
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-15T08:46:11+00:00",
+     "note": "an existing model reaches more users, APIs or regions",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://aistudio.google.com/docs/models.md#gemini-3.1-flash-tts-preview"
+   ],
+   "first_detected": "2026-12-15T08:46:11+00:00",
+   "id": "google:gemini-3-1-flash-tts@MODEL_AVAILABILITY:2026-12",
+   "last_updated": "2026-12-15T08:46:13+00:00",
+   "model_ids": [
+    "gemini-3.1-flash-tts-preview"
+   ],
+   "model_name": "Gemini 3.1 Flash TTS",
+   "official_sources": [
+    {
+     "source": "Gemini API models",
+     "url": "https://aistudio.google.com/docs/models.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://aistudio.google.com/docs/models.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:gemini-3-5-live-translate@MODEL_AVAILABILITY:2026-12": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MODEL_AVAILABILITY",
+   "company": "google",
+   "comparison_summary": "Gemini 3.5 Live Translate: preview → active (Gemini API models)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1445
+    ],
+    "notification": "google:gemini-3-5-live-translate@MODEL_AVAILABILITY:2026-12|update|97efbaec02",
+    "sent_at": "2026-12-15T08:46:12+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "an existing model reaches more users, APIs or regions"
+    ],
+    "text": ""
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-15T08:46:11+00:00",
+     "note": "an existing model reaches more users, APIs or regions",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://aistudio.google.com/docs/models.md#gemini-3.5-live-translate-preview"
+   ],
+   "first_detected": "2026-12-15T08:46:11+00:00",
+   "id": "google:gemini-3-5-live-translate@MODEL_AVAILABILITY:2026-12",
+   "last_updated": "2026-12-15T08:46:12+00:00",
+   "model_ids": [
+    "gemini-3.5-live-translate-preview"
+   ],
+   "model_name": "Gemini 3.5 Live Translate",
+   "official_sources": [
+    {
+     "source": "Gemini API models",
+     "url": "https://aistudio.google.com/docs/models.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://aistudio.google.com/docs/models.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "google:gemini-3-5-transcribe-live@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe-live": {
    "announcement_date": "2026-12-10",
    "availability_date": null,
@@ -2388,6 +2674,58 @@
    "priority": "P1",
    "source_url": "https://aistudio.google.com/docs/changelog.md",
    "verification": "REQUIRES_MANUAL_REVIEW"
+  },
+  "google:gemini-3-flash@MODEL_AVAILABILITY:2026-12": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MODEL_AVAILABILITY",
+   "company": "google",
+   "comparison_summary": "Gemini 3 Flash: preview → active (Gemini API models)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1444
+    ],
+    "notification": "google:gemini-3-flash@MODEL_AVAILABILITY:2026-12|update|8b4143cb49",
+    "sent_at": "2026-12-15T08:46:11+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "an existing model reaches more users, APIs or regions"
+    ],
+    "text": ""
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-15T08:46:11+00:00",
+     "note": "an existing model reaches more users, APIs or regions",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://aistudio.google.com/docs/models.md#gemini-3-flash-preview"
+   ],
+   "first_detected": "2026-12-15T08:46:11+00:00",
+   "id": "google:gemini-3-flash@MODEL_AVAILABILITY:2026-12",
+   "last_updated": "2026-12-15T08:46:11+00:00",
+   "model_ids": [
+    "gemini-3-flash-preview"
+   ],
+   "model_name": "Gemini 3 Flash",
+   "official_sources": [
+    {
+     "source": "Gemini API models",
+     "url": "https://aistudio.google.com/docs/models.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://aistudio.google.com/docs/models.md",
+   "verification": "OFFICIAL_UPDATE"
   },
   "google:gemini-4": {
    "announcement_date": "2026-12-11",
@@ -3577,12 +3915,17 @@
      "Promptable dense visual perception generates pixel-aligned maps for instance segmentation, metric depth, and 3D surface normals."
     ]
    },
-   "duplicates": 0,
+   "duplicates": 1,
    "events": [
     {
      "at": "2026-12-08T22:32:43+00:00",
      "note": "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-15T08:46:11+00:00",
+     "note": "Gemini API models",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -3592,7 +3935,7 @@
    ],
    "first_detected": "2026-12-08T22:32:43+00:00",
    "id": "google:gemini-nano-banana-3",
-   "last_updated": "2026-12-08T22:34:00+00:00",
+   "last_updated": "2026-12-15T08:46:11+00:00",
    "model_ids": [
     "gemini-nano-banana-3"
    ],
@@ -3731,12 +4074,17 @@
      "Supports up to 8 hours of audio and word-level timestamps, 8-speaker diarization (up to 15 minutes), 1,000-term custom vocabulary, up to 93 languages, and Smart transcription with voice editing."
     ]
    },
-   "duplicates": 0,
+   "duplicates": 1,
    "events": [
     {
      "at": "2026-12-11T07:41:15+00:00",
      "note": "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-15T08:46:11+00:00",
+     "note": "Gemini API models",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -3746,7 +4094,7 @@
    ],
    "first_detected": "2026-12-11T07:41:15+00:00",
    "id": "google:gemini-transcribe-1",
-   "last_updated": "2026-12-11T07:41:40+00:00",
+   "last_updated": "2026-12-15T08:46:11+00:00",
    "model_ids": [
     "gemini-transcribe-1"
    ],
@@ -3893,12 +4241,17 @@
      "Includes coverage across 88 languages."
     ]
    },
-   "duplicates": 0,
+   "duplicates": 1,
    "events": [
     {
      "at": "2026-12-11T07:41:39+00:00",
      "note": "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-15T08:46:11+00:00",
+     "note": "Gemini API models",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -3908,7 +4261,7 @@
    ],
    "first_detected": "2026-12-11T07:41:39+00:00",
    "id": "google:gemini-transcribe-live-1",
-   "last_updated": "2026-12-11T07:41:42+00:00",
+   "last_updated": "2026-12-15T08:46:11+00:00",
    "model_ids": [
     "gemini-transcribe-live-1"
    ],
@@ -6441,6 +6794,96 @@
    "status": "SENT",
    "verification": "OFFICIAL_UPDATE"
   },
+  "google:gemini-3-1-flash-live@MODEL_AVAILABILITY:2026-12|update|e1b54b4289": {
+   "attempts": 1,
+   "category": "MODEL_AVAILABILITY",
+   "created": "2026-12-15T08:46:11+00:00",
+   "id": "google:gemini-3-1-flash-live@MODEL_AVAILABILITY:2026-12|update|e1b54b4289",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-15T08:46:12+00:00 SENT: Telegram confirmed message id(s) [1446]"
+   ],
+   "model_name": "Gemini 3.1 Flash Live",
+   "parts": [
+    "<b>🔄 MODEL AVAILABILITY</b>\n<b>Gemini 3.1 Flash Live: Gemini 3.1 Flash Live: preview → active (Gemini API models)</b>\n<i>🔵 P2 Normal · OFFICIAL UPDATE</i>\n🏢 Google\n<b>What happened:</b> Gemini 3.1 Flash Live: preview → active (Gemini API models)\n<b>Why it matters:</b> More people can use this model now (a new API, app, region or tier).\n<b>Details:</b> gemini-3.1-flash-live-preview\n🔗 <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n<i>an existing model reaches more users, APIs or regions</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P2",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-3-1-flash-live@MODEL_AVAILABILITY:2026-12",
+   "sent_at": "2026-12-15T08:46:12+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-15T08:46:12+00:00",
+     "message_id": 1446,
+     "telegram_date": 1797324372
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:gemini-3-1-flash-tts@MODEL_AVAILABILITY:2026-12|update|8b6e4d143b": {
+   "attempts": 1,
+   "category": "MODEL_AVAILABILITY",
+   "created": "2026-12-15T08:46:11+00:00",
+   "id": "google:gemini-3-1-flash-tts@MODEL_AVAILABILITY:2026-12|update|8b6e4d143b",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-15T08:46:13+00:00 SENT: Telegram confirmed message id(s) [1447]"
+   ],
+   "model_name": "Gemini 3.1 Flash TTS",
+   "parts": [
+    "<b>🔄 MODEL AVAILABILITY</b>\n<b>Gemini 3.1 Flash TTS: Gemini 3.1 Flash TTS: preview → active (Gemini API models)</b>\n<i>🔵 P2 Normal · OFFICIAL UPDATE</i>\n🏢 Google\n<b>What happened:</b> Gemini 3.1 Flash TTS: preview → active (Gemini API models)\n<b>Why it matters:</b> More people can use this model now (a new API, app, region or tier).\n<b>Details:</b> gemini-3.1-flash-tts-preview\n🔗 <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n<i>an existing model reaches more users, APIs or regions</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P2",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-3-1-flash-tts@MODEL_AVAILABILITY:2026-12",
+   "sent_at": "2026-12-15T08:46:13+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-15T08:46:13+00:00",
+     "message_id": 1447,
+     "telegram_date": 1797324373
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:gemini-3-5-live-translate@MODEL_AVAILABILITY:2026-12|update|97efbaec02": {
+   "attempts": 1,
+   "category": "MODEL_AVAILABILITY",
+   "created": "2026-12-15T08:46:11+00:00",
+   "id": "google:gemini-3-5-live-translate@MODEL_AVAILABILITY:2026-12|update|97efbaec02",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-15T08:46:12+00:00 SENT: Telegram confirmed message id(s) [1445]"
+   ],
+   "model_name": "Gemini 3.5 Live Translate",
+   "parts": [
+    "<b>🔄 MODEL AVAILABILITY</b>\n<b>Gemini 3.5 Live Translate: Gemini 3.5 Live Translate: preview → active (Gemini API models)</b>\n<i>🔵 P2 Normal · OFFICIAL UPDATE</i>\n🏢 Google\n<b>What happened:</b> Gemini 3.5 Live Translate: preview → active (Gemini API models)\n<b>Why it matters:</b> More people can use this model now (a new API, app, region or tier).\n<b>Details:</b> gemini-3.5-live-translate-preview\n🔗 <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n<i>an existing model reaches more users, APIs or regions</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P2",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-3-5-live-translate@MODEL_AVAILABILITY:2026-12",
+   "sent_at": "2026-12-15T08:46:12+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-15T08:46:12+00:00",
+     "message_id": 1445,
+     "telegram_date": 1797324371
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "google:gemini-3-5-transcribe-live@MAJOR_MODEL_UPGRADE:gemini-3-5-transcribe-live|update|1745d95c98": {
    "attempts": 1,
    "category": "MAJOR_MODEL_UPGRADE",
@@ -6536,6 +6979,36 @@
    },
    "status": "SENT",
    "verification": "REQUIRES_MANUAL_REVIEW"
+  },
+  "google:gemini-3-flash@MODEL_AVAILABILITY:2026-12|update|8b4143cb49": {
+   "attempts": 1,
+   "category": "MODEL_AVAILABILITY",
+   "created": "2026-12-15T08:46:11+00:00",
+   "id": "google:gemini-3-flash@MODEL_AVAILABILITY:2026-12|update|8b4143cb49",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-15T08:46:11+00:00 SENT: Telegram confirmed message id(s) [1444]"
+   ],
+   "model_name": "Gemini 3 Flash",
+   "parts": [
+    "<b>🔄 MODEL AVAILABILITY</b>\n<b>Gemini 3 Flash: Gemini 3 Flash: preview → active (Gemini API models)</b>\n<i>🔵 P2 Normal · OFFICIAL UPDATE</i>\n🏢 Google\n<b>What happened:</b> Gemini 3 Flash: preview → active (Gemini API models)\n<b>Why it matters:</b> More people can use this model now (a new API, app, region or tier).\n<b>Details:</b> gemini-3-flash-preview\n🔗 <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n<i>an existing model reaches more users, APIs or regions</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P2",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-3-flash@MODEL_AVAILABILITY:2026-12",
+   "sent_at": "2026-12-15T08:46:11+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-15T08:46:11+00:00",
+     "message_id": 1444,
+     "telegram_date": 1797324371
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
   },
   "google:gemini-4-carbon@MAJOR_MODEL_UPGRADE:gemini-4-carbon|update|d6c9074a2e": {
    "attempts": 1,
@@ -14732,6 +15205,8 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "43c369b207e79220",
+    "b972274210ca8efd",
     "596d1d1cadfe9850",
     "fdee4d000abe758d",
     "e7772ba5799e5b92",
@@ -15726,11 +16201,11 @@
      "status": "active"
     },
     "gemini-3-flash-preview": {
-     "h": "4016c63995bf",
-     "status": "preview"
+     "h": "6093bb863b65",
+     "status": "active"
     },
     "gemini-3-pro-image": {
-     "h": "b667357c7f73",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3-pro-preview": {
@@ -15738,15 +16213,15 @@
      "status": "active"
     },
     "gemini-3.1-flash-image": {
-     "h": "7967c9525029",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3.1-flash-lite": {
-     "h": "f1ea502afc98",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3.1-flash-lite-image": {
-     "h": "9769a2907cd3",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3.1-flash-lite-preview": {
@@ -15754,27 +16229,27 @@
      "status": "active"
     },
     "gemini-3.1-flash-live-preview": {
-     "h": "b3576c51ae3e",
-     "status": "preview"
+     "h": "6093bb863b65",
+     "status": "active"
     },
     "gemini-3.1-flash-tts-preview": {
-     "h": "5b409efb883d",
-     "status": "preview"
+     "h": "6093bb863b65",
+     "status": "active"
     },
     "gemini-3.1-pro-preview": {
      "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3.5-flash-lite": {
-     "h": "faf8b0aee6ad",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3.5-live-translate-preview": {
-     "h": "15de7fd41f1a",
-     "status": "preview"
+     "h": "6093bb863b65",
+     "status": "active"
     },
     "gemini-3.5-transcribe": {
-     "h": "08da39108583",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3.5-transcribe-live": {
@@ -15782,27 +16257,27 @@
      "status": "active"
     },
     "gemini-3.6-flash": {
-     "h": "b03fb325346b",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3.8-flash": {
-     "h": "b5533fb0f341",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3.8-flash-lite-tts": {
-     "h": "a444a9658bbd",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3.8-flash-tts": {
-     "h": "b4e1bcb0c7ba",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3.8-live": {
-     "h": "3d953ec9b756",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-3.8-live-extended-thinking": {
-     "h": "7d1c1acbc690",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-4-argon": {
@@ -15846,11 +16321,11 @@
      "status": "active"
     },
     "gemini-nano-banana-2.1": {
-     "h": "b808fcdf2488",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-nano-banana-3": {
-     "h": "6b076c289026",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-omni-1.1-flash": {
@@ -15874,11 +16349,11 @@
      "status": "active"
     },
     "gemini-transcribe-1": {
-     "h": "0dffb824d42c",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "gemini-transcribe-live-1": {
-     "h": "37e369a56505",
+     "h": "6093bb863b65",
      "status": "active"
     },
     "genie-4": {
@@ -16152,6 +16627,8 @@
   "Gemini app release notes": {
    "initialized": true,
    "seen": [
+    "99d6b24563cb6ff8",
+    "efd3b4b0bbd85d46",
     "ab1b4bc86b590aa4",
     "e1d45123a8af7840",
     "89b8347b7187c0e2",
@@ -16446,6 +16923,8 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "2c4e3737d085c160",
+    "5722d7a26bb9830a",
     "78f1e64f79296b15",
     "3e25bec98490f0da",
     "23c75d7a82a8793a",
@@ -16495,6 +16974,8 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "451066c043b26255",
+    "61f49b1870bf5dc4",
     "b8741290dd13d756",
     "488e0917c4e99e6f",
     "7d00cf7d380b48a0",
@@ -17357,6 +17838,13 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "bc1f8fbc0e9b981f",
+    "5e1187c22d953572",
+    "66fa58d9f85028af",
+    "0855a2bfd48c0359",
+    "b347da3e06248630",
+    "66ff8c5d15853d4a",
+    "ff1d5f992fe89d69",
     "8d9f740d6b355736",
     "c4e40039a6477c86",
     "5bec448482bdc2bc",
@@ -19321,6 +19809,7 @@
   "xAI API release notes": {
    "initialized": true,
    "seen": [
+    "dbbb6c8a464207d5",
     "902c8eda9f150694",
     "877b0f9b0096a3e2",
     "37d9b78249aae791",
