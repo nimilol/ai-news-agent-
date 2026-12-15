@@ -30,12 +30,6 @@
    "priority": "P1",
    "title": "Gemini 4"
   },
-  "model:google:gemini-4-carbon": {
-   "at": "2026-12-01T21:33:47+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 4 Carbon"
-  },
   "model:google:gemini-4-live": {
    "at": "2026-12-02T17:36:31+00:00",
    "channel": "release",
@@ -1500,12 +1494,6 @@
    "priority": "P1",
    "title": "OpenAI expands AWS partnership at re:Invent with Cyber models"
   },
-  "title:aws expand invent openai partnership re": {
-   "at": "2026-12-01T21:34:00+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenAI and AWS expand partnership at re:Invent"
-  },
   "title:bad enough gas gizmodo grok powering space track turbines": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -2266,6 +2254,11 @@
    "priority": "P1",
    "title": "v2.1.346"
   },
+  "url:https://github.com/anthropics/multi-agent-political-economy": {
+   "at": "2026-12-15T23:37:08+00:00",
+   "channel": "discovery",
+   "title": "anthropics/multi-agent-political-economy"
+  },
   "url:https://github.com/antongulin/opencode-skill-creator": {
    "at": "2026-12-06T18:07:13+00:00",
    "channel": "discovery",
@@ -2416,6 +2409,11 @@
    "channel": "discovery",
    "title": "Dongbumlee/ontosmith"
   },
+  "url:https://github.com/doorlessai/explainer-video": {
+   "at": "2026-12-15T23:37:08+00:00",
+   "channel": "discovery",
+   "title": "doorlessai/explainer-video"
+  },
   "url:https://github.com/dragon1086/prism-insight": {
    "at": "2026-12-02T03:17:45+00:00",
    "channel": "discovery",
@@ -2476,6 +2474,11 @@
    "channel": "discovery",
    "title": "EvolvingLMMs-Lab/the-harness"
   },
+  "url:https://github.com/felipebasurto/unslop-ui": {
+   "at": "2026-12-15T23:37:08+00:00",
+   "channel": "discovery",
+   "title": "felipebasurto/unslop-ui"
+  },
   "url:https://github.com/fishmingyu/agent-infra-cookbook": {
    "at": "2026-12-06T07:57:20+00:00",
    "channel": "discovery",
@@ -2500,6 +2503,11 @@
    "at": "2026-12-04T04:42:13+00:00",
    "channel": "discovery",
    "title": "FrigadeHQ/yogurt"
+  },
+  "url:https://github.com/future-agi/omega": {
+   "at": "2026-12-15T23:37:08+00:00",
+   "channel": "discovery",
+   "title": "future-agi/omega"
   },
   "url:https://github.com/gethrbr/harbor": {
    "at": "2026-12-12T22:34:56+00:00",
@@ -3098,6 +3106,11 @@
    "channel": "discovery",
    "title": "tt-a1i/archify"
   },
+  "url:https://github.com/tubelabhq/youtube-research-skills": {
+   "at": "2026-12-15T23:37:08+00:00",
+   "channel": "discovery",
+   "title": "TubeLabHQ/youtube-research-skills"
+  },
   "url:https://github.com/tyktechnologies/tyk": {
    "at": "2026-12-08T11:09:28+00:00",
    "channel": "discovery",
@@ -3220,6 +3233,16 @@
    "channel": "discovery",
    "title": "CohereLabs/cohere-transcribe-2.0-nano"
   },
+  "url:https://huggingface.co/datasets/lumineresearch/lumine2-data": {
+   "at": "2026-12-15T23:37:08+00:00",
+   "channel": "discovery",
+   "title": "LumineResearch/Lumine2-data"
+  },
+  "url:https://huggingface.co/datasets/rpgforgeai/librivox-character-voices": {
+   "at": "2026-12-15T23:37:08+00:00",
+   "channel": "discovery",
+   "title": "RPGForgeAI/librivox-character-voices"
+  },
   "url:https://huggingface.co/datasets/vinyeh/autoontologybench": {
    "at": "2026-12-03T02:53:27+00:00",
    "channel": "discovery",
@@ -3257,6 +3280,11 @@
    "channel": "release",
    "priority": "P0",
    "title": "Qwen4-35B-A3B"
+  },
+  "url:https://huggingface.co/steelmanlabs/dexter-1-0.8b": {
+   "at": "2026-12-15T23:37:08+00:00",
+   "channel": "discovery",
+   "title": "SteelmanLabs/Dexter-1-0.8B"
   },
   "url:https://inc.com/jason-aten/anthropic-and-openai-just-revealed-what-spooked-the-nsa/91447746": {
    "at": "2026-12-05T20:29:09+00:00",
