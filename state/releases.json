@@ -3747,6 +3747,58 @@
    "source_url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
    "verification": "OFFICIAL_CONFIRMED"
   },
+  "google:gemini-4-live@MODEL_AVAILABILITY:2026-12": {
+   "announcement_date": "2026-12-16",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MODEL_AVAILABILITY",
+   "company": "google",
+   "comparison_summary": "Gemini Live 1 (gemini-live-1) generally available (GA)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1506
+    ],
+    "notification": "google:gemini-4-live@MODEL_AVAILABILITY:2026-12|update|7d4d67d37f",
+    "sent_at": "2026-12-16T23:08:39+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "an existing model reaches more users, APIs or regions"
+    ],
+    "text": "Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers. Serves on both the Live Interactions API (WebRTC and WebSocket) and BidiGenerateContent (WebSocket). Delivers stronger multi-step tool completion, smoother spoken narration during background reasoning, consistent voice stability across long multi-turn sessions, 70+ languages, and over 2,000 preset voices. See Choosing a Live model, Pricing, and Rate limits. gemini-4-live…"
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-16T23:08:35+00:00",
+     "note": "an existing model reaches more users, APIs or regions",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "06cdc88b91e8b468"
+   ],
+   "first_detected": "2026-12-16T23:08:35+00:00",
+   "id": "google:gemini-4-live@MODEL_AVAILABILITY:2026-12",
+   "last_updated": "2026-12-16T23:08:39+00:00",
+   "model_ids": [
+    "gemini-4-live"
+   ],
+   "model_name": "Gemini 4 Live",
+   "official_sources": [
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "google:gemini-4-neon": {
    "announcement_date": "2026-11-18",
    "availability_date": "2026-11-18",
@@ -4167,6 +4219,286 @@
     "method": "named in the official sources (read by AI, quote checked)",
     "name": "Gemini Decision 1"
    },
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-live-1": {
+   "announcement_date": "2026-12-16",
+   "availability_date": "2026-12-16",
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "google",
+   "comparison_summary": "compared with Gemini 4 Live",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1500,
+     1501
+    ],
+    "notification": "google:gemini-live-1|release|d87d6ae17f",
+    "receipt": {
+     "at": "2026-12-16T23:08:37+00:00",
+     "message_id": 1502,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-16T23:08:36+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Available on both Free and Paid tiers via Live Interactions API (WebRTC and WebSocket) and BidiGenerateContent (WebSocket).",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "our production real-time conversational audio and video model on both the Free and Paid tiers",
+      "source": 1,
+      "text": "Production real-time conversational audio and video model."
+     },
+     {
+      "quote": "smoother spoken narration during background reasoning",
+      "source": 1,
+      "text": "Delivers smoother spoken narration during background reasoning."
+     },
+     {
+      "quote": "consistent voice stability across long multi-turn sessions",
+      "source": 1,
+      "text": "Delivers consistent voice stability across long multi-turn sessions."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "131,072 tokens",
+      "previous": "131,072 tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": "in: Text, images, audio, video · out: Text (transcripts) and audio",
+      "previous": "in: Text, images, audio, video · out: Text and audio",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "65,536 tokens",
+      "previous": "65,536 tokens",
+      "quote": ""
+     },
+     "tools": {
+      "basis": "company statement",
+      "new": "stronger multi-step tool completion",
+      "previous": null,
+      "quote": "Delivers stronger multi-step tool completion"
+     }
+    },
+    "explain": {
+     "care": "It allows creators to build reliable live conversational agents using standard WebRTC or WebSocket APIs without losing voice consistency during long sessions.",
+     "different": "Improves multi-step tool completion, offers smoother background-reasoning narration, and provides thousands of preset voices across dozens of languages.",
+     "does": "Enables real-time spoken and visual interaction with over 2,000 preset voices across 70+ languages via WebRTC and WebSocket protocols.",
+     "introduced": "Gemini Live 1, a production real-time conversational audio and video model.",
+     "problem": "Addresses voice instability over extended multi-turn conversations and choppy spoken delivery during background reasoning tasks.",
+     "who": "Developers building real-time interactive voice and video agents on either the Free or Paid tiers."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 131072,
+     "description": "Gemini 4 Live",
+     "input_modalities": "Text, images, audio, video",
+     "max_output_tokens": 65536,
+     "output_modalities": "Text and audio"
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "gemini-live-1": {
+      "name": "Gemini Live 1",
+      "specs": {
+       "context_tokens": 131072,
+       "description": "Gemini Live 1",
+       "input_modalities": "Text, images, audio, video",
+       "max_output_tokens": 65536,
+       "output_modalities": "Text (transcripts) and audio"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [
+     "Context window unchanged (131,072 tokens)",
+     "Output limit unchanged (65,536 tokens)"
+    ],
+    "whats_new": [
+     "Delivers stronger multi-step tool completion capabilities.",
+     "Provides smoother spoken narration during background reasoning.",
+     "Maintains consistent voice stability across long multi-turn sessions.",
+     "Adds support for more than 70 languages and over 2,000 preset voices."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-16T23:08:09+00:00",
+     "note": "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "06cdc88b91e8b468",
+    "https://aistudio.google.com/docs/models.md#gemini-live-1",
+    "https://generativelanguage.googleapis.com/v1beta/models#gemini-live-1"
+   ],
+   "first_detected": "2026-12-16T23:08:09+00:00",
+   "id": "google:gemini-live-1",
+   "last_updated": "2026-12-16T23:08:36+00:00",
+   "model_ids": [
+    "gemini-live-1"
+   ],
+   "model_name": "Gemini Live 1",
+   "official_sources": [
+    {
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API models",
+     "url": "https://aistudio.google.com/docs/models.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API model list",
+     "url": "https://generativelanguage.googleapis.com/v1beta/models"
+    }
+   ],
+   "previous_model": {
+    "id": "gemini-4-live",
+    "method": "named in the official sources (read by AI, quote checked)",
+    "name": "Gemini 4 Live"
+   },
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-live-duplex-1": {
+   "announcement_date": "2026-12-16",
+   "availability_date": "2026-12-16",
+   "availability_status": "preview",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "google",
+   "comparison_summary": "",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1503,
+     1504
+    ],
+    "notification": "google:gemini-live-duplex-1|release|41348f0dd7",
+    "receipt": {
+     "at": "2026-12-16T23:08:39+00:00",
+     "message_id": 1505,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-16T23:08:38+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Live Interactions API via WebRTC and WebSocket on Free and Paid tiers with tiered concurrent-session caps",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "Listens, sees live 1 FPS camera or screen video, thinks asynchronously, and speaks on one continuous full-duplex timeline with natural backchannels and smooth barge-in.",
+      "source": 1,
+      "text": "Listens, sees live 1 FPS camera or screen video, thinks asynchronously, and speaks on one continuous full-duplex timeline with natural backchannels and smooth barge-in."
+     }
+    ],
+    "comparison": {},
+    "explain": {
+     "care": "It provides official API support for responsive, real-time conversational multimodal agents with built-in handling for barge-ins.",
+     "different": "It runs on a single continuous full-duplex timeline over WebRTC and WebSocket rather than discrete request-response turns, allowing natural backchanneling and interruptions.",
+     "does": "Listens, processes live 1 FPS camera or screen video, thinks asynchronously, and speaks along a continuous full-duplex timeline with backchannels and barge-in support.",
+     "introduced": "Gemini Live Duplex 1 on v1beta via the Live Interactions API.",
+     "problem": "Conversational agents typically suffer from rigid turn-taking, unnatural interruption handling, and lack of true full-duplex speech and vision synchronization.",
+     "who": "Developers and AI creators building live interactive voice and video applications."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {},
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "gemini-live-duplex-1": {
+      "name": "Gemini Live Duplex 1",
+      "specs": {
+       "context_tokens": 1048576,
+       "description": "Gemini Live Duplex 1",
+       "input_modalities": "Streaming 16 kHz PCM audio (or WebRTC Opus RTP) and 1 FPS JPEG video (or WebRTC video track); optional create-time silent history seeding via `input` with `input_mode: \"silent\"`. Mid-session discrete text turns, static files, and URIs are not supported.",
+       "max_output_tokens": 65536,
+       "output_modalities": "Continuous 24 kHz PCM audio (or WebRTC Opus RTP) and streaming user and model transcripts (`output.transcript."
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "The model operates on a continuous full-duplex timeline with natural backchannels and smooth barge-in.",
+     "Available on v1beta through the Live Interactions API supporting WebRTC and WebSocket connections."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-16T23:08:35+00:00",
+     "note": "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "df6b7ef7f8979b58",
+    "https://aistudio.google.com/docs/models.md#gemini-live-duplex-1",
+    "https://generativelanguage.googleapis.com/v1beta/models#gemini-live-duplex-1"
+   ],
+   "first_detected": "2026-12-16T23:08:35+00:00",
+   "id": "google:gemini-live-duplex-1",
+   "last_updated": "2026-12-16T23:08:38+00:00",
+   "model_ids": [
+    "gemini-live-duplex-1"
+   ],
+   "model_name": "Gemini Live Duplex 1",
+   "official_sources": [
+    {
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API models",
+     "url": "https://aistudio.google.com/docs/models.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API model list",
+     "url": "https://generativelanguage.googleapis.com/v1beta/models"
+    }
+   ],
+   "previous_model": null,
    "priority": "P1",
    "source_url": "https://aistudio.google.com/docs/changelog.md",
    "verification": "OFFICIAL_CONFIRMED"
@@ -7277,6 +7609,8 @@
   "google:gemini-4-live-translate": "google:gemini-4-live+gemini-4-live-translate",
   "google:gemini-4-neon": "google:gemini-4-neon",
   "google:gemini-decision-2": "google:gemini-decision-2",
+  "google:gemini-live-1": "google:gemini-live-1",
+  "google:gemini-live-duplex-1": "google:gemini-live-duplex-1",
   "google:gemini-nano-banana-3": "google:gemini-nano-banana-3",
   "google:gemini-transcribe-1": "google:gemini-transcribe-1",
   "google:gemini-transcribe-live-1": "google:gemini-transcribe-live-1",
@@ -7859,6 +8193,36 @@
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
   },
+  "google:gemini-4-live@MODEL_AVAILABILITY:2026-12|update|7d4d67d37f": {
+   "attempts": 1,
+   "category": "MODEL_AVAILABILITY",
+   "created": "2026-12-16T23:08:35+00:00",
+   "id": "google:gemini-4-live@MODEL_AVAILABILITY:2026-12|update|7d4d67d37f",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-16T23:08:39+00:00 SENT: Telegram confirmed message id(s) [1506]"
+   ],
+   "model_name": "Gemini 4 Live",
+   "parts": [
+    "<b>🔄 MODEL AVAILABILITY</b>\n<b>Gemini 4 Live: Gemini Live 1 (gemini-live-1) generally available (GA)</b>\n<i>🔵 P2 Normal · OFFICIAL UPDATE · 📅 16 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers. Serves on both the Live Interactions API (WebRTC and WebSocket) and BidiGenerateContent (WebSocket). Delivers stronger multi-step tool completion, smoother spoken narration during background reasoning, consistent voice stability across long multi-turn sessions, 70+ languages, and over 2,000 preset voices. See Choosing a Live model, Pricing, and Rate limits. gemini-4-live…\n<b>Why it matters:</b> More people can use this model now (a new API, app, region or tier).\n<b>Details:</b> gemini-4-live\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<i>an existing model reaches more users, APIs or regions</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P2",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-4-live@MODEL_AVAILABILITY:2026-12",
+   "sent_at": "2026-12-16T23:08:39+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-16T23:08:39+00:00",
+     "message_id": 1506,
+     "telegram_date": 1797462519
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "google:gemini-4-neon@MAJOR_MODEL_UPGRADE:gemini-4-neon|update|d724ba4d96": {
    "attempts": 1,
    "category": "MAJOR_MODEL_UPGRADE",
@@ -8115,6 +8479,84 @@
      "at": "2026-12-16T04:34:50+00:00",
      "message_id": 1464,
      "telegram_date": 1797395690
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-live-1|release|d87d6ae17f": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-16T23:08:09+00:00",
+   "id": "google:gemini-live-1|release|d87d6ae17f",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-16T23:08:36+00:00 SENT: Telegram confirmed message id(s) [1500, 1501]",
+    "2026-12-16T23:08:37+00:00 delivery receipt SENT (message id 1502)"
+   ],
+   "model_name": "Gemini Live 1",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nGoogle (Gemini)\n\n<b>NEW MODEL:</b>\nGemini Live 1\n<code>gemini-live-1</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 16 December 2026\n• Availability date: 16 December 2026\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Available on both Free and Paid tiers via Live Interactions API (WebRTC and WebSocket) and BidiGenerateContent (WebSocket).\n\n<b>WHAT'S NEW:</b>\n• Delivers stronger multi-step tool completion capabilities.\n• Provides smoother spoken narration during background reasoning.\n• Maintains consistent voice stability across long multi-turn sessions.\n• Adds support for more than 70 languages and over 2,000 preset voices.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Gemini Live 1, a production real-time conversational audio and video model.\n<b>What it actually does:</b> Enables real-time spoken and visual interaction with over 2,000 preset voices across 70+ languages via WebRTC and WebSocket protocols.\n<b>What problem it solves:</b> Addresses voice instability over extended multi-turn conversations and choppy spoken delivery during background reasoning tasks.\n<b>How it differs from before:</b> Improves multi-step tool completion, offers smoother background-reasoning narration, and provides thousands of preset voices across dozens of languages.\n<b>Who benefits:</b> Developers building real-time interactive voice and video agents on either the Free or Paid tiers.\n<b>Why creators and developers should care:</b> It allows creators to build reliable live conversational agents using standard WebRTC or WebSocket APIs without losing voice consistency during long sessions.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Gemini 4 Live (<code>gemini-4-live</code>)\nNew model: Gemini Live 1 (<code>gemini-live-1</code>)\n<i>How the previous model was chosen: named in the official sources (read by AI, quote checked)</i>\n\n<b>🖼 Multimodal</b> <i>(official specs)</i>\n• Previous: in: Text, images, audio, video · out: Text and audio\n• New: in: Text, images, audio, video · out: Text (transcripts) and audio\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 131,072 tokens\n• New: 131,072 tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: 65,536 tokens\n• New: 65,536 tokens\n\n<b>🛠 Tool use &amp; agents</b> <i>(company statement)</i>\n• Previous: <i>not established</i>\n• New: stronger multi-step tool completion\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Production real-time conversational audio and video model.\n• Delivers smoother spoken narration during background reasoning.\n• Delivers consistent voice stability across long multi-turn sessions.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Gemini Live 1 moves real-time conversational audio and video into general availability across WebRTC and WebSocket interfaces. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• It enhances session quality through voice stability across long multi-turn interactions and smoother narration while reasoning. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• Tool execution is upgraded with stronger multi-step tool completion, supported by a library of over 2,000 preset voices across 70+ languages. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n<i>(1/2)</i>",
+    "<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• Unchanged: Context window unchanged (131,072 tokens); Output limit unchanged (65,536 tokens)\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n• Model information / API page: <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n\n<b>WHY THIS MATTERS:</b>\nGemini Live 1 brings production-grade real-time audio and video interaction to developers with both WebRTC and WebSocket support. Its focus on voice stability, narration during reasoning, and multi-step tool completion makes it a strong foundation for building conversational live agents.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Gemini Live 1</i>\n<blockquote expandable><b>A. NEWS: Google Releases Gemini Live 1: Real-Time Audio and Video GA</b>\n<i>Angle:</i> Coverage of the general availability of Gemini Live 1 across Free and Paid tiers with WebRTC and WebSocket support.\n<i>Why it's interesting:</i> Developers now have production access to real-time multimodal audio and video streaming.\n<i>Research or testing needed:</i> Check API rate limits and pricing documentation mentioned in the release notes.\n\n<b>B. EDUCATION: Connecting to Gemini Live 1: WebRTC vs WebSocket</b>\n<i>Angle:</i> Explaining how the Live Interactions API and BidiGenerateContent protocols work with the new model.\n<i>Why it's interesting:</i> Helps developers understand protocol options and how to implement real-time bidirectional streaming.\n<i>Research or testing needed:</i> Review documentation on Live Interactions API vs BidiGenerateContent integration requirements.\n\n<b>C. ANALYSIS: Testing Gemini Live 1 Voice Stability and Multi-Step Tools</b>\n<i>Angle:</i> Evaluating Google&#x27;s claims of consistent voice stability in long sessions and multi-step tool completion.\n<i>Why it's interesting:</i> Tool use and voice drift have historically been primary pain points in continuous real-time voice agents.\n<i>Research or testing needed:</i> Run multi-turn conversational stress tests and measure multi-step tool calling success rates compared to existing setups.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 3 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-16T23:08:37+00:00",
+    "message_id": 1502,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-live-1",
+   "sent_at": "2026-12-16T23:08:36+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-16T23:08:36+00:00",
+     "message_id": 1500,
+     "telegram_date": 1797462516
+    },
+    "1": {
+     "at": "2026-12-16T23:08:36+00:00",
+     "message_id": 1501,
+     "telegram_date": 1797462516
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-live-duplex-1|release|41348f0dd7": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-16T23:08:35+00:00",
+   "id": "google:gemini-live-duplex-1|release|41348f0dd7",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-16T23:08:38+00:00 SENT: Telegram confirmed message id(s) [1503, 1504]",
+    "2026-12-16T23:08:39+00:00 delivery receipt SENT (message id 1505)"
+   ],
+   "model_name": "Gemini Live Duplex 1",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nGoogle (Gemini)\n\n<b>NEW MODEL:</b>\nGemini Live Duplex 1\n<code>gemini-live-duplex-1</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 16 December 2026\n• Availability date: 16 December 2026\n• Model category: New model release\n• Availability status: preview\n• API access: Live Interactions API via WebRTC and WebSocket on Free and Paid tiers with tiered concurrent-session caps\n\n<b>WHAT'S NEW:</b>\n• The model operates on a continuous full-duplex timeline with natural backchannels and smooth barge-in.\n• Available on v1beta through the Live Interactions API supporting WebRTC and WebSocket connections.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Gemini Live Duplex 1 on v1beta via the Live Interactions API.\n<b>What it actually does:</b> Listens, processes live 1 FPS camera or screen video, thinks asynchronously, and speaks along a continuous full-duplex timeline with backchannels and barge-in support.\n<b>What problem it solves:</b> Conversational agents typically suffer from rigid turn-taking, unnatural interruption handling, and lack of true full-duplex speech and vision synchronization.\n<b>How it differs from before:</b> It runs on a single continuous full-duplex timeline over WebRTC and WebSocket rather than discrete request-response turns, allowing natural backchanneling and interruptions.\n<b>Who benefits:</b> Developers and AI creators building live interactive voice and video applications.\n<b>Why creators and developers should care:</b> It provides official API support for responsive, real-time conversational multimodal agents with built-in handling for barge-ins.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: <i>not established</i> (no earlier model in the same family was found in the official sources)\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Listens, sees live 1 FPS camera or screen video, thinks asynchronously, and speaks on one continuous full-duplex timeline with natural backchannels and smooth barge-in.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Gemini Live Duplex 1 provides real-time full-duplex interaction incorporating simultaneous listening, speaking, and 1 FPS video input. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• It implements asynchronous thinking to support natural conversational flow, including backchanneling and smooth barge-in interruptions. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• Access is offered over WebRTC and WebSocket across both Free and Paid tiers with tiered concurrent-session limits. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• Which model this replaces\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Multimodal, Context window, Output limit, Tool use &amp; agents, Speed &amp; latency, API pricing, Availability\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n• Model information / API page: <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n\n<b>WHY THIS MATTERS:</b>\nGemini Live Duplex 1 brings real-time, bidirectional voice and video interaction with natural interruptions and backchannels to developers via WebRTC and WebSocket. For creators, this unlocks realistic conversational assistants that can see live video and converse without rigid turn-taking.\n<i>(1/2)</i>",
+    "<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Gemini Live Duplex 1</i>\n<blockquote expandable><b>A. NEWS: Google Releases Gemini Live Duplex 1 for Real-Time Multimodal Interaction</b>\n<i>Angle:</i> Cover the launch of Gemini Live Duplex 1 on the v1beta Live Interactions API and its new full-duplex capabilities.\n<i>Why it's interesting:</i> Developers have been waiting for native full-duplex voice and video streaming APIs with barge-in support.\n<i>Research or testing needed:</i> Verify WebRTC and WebSocket setup requirements, tier rate limits, and pricing details mentioned in the release.\n\n<b>B. EDUCATION: How Gemini Live Duplex Works: Full-Duplex Audio, 1 FPS Video, and Barge-In</b>\n<i>Angle:</i> Explain the mechanics of continuous timeline processing, asynchronous thinking, and handling backchannels in conversational AI.\n<i>Why it's interesting:</i> Understanding how full-duplex models differ from standard turn-based audio APIs is crucial for building real-time assistants.\n<i>Research or testing needed:</i> Review the official Full-duplex guide to demonstrate how silent history seeding and WebRTC media streams are configured.\n\n<b>C. ANALYSIS: Testing Gemini Live Duplex 1: Latency, Interruption Handling, and Practical Limits</b>\n<i>Angle:</i> Evaluate real-world responsiveness, barge-in smoothness, and the constraints of tiered concurrent-session caps.\n<i>Why it's interesting:</i> Builders need to know whether the model handles rapid speech interruptions reliably and whether the session caps support production workloads.\n<i>Research or testing needed:</i> Benchmark latency across WebRTC versus WebSocket connections and test edge cases during live screen-sharing at 1 FPS.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 2 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-16T23:08:39+00:00",
+    "message_id": 1505,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-live-duplex-1",
+   "sent_at": "2026-12-16T23:08:38+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-16T23:08:37+00:00",
+     "message_id": 1503,
+     "telegram_date": 1797462517
+    },
+    "1": {
+     "at": "2026-12-16T23:08:38+00:00",
+     "message_id": 1504,
+     "telegram_date": 1797462518
     }
    },
    "status": "SENT",
@@ -12944,6 +13386,34 @@
     },
     "status": "active"
    },
+   "gemini-live-1": {
+    "first_seen": "2026-12-16T23:07:51+00:00",
+    "name": "Gemini Live 1",
+    "sources": [
+     "Gemini API models",
+     "Gemini API model list"
+    ],
+    "specs": {
+     "context_tokens": 131072,
+     "description": "Gemini Live 1",
+     "max_output_tokens": 65536
+    },
+    "status": "active"
+   },
+   "gemini-live-duplex-1": {
+    "first_seen": "2026-12-16T23:07:51+00:00",
+    "name": "Gemini Live Duplex 1",
+    "sources": [
+     "Gemini API models",
+     "Gemini API model list"
+    ],
+    "specs": {
+     "context_tokens": 1048576,
+     "description": "Gemini Live Duplex 1",
+     "max_output_tokens": 65536
+    },
+    "status": "active"
+   },
    "gemini-nano-banana-2.1": {
     "first_seen": "2026-11-16T22:18:58+00:00",
     "name": "Nano Banana 2.1",
@@ -16147,6 +16617,11 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "a4baf01ecf8eb524",
+    "05fe0d04e0ad5a74",
+    "36c15d08afaa8046",
+    "5d8f8dd10c7393f0",
+    "3e741c6803776fa3",
     "6ae3db1386f102ec",
     "e34b85fc696bd3d6",
     "715b991ad503b8ea",
@@ -17032,6 +17507,14 @@
      "h": "6a6510c30e96",
      "status": "active"
     },
+    "gemini-live-1": {
+     "h": "841b33d0ddb4",
+     "status": "active"
+    },
+    "gemini-live-duplex-1": {
+     "h": "1ed315cb106d",
+     "status": "active"
+    },
     "gemini-nano-banana-2.1": {
      "h": "96855e697807",
      "status": "active"
@@ -17281,6 +17764,14 @@
      "h": "6093bb863b65",
      "status": "active"
     },
+    "gemini-live-1": {
+     "h": "6093bb863b65",
+     "status": "active"
+    },
+    "gemini-live-duplex-1": {
+     "h": "6093bb863b65",
+     "status": "active"
+    },
     "gemini-nano-banana-2.1": {
      "h": "6093bb863b65",
      "status": "active"
@@ -17326,6 +17817,9 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "6f3df2465db1d11e",
+    "f2eb633a67bf7b27",
+    "0834791228dc0558",
     "6eaa36426c98f0ed",
     "e511e01d90068f77",
     "7d20cd8e4ee7b227",
@@ -17777,6 +18271,7 @@
   "Google DeepMind blog": {
    "initialized": true,
    "seen": [
+    "50678d79f401476c",
     "51042be2927e9c36",
     "36d8a2b49c3a1c01",
     "6c50030e79ec221b",
@@ -17897,6 +18392,8 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "46774bffab35fb60",
+    "5a66fbbf159959ea",
     "88a4218d2171b760",
     "2c4e3737d085c160",
     "5722d7a26bb9830a",
@@ -17949,6 +18446,7 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "6e1b96641d62e3cf",
     "b5dcdba9d5a2d6e4",
     "1c7cb668ad79c191",
     "e3c1cc56f58e78c4",
@@ -18153,6 +18651,7 @@
   "OpenAI API changelog": {
    "initialized": true,
    "seen": [
+    "3ef997f9482d3b63",
     "cddd4677ef792f7e",
     "41171416d0ac3e22",
     "1f6895e7c96cc844",
@@ -18820,6 +19319,7 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "63e9d1adf92440eb",
     "39fee7d92a4208f0",
     "e9dd014bf15ee562",
     "016b3eed645db894",

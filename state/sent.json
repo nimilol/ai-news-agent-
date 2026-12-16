@@ -42,6 +42,18 @@
    "priority": "P1",
    "title": "Gemini Decision 2"
   },
+  "model:google:gemini-live-1": {
+   "at": "2026-12-16T23:08:36+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini Live 1"
+  },
+  "model:google:gemini-live-duplex-1": {
+   "at": "2026-12-16T23:08:38+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini Live Duplex 1"
+  },
   "model:google:gemini-nano-banana-3": {
    "at": "2026-12-08T22:34:00+00:00",
    "channel": "release",
@@ -221,6 +233,18 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic reveals pretraining loss curve from Claude 1 to unreleased models"
+  },
+  "title:1 duplex gemini live": {
+   "at": "2026-12-16T23:08:38+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini Live Duplex 1"
+  },
+  "title:1 gemini live": {
+   "at": "2026-12-16T23:08:36+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini Live 1"
   },
   "title:1 gemini live transcribe": {
    "at": "2026-12-11T07:41:42+00:00",
@@ -569,6 +593,12 @@
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 4 Hydrogen"
+  },
+  "title:4 gemini live": {
+   "at": "2026-12-16T23:08:39+00:00",
+   "channel": "release",
+   "priority": "P2",
+   "title": "Gemini 4 Live"
   },
   "title:4 gemini neon": {
    "at": "2026-12-03T19:42:58+00:00",
@@ -1692,6 +1722,12 @@
    "priority": "P2",
    "title": "OpenAI denies rumors claiming models proved P equals BQP"
   },
+  "title:brex daybreak reviews security speed testing up": {
+   "at": "2026-12-16T23:08:48+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How Brex is testing Daybreak to speed up security reviews"
+  },
   "title:bring holiday magic more norad openai santa tracks": {
    "at": "2026-12-15T08:46:20+00:00",
    "channel": "alerts",
@@ -2107,16 +2143,16 @@
    "title": "Why Is ChatGPT So Slow? 5 Causes and How to Fix Each - Digital Boom"
   },
   "url:https://aistudio.google.com/docs/changelog.md": {
-   "at": "2026-12-16T16:06:55+00:00",
+   "at": "2026-12-16T23:08:39+00:00",
    "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 4 Argon"
+   "priority": "P2",
+   "title": "Gemini 4 Live"
   },
   "url:https://aistudio.google.com/docs/models.md": {
-   "at": "2026-12-16T04:34:50+00:00",
+   "at": "2026-12-16T23:08:38+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "Gemini Decision 2"
+   "title": "Gemini Live Duplex 1"
   },
   "url:https://alibabacloud.com/help/model-studio/newly-released-models": {
    "at": "2026-12-08T22:34:02+00:00",
@@ -2371,10 +2407,10 @@
    "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\""
   },
   "url:https://generativelanguage.googleapis.com/v1beta/models": {
-   "at": "2026-12-16T04:34:52+00:00",
+   "at": "2026-12-16T23:08:38+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "Lyria 4"
+   "title": "Gemini Live Duplex 1"
   },
   "url:https://ghollbeck.github.io/claude-coke-blog": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -4783,6 +4819,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"
+  },
+  "url:https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+   "at": "2026-12-16T23:08:48+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How Brex is testing Daybreak to speed up security reviews"
   },
   "url:https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
    "at": "2026-12-15T08:46:20+00:00",
