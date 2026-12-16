@@ -1,6 +1,16 @@
 {
  "changes": [
   {
+   "at": "2026-12-16T16:06:54+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 4 Neon",
+   "sources": [
+    "Gemini API release notes"
+   ],
+   "title": "Gemini 4 Argon deprecation"
+  },
+  {
    "at": "2026-12-16T04:34:48+00:00",
    "category": "DOCUMENTATION_OR_PRICING_CHANGE",
    "company": "google",
@@ -2093,14 +2103,20 @@
      "at": "2026-12-05T19:23:49+00:00",
      "note": "only third-party sources so far: TestingCatalog (early signal)",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-16T16:06:54+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "signal"
     }
    ],
    "fingerprints": [
-    "https://testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints"
+    "https://testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints",
+    "https://testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next"
    ],
    "first_detected": "2026-12-05T19:23:49+00:00",
    "id": "anthropic:claude-fable-5-2",
-   "last_updated": "2026-12-05T19:23:49+00:00",
+   "last_updated": "2026-12-16T16:06:54+00:00",
    "model_ids": [
     "Fable 5.2"
    ],
@@ -3060,6 +3076,68 @@
    "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
+  "google:gemini-4-argon@MAJOR_MODEL_UPGRADE:gemini-4-argon": {
+   "announcement_date": "2026-12-15",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MAJOR_MODEL_UPGRADE",
+   "company": "google",
+   "comparison_summary": "Gemini 4 Argon deprecation",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1484
+    ],
+    "notification": "google:gemini-4-argon@MAJOR_MODEL_UPGRADE:gemini-4-argon|update|180d7f3621",
+    "receipt": {
+     "at": "2026-12-16T16:06:55+00:00",
+     "message_id": 1485,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-16T16:06:55+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "official update to an existing model"
+    ],
+    "text": "gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini 4 Carbon rates. New projects cannot call gemini-4-argon. Update your model string to gemini-4-carbon, or use gemini-4-neon for faster responses. Review the Gemini 4 Carbon migration guide."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-16T16:06:54+00:00",
+     "note": "official update to an existing model",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "8ae2cf0a54079e62",
+    "dc66458d0039386d"
+   ],
+   "first_detected": "2026-12-16T16:06:54+00:00",
+   "id": "google:gemini-4-argon@MAJOR_MODEL_UPGRADE:gemini-4-argon",
+   "last_updated": "2026-12-16T16:06:55+00:00",
+   "model_ids": [
+    "gemini-4-argon"
+   ],
+   "model_name": "Gemini 4 Argon",
+   "official_sources": [
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "google:gemini-4-carbon": {
    "announcement_date": "2026-12-01",
    "availability_date": "2026-12-01",
@@ -3279,12 +3357,17 @@
     ],
     "text": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide."
    },
-   "duplicates": 0,
+   "duplicates": 1,
    "events": [
     {
      "at": "2026-12-03T19:42:52+00:00",
      "note": "official update to an existing model",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-16T16:06:54+00:00",
+     "note": "Gemini API release notes; Gemini API release notes",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -3293,7 +3376,7 @@
    ],
    "first_detected": "2026-12-03T19:42:52+00:00",
    "id": "google:gemini-4-carbon@MAJOR_MODEL_UPGRADE:gemini-4-carbon",
-   "last_updated": "2026-12-03T19:42:56+00:00",
+   "last_updated": "2026-12-16T16:06:54+00:00",
    "model_ids": [
     "gemini-4-carbon"
    ],
@@ -7603,6 +7686,39 @@
      "at": "2026-12-15T08:46:11+00:00",
      "message_id": 1444,
      "telegram_date": 1797324371
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:gemini-4-argon@MAJOR_MODEL_UPGRADE:gemini-4-argon|update|180d7f3621": {
+   "attempts": 1,
+   "category": "MAJOR_MODEL_UPGRADE",
+   "created": "2026-12-16T16:06:54+00:00",
+   "id": "google:gemini-4-argon@MAJOR_MODEL_UPGRADE:gemini-4-argon|update|180d7f3621",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-16T16:06:55+00:00 SENT: Telegram confirmed message id(s) [1484]",
+    "2026-12-16T16:06:55+00:00 delivery receipt SENT (message id 1485)"
+   ],
+   "model_name": "Gemini 4 Argon",
+   "parts": [
+    "<b>🔄 MAJOR MODEL UPGRADE</b>\n<b>Gemini 4 Argon: Gemini 4 Argon deprecation</b>\n<i>🟠 P1 High · OFFICIAL UPDATE · 📅 15 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini 4 Carbon rates. New projects cannot call gemini-4-argon. Update your model string to gemini-4-carbon, or use gemini-4-neon for faster responses. Review the Gemini 4 Carbon migration guide.\n<b>Why it matters:</b> A new version of a model people already use: behaviour, quality or price may change.\n<b>Details:</b> gemini-4-argon\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a> · <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<i>official update to an existing model</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-16T16:06:55+00:00",
+    "message_id": 1485,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-4-argon@MAJOR_MODEL_UPGRADE:gemini-4-argon",
+   "sent_at": "2026-12-16T16:06:55+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-16T16:06:55+00:00",
+     "message_id": 1484,
+     "telegram_date": 1797437214
     }
    },
    "status": "SENT",
@@ -15993,6 +16109,7 @@
   "Anthropic news": {
    "initialized": true,
    "seen": [
+    "197820b195d517af",
     "7fa3bf08f1140e8d",
     "c3d4460a8dcea3d6",
     "f3aeaa0e2754fc81",
@@ -17209,6 +17326,8 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "6eaa36426c98f0ed",
+    "e511e01d90068f77",
     "7d20cd8e4ee7b227",
     "9f6ed2e61c0114d0",
     "7fd15d776c5f1c2e",
@@ -17658,6 +17777,7 @@
   "Google DeepMind blog": {
    "initialized": true,
    "seen": [
+    "51042be2927e9c36",
     "36d8a2b49c3a1c01",
     "6c50030e79ec221b",
     "4c565be97ecc3b8e",
@@ -17829,6 +17949,7 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "b5dcdba9d5a2d6e4",
     "1c7cb668ad79c191",
     "e3c1cc56f58e78c4",
     "d2d7572652e3f230",
@@ -18032,6 +18153,8 @@
   "OpenAI API changelog": {
    "initialized": true,
    "seen": [
+    "cddd4677ef792f7e",
+    "41171416d0ac3e22",
     "1f6895e7c96cc844",
     "c5e5f617812af4c0",
     "c807bcd9ecc84054",
@@ -18697,6 +18820,7 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "39fee7d92a4208f0",
     "e9dd014bf15ee562",
     "016b3eed645db894",
     "823f920cb5fbdc63",
@@ -20408,6 +20532,7 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "912c6086be36674c",
     "036aecd3cd9951a4",
     "f36a12b39804f5d2",
     "723fcb25c7c9f87a",

@@ -12,6 +12,12 @@
    "priority": "P1",
    "title": "Qwen-Audio-3.1-Understanding"
   },
+  "model:anthropic:claude-fable-5-2": {
+   "at": "2026-12-16T16:07:10+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Testers say Anthropic is routing Fable 5.2 to Fable Next"
+  },
   "model:anthropic:claude-mythos-5": {
    "at": "2026-12-05T01:55:06+00:00",
    "channel": "alerts",
@@ -552,6 +558,12 @@
    "priority": "P3",
    "title": "Southbound Capital Tracker | Net Buy-in Approaches HK$3.7 Billion; Increased Holdings in Zhipu and China Resources Land, Reduced Stake in BeiGene - 富途牛牛"
   },
+  "title:4 argon gemini": {
+   "at": "2026-12-16T16:06:55+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini 4 Argon"
+  },
   "title:4 carbon gemini": {
    "at": "2026-12-03T19:42:56+00:00",
    "channel": "release",
@@ -659,6 +671,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
+  },
+  "title:5.2 anthropic fable next routing say testers": {
+   "at": "2026-12-16T16:07:10+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Testers say Anthropic is routing Fable 5.2 to Fable Next"
   },
   "title:5.3 adds free glm latest models openrouter z.ai": {
    "at": "2026-12-14T14:09:24+00:00",
@@ -917,6 +935,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+  },
+  "title:advancing arm hardware model standard": {
+   "at": "2026-12-16T16:07:10+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Advancing the Model Hardware Standard with Arm"
   },
   "title:after ai arrested chatbot claude flags jerusalem jews man massacre post synagogue texas threats": {
    "at": "2026-12-13T21:35:04+00:00",
@@ -1914,6 +1938,12 @@
    "priority": "P1",
    "title": "OpenAI formalizes proofs for Extended Riemann Hypothesis and open conjectures in Lean"
   },
+  "title:connection conversation deutsche into telekom turns": {
+   "at": "2026-12-16T16:07:10+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How Deutsche Telekom turns conversation into connection"
+  },
   "title:coordinated critical response scaling vulnerabilities": {
    "at": "2026-12-08T22:34:11+00:00",
    "channel": "alerts",
@@ -2101,10 +2131,10 @@
    "title": "Why Is ChatGPT So Slow? 5 Causes and How to Fix Each - Digital Boom"
   },
   "url:https://aistudio.google.com/docs/changelog.md": {
-   "at": "2026-12-16T04:34:53+00:00",
+   "at": "2026-12-16T16:06:55+00:00",
    "channel": "release",
-   "priority": "P2",
-   "title": "Lyria 3 Clip Preview"
+   "priority": "P1",
+   "title": "Gemini 4 Argon"
   },
   "url:https://aistudio.google.com/docs/models.md": {
    "at": "2026-12-16T04:34:50+00:00",
@@ -2141,6 +2171,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Tech giants and frontier labs issue joint call for post-quantum cryptography"
+  },
+  "url:https://anthropic.com/news/model-hardware-standard-arm": {
+   "at": "2026-12-16T16:07:10+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Advancing the Model Hardware Standard with Arm"
   },
   "url:https://anthropic.com/news/policy-principles-embedded-evaluators": {
    "at": "2026-12-16T08:35:39+00:00",
@@ -4702,6 +4738,12 @@
    "priority": "P2",
    "title": "At CodeRabbit, a designer turns ideas into software with Codex"
   },
+  "url:https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+   "at": "2026-12-16T16:07:10+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How Deutsche Telekom turns conversation into connection"
+  },
   "url:https://openai.com/business/customer-stories/godaddy": {
    "at": "2026-12-03T19:43:10+00:00",
    "channel": "alerts",
@@ -5349,6 +5391,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Grok Bot tests collaborative Projects and Google Meet recognition"
+  },
+  "url:https://testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next": {
+   "at": "2026-12-16T16:07:10+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Testers say Anthropic is routing Fable 5.2 to Fable Next"
   },
   "url:https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory": {
    "at": "2026-12-09T11:22:13+00:00",
