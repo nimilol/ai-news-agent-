@@ -1,6 +1,16 @@
 {
  "changes": [
   {
+   "at": "2026-12-16T04:34:48+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Lyria Realtime Experimental",
+   "sources": [
+    "Gemini API release notes"
+   ],
+   "title": "Lyria RealTime shutdown"
+  },
+  {
    "at": "2026-12-15T08:46:11+00:00",
    "category": "DOCUMENTATION_OR_PRICING_CHANGE",
    "company": "google",
@@ -650,6 +660,56 @@
  "failures": {},
  "health": {},
  "history": {
+  "alibaba:deepseek-v-4-1-flash": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists DeepSeek V4.1 Flash 1214 for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2026-12-14."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-16T04:34:48+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-16T04:34:48+00:00",
+   "id": "alibaba:deepseek-v-4-1-flash",
+   "last_updated": "2026-12-16T04:34:48+00:00",
+   "model_ids": [
+    "deepseek-v4.1-flash-1214"
+   ],
+   "model_name": "Deepseek V4.1 Flash",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=deepseek-v4.1-flash-1214"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=deepseek-v4.1-flash-1214",
+   "verification": "UNCONFIRMED"
+  },
   "alibaba:glm-5-2": {
    "announcement_date": null,
    "availability_date": null,
@@ -698,6 +758,56 @@
    "previous_model": null,
    "priority": "P2",
    "source_url": "https://models.dev/?search=ZHIPU/GLM-5.2",
+   "verification": "UNCONFIRMED"
+  },
+  "alibaba:glm-5-2-fast": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists GLM-5.2 Fast Preview for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2026-06-16."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-16T04:34:48+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-16T04:34:48+00:00",
+   "id": "alibaba:glm-5-2-fast",
+   "last_updated": "2026-12-16T04:34:48+00:00",
+   "model_ids": [
+    "glm-5.2-fast-preview"
+   ],
+   "model_name": "GLM 5.2 Fast",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=glm-5.2-fast-preview"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=glm-5.2-fast-preview",
    "verification": "UNCONFIRMED"
   },
   "alibaba:glm-5-3": {
@@ -1298,6 +1408,56 @@
    "previous_model": null,
    "priority": "P2",
    "source_url": "https://models.dev/?search=qwen3.5-omni-plus",
+   "verification": "UNCONFIRMED"
+  },
+  "alibaba:qwen-3-8-flash-next": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "OpenRouter lists Qwen: Qwen3.8 Flash Next",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: OpenRouter model list (early signal)"
+    ],
+    "text": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native..."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-16T04:34:48+00:00",
+     "note": "only third-party sources so far: OpenRouter model list (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://openrouter.ai/qwen/qwen3.8-flash-next"
+   ],
+   "first_detected": "2026-12-16T04:34:48+00:00",
+   "id": "alibaba:qwen-3-8-flash-next",
+   "last_updated": "2026-12-16T04:34:48+00:00",
+   "model_ids": [
+    "qwen3.8-flash-next"
+   ],
+   "model_name": "Qwen3.8 Flash Next",
+   "official_sources": [
+    {
+     "source": "OpenRouter model list (early signal)",
+     "url": "https://openrouter.ai/qwen/qwen3.8-flash-next"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
    "verification": "UNCONFIRMED"
   },
   "alibaba:qwen-4": {
@@ -2728,9 +2888,9 @@
    "verification": "OFFICIAL_UPDATE"
   },
   "google:gemini-4": {
-   "announcement_date": "2026-12-11",
+   "announcement_date": "2026-12-15",
    "availability_date": null,
-   "availability_status": "Not stated in the official sources",
+   "availability_status": "free access pilot waitlist",
    "classification": "NEW_MODEL_RELEASE",
    "company": "google",
    "comparison_summary": "compared with Gemini 3.8 Flash",
@@ -2738,21 +2898,34 @@
     "attempts": 1,
     "last_error": null,
     "message_ids": [
-     1376
+     1462
     ],
-    "notification": "google:gemini-4|review|8f34c0ba9d",
-    "sent_at": "2026-12-12T01:46:14+00:00",
+    "notification": "google:gemini-4|review|28b81ab0d9",
+    "sent_at": "2026-12-16T04:34:49+00:00",
     "status": "SENT"
    },
    "details": {
     "ai_model": "gemini/gemini-flash-latest",
     "api_access": "Not stated in the official sources",
-    "benchmarks": [],
+    "benchmarks": [
+     {
+      "name": "CASP17 (average 3D accuracy TM-score with AlphaFold 3 across 15 targets)",
+      "new": "0.84",
+      "previous": "",
+      "quote": "Across 15 CASP17 targets with newly released experimental structures, Gemini lifted average 3D accuracy (TM-score) when using AlphaFold 3 from 0.66 to 0.84",
+      "source": 1
+     }
+    ],
     "claims": [
      {
-      "quote": "prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x).",
+      "quote": "Working with Gemini in Antigravity, Stanford physicist and visiting Google DeepMind researcher Professor Patrick Hayden established that an explicit family of 3D local quantum models that withstand both, and formally verified the proof in Lean 4.",
       "source": 1,
-      "text": "Prompt caching becomes more predictable."
+      "text": "Gemini helped establish and formally verify in Lean 4 that passive 3D quantum memory is mathematically possible."
+     },
+     {
+      "quote": "Finally, given previous data, Gemini learned better filtering metrics to produce the fastest known fully de novo (built-from-scratch) serine esterase.",
+      "source": 1,
+      "text": "Gemini produced the fastest known fully de novo serine esterase."
      }
     ],
     "comparison": {
@@ -2782,12 +2955,12 @@
      }
     },
     "explain": {
-     "care": "Prompt caching adjustments directly affect operational costs and API budget planning for cached context.",
-     "different": "Establishes a 1.25x base input rate for writes and a default minimum 5-minute TTL.",
-     "does": "Sets cache write pricing to 1.25x the base input rate while applying a default minimum 5-minute TTL with a 95% read discount.",
-     "introduced": "Prompt caching updates and pricing changes for Gemini 4 models.",
-     "problem": "Unpredictability in prompt caching behavior.",
-     "who": "Developers and organizations running Gemini 4 models via the Gemini API."
+     "care": "It provides concrete blueprints for orchestrating specialized domain tools and formal verifiers into multi-step agentic workflows rather than relying solely on raw LLM generations.",
+     "different": "Rather than functioning purely as conversational assistants, the models operate as autonomous agents orchestrating domain-specific software, mining raw datasets, and producing upstream mergeable code patches.",
+     "does": "It acts via agentic workflows to verify proofs in Lean 4, steer sequence generation for AlphaFold 3, propose enzyme modifications for wet-lab testing, and optimize simulation engine code.",
+     "introduced": "Google DeepMind detailed scientific case studies and expanded pilot access for Gemini 4 and Gemini models within the Google Antigravity platform.",
+     "problem": "Scientific research suffers from slow computational bottlenecks, complex multi-subunit protein assembly limits, and manual code optimization burdens in legacy simulation tools.",
+     "who": "Academic, nonprofit, and computational science researchers working across biology, quantum physics, chemistry, and environmental simulation."
     },
     "flagship": false,
     "improved": [],
@@ -2795,7 +2968,6 @@
      "context_tokens": 1048576,
      "description": "Gemini 3.8 Flash",
      "input_modalities": "Text, Image, Video, Audio, and PDF",
-     "latest_update": "September 2026",
      "max_output_tokens": 65536,
      "output_modalities": "Text"
     },
@@ -2813,8 +2985,8 @@
     },
     "unchanged": [],
     "whats_new": [
-     "Cache writes on all Gemini 4 models will cost 1.25x the base input rate.",
-     "Prompt caching introduces a default minimum 5-minute TTL for a 95% read discount."
+     "Gemini models in Google Antigravity are deployed in agentic workflows to verify mathematical proofs, design enzymes, and speed up scientific simulators.",
+     "Gemini agents generated patches for major scientific simulation engines that reduce run times by up to 54% on average."
     ]
    },
    "duplicates": 0,
@@ -2848,24 +3020,35 @@
      "at": "2026-12-13T06:54:55+00:00",
      "note": "TestingCatalog (early signal)",
      "type": "signal"
+    },
+    {
+     "at": "2026-12-16T04:31:37+00:00",
+     "note": "REQUIRES_MANUAL_REVIEW → REQUIRES_MANUAL_REVIEW",
+     "type": "updated"
     }
    ],
    "fingerprints": [
-    "ad375daa4e99a529",
-    "https://testingcatalog.com/gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations"
+    "b968fa21804f9d5c",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research"
    ],
    "first_detected": "2026-12-03T19:42:51+00:00",
    "id": "google:gemini-4",
-   "last_updated": "2026-12-13T06:54:55+00:00",
+   "last_updated": "2026-12-16T04:34:49+00:00",
    "model_ids": [
     "Gemini 4"
    ],
    "model_name": "Gemini 4",
    "official_sources": [
     {
-     "kind": "changelog",
-     "source": "Gemini API release notes",
-     "url": "https://aistudio.google.com/docs/changelog.md"
+     "kind": "announcement",
+     "source": "Google DeepMind blog",
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+    },
+    {
+     "kind": "announcement",
+     "source": "Google Gemini blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
     }
    ],
    "previous_model": {
@@ -2874,7 +3057,7 @@
     "name": "Gemini 3.8 Flash"
    },
    "priority": "P1",
-   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "google:gemini-4-carbon": {
@@ -3757,6 +3940,153 @@
    "priority": "P1",
    "source_url": "https://aistudio.google.com/docs/changelog.md",
    "verification": "OFFICIAL_UPDATE"
+  },
+  "google:gemini-decision-2": {
+   "announcement_date": "2026-12-15",
+   "availability_date": "2026-12-15",
+   "availability_status": "v1beta",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "google",
+   "comparison_summary": "compared with Gemini Decision 1",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1463,
+     1464
+    ],
+    "notification": "google:gemini-decision-2|release|ea2e35d8a5",
+    "receipt": {
+     "at": "2026-12-16T04:34:51+00:00",
+     "message_id": 1465,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-16T04:34:50+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Decisions API (v1beta)",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "score confidence that reflects how tightly predictions cluster around score.",
+      "source": 1,
+      "text": "Score confidence reflects how tightly predictions cluster around score."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "262,144 tokens",
+      "previous": "262,144 tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": "in: Text, Image, Video, Audio, and PDF · out: Calibrated probabilities (yes/no, choice, and score, with 0 output tokens)",
+      "previous": "in: Text, Image, Video, Audio, and PDF · out: Calibrated probabilities (yes/no, choice, and score, with 0 output tokens)",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "1 tokens",
+      "previous": "1 tokens",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "Developers can obtain calibrated probabilities and score confidence directly across multimodal inputs without token generation latency or parsing.",
+     "does": "Evaluates text, images, video, audio, and PDFs with zero output tokens, returning yes/no probabilities and score confidence.",
+     "introduced": "Gemini Decision 2 on the Decisions API (v1beta)."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 262144,
+     "description": "Gemini Decision 1",
+     "input_modalities": "Text, Image, Video, Audio, and PDF",
+     "max_output_tokens": 1,
+     "output_modalities": "Calibrated probabilities (yes/no, choice, and score, with 0 output tokens)"
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "gemini-decision-2": {
+      "name": "Gemini Decision 2",
+      "specs": {
+       "context_tokens": 262144,
+       "description": "Gemini Decision 2",
+       "input_modalities": "Text, Image, Video, Audio, and PDF",
+       "max_output_tokens": 1,
+       "output_modalities": "Calibrated probabilities (yes/no, choice, and score, with 0 output tokens)"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [
+     "Context window unchanged (262,144 tokens)",
+     "Output limit unchanged (1 tokens)"
+    ],
+    "whats_new": [
+     "Evaluates text, images, video, audio, and PDFs with zero output tokens.",
+     "Returns yes/no probabilities across [0, 1] and score confidence reflecting prediction clustering."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-16T04:34:30+00:00",
+     "note": "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "ac0c098a0b6929b6",
+    "https://aistudio.google.com/docs/models.md#gemini-decision-2",
+    "https://generativelanguage.googleapis.com/v1beta/models#gemini-decision-2"
+   ],
+   "first_detected": "2026-12-16T04:34:30+00:00",
+   "id": "google:gemini-decision-2",
+   "last_updated": "2026-12-16T04:34:50+00:00",
+   "model_ids": [
+    "gemini-decision-2"
+   ],
+   "model_name": "Gemini Decision 2",
+   "official_sources": [
+    {
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API models",
+     "url": "https://aistudio.google.com/docs/models.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API model list",
+     "url": "https://generativelanguage.googleapis.com/v1beta/models"
+    }
+   ],
+   "previous_model": {
+    "id": "gemini-decision-1",
+    "method": "named in the official sources (read by AI, quote checked)",
+    "name": "Gemini Decision 1"
+   },
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_CONFIRMED"
   },
   "google:gemini-nano-banana-2-1@MODEL_AVAILABILITY:2026-12": {
    "announcement_date": "2026-12-08",
@@ -4656,6 +4986,270 @@
    "source_url": "https://aistudio.google.com/docs/models.md",
    "verification": "OFFICIAL_CONFIRMED"
   },
+  "google:lyria-3-5@MODEL_AVAILABILITY:2026-12": {
+   "announcement_date": "2026-12-15",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MODEL_AVAILABILITY",
+   "company": "google",
+   "comparison_summary": "Lyria 4 (lyria-4) generally available (GA)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1469
+    ],
+    "notification": "google:lyria-3-5@MODEL_AVAILABILITY:2026-12|update|05087983a8",
+    "sent_at": "2026-12-16T04:34:53+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "an existing model reaches more users, APIs or regions"
+    ],
+    "text": "Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn. Lyria 4 generates 48 kHz stereo full-length songs (roughly 45 seconds to 5 minutes) with default MP3 output and opt-in uncompressed 48 kHz WAV output, and adds: Instrumental audio references: Condition new songs on a purely instrumental WAV or MP3 clip (3 seconds minimum, up to ~5 minutes uploaded, ~30-second style window), or edit an uploaded instrumental track directly. Iterative song…"
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-16T04:34:48+00:00",
+     "note": "an existing model reaches more users, APIs or regions",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "021af6492f094ee3",
+    "5eeb4911f8074574"
+   ],
+   "first_detected": "2026-12-16T04:34:48+00:00",
+   "id": "google:lyria-3-5@MODEL_AVAILABILITY:2026-12",
+   "last_updated": "2026-12-16T04:34:53+00:00",
+   "model_ids": [
+    "lyria-3.5"
+   ],
+   "model_name": "Lyria 3.5",
+   "official_sources": [
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:lyria-3-clip@MODEL_AVAILABILITY:2026-12": {
+   "announcement_date": "2026-12-15",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MODEL_AVAILABILITY",
+   "company": "google",
+   "comparison_summary": "Lyria 4 (lyria-4) generally available (GA)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1470
+    ],
+    "notification": "google:lyria-3-clip@MODEL_AVAILABILITY:2026-12|update|a693f0d6f7",
+    "sent_at": "2026-12-16T04:34:53+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "an existing model reaches more users, APIs or regions"
+    ],
+    "text": "Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn. Lyria 4 generates 48 kHz stereo full-length songs (roughly 45 seconds to 5 minutes) with default MP3 output and opt-in uncompressed 48 kHz WAV output, and adds: Instrumental audio references: Condition new songs on a purely instrumental WAV or MP3 clip (3 seconds minimum, up to ~5 minutes uploaded, ~30-second style window), or edit an uploaded instrumental track directly. Iterative song…"
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-16T04:34:48+00:00",
+     "note": "an existing model reaches more users, APIs or regions",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "021af6492f094ee3",
+    "5eeb4911f8074574"
+   ],
+   "first_detected": "2026-12-16T04:34:48+00:00",
+   "id": "google:lyria-3-clip@MODEL_AVAILABILITY:2026-12",
+   "last_updated": "2026-12-16T04:34:53+00:00",
+   "model_ids": [
+    "lyria-3-clip-preview"
+   ],
+   "model_name": "Lyria 3 Clip Preview",
+   "official_sources": [
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:lyria-4": {
+   "announcement_date": "2026-12-15",
+   "availability_date": "2026-12-15",
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "google",
+   "comparison_summary": "Context window grows from 131,072 tokens to 1,048,576 tokens; New input types: audio (purely instrumental uploads only; no vocal uploads or image; Input types no longer listed: image",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1466,
+     1467
+    ],
+    "notification": "google:lyria-4|release|2edd031658",
+    "receipt": {
+     "at": "2026-12-16T04:34:52+00:00",
+     "message_id": 1468,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-16T04:34:52+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Gemini API on the paid tier (no free tier) at $0.10 per request, using previous_interaction_id on the Interactions API or Part.thought_signature on generateContent",
+    "benchmarks": [],
+    "claims": [],
+    "comparison": {
+     "availability": {
+      "basis": "official specs + company statement",
+      "new": "listed as available — Generally available on the paid tier at $0.10 per request.",
+      "previous": "listed as available",
+      "quote": "lyria-3.5 and lyria-3-clip-preview remain available (including for image-to-music and 30-second clips)."
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "1,048,576 tokens",
+      "previous": "131,072 tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs + company statement",
+      "new": "in: Text and Audio (purely instrumental uploads only; no vocal uploads or image · out: Audio (48 kHz stereo MP3 or WAV), Text (Song plan and lyrics) — Generates 48 kHz stereo full-length songs (45 seconds to 5 minutes) from text and instrumental audio references; produces MP3/WAV audio, song plan, and lyrics.",
+      "previous": "in: Text and Image · out: Audio (MP3), Text (Lyrics)",
+      "quote": "lyria-3.5 and lyria-3-clip-preview remain available (including for image-to-music and 30-second clips)."
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "65,536 tokens",
+      "previous": "65,536 tokens",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "Developers get API access to high-fidelity full song creation and surgical stem-level edits for $0.10 per turn with built-in watermarking and provenance.",
+     "different": "Unlike lyria-3.5 and lyria-3-clip-preview which handle image-to-music and 30-second clips, Lyria 4 generates full-length songs with multi-turn stem and lyric editing, though it does not take vocal or image uploads.",
+     "does": "It generates 48 kHz stereo songs lasting 45 seconds to 5 minutes in MP3 or WAV formats, conditioning on text and instrumental audio uploads while providing stem-level editing, inpainting, and lyric modifications.",
+     "introduced": "Google introduced Lyria 4 (lyria-4), a music generation model available generally in the Gemini API.",
+     "problem": "It addresses limitations in track length, audio quality, and lack of iterative control or stem manipulation in automated music generation.",
+     "who": "Developers and creators building music generation or audio-editing applications."
+    },
+    "flagship": false,
+    "improved": [
+     "Context window grows from 131,072 tokens to 1,048,576 tokens",
+     "New input types: audio (purely instrumental uploads only; no vocal uploads or image"
+    ],
+    "previous_specs": {
+     "context_tokens": 131072,
+     "description": "Music Generation model",
+     "input_modalities": "Text and Image",
+     "max_output_tokens": 65536,
+     "output_modalities": "Audio (MP3), Text (Lyrics)"
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API model list (listed)"
+    ],
+    "regressed": [
+     "Input types no longer listed: image"
+    ],
+    "specs": {
+     "lyria-4": {
+      "name": "Lyria 4",
+      "specs": {
+       "context_tokens": 1048576,
+       "description": "Music Generation model",
+       "input_modalities": "Text and Audio (purely instrumental uploads only; no vocal uploads or image",
+       "max_output_tokens": 65536,
+       "output_modalities": "Audio (48 kHz stereo MP3 or WAV), Text (Song plan and lyrics)"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [
+     "Output limit unchanged (65,536 tokens)"
+    ],
+    "whats_new": [
+     "Generates 48 kHz stereo full-length songs between roughly 45 seconds to 5 minutes with default MP3 or opt-in WAV output.",
+     "Supports instrumental audio references to condition new songs or directly edit uploaded instrumental tracks.",
+     "Enables iterative song and stem editing across turns, including extending tracks, inpainting time windows, restyling, lyrics editing, and stem manipulation.",
+     "Automatically embeds SynthID audio watermarking and C2PA provenance metadata into outputs."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-16T04:34:48+00:00",
+     "note": "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API model list (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "021af6492f094ee3",
+    "5eeb4911f8074574",
+    "https://generativelanguage.googleapis.com/v1beta/models#lyria-4"
+   ],
+   "first_detected": "2026-12-16T04:34:48+00:00",
+   "id": "google:lyria-4",
+   "last_updated": "2026-12-16T04:34:52+00:00",
+   "model_ids": [
+    "lyria-4"
+   ],
+   "model_name": "Lyria 4",
+   "official_sources": [
+    {
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API model list",
+     "url": "https://generativelanguage.googleapis.com/v1beta/models"
+    }
+   ],
+   "previous_model": {
+    "id": "lyria-3.5",
+    "method": "named in the official sources (read by AI, quote checked)",
+    "name": "Lyria 3.5"
+   },
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
   "google:medgemma-2": {
    "announcement_date": null,
    "availability_date": null,
@@ -4849,7 +5443,7 @@
    "verification": "UNCONFIRMED"
   },
   "openai:gpt-6": {
-   "announcement_date": "2026-12-11",
+   "announcement_date": "2026-12-15",
    "availability_date": null,
    "availability_status": "Not stated in the official sources",
    "classification": "NEW_MODEL_RELEASE",
@@ -4859,26 +5453,21 @@
     "attempts": 1,
     "last_error": null,
     "message_ids": [
-     1371
+     1461
     ],
-    "notification": "openai:gpt-6|review|5859bcede1",
-    "sent_at": "2026-12-12T01:46:10+00:00",
+    "notification": "openai:gpt-6|review|3b3e4fe176",
+    "sent_at": "2026-12-16T04:34:48+00:00",
     "status": "SENT"
    },
    "details": {
-    "ai_model": "gemini/gemini-flash-latest",
-    "api_access": "Codex SDK orchestration",
+    "ai_model": "gemini/gemini-flash-lite-latest",
+    "api_access": "Not stated in the official sources",
     "benchmarks": [],
     "claims": [
      {
-      "quote": "Between those two gates, we actually have an extremely low false positive rate",
+      "quote": "In our tests against an NGINX HTTP/2 vulnerability, GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed.",
       "source": 1,
-      "text": "The validation gates maintain an extremely low false positive rate."
-     },
-     {
-      "quote": "GPT‑6 Cyber helps us prioritize the vulnerabilities that matter most and identify where we can strengthen Firefox’s layered defenses",
-      "source": 1,
-      "text": "GPT-6 Cyber aids in prioritizing critical vulnerabilities and strengthening layered defenses."
+      "text": "GPT-6 Cyber achieved code execution in every trial against an NGINX HTTP/2 vulnerability under conditions where a conventional exploit consistently failed."
      }
     ],
     "comparison": {
@@ -4914,11 +5503,12 @@
      }
     },
     "explain": {
-     "care": "It illustrates how an agentic workflow can achieve low false-positive rates by forcing model outputs to pass deterministic sandbox execution tests.",
-     "does": "It inspects codebases, formulates vulnerability theories, tests them using fuzzing tools in virtual machines, and produces reproducible crashing test cases with suggested patches.",
-     "introduced": "OpenAI showcased a customer story highlighting GPT-6 Cyber in an agentic vulnerability-hunting pipeline.",
-     "problem": "Finding hidden vulnerabilities in heavily hardened, complex codebases and prioritizing low-profile bugs that might bypass existing defenses.",
-     "who": "Software security teams, browser maintainers, and organizations managing large, complex codebases."
+     "care": "it fundamentally changes how software vulnerabilities are exploited in the wild, requiring a shift in defensive testing and prioritization",
+     "different": "rather than using a static, hardcoded exploit plan that requires a final version, the model stays in the loop while running to figure out the path forward on the fly",
+     "does": "dynamically customizes payloads and exploit techniques in real-time by reasoning about live target runtime state and memory contents",
+     "introduced": "GPT-6 Cyber with dynamic weird machine programming",
+     "problem": "conventional exploits fail or stop when facing unpredictable target variations like busy heaps, changing layouts, or unexpected bytes",
+     "who": "security researchers, defenders, and organizations assessing vulnerability exploitability"
     },
     "flagship": true,
     "improved": [],
@@ -4946,9 +5536,7 @@
     },
     "unchanged": [],
     "whats_new": [
-     "Mozilla deployed an agentic workflow using GPT-6 Cyber that discovered 146 bugs in Firefox, including 17 high-severity issues.",
-     "GPT-6 Cyber bypassed existing security protections to reveal that low-risk vulnerabilities were actually high-severity.",
-     "GPT-6 Cyber is used to conduct variant scans across codebases searching for patterns linked to known bugs."
+     "Introduces dynamic weird machine programming where the model dynamically customizes its payload and exploit techniques for a live target."
     ]
    },
    "duplicates": 0,
@@ -4987,15 +5575,20 @@
      "at": "2026-12-12T01:40:33+00:00",
      "note": "REQUIRES_MANUAL_REVIEW → REQUIRES_MANUAL_REVIEW",
      "type": "updated"
+    },
+    {
+     "at": "2026-12-16T04:28:54+00:00",
+     "note": "REQUIRES_MANUAL_REVIEW → REQUIRES_MANUAL_REVIEW",
+     "type": "updated"
     }
    ],
    "fingerprints": [
-    "99f8661c28771bce",
-    "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    "d15829e166be937c",
+    "https://openai.com/index/dynamic-weird-machine-programming"
    ],
    "first_detected": "2026-11-17T23:04:02+00:00",
    "id": "openai:gpt-6",
-   "last_updated": "2026-12-12T01:46:10+00:00",
+   "last_updated": "2026-12-16T04:34:48+00:00",
    "model_ids": [
     "GPT-6"
    ],
@@ -5004,7 +5597,7 @@
     {
      "kind": "announcement",
      "source": "OpenAI news",
-     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+     "url": "https://openai.com/index/dynamic-weird-machine-programming"
     }
    ],
    "previous_model": {
@@ -5013,7 +5606,7 @@
     "name": "GPT-5.5"
    },
    "priority": "P1",
-   "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare": {
@@ -6562,7 +7155,9 @@
   }
  },
  "index": {
+  "alibaba:deepseek-v-4-1-flash": "alibaba:deepseek-v-4-1-flash",
   "alibaba:glm-5-2": "alibaba:glm-5-2",
+  "alibaba:glm-5-2-fast": "alibaba:glm-5-2-fast",
   "alibaba:glm-5-3": "alibaba:glm-5-3",
   "alibaba:glm-5-3-prime": "alibaba:glm-5-3-prime",
   "alibaba:glm-5-4": "alibaba:glm-5-4",
@@ -6575,6 +7170,7 @@
   "alibaba:macaron-v-1-tall": "alibaba:macaron-v-1-tall",
   "alibaba:qwen-3-5-omni-flash": "alibaba:qwen-3-5-omni-flash",
   "alibaba:qwen-3-5-omni-plus": "alibaba:qwen-3-5-omni-plus",
+  "alibaba:qwen-3-8-flash-next": "alibaba:qwen-3-8-flash-next",
   "alibaba:qwen-4": "alibaba:qwen-4",
   "alibaba:qwen-4-max": "alibaba:qwen-4-max",
   "alibaba:qwen-audio-3-1-live": "alibaba:qwen-audio-3-1-live",
@@ -6597,12 +7193,14 @@
   "google:gemini-4-live": "google:gemini-4-live+gemini-4-live-translate",
   "google:gemini-4-live-translate": "google:gemini-4-live+gemini-4-live-translate",
   "google:gemini-4-neon": "google:gemini-4-neon",
+  "google:gemini-decision-2": "google:gemini-decision-2",
   "google:gemini-nano-banana-3": "google:gemini-nano-banana-3",
   "google:gemini-transcribe-1": "google:gemini-transcribe-1",
   "google:gemini-transcribe-live-1": "google:gemini-transcribe-live-1",
   "google:gemma-2": "google:gemma-2",
   "google:gemma-4": "google:gemma-4",
   "google:genie-4": "google:genie-4",
+  "google:lyria-4": "google:lyria-4",
   "google:medgemma-2": "google:medgemma-2",
   "openai:gpt-5-6-cyber": "openai:gpt-5-6-cyber",
   "openai:gpt-6": "openai:gpt-6",
@@ -7217,6 +7815,36 @@
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
   },
+  "google:gemini-4|review|28b81ab0d9": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-16T04:31:37+00:00",
+   "id": "google:gemini-4|review|28b81ab0d9",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-16T04:34:49+00:00 SENT: Telegram confirmed message id(s) [1462]"
+   ],
+   "model_name": "Gemini 4",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: Gemini 4</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 15 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> An official Google source points to Gemini 4 (Gemini 4), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/\">Google DeepMind blog</a> · <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/\">Google Gemini blog</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-4",
+   "sent_at": "2026-12-16T04:34:49+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-16T04:34:49+00:00",
+     "message_id": 1462,
+     "telegram_date": 1797395689
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
+  },
   "google:gemini-4|review|8f34c0ba9d": {
    "attempts": 1,
    "category": "NEW_MODEL_RELEASE",
@@ -7336,6 +7964,45 @@
    },
    "status": "SENT",
    "verification": "REQUIRES_MANUAL_REVIEW"
+  },
+  "google:gemini-decision-2|release|ea2e35d8a5": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-16T04:34:30+00:00",
+   "id": "google:gemini-decision-2|release|ea2e35d8a5",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-16T04:34:50+00:00 SENT: Telegram confirmed message id(s) [1463, 1464]",
+    "2026-12-16T04:34:51+00:00 delivery receipt SENT (message id 1465)"
+   ],
+   "model_name": "Gemini Decision 2",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nGoogle (Gemini)\n\n<b>NEW MODEL:</b>\nGemini Decision 2\n<code>gemini-decision-2</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 15 December 2026\n• Availability date: 15 December 2026\n• Model category: New model release\n• Availability status: v1beta\n• API access: Decisions API (v1beta)\n\n<b>WHAT'S NEW:</b>\n• Evaluates text, images, video, audio, and PDFs with zero output tokens.\n• Returns yes/no probabilities across [0, 1] and score confidence reflecting prediction clustering.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Gemini Decision 2 on the Decisions API (v1beta).\n<b>What it actually does:</b> Evaluates text, images, video, audio, and PDFs with zero output tokens, returning yes/no probabilities and score confidence.\n<b>Why creators and developers should care:</b> Developers can obtain calibrated probabilities and score confidence directly across multimodal inputs without token generation latency or parsing.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Gemini Decision 1 (<code>gemini-decision-1</code>)\nNew model: Gemini Decision 2 (<code>gemini-decision-2</code>)\n<i>How the previous model was chosen: named in the official sources (read by AI, quote checked)</i>\n\n<b>🖼 Multimodal</b> <i>(official specs)</i>\n• Previous: in: Text, Image, Video, Audio, and PDF · out: Calibrated probabilities (yes/no, choice, and score, with 0 output tokens)\n• New: in: Text, Image, Video, Audio, and PDF · out: Calibrated probabilities (yes/no, choice, and score, with 0 output tokens)\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 262,144 tokens\n• New: 262,144 tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: 1 tokens\n• New: 1 tokens\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Score confidence reflects how tightly predictions cluster around score.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Gemini Decision 2 evaluates multimodal inputs and returns decision metrics without generating output tokens. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• It outputs calibrated probabilities on a [0, 1] scale along with score confidence. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• Unchanged: Context window unchanged (262,144 tokens); Output limit unchanged (1 tokens)\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n• Model information / API page: <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n\n<b>WHY THIS MATTERS:</b>\nGemini Decision 2 provides calibrated probabilities and confidence scores for multimodal inputs with zero output tokens. This offers developers a fast and structured way to make automated decisions without parsing generated text.\n<i>(1/2)</i>",
+    "<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Gemini Decision 2</i>\n<blockquote expandable><b>A. NEWS: Google Releases Gemini Decision 2 with Zero Output Tokens</b>\n<i>Angle:</i> Coverage of the Gemini Decision 2 launch on the Decisions API (v1beta) and its multimodal scoring capabilities.\n<i>Why it's interesting:</i> It introduces a distinct API model designed for scoring and probability output rather than text generation.\n<i>Research or testing needed:</i> Check API pricing, rate limits, and model calibration documentation.\n\n<b>B. EDUCATION: How Zero-Output-Token Decision Models Work</b>\n<i>Angle:</i> Explaining how calibrated probabilities and score confidence can be returned across multimodal inputs.\n<i>Why it's interesting:</i> Teaches developers how to build classification and evaluation pipelines without standard text parsing.\n<i>Research or testing needed:</i> Verify output format schemas and probability calibration behaviors.\n\n<b>C. ANALYSIS: Gemini Decision 2 vs. Gemini Decision 1</b>\n<i>Angle:</i> A comparison of features, calibration, and migration pathways between Decision 1 and Decision 2.\n<i>Why it's interesting:</i> Helps developers evaluate if and when to migrate to Decision 2.\n<i>Research or testing needed:</i> Test migration differences and benchmark performance across audio, video, and PDF inputs.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 2 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-16T04:34:51+00:00",
+    "message_id": 1465,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-decision-2",
+   "sent_at": "2026-12-16T04:34:50+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-16T04:34:50+00:00",
+     "message_id": 1463,
+     "telegram_date": 1797395690
+    },
+    "1": {
+     "at": "2026-12-16T04:34:50+00:00",
+     "message_id": 1464,
+     "telegram_date": 1797395690
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
   },
   "google:gemini-nano-banana-2-1@MODEL_AVAILABILITY:2026-12|update|c72c1390d7": {
    "attempts": 1,
@@ -7581,6 +8248,105 @@
      "at": "2026-11-19T22:22:22+00:00",
      "message_id": 775,
      "telegram_date": 1795126942
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:lyria-3-5@MODEL_AVAILABILITY:2026-12|update|05087983a8": {
+   "attempts": 1,
+   "category": "MODEL_AVAILABILITY",
+   "created": "2026-12-16T04:34:48+00:00",
+   "id": "google:lyria-3-5@MODEL_AVAILABILITY:2026-12|update|05087983a8",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-16T04:34:53+00:00 SENT: Telegram confirmed message id(s) [1469]"
+   ],
+   "model_name": "Lyria 3.5",
+   "parts": [
+    "<b>🔄 MODEL AVAILABILITY</b>\n<b>Lyria 3.5: Lyria 4 (lyria-4) generally available (GA)</b>\n<i>🔵 P2 Normal · OFFICIAL UPDATE · 📅 15 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn. Lyria 4 generates 48 kHz stereo full-length songs (roughly 45 seconds to 5 minutes) with default MP3 output and opt-in uncompressed 48 kHz WAV output, and adds: Instrumental audio references: Condition new songs on a purely instrumental WAV or MP3 clip (3 seconds minimum, up to ~5 minutes uploaded, ~30-second style window), or edit an uploaded instrumental track directly. Iterative song…\n<b>Why it matters:</b> More people can use this model now (a new API, app, region or tier).\n<b>Details:</b> lyria-3.5\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a> · <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<i>an existing model reaches more users, APIs or regions</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P2",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:lyria-3-5@MODEL_AVAILABILITY:2026-12",
+   "sent_at": "2026-12-16T04:34:53+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-16T04:34:53+00:00",
+     "message_id": 1469,
+     "telegram_date": 1797395693
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:lyria-3-clip@MODEL_AVAILABILITY:2026-12|update|a693f0d6f7": {
+   "attempts": 1,
+   "category": "MODEL_AVAILABILITY",
+   "created": "2026-12-16T04:34:48+00:00",
+   "id": "google:lyria-3-clip@MODEL_AVAILABILITY:2026-12|update|a693f0d6f7",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-16T04:34:53+00:00 SENT: Telegram confirmed message id(s) [1470]"
+   ],
+   "model_name": "Lyria 3 Clip Preview",
+   "parts": [
+    "<b>🔄 MODEL AVAILABILITY</b>\n<b>Lyria 3 Clip Preview: Lyria 4 (lyria-4) generally available (GA)</b>\n<i>🔵 P2 Normal · OFFICIAL UPDATE · 📅 15 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn. Lyria 4 generates 48 kHz stereo full-length songs (roughly 45 seconds to 5 minutes) with default MP3 output and opt-in uncompressed 48 kHz WAV output, and adds: Instrumental audio references: Condition new songs on a purely instrumental WAV or MP3 clip (3 seconds minimum, up to ~5 minutes uploaded, ~30-second style window), or edit an uploaded instrumental track directly. Iterative song…\n<b>Why it matters:</b> More people can use this model now (a new API, app, region or tier).\n<b>Details:</b> lyria-3-clip-preview\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a> · <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<i>an existing model reaches more users, APIs or regions</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P2",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:lyria-3-clip@MODEL_AVAILABILITY:2026-12",
+   "sent_at": "2026-12-16T04:34:53+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-16T04:34:53+00:00",
+     "message_id": 1470,
+     "telegram_date": 1797395693
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:lyria-4|release|2edd031658": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-16T04:34:48+00:00",
+   "id": "google:lyria-4|release|2edd031658",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-16T04:34:52+00:00 SENT: Telegram confirmed message id(s) [1466, 1467]",
+    "2026-12-16T04:34:52+00:00 delivery receipt SENT (message id 1468)"
+   ],
+   "model_name": "Lyria 4",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nGoogle (Gemini)\n\n<b>NEW MODEL:</b>\nLyria 4\n<code>lyria-4</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 15 December 2026\n• Availability date: 15 December 2026\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Gemini API on the paid tier (no free tier) at $0.10 per request, using previous_interaction_id on the Interactions API or Part.thought_signature on generateContent\n\n<b>WHAT'S NEW:</b>\n• Generates 48 kHz stereo full-length songs between roughly 45 seconds to 5 minutes with default MP3 or opt-in WAV output.\n• Supports instrumental audio references to condition new songs or directly edit uploaded instrumental tracks.\n• Enables iterative song and stem editing across turns, including extending tracks, inpainting time windows, restyling, lyrics editing, and stem manipulation.\n• Automatically embeds SynthID audio watermarking and C2PA provenance metadata into outputs.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Google introduced Lyria 4 (lyria-4), a music generation model available generally in the Gemini API.\n<b>What it actually does:</b> It generates 48 kHz stereo songs lasting 45 seconds to 5 minutes in MP3 or WAV formats, conditioning on text and instrumental audio uploads while providing stem-level editing, inpainting, and lyric modifications.\n<b>What problem it solves:</b> It addresses limitations in track length, audio quality, and lack of iterative control or stem manipulation in automated music generation.\n<b>How it differs from before:</b> Unlike lyria-3.5 and lyria-3-clip-preview which handle image-to-music and 30-second clips, Lyria 4 generates full-length songs with multi-turn stem and lyric editing, though it does not take vocal or image uploads.\n<b>Who benefits:</b> Developers and creators building music generation or audio-editing applications.\n<b>Why creators and developers should care:</b> Developers get API access to high-fidelity full song creation and surgical stem-level edits for $0.10 per turn with built-in watermarking and provenance.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Lyria 3.5 (<code>lyria-3.5</code>)\nNew model: Lyria 4 (<code>lyria-4</code>)\n<i>How the previous model was chosen: named in the official sources (read by AI, quote checked)</i>\n\n<b>🖼 Multimodal</b> <i>(official specs + company statement)</i>\n• Previous: in: Text and Image · out: Audio (MP3), Text (Lyrics)\n• New: in: Text and Audio (purely instrumental uploads only; no vocal uploads or image · out: Audio (48 kHz stereo MP3 or WAV), Text (Song plan and lyrics) — Generates 48 kHz stereo full-length songs (45 seconds to 5 minutes) from text and instrumental audio references; produces MP3/WAV audio, song plan, and lyrics.\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 131,072 tokens\n• New: 1,048,576 tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: 65,536 tokens\n• New: 65,536 tokens\n\n<b>🌍 Availability</b> <i>(official specs + company statement)</i>\n• Previous: listed as available\n• New: listed as available — Generally available on the paid tier at $0.10 per request.\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n<i>(1/2)</i>",
+    "<b>WHAT ACTUALLY IMPROVED:</b>\n• Context window grows from 131,072 tokens to 1,048,576 tokens <i>(official specs)</i>\n• New input types: audio (purely instrumental uploads only; no vocal uploads or image <i>(official specs)</i>\n• Input types no longer listed: image <i>(official specs, worse)</i>\n• Lyria 4 introduces full-length 48 kHz stereo song generation ranging from roughly 45 seconds to 5 minutes. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• It adds multi-turn editing features allowing stem manipulation, inpainting, and conditioning on instrumental audio references. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• Provenance tracking is integrated by default using SynthID and C2PA metadata. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• Unchanged: Output limit unchanged (65,536 tokens)\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n• Model information / API page: <a href=\"https://generativelanguage.googleapis.com/v1beta/models\">Gemini API model list</a>\n\n<b>WHY THIS MATTERS:</b>\nLyria 4 brings full-length song generation and granular, stem-level iterative editing directly to the Gemini API. For AI creators, it transforms music generation from one-shot prompting into a practical multi-turn production workflow.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Lyria 4</i>\n<blockquote expandable><b>A. NEWS: Google Releases Lyria 4: Full-Length Music Generation and Stem Editing in Gemini API</b>\n<i>Angle:</i> Coverage of the general availability of Lyria 4, its pricing, and key features like stem editing and instrumental referencing.\n<i>Why it's interesting:</i> It marks Google&#x27;s first GA full-length music generation model with multi-turn editing APIs.\n<i>Research or testing needed:</i> Review the pricing model ($0.10 per request) and test the API integration via the Interactions API and generateContent.\n\n<b>B. EDUCATION: How Iterative Stem Editing Works with Lyria 4 in the Gemini API</b>\n<i>Angle:</i> A technical walkthrough showing developers how to use previous_interaction_id or thought_signature to modify, inpaint, and swap stems.\n<i>Why it's interesting:</i> Iterative audio generation requires understanding how multi-turn state is passed across API requests.\n<i>Research or testing needed:</i> Examine the Music generation guide and Lyria prompt guide to build a clear code tutorial.\n\n<b>C. ANALYSIS: Lyria 4 vs Lyria 3.5: What Changed in Google&#x27;s Music AI Stack?</b>\n<i>Angle:</i> Comparing the shift from short 30-second clips and RealTime experiments to paid full-length production and stem manipulation.\n<i>Why it's interesting:</i> With lyria-realtime-exp shut down, developers need to understand trade-offs between real-time streaming and Lyria 4&#x27;s multi-turn editing.\n<i>Research or testing needed:</i> Test audio quality differences between 48 kHz stereo outputs (MP3 vs WAV) and verify reference audio conditioning behavior.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API model list (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 3 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-16T04:34:52+00:00",
+    "message_id": 1468,
+    "status": "SENT"
+   },
+   "release_id": "google:lyria-4",
+   "sent_at": "2026-12-16T04:34:52+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-16T04:34:51+00:00",
+     "message_id": 1466,
+     "telegram_date": 1797395691
+    },
+    "1": {
+     "at": "2026-12-16T04:34:52+00:00",
+     "message_id": 1467,
+     "telegram_date": 1797395692
     }
    },
    "status": "SENT",
@@ -7963,6 +8729,36 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_UPDATE"
+  },
+  "openai:gpt-6|review|3b3e4fe176": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-16T04:28:54+00:00",
+   "id": "openai:gpt-6|review|3b3e4fe176",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-16T04:34:48+00:00 SENT: Telegram confirmed message id(s) [1461]"
+   ],
+   "model_name": "GPT-6 Cyber",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: GPT-6 Cyber</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 15 Dec 2026</i>\n🏢 OpenAI\n<b>What happened:</b> An official OpenAI source points to GPT-6 Cyber (GPT-6), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://openai.com/index/dynamic-weird-machine-programming\">OpenAI news</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "openai:gpt-6",
+   "sent_at": "2026-12-16T04:34:48+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-16T04:34:48+00:00",
+     "message_id": 1461,
+     "telegram_date": 1797395688
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "openai:gpt-6|review|5859bcede1": {
    "attempts": 1,
@@ -11950,6 +12746,20 @@
     },
     "status": "active"
    },
+   "gemini-decision-2": {
+    "first_seen": "2026-12-16T04:25:24+00:00",
+    "name": "Gemini Decision 2",
+    "sources": [
+     "Gemini API models",
+     "Gemini API model list"
+    ],
+    "specs": {
+     "context_tokens": 262144,
+     "description": "Gemini Decision 2",
+     "max_output_tokens": 1
+    },
+    "status": "active"
+   },
    "gemini-embedding-001": {
     "first_seen": "2026-11-16T22:18:58+00:00",
     "name": "Gemini Embedding",
@@ -12258,6 +13068,19 @@
    "lyria-3.5": {
     "first_seen": "2026-11-16T22:18:58+00:00",
     "name": "Lyria 3.5",
+    "sources": [
+     "Gemini API model list"
+    ],
+    "specs": {
+     "context_tokens": 1048576,
+     "description": "Music Generation model",
+     "max_output_tokens": 65536
+    },
+    "status": "active"
+   },
+   "lyria-4": {
+    "first_seen": "2026-12-16T04:25:24+00:00",
+    "name": "Lyria 4",
     "sources": [
      "Gemini API model list"
     ],
@@ -13514,7 +14337,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-08T11:01:20+00:00",
+    "specs_checked": "2026-12-16T04:34:48+00:00",
     "status": "active"
    },
    "gpt-image-2.5-sunburst": {
@@ -13530,7 +14353,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-08T11:01:20+00:00",
+    "specs_checked": "2026-12-16T04:34:48+00:00",
     "status": "active"
    },
    "gpt-image-2.6-flare": {
@@ -13546,7 +14369,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-08T11:01:20+00:00",
+    "specs_checked": "2026-12-16T04:34:48+00:00",
     "status": "active"
    },
    "gpt-image-2.6-sunburst": {
@@ -13562,7 +14385,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-08T11:01:20+00:00",
+    "specs_checked": "2026-12-16T04:34:48+00:00",
     "status": "active"
    },
    "gpt-live-1": {
@@ -15170,6 +15993,8 @@
   "Anthropic news": {
    "initialized": true,
    "seen": [
+    "7fa3bf08f1140e8d",
+    "c3d4460a8dcea3d6",
     "f3aeaa0e2754fc81",
     "8f7014774c0b612e",
     "aedf24f613811afa",
@@ -15205,6 +16030,13 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "6ae3db1386f102ec",
+    "e34b85fc696bd3d6",
+    "715b991ad503b8ea",
+    "4278971b28ffcbe9",
+    "d9c28291b601de4e",
+    "c1e7402252415baf",
+    "5af03724ef3bb309",
     "43c369b207e79220",
     "b972274210ca8efd",
     "596d1d1cadfe9850",
@@ -16059,6 +16891,10 @@
      "h": "af25e4bf1c95",
      "status": "active"
     },
+    "gemini-decision-2": {
+     "h": "1c45f2396c11",
+     "status": "active"
+    },
     "gemini-embedding-001": {
      "h": "5c8276a041a2",
      "status": "active"
@@ -16140,6 +16976,10 @@
      "status": "active"
     },
     "lyria-3.5": {
+     "h": "5b2e467306f7",
+     "status": "active"
+    },
+    "lyria-4": {
      "h": "5b2e467306f7",
      "status": "active"
     },
@@ -16308,6 +17148,10 @@
      "h": "6093bb863b65",
      "status": "active"
     },
+    "gemini-decision-2": {
+     "h": "6093bb863b65",
+     "status": "active"
+    },
     "gemini-embedding-001": {
      "h": "6093bb863b65",
      "status": "active"
@@ -16365,6 +17209,9 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "7d20cd8e4ee7b227",
+    "9f6ed2e61c0114d0",
+    "7fd15d776c5f1c2e",
     "15386f84192435b2",
     "bc1359749d6b21a1",
     "48950d64c8f1a696",
@@ -16627,6 +17474,10 @@
   "Gemini app release notes": {
    "initialized": true,
    "seen": [
+    "7ebf736be6d707fa",
+    "bf76c9df3016c344",
+    "76ab84cb82a71e6d",
+    "11291d99256b3464",
     "99d6b24563cb6ff8",
     "efd3b4b0bbd85d46",
     "ab1b4bc86b590aa4",
@@ -16807,6 +17658,9 @@
   "Google DeepMind blog": {
    "initialized": true,
    "seen": [
+    "36d8a2b49c3a1c01",
+    "6c50030e79ec221b",
+    "4c565be97ecc3b8e",
     "82ccf4c4c3dfa6ac",
     "d6ccfa7957bdead9",
     "9fbb4c04e4dfcd0f",
@@ -16923,6 +17777,7 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "88a4218d2171b760",
     "2c4e3737d085c160",
     "5722d7a26bb9830a",
     "78f1e64f79296b15",
@@ -16974,6 +17829,10 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "1c7cb668ad79c191",
+    "e3c1cc56f58e78c4",
+    "d2d7572652e3f230",
+    "2b99ec20e8dc592c",
     "451066c043b26255",
     "61f49b1870bf5dc4",
     "b8741290dd13d756",
@@ -17838,6 +18697,10 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "e9dd014bf15ee562",
+    "016b3eed645db894",
+    "823f920cb5fbdc63",
+    "f208702d993a71c6",
     "bc1f8fbc0e9b981f",
     "5e1187c22d953572",
     "66fa58d9f85028af",
@@ -19318,6 +20181,8 @@
   "OpenRouter model list (early signal)": {
    "initialized": true,
    "seen": [
+    "google/lyria-4",
+    "qwen/qwen3.8-flash-next",
     "openai/gpt-6.3-astra",
     "google/gemini-nano-banana-3",
     "anthropic/claude-mythos-5.2",
@@ -19596,6 +20461,8 @@
   "models.dev listings (early signal)": {
    "initialized": true,
    "seen": [
+    "alibaba/glm-5.2-fast-preview",
+    "alibaba/deepseek-v4.1-flash-1214",
     "openai/gpt-6.3-astra-healthcare",
     "openai/gpt-6.1-terra-healthcare",
     "openai/gpt-6-luna-healthcare",
