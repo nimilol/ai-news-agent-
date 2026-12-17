@@ -15014,7 +15014,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-09T23:32:47+00:00",
+    "specs_checked": "2026-12-17T03:20:09+00:00",
     "status": "active"
    },
    "gpt-oss-120b": {
@@ -15194,7 +15194,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-09T23:32:47+00:00",
+    "specs_checked": "2026-12-17T03:20:09+00:00",
     "status": "active"
    },
    "o1": {
@@ -15318,7 +15318,7 @@
      "input_modalities": "text, image",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-09T23:32:47+00:00",
+    "specs_checked": "2026-12-17T03:20:09+00:00",
     "status": "active"
    },
    "text-embedding-3-large": {
@@ -15332,7 +15332,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-09T23:32:47+00:00",
+    "specs_checked": "2026-12-17T03:20:09+00:00",
     "status": "active"
    },
    "text-embedding-3-small": {
@@ -15346,7 +15346,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-09T23:32:47+00:00",
+    "specs_checked": "2026-12-17T03:20:09+00:00",
     "status": "active"
    },
    "text-embedding-ada-002": {
@@ -15360,7 +15360,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-09T23:32:47+00:00",
+    "specs_checked": "2026-12-17T03:20:09+00:00",
     "status": "active"
    },
    "text-moderation-latest": {
@@ -16617,6 +16617,8 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "8e9188620bd0221f",
+    "5e488e1fa1167ed9",
     "a4baf01ecf8eb524",
     "05fe0d04e0ad5a74",
     "36c15d08afaa8046",

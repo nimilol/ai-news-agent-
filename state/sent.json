@@ -804,6 +804,12 @@
    "priority": "P2",
    "title": "Pillsbury is rethinking access to its collective legal knowledge"
   },
+  "title:access model openai prepares preview trusted under waitlist": {
+   "at": "2026-12-17T03:20:18+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenAI prepares model preview waitlist under Trusted Access"
+  },
   "title:account admin api can changelog choose control creation description display key keys name openai optional organization profile project projects read service set settings tiers update use user-owned which your": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -1860,6 +1866,12 @@
    "priority": "P1",
    "title": "ChatGPT release notes: Email your dot on ChatGPT Plus"
   },
+  "title:chatgpt elevencreative elevenlabs launches mcp": {
+   "at": "2026-12-17T03:20:18+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "ElevenLabs launches ElevenCreative MCP for ChatGPT"
+  },
   "title:chatgpt expand integrate into openai partnership salesforce workflows": {
    "at": "2026-12-03T07:20:34+00:00",
    "channel": "digest",
@@ -2704,11 +2716,6 @@
    "channel": "discovery",
    "title": "EL4CTEO/rust-blender-mcp"
   },
-  "url:https://github.com/electronbladesmith/whisperdesk-offlinetranscriber": {
-   "at": "2026-12-03T02:53:27+00:00",
-   "channel": "discovery",
-   "title": "ElectronBladesmith/WhisperDesk-OfflineTranscriber"
-  },
   "url:https://github.com/enderfga/claw-orchestrator": {
    "at": "2026-12-12T06:01:25+00:00",
    "channel": "discovery",
@@ -2718,11 +2725,6 @@
    "at": "2026-12-06T07:57:20+00:00",
    "channel": "discovery",
    "title": "erikdarlingdata/PerformanceStudio"
-  },
-  "url:https://github.com/erjokoi-tech/media2md-studio": {
-   "at": "2026-12-03T02:53:27+00:00",
-   "channel": "discovery",
-   "title": "erjokoi-tech/Media2MD-Studio"
   },
   "url:https://github.com/erkamyaman/sleepytoken": {
    "at": "2026-12-10T18:47:23+00:00",
@@ -2954,11 +2956,6 @@
    "channel": "discovery",
    "title": "Justin-sky/experience-engine-skill"
   },
-  "url:https://github.com/kadaliao/open-super-agent": {
-   "at": "2026-12-03T02:53:27+00:00",
-   "channel": "discovery",
-   "title": "kadaliao/open-super-agent"
-  },
   "url:https://github.com/kdd0419/work-manualizer": {
    "at": "2026-12-12T22:34:56+00:00",
    "channel": "discovery",
@@ -2994,11 +2991,6 @@
    "channel": "discovery",
    "title": "komako-workshop/stringers"
   },
-  "url:https://github.com/krocean/pphtml-bd": {
-   "at": "2026-12-03T02:53:27+00:00",
-   "channel": "discovery",
-   "title": "Krocean/PPHTML-BD"
-  },
   "url:https://github.com/kubai087/kubai-icons": {
    "at": "2026-12-08T11:09:28+00:00",
    "channel": "discovery",
@@ -3013,11 +3005,6 @@
    "at": "2026-12-10T03:29:44+00:00",
    "channel": "discovery",
    "title": "langbot-app/LangBot"
-  },
-  "url:https://github.com/leopiney/neuralnoise": {
-   "at": "2026-12-03T02:53:27+00:00",
-   "channel": "discovery",
-   "title": "leopiney/neuralnoise"
   },
   "url:https://github.com/librechat-ai/librechat": {
    "at": "2026-12-08T23:42:46+00:00",
@@ -3128,11 +3115,6 @@
    "at": "2026-12-07T08:50:06+00:00",
    "channel": "discovery",
    "title": "mvschwarz/openrig"
-  },
-  "url:https://github.com/nb-corp/gpt-with-taste": {
-   "at": "2026-12-03T02:53:27+00:00",
-   "channel": "discovery",
-   "title": "NB-Corp/gpt-with-taste"
   },
   "url:https://github.com/netease-youdao/lobsterai": {
    "at": "2026-12-07T08:50:06+00:00",
@@ -3437,11 +3419,6 @@
    "channel": "discovery",
    "title": "ukanwat/overtime"
   },
-  "url:https://github.com/umutyesildal/berlin-job-search": {
-   "at": "2026-12-03T02:53:27+00:00",
-   "channel": "discovery",
-   "title": "umutyesildal/berlin-job-search"
-  },
   "url:https://github.com/vibeinging/dsh-desktop": {
    "at": "2026-12-06T00:23:36+00:00",
    "channel": "discovery",
@@ -3568,11 +3545,6 @@
    "at": "2026-12-15T23:37:08+00:00",
    "channel": "discovery",
    "title": "RPGForgeAI/librivox-character-voices"
-  },
-  "url:https://huggingface.co/datasets/vinyeh/autoontologybench": {
-   "at": "2026-12-03T02:53:27+00:00",
-   "channel": "discovery",
-   "title": "Vinyeh/AutoOntologyBench"
   },
   "url:https://huggingface.co/google/cellgemma-e4b": {
    "at": "2026-12-08T11:09:28+00:00",
@@ -5460,6 +5432,12 @@
    "priority": "P2",
    "title": "Claude launches Explore for sharing and remixing artifacts"
   },
+  "url:https://testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt": {
+   "at": "2026-12-17T03:20:18+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "ElevenLabs launches ElevenCreative MCP for ChatGPT"
+  },
   "url:https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date": {
    "at": "2026-12-06T20:33:24+00:00",
    "channel": "digest",
@@ -5495,6 +5473,12 @@
    "channel": "digest",
    "priority": "P0",
    "title": "OpenAI introduces Skydive for real-time computer use on Mac"
+  },
+  "url:https://testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access": {
+   "at": "2026-12-17T03:20:18+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "OpenAI prepares model preview waitlist under Trusted Access"
   },
   "url:https://testingcatalog.com/openai-preparing-to-release-dots-support-for-codex-cli": {
    "at": "2026-12-10T03:01:12+00:00",
