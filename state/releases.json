@@ -5267,12 +5267,17 @@
     ],
     "text": "This post walks developers through training a multi-turn, tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging agentic Group Relative Policy Optimization (GRPO) and asynchronous vLLM rollouts, the approach significantly improves complex reasoning and tool compliance in interactive environments."
    },
-   "duplicates": 0,
+   "duplicates": 1,
    "events": [
     {
      "at": "2026-11-19T22:22:19+00:00",
      "note": "new snapshot or variant of a known model: Gemma 4",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-17T21:21:17+00:00",
+     "note": "Google Developers Blog",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -5281,7 +5286,7 @@
    ],
    "first_detected": "2026-11-19T22:22:19+00:00",
    "id": "google:gemma-4@MAJOR_MODEL_UPGRADE:gemma-4",
-   "last_updated": "2026-11-19T22:22:23+00:00",
+   "last_updated": "2026-12-17T21:21:17+00:00",
    "model_ids": [
     "Gemma 4"
    ],
@@ -16617,6 +16622,8 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "3659c556cab522e3",
+    "5241fdd41c6a6018",
     "8e9188620bd0221f",
     "5e488e1fa1167ed9",
     "a4baf01ecf8eb524",
@@ -18394,6 +18401,7 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "0c1da9b016608adb",
     "dfc4b0f1037bd104",
     "46774bffab35fb60",
     "5a66fbbf159959ea",
@@ -18449,6 +18457,7 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "28bc2c9504916933",
     "3d4e94defc5ffb22",
     "6e1b96641d62e3cf",
     "b5dcdba9d5a2d6e4",
@@ -19323,6 +19332,7 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "ae554893e3cee095",
     "f753024ecd719c86",
     "63e9d1adf92440eb",
     "39fee7d92a4208f0",
@@ -21306,6 +21316,7 @@
   "xAI API release notes": {
    "initialized": true,
    "seen": [
+    "7e52cf91a31e02ad",
     "dbbb6c8a464207d5",
     "902c8eda9f150694",
     "877b0f9b0096a3e2",
