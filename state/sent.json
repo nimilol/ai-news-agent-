@@ -2886,6 +2886,11 @@
    "channel": "discovery",
    "title": "google-deepmind/liveav_bench"
   },
+  "url:https://github.com/google-gemini/gemini-skills": {
+   "at": "2026-12-17T18:02:34+00:00",
+   "channel": "discovery",
+   "title": "google-gemini/gemini-skills"
+  },
   "url:https://github.com/google/adk-js": {
    "at": "2026-12-07T08:50:06+00:00",
    "channel": "discovery",
@@ -2965,6 +2970,11 @@
    "at": "2026-12-11T11:01:19+00:00",
    "channel": "discovery",
    "title": "huggingface/pi-swarm"
+  },
+  "url:https://github.com/huggingface/smol-swarm": {
+   "at": "2026-12-17T18:02:34+00:00",
+   "channel": "discovery",
+   "title": "huggingface/smol-swarm"
   },
   "url:https://github.com/ichikuruma22-star/agent-hub": {
    "at": "2026-12-08T11:09:28+00:00",
@@ -3096,6 +3106,11 @@
    "channel": "discovery",
    "title": "longevitywxz/OmniAgent"
   },
+  "url:https://github.com/loopgain-ai/loopgain": {
+   "at": "2026-12-17T18:02:34+00:00",
+   "channel": "discovery",
+   "title": "loopgain-ai/loopgain"
+  },
   "url:https://github.com/lumtekvn/lumreels": {
    "at": "2026-12-14T05:49:54+00:00",
    "channel": "discovery",
@@ -3145,6 +3160,11 @@
    "at": "2026-12-15T02:25:10+00:00",
    "channel": "discovery",
    "title": "microsoft/DIRA"
+  },
+  "url:https://github.com/mikaozhao-dot/hardfence": {
+   "at": "2026-12-17T18:02:34+00:00",
+   "channel": "discovery",
+   "title": "mikaozhao-dot/hardfence"
   },
   "url:https://github.com/mikutyan4/p-accept": {
    "at": "2026-12-13T13:43:26+00:00",
@@ -3344,6 +3364,11 @@
    "channel": "discovery",
    "title": "qianyiai/KuroCat"
   },
+  "url:https://github.com/rafafunt/falconsdr": {
+   "at": "2026-12-17T18:02:34+00:00",
+   "channel": "discovery",
+   "title": "rafafunt/FalconSDR"
+  },
   "url:https://github.com/rapidaai/voice-ai": {
    "at": "2026-12-05T08:13:58+00:00",
    "channel": "discovery",
@@ -3353,6 +3378,11 @@
    "at": "2026-12-15T02:25:10+00:00",
    "channel": "discovery",
    "title": "razzant/claudexor"
+  },
+  "url:https://github.com/rednafi/rexdiff": {
+   "at": "2026-12-17T18:02:34+00:00",
+   "channel": "discovery",
+   "title": "rednafi/rexdiff"
   },
   "url:https://github.com/reticlehq/reticle": {
    "at": "2026-12-04T15:15:19+00:00",
@@ -3519,6 +3549,11 @@
    "channel": "discovery",
    "title": "vibeinging/dsh-desktop"
   },
+  "url:https://github.com/vibha-ramprakash/claude-video-effects": {
+   "at": "2026-12-17T18:02:34+00:00",
+   "channel": "discovery",
+   "title": "Vibha-Ramprakash/claude-video-effects"
+  },
   "url:https://github.com/video-db/director": {
    "at": "2026-12-04T22:41:55+00:00",
    "channel": "discovery",
@@ -3625,6 +3660,11 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI model release notes: GPT-6.3 Astra in the OpenAI API"
+  },
+  "url:https://huggingface.co/banyohavlusu23/qwen4-35b-a3b-fable-5-coding-distilled-gguf": {
+   "at": "2026-12-17T18:02:34+00:00",
+   "channel": "discovery",
+   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
   },
   "url:https://huggingface.co/coherelabs/cohere-transcribe-2.0": {
    "at": "2026-12-07T23:09:22+00:00",
