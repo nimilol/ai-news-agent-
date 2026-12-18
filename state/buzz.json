@@ -35,12 +35,14 @@
   "gh:deepseek-ai/DeepEP": "2026-12-14",
   "gh:deepseek-ai/DeepInfer": "2026-12-13",
   "gh:deepseek-ai/deepseek-harness": "2026-12-15",
+  "gh:fashffffffff/flact": "2026-12-18",
   "gh:google-gemini/gemini-cli": "2026-12-16",
   "gh:hejingzhouai/geminidock": "2026-12-14",
   "gh:heygen-com/hyperframes": "2026-12-15",
   "gh:horizon-rust/horizon": "2026-12-17",
   "gh:kendrekaran/glide": "2026-12-17",
   "gh:lymvista/DeskDive": "2026-12-16",
+  "gh:mattpocock/skills": "2026-12-18",
   "gh:nexu-io/opendesign-tv": "2026-12-17",
   "gh:obra/superpowers": "2026-12-17",
   "gh:off-grid-ai/qwen4-phone": "2026-12-17",
@@ -64,6 +66,7 @@
   "hf:OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-16",
   "hf:Qwen/Qwen4-35B-A3B": "2026-12-18",
   "hf:SC117/Qwen4-35B-A3B-abliterated-Basalt": "2026-12-17",
+  "hf:SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF": "2026-12-18",
   "hf:SC117/Qwen4-35B-A3B-abliterated-Strata": "2026-12-17",
   "hf:SC117/Qwen4-35B-A3B-abliterated-UD-GGUF": "2026-12-15",
   "hf:chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized": "2026-12-16",
@@ -103,6 +106,7 @@
   "news:98e0180b30183671": "2026-12-17",
   "news:a16660d54f346d6c": "2026-12-16",
   "news:a81a4ba15304fcb0": "2026-12-13",
+  "news:b26abf989fcd048c": "2026-12-18",
   "news:b756836989b06454": "2026-12-18",
   "news:bd011810784ac156": "2026-12-17",
   "news:bfdd58ccdf27d62d": "2026-12-13",
@@ -118,7 +122,8 @@
   "paper:2612.22951": "2026-12-16",
   "paper:2612.23279": "2026-12-18",
   "paper:2612.25636": "2026-12-18",
-  "paper:2612.25958": "2026-12-17"
+  "paper:2612.25958": "2026-12-17",
+  "paper:2612.28817": "2026-12-18"
  },
  "sources": {
   "YouTube channel ids": {
