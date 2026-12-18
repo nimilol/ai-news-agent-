@@ -924,12 +924,6 @@
    "priority": "P2",
    "title": "Millennium expands multiyear access agreement for OpenAI models and expertise"
   },
-  "title:access ai california expanding public servants": {
-   "at": "2026-12-04T19:19:14+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Expanding AI access for California’s public servants"
-  },
   "title:access codex model openai prepares previews trusted waitlist": {
    "at": "2026-12-17T05:53:43+00:00",
    "channel": "digest",
@@ -1667,12 +1661,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Anthropic launches Claude Quick Write and live translation"
-  },
-  "title:anthropic claude look out rolling web": {
-   "at": "2026-12-04T19:19:14+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Anthropic rolling out a new look for Claude on the web"
   },
   "title:anthropic confidential encryption openai post-quantum prompts research urgency": {
    "at": "2026-12-04T20:50:47+00:00",
@@ -2908,6 +2896,11 @@
    "channel": "discovery",
    "title": "AsoBeast/asobeast"
   },
+  "url:https://github.com/audiopodai/audiopod-mcp": {
+   "at": "2026-12-18T19:56:51+00:00",
+   "channel": "discovery",
+   "title": "AudiopodAI/audiopod-mcp"
+  },
   "url:https://github.com/austinz21/cinematic-skills": {
    "at": "2026-12-17T22:22:57+00:00",
    "channel": "discovery",
@@ -2982,6 +2975,11 @@
    "at": "2026-12-11T11:01:19+00:00",
    "channel": "discovery",
    "title": "cloudflare/security-audit-skill"
+  },
+  "url:https://github.com/cocoindex-io/cocomem": {
+   "at": "2026-12-18T19:56:51+00:00",
+   "channel": "discovery",
+   "title": "cocoindex-io/cocomem"
   },
   "url:https://github.com/cognizant-ai-lab/neuro-san-studio": {
    "at": "2026-12-17T01:53:36+00:00",
@@ -3122,6 +3120,11 @@
    "at": "2026-12-12T06:01:25+00:00",
    "channel": "discovery",
    "title": "EvolvingLMMs-Lab/the-harness"
+  },
+  "url:https://github.com/fastrepl/anarlog": {
+   "at": "2026-12-18T19:56:51+00:00",
+   "channel": "discovery",
+   "title": "fastrepl/anarlog"
   },
   "url:https://github.com/felipebasurto/unslop-ui": {
    "at": "2026-12-15T23:37:08+00:00",
@@ -3378,6 +3381,11 @@
    "channel": "discovery",
    "title": "keli-wen/cospan"
   },
+  "url:https://github.com/kevinchu1110/driftnet": {
+   "at": "2026-12-18T19:56:51+00:00",
+   "channel": "discovery",
+   "title": "KevinChu1110/driftnet"
+  },
   "url:https://github.com/keygraphhq/shannon": {
    "at": "2026-12-13T13:43:26+00:00",
    "channel": "discovery",
@@ -3417,6 +3425,11 @@
    "at": "2026-12-10T03:29:44+00:00",
    "channel": "discovery",
    "title": "langbot-app/LangBot"
+  },
+  "url:https://github.com/leafen-org/leafen": {
+   "at": "2026-12-18T19:56:51+00:00",
+   "channel": "discovery",
+   "title": "leafen-org/leafen"
   },
   "url:https://github.com/leonxlnx/cinetic": {
    "at": "2026-12-18T13:10:29+00:00",
@@ -3597,6 +3610,11 @@
    "at": "2026-12-06T18:07:13+00:00",
    "channel": "discovery",
    "title": "omnigent-ai/omnigent"
+  },
+  "url:https://github.com/onlyreadai/onlyread": {
+   "at": "2026-12-18T19:56:51+00:00",
+   "channel": "discovery",
+   "title": "onlyreadai/onlyread"
   },
   "url:https://github.com/openai/codex/releases/tag/rust-v0.175.0": {
    "at": "2026-12-09T11:22:13+00:00",
@@ -3947,6 +3965,11 @@
    "channel": "discovery",
    "title": "yagobski/agentleak"
   },
+  "url:https://github.com/yasine8710/orbit": {
+   "at": "2026-12-18T19:56:51+00:00",
+   "channel": "discovery",
+   "title": "Yasine8710/orbit"
+  },
   "url:https://github.com/yatuk/multi-model-orchestra": {
    "at": "2026-12-17T10:16:41+00:00",
    "channel": "discovery",
@@ -3966,6 +3989,11 @@
    "at": "2026-12-17T01:53:36+00:00",
    "channel": "discovery",
    "title": "yungSNAT/reformed-agent"
+  },
+  "url:https://github.com/yyexee/ai-stock-screener": {
+   "at": "2026-12-18T19:56:51+00:00",
+   "channel": "discovery",
+   "title": "yyexee/ai-stock-screener"
   },
   "url:https://github.com/zeekk0/openamika": {
    "at": "2026-12-07T00:30:44+00:00",
