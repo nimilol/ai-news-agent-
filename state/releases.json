@@ -3399,23 +3399,96 @@
   "google:gemini-4-helium": {
    "announcement_date": null,
    "availability_date": null,
-   "availability_status": null,
-   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
    "company": "google",
-   "comparison_summary": "Early Outputs: Google is testing Gemini 4 Helium on Arena",
+   "comparison_summary": "New input types: [documents](/docs/document-processing) (pdf, office, opendocument); Input types no longer listed: pdf",
    "delivery": {
-    "attempts": 0,
+    "attempts": 1,
     "last_error": null,
-    "message_ids": [],
-    "notification": null,
-    "sent_at": null,
-    "status": "NOT_SENT"
+    "message_ids": [
+     1583,
+     1584
+    ],
+    "notification": "google:gemini-4-helium|release|51e46dee23",
+    "receipt": {
+     "at": "2026-12-18T19:09:36+00:00",
+     "message_id": 1585,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-18T19:09:35+00:00",
+    "status": "SENT"
    },
    "details": {
-    "reasons": [
-     "only third-party sources so far: TestingCatalog (early signal)"
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Yes: listed in Gemini API model list as `gemini-4-helium`",
+    "benchmarks": [],
+    "claims": [],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "1,048,576 tokens",
+      "previous": "1,048,576 tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": "in: Text, Image, Video, Audio, and [Documents](/docs/document-processing) (PDF, Office, OpenDocument) · out: Text",
+      "previous": "in: Text, Image, Video, Audio, and PDF · out: Text",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "65,536 tokens",
+      "previous": "65,536 tokens",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "introduced": "A listing for Gemini 4 Helium in the Gemini API model catalog."
+    },
+    "flagship": false,
+    "improved": [
+     "New input types: [documents](/docs/document-processing) (pdf, office, opendocument)"
     ],
-    "text": "Testers report a gemini-4-carbon-high Arena checkpoint they call Gemini 4 Helium, a rumored Flash-Lite model with no official name or date."
+    "previous_specs": {
+     "context_tokens": 1048576,
+     "description": "Gemini 3.8 Flash",
+     "input_modalities": "Text, Image, Video, Audio, and PDF",
+     "max_output_tokens": 65536,
+     "output_modalities": "Text"
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Gemini API model list (listed)"
+    ],
+    "regressed": [
+     "Input types no longer listed: pdf"
+    ],
+    "specs": {
+     "gemini-4-helium": {
+      "name": "Gemini 4 Helium",
+      "specs": {
+       "context_tokens": 1048576,
+       "description": "Gemini 4 Helium",
+       "input_modalities": "Text, Image, Video, Audio, and [Documents](/docs/document-processing) (PDF, Office, OpenDocument)",
+       "max_output_tokens": 65536,
+       "output_modalities": "Text"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [
+     "Context window unchanged (1,048,576 tokens)",
+     "Output limit unchanged (65,536 tokens)"
+    ],
+    "whats_new": []
    },
    "duplicates": 0,
    "events": [
@@ -3423,28 +3496,38 @@
      "at": "2026-12-01T21:33:46+00:00",
      "note": "only third-party sources so far: TestingCatalog (early signal)",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-18T19:09:28+00:00",
+     "note": "UNCONFIRMED → OFFICIAL_CONFIRMED",
+     "type": "confirmed"
     }
    ],
    "fingerprints": [
-    "https://testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena"
+    "https://generativelanguage.googleapis.com/v1beta/models#gemini-4-helium"
    ],
    "first_detected": "2026-12-01T21:33:46+00:00",
    "id": "google:gemini-4-helium",
-   "last_updated": "2026-12-01T21:33:46+00:00",
+   "last_updated": "2026-12-18T19:09:35+00:00",
    "model_ids": [
-    "Gemini 4 Helium"
+    "gemini-4-helium"
    ],
    "model_name": "Gemini 4 Helium",
    "official_sources": [
     {
-     "source": "TestingCatalog (early signal)",
-     "url": "https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena/"
+     "kind": "listed",
+     "source": "Gemini API model list",
+     "url": "https://generativelanguage.googleapis.com/v1beta/models"
     }
    ],
-   "previous_model": null,
-   "priority": "P2",
-   "source_url": "https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena/",
-   "verification": "UNCONFIRMED"
+   "previous_model": {
+    "id": "gemini-3.8-flash",
+    "method": "model lineage: same family, previous version (different tier, lower confidence)",
+    "name": "Gemini 3.8 Flash"
+   },
+   "priority": "P1",
+   "source_url": "https://generativelanguage.googleapis.com/v1beta/models",
+   "verification": "OFFICIAL_CONFIRMED"
   },
   "google:gemini-4-hydrogen@MAJOR_MODEL_UPGRADE:gemini-4-hydrogen": {
    "announcement_date": "2026-12-03",
@@ -3500,6 +3583,58 @@
    ],
    "previous_model": null,
    "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:gemini-4-hydrogen@MODEL_AVAILABILITY:2026-12": {
+   "announcement_date": "2026-12-18",
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "MODEL_AVAILABILITY",
+   "company": "google",
+   "comparison_summary": "Gemini Helium (gemini-helium) generally available (GA)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1586
+    ],
+    "notification": "google:gemini-4-hydrogen@MODEL_AVAILABILITY:2026-12|update|3a2e6e6d66",
+    "sent_at": "2026-12-18T19:09:36+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "reasons": [
+     "an existing model reaches more users, APIs or regions"
+    ],
+    "text": "Released Gemini Helium (gemini-helium) on both the free and paid tiers in Google AI Studio and the Gemini API (across both the Interactions API and generateContent). Succeeding gemini-4-hydrogen, Helium delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, computer use, coding, and complex everyday tasks. It provides a unified 1M-token context window (with a 64K-token per-request default), five configurable thinking levels (minimal for…"
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-18T19:09:28+00:00",
+     "note": "an existing model reaches more users, APIs or regions",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "a5f7dbc322ae365f"
+   ],
+   "first_detected": "2026-12-18T19:09:28+00:00",
+   "id": "google:gemini-4-hydrogen@MODEL_AVAILABILITY:2026-12",
+   "last_updated": "2026-12-18T19:09:36+00:00",
+   "model_ids": [
+    "gemini-4-hydrogen"
+   ],
+   "model_name": "Gemini 4 Hydrogen",
+   "official_sources": [
+    {
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
    "source_url": "https://aistudio.google.com/docs/changelog.md",
    "verification": "OFFICIAL_UPDATE"
   },
@@ -4218,6 +4353,164 @@
     "id": "gemini-decision-1",
     "method": "named in the official sources (read by AI, quote checked)",
     "name": "Gemini Decision 1"
+   },
+   "priority": "P1",
+   "source_url": "https://aistudio.google.com/docs/changelog.md",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-helium": {
+   "announcement_date": "2026-12-18",
+   "availability_date": "2026-12-18",
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "google",
+   "comparison_summary": "compared with Gemini 4 Hydrogen",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1580,
+     1581
+    ],
+    "notification": "google:gemini-helium|release|c1245fdc10",
+    "receipt": {
+     "at": "2026-12-18T19:09:33+00:00",
+     "message_id": 1582,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-18T19:09:32+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Available on both free and paid tiers in Google AI Studio and the Gemini API across both the Interactions API and generateContent",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "Helium delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, computer use, coding, and complex everyday tasks.",
+      "source": 1,
+      "text": "Helium delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, computer use, coding, and complex everyday tasks."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "1,048,576 tokens",
+      "previous": "1,048,576 tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": "in: Text, Image, Video, Audio, and [Documents](/docs/document-processing) (PDF, Office, OpenDocument) · out: Text",
+      "previous": "in: Text, Image, Video, Audio, and [Documents](/docs/document-processing) (PDF, Office, OpenDocument) · out: Text",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "65,536 tokens",
+      "previous": "65,536 tokens",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "It offers full general availability access with fine-grained control over reasoning computation and simplified media handling.",
+     "different": "Succeeds gemini-4-hydrogen by offering configurable thinking levels, a unified 1M context window, default auto video processing, and updated PDF extraction defaults.",
+     "does": "Processes multimodal inputs within a 1M-token context window, supports configurable thinking levels (minimal to xhigh), routes video processing dynamically between static and agentic pipelines, and renders PDF page images.",
+     "introduced": "Gemini Helium (gemini-helium), generally available across Google AI Studio and Gemini API tiers.",
+     "problem": "Eliminates client-side duration checks for video routing and reduces token overhead by extracting only page images from PDFs by default.",
+     "who": "Developers and creators building high-volume workloads, coding workflows, parallel subagents, and multimodal video/document pipelines."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 1048576,
+     "description": "Gemini 4 Hydrogen",
+     "input_modalities": "Text, Image, Video, Audio, and [Documents](/docs/document-processing) (PDF, Office, OpenDocument)",
+     "max_output_tokens": 65536,
+     "output_modalities": "Text"
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "gemini-helium": {
+      "name": "Gemini Helium",
+      "specs": {
+       "context_tokens": 1048576,
+       "description": "Gemini Helium",
+       "input_modalities": "Text, Image, Video, Audio, and [Documents](/docs/document-processing) (PDF, Office, OpenDocument)",
+       "max_output_tokens": 65536,
+       "output_modalities": "Text"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [
+     "Context window unchanged (1,048,576 tokens)",
+     "Output limit unchanged (65,536 tokens)"
+    ],
+    "whats_new": [
+     "Gemini Helium provides a unified 1M-token context window with a 64K-token per-request default.",
+     "It features five configurable thinking levels: minimal, low, medium, high (default), and xhigh.",
+     "The model defaults to 'auto' video processing, routing clips to static or agentic processing automatically.",
+     "PDF processing defaults to page-image extraction only, with configurable content layers for extracted text."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-18T19:07:27+00:00",
+     "note": "not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "a5f7dbc322ae365f",
+    "b2633abb593e0e6b",
+    "https://aistudio.google.com/docs/models.md#gemini-helium",
+    "https://generativelanguage.googleapis.com/v1beta/models#gemini-helium"
+   ],
+   "first_detected": "2026-12-18T19:07:27+00:00",
+   "id": "google:gemini-helium",
+   "last_updated": "2026-12-18T19:09:32+00:00",
+   "model_ids": [
+    "gemini-helium"
+   ],
+   "model_name": "Gemini Helium",
+   "official_sources": [
+    {
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "kind": "changelog",
+     "source": "Gemini API release notes",
+     "url": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API models",
+     "url": "https://aistudio.google.com/docs/models.md"
+    },
+    {
+     "kind": "listed",
+     "source": "Gemini API model list",
+     "url": "https://generativelanguage.googleapis.com/v1beta/models"
+    }
+   ],
+   "previous_model": {
+    "id": "gemini-4-hydrogen",
+    "method": "named in the official sources (read by AI, quote checked)",
+    "name": "Gemini 4 Hydrogen"
    },
    "priority": "P1",
    "source_url": "https://aistudio.google.com/docs/changelog.md",
@@ -5267,7 +5560,7 @@
     ],
     "text": "This post walks developers through training a multi-turn, tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging agentic Group Relative Policy Optimization (GRPO) and asynchronous vLLM rollouts, the approach significantly improves complex reasoning and tool compliance in interactive environments."
    },
-   "duplicates": 1,
+   "duplicates": 2,
    "events": [
     {
      "at": "2026-11-19T22:22:19+00:00",
@@ -5278,6 +5571,11 @@
      "at": "2026-12-17T21:21:17+00:00",
      "note": "Google Developers Blog",
      "type": "duplicate"
+    },
+    {
+     "at": "2026-12-18T19:09:28+00:00",
+     "note": "Google Developers Blog",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -5286,7 +5584,7 @@
    ],
    "first_detected": "2026-11-19T22:22:19+00:00",
    "id": "google:gemma-4@MAJOR_MODEL_UPGRADE:gemma-4",
-   "last_updated": "2026-12-17T21:21:17+00:00",
+   "last_updated": "2026-12-18T19:09:28+00:00",
    "model_ids": [
     "Gemma 4"
    ],
@@ -7523,6 +7821,184 @@
    "source_url": "https://developers.openai.com/api/docs/changelog.md",
    "verification": "OFFICIAL_CONFIRMED"
   },
+  "openai:gpt-live-1-2": {
+   "announcement_date": "2026-12-18",
+   "availability_date": "2026-12-18",
+   "availability_status": "generally available",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "openai",
+   "comparison_summary": "New input types: video",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1576,
+     1577,
+     1578
+    ],
+    "notification": "openai:gpt-live-1-2|release|df9ce58fe4",
+    "receipt": {
+     "at": "2026-12-18T19:09:31+00:00",
+     "message_id": 1579,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-18T19:09:30+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Available in the OpenAI API under `v1/live/sessions` by setting `session.model` to `gpt-live-1.2` with video included in the WebRTC offer.",
+    "benchmarks": [
+     {
+      "name": "ProactiveVideoQA (WEB+EGO subset)",
+      "new": "50.6%",
+      "previous": "",
+      "quote": "On the same subset, GPT-Live-1.2 scores 50.6%.",
+      "source": 1
+     }
+    ],
+    "claims": [
+     {
+      "quote": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet",
+      "source": 1,
+      "text": "GPT-Live-1.2 is OpenAI's smartest and most natural-sounding voice model yet."
+     },
+     {
+      "quote": "GPT‑Live‑1.2 scored higher than or tied every other model we evaluated on 4 out of 5 video benchmarks.",
+      "source": 1,
+      "text": "GPT-Live-1.2 scored higher than or tied every other model evaluated on 4 out of 5 video benchmarks."
+     },
+     {
+      "quote": "GPT‑Live‑1.2 also scored higher than every other model on 4 out of 5 voice benchmarks.",
+      "source": 1,
+      "text": "GPT-Live-1.2 scored higher than every other model on 4 out of 5 voice benchmarks."
+     },
+     {
+      "quote": "GPT‑Live‑1.2 outperformed GPT‑Live‑1.1 on most of our audio safety evaluations.",
+      "source": 1,
+      "text": "Outperformed GPT-Live-1.1 on most audio safety evaluations."
+     }
+    ],
+    "comparison": {
+     "architecture": {
+      "basis": "company statement",
+      "new": "Extends full-duplex audio architecture to live video, continuously processing speech and video frames while listening, speaking, and seeing.",
+      "previous": "Full-duplex audio architecture, allowing the model to listen and speak at the same time.",
+      "quote": "GPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video"
+     },
+     "availability": {
+      "basis": "official specs + company statement",
+      "new": "listed as available — Default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, Codex, and Dots; available in the OpenAI API.",
+      "previous": "listed as available",
+      "quote": "GPT‑Live‑1.2 is now the default voice model in ChatGPT, Codex, and Dots for all Plus, Pro, Business, and Enterprise users."
+     },
+     "multimodal": {
+      "basis": "official specs + company statement",
+      "new": "in: audio, text, video · out: audio, text — Accepts audio, text, and live video frames/screen sharing simultaneously.",
+      "previous": "in: audio, text · out: audio, text",
+      "quote": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth"
+     },
+     "reasoning": {
+      "basis": "company statement",
+      "new": "Better at reasoning through what has been said, following instructions, and delegating complex reasoning to frontier models.",
+      "previous": null,
+      "quote": "GPT‑Live‑1.2 is much better at reasoning through what you’ve said and following your instructions"
+     },
+     "speed": {
+      "basis": "company statement",
+      "new": "Supports adjustable response pacing via speech_eagerness parameter (low, medium, high).",
+      "previous": null,
+      "quote": "Set `session.speech_eagerness` at startup to give callers more time to finish (`\"low\"`) or encourage earlier replies (`\"high\"`)."
+     }
+    },
+    "explain": {
+     "care": "Developers get an API interface (`v1/live/sessions`) where callers can share camera feeds over WebRTC without restarting sessions, allowing immediate creation of real-time visual troubleshooting agents.",
+     "different": "It expands full-duplex capabilities from audio alone to simultaneous video and audio, and adds API controls like speech_eagerness to tune response speed.",
+     "does": "It continuously listens, speaks, and analyzes incoming camera video frames or screen shares simultaneously, determining when to speak or pass complex reasoning tasks to frontier models.",
+     "introduced": "GPT-Live-1.2, a voice model that provides native support for full-duplex live video and screen sharing.",
+     "problem": "Previous voice models were limited to audio interaction and could not visually inspect physical surroundings or digital screens in real time during a call.",
+     "who": "End users wanting real-time step-by-step visual guidance, developers creating multimodal voice agents via WebRTC, and individuals with visual impairments needing live visual assistance."
+    },
+    "flagship": false,
+    "improved": [
+     "New input types: video"
+    ],
+    "previous_specs": {
+     "description": "Full-duplex voice model for multilingual conversations.",
+     "input_modalities": "audio, text",
+     "output_modalities": "audio, text"
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: OpenAI news (announcement), OpenAI API changelog (changelog), OpenAI model catalog (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "gpt-live-1.2": {
+      "name": "GPT-Live-1.2",
+      "specs": {
+       "description": "Full-duplex voice model with live video input.",
+       "input_modalities": "audio, text, video",
+       "output_modalities": "audio, text"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "Native support for full-duplex video allows the model to listen, speak, and see at the same time.",
+     "Supports screen sharing on iOS and Android to talk through visible on-screen tasks.",
+     "Introduces 15 new voices in ChatGPT and 10 new voices in the API across multiple languages.",
+     "Adds an API parameter `speech_eagerness` to tune conversation response pacing."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-18T19:04:19+00:00",
+     "note": "not seen in any official catalog before; introduced by: OpenAI news (announcement), OpenAI API changelog (changelog), OpenAI model catalog (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "6185cadb34dcb12e",
+    "962ace87d218038c",
+    "https://developers.openai.com/api/docs/models/all.md#gpt-live-1.2",
+    "https://openai.com/index/introducing-gpt-live-1-2"
+   ],
+   "first_detected": "2026-12-18T19:04:19+00:00",
+   "id": "openai:gpt-live-1-2",
+   "last_updated": "2026-12-18T19:09:30+00:00",
+   "model_ids": [
+    "gpt-live-1.2"
+   ],
+   "model_name": "GPT-Live-1.2",
+   "official_sources": [
+    {
+     "kind": "announcement",
+     "source": "OpenAI news",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+     "kind": "changelog",
+     "source": "OpenAI API changelog",
+     "url": "https://developers.openai.com/api/docs/changelog.md"
+    },
+    {
+     "kind": "listed",
+     "source": "OpenAI model catalog",
+     "url": "https://developers.openai.com/api/docs/models/all.md"
+    }
+   ],
+   "previous_model": {
+    "id": "gpt-live-1.1",
+    "method": "named in the official sources (read by AI, quote checked)",
+    "name": "GPT-Live-1.1"
+   },
+   "priority": "P1",
+   "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
   "xai:grok-4-8": {
    "announcement_date": null,
    "availability_date": null,
@@ -7614,6 +8090,7 @@
   "google:gemini-4-live-translate": "google:gemini-4-live+gemini-4-live-translate",
   "google:gemini-4-neon": "google:gemini-4-neon",
   "google:gemini-decision-2": "google:gemini-decision-2",
+  "google:gemini-helium": "google:gemini-helium",
   "google:gemini-live-1": "google:gemini-live-1",
   "google:gemini-live-duplex-1": "google:gemini-live-duplex-1",
   "google:gemini-nano-banana-3": "google:gemini-nano-banana-3",
@@ -7642,6 +8119,7 @@
   "openai:gpt-6-astra-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
   "openai:gpt-6-luna-healthcare": "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare",
   "openai:gpt-live-1-1": "openai:gpt-live-1-1",
+  "openai:gpt-live-1-2": "openai:gpt-live-1-2",
   "xai:grok-4-8": "xai:grok-4-8"
  },
  "meta": {
@@ -8126,6 +8604,45 @@
    "status": "SENT",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
+  "google:gemini-4-helium|release|51e46dee23": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-18T19:09:28+00:00",
+   "id": "google:gemini-4-helium|release|51e46dee23",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-18T19:09:35+00:00 SENT: Telegram confirmed message id(s) [1583, 1584]",
+    "2026-12-18T19:09:36+00:00 delivery receipt SENT (message id 1585)"
+   ],
+   "model_name": "Gemini 4 Helium",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nGoogle (Gemini)\n\n<b>NEW MODEL:</b>\nGemini 4 Helium\n<code>gemini-4-helium</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: Not stated in the official sources\n• Availability date: Not stated in the official sources\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Yes: listed in Gemini API model list as <code>gemini-4-helium</code>\n\n<b>WHAT'S NEW:</b>\n<i>The official sources did not describe the changes in readable text.</i>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Gemini 3.8 Flash (<code>gemini-3.8-flash</code>)\nNew model: Gemini 4 Helium (<code>gemini-4-helium</code>)\n<i>How the previous model was chosen: model lineage: same family, previous version (different tier, lower confidence)</i>\n\n<b>🖼 Multimodal</b> <i>(official specs)</i>\n• Previous: in: Text, Image, Video, Audio, and PDF · out: Text\n• New: in: Text, Image, Video, Audio, and [Documents](/docs/document-processing) (PDF, Office, OpenDocument) · out: Text\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 1,048,576 tokens\n• New: 1,048,576 tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: 65,536 tokens\n• New: 65,536 tokens\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• New input types: [documents](/docs/document-processing) (pdf, office, opendocument) <i>(official specs)</i>\n• Input types no longer listed: pdf <i>(official specs, worse)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• The availability date\n• Unchanged: Context window unchanged (1,048,576 tokens); Output limit unchanged (65,536 tokens)\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: no release note yet\n• Model information / API page: <a href=\"https://generativelanguage.googleapis.com/v1beta/models\">Gemini API model list</a>\n\n<b>WHY THIS MATTERS:</b>\nA model named Gemini 4 Helium has surfaced in the official Gemini API model list. AI builders and educators should monitor official Google channels for announcements regarding its technical specifications and intended use cases.\n<i>(1/2)</i>",
+    "<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Gemini 4 Helium</i>\n<blockquote expandable><b>A. NEWS: Gemini 4 Helium Spotted in Gemini API Model List</b>\n<i>Angle:</i> Reporting on the appearance of an unannounced Gemini 4 Helium entry in Google&#x27;s API catalog.\n<i>Why it's interesting:</i> Signals potential upcoming releases or testing within Google&#x27;s Gemini lineup.\n<i>Research or testing needed:</i> Check for official Google blog posts, developer documentation updates, or active endpoint access.\n\n<b>B. EDUCATION: How Google Names and Rolls Out API Models</b>\n<i>Angle:</i> Explaining how new model identifiers appear in API endpoints before formal announcements.\n<i>Why it's interesting:</i> Helps developers understand model discovery and versioning practices in cloud APIs.\n<i>Research or testing needed:</i> Verify standard lifecycle conventions for preview and production models in the Gemini API.\n\n<b>C. ANALYSIS: What &#x27;Gemini 4 Helium&#x27; Might Mean for the Gemini Architecture</b>\n<i>Angle:</i> Analyzing the naming convention and evaluating where a &#x27;Helium&#x27; variant fits alongside existing tiers.\n<i>Why it's interesting:</i> Provides context to developers planning future implementations around upcoming Gemini versions.\n<i>Research or testing needed:</i> Monitor for capability disclosures, token limits, and pricing information as they become public.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Gemini API model list (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 1 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-18T19:09:36+00:00",
+    "message_id": 1585,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-4-helium",
+   "sent_at": "2026-12-18T19:09:35+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-18T19:09:34+00:00",
+     "message_id": 1583,
+     "telegram_date": 1797620974
+    },
+    "1": {
+     "at": "2026-12-18T19:09:34+00:00",
+     "message_id": 1584,
+     "telegram_date": 1797620974
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
   "google:gemini-4-hydrogen@MAJOR_MODEL_UPGRADE:gemini-4-hydrogen|update|cdc9f0e168": {
    "attempts": 1,
    "category": "MAJOR_MODEL_UPGRADE",
@@ -8154,6 +8671,36 @@
      "at": "2026-12-03T19:43:00+00:00",
      "message_id": 1148,
      "telegram_date": 1796326980
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
+  "google:gemini-4-hydrogen@MODEL_AVAILABILITY:2026-12|update|3a2e6e6d66": {
+   "attempts": 1,
+   "category": "MODEL_AVAILABILITY",
+   "created": "2026-12-18T19:09:28+00:00",
+   "id": "google:gemini-4-hydrogen@MODEL_AVAILABILITY:2026-12|update|3a2e6e6d66",
+   "kind": "update",
+   "last_error": null,
+   "log": [
+    "2026-12-18T19:09:36+00:00 SENT: Telegram confirmed message id(s) [1586]"
+   ],
+   "model_name": "Gemini 4 Hydrogen",
+   "parts": [
+    "<b>🔄 MODEL AVAILABILITY</b>\n<b>Gemini 4 Hydrogen: Gemini Helium (gemini-helium) generally available (GA)</b>\n<i>🔵 P2 Normal · OFFICIAL UPDATE · 📅 18 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> Released Gemini Helium (gemini-helium) on both the free and paid tiers in Google AI Studio and the Gemini API (across both the Interactions API and generateContent). Succeeding gemini-4-hydrogen, Helium delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, computer use, coding, and complex everyday tasks. It provides a unified 1M-token context window (with a 64K-token per-request default), five configurable thinking levels (minimal for…\n<b>Why it matters:</b> More people can use this model now (a new API, app, region or tier).\n<b>Details:</b> gemini-4-hydrogen\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<i>an existing model reaches more users, APIs or regions</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P2",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "google:gemini-4-hydrogen@MODEL_AVAILABILITY:2026-12",
+   "sent_at": "2026-12-18T19:09:36+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-18T19:09:36+00:00",
+     "message_id": 1586,
+     "telegram_date": 1797620976
     }
    },
    "status": "SENT",
@@ -8484,6 +9031,45 @@
      "at": "2026-12-16T04:34:50+00:00",
      "message_id": 1464,
      "telegram_date": 1797395690
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "google:gemini-helium|release|c1245fdc10": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-18T19:07:27+00:00",
+   "id": "google:gemini-helium|release|c1245fdc10",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-18T19:09:32+00:00 SENT: Telegram confirmed message id(s) [1580, 1581]",
+    "2026-12-18T19:09:33+00:00 delivery receipt SENT (message id 1582)"
+   ],
+   "model_name": "Gemini Helium",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nGoogle (Gemini)\n\n<b>NEW MODEL:</b>\nGemini Helium\n<code>gemini-helium</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 18 December 2026\n• Availability date: 18 December 2026\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Available on both free and paid tiers in Google AI Studio and the Gemini API across both the Interactions API and generateContent\n\n<b>WHAT'S NEW:</b>\n• Gemini Helium provides a unified 1M-token context window with a 64K-token per-request default.\n• It features five configurable thinking levels: minimal, low, medium, high (default), and xhigh.\n• The model defaults to &#x27;auto&#x27; video processing, routing clips to static or agentic processing automatically.\n• PDF processing defaults to page-image extraction only, with configurable content layers for extracted text.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Gemini Helium (gemini-helium), generally available across Google AI Studio and Gemini API tiers.\n<b>What it actually does:</b> Processes multimodal inputs within a 1M-token context window, supports configurable thinking levels (minimal to xhigh), routes video processing dynamically between static and agentic pipelines, and renders PDF page images.\n<b>What problem it solves:</b> Eliminates client-side duration checks for video routing and reduces token overhead by extracting only page images from PDFs by default.\n<b>How it differs from before:</b> Succeeds gemini-4-hydrogen by offering configurable thinking levels, a unified 1M context window, default auto video processing, and updated PDF extraction defaults.\n<b>Who benefits:</b> Developers and creators building high-volume workloads, coding workflows, parallel subagents, and multimodal video/document pipelines.\n<b>Why creators and developers should care:</b> It offers full general availability access with fine-grained control over reasoning computation and simplified media handling.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Gemini 4 Hydrogen (<code>gemini-4-hydrogen</code>)\nNew model: Gemini Helium (<code>gemini-helium</code>)\n<i>How the previous model was chosen: named in the official sources (read by AI, quote checked)</i>\n\n<b>🖼 Multimodal</b> <i>(official specs)</i>\n• Previous: in: Text, Image, Video, Audio, and [Documents](/docs/document-processing) (PDF, Office, OpenDocument) · out: Text\n• New: in: Text, Image, Video, Audio, and [Documents](/docs/document-processing) (PDF, Office, OpenDocument) · out: Text\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 1,048,576 tokens\n• New: 1,048,576 tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: 65,536 tokens\n• New: 65,536 tokens\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Helium delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, computer use, coding, and complex everyday tasks.\n<i>(1/2)</i>",
+    "<b>WHAT ACTUALLY IMPROVED:</b>\n• Gemini Helium succeeds gemini-4-hydrogen, offering a unified 1M-token context window with a 64K default output token limit. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• It introduces five configurable thinking levels ranging from minimal to xhigh. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• Media handling is updated with automatic static/agentic video processing and streamlined default PDF page-image extraction. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• Unchanged: Context window unchanged (1,048,576 tokens); Output limit unchanged (65,536 tokens)\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n• Model information / API page: <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n\n<b>WHY THIS MATTERS:</b>\nGemini Helium is generally available with 1M context tokens and five granular thinking levels for controlling reasoning depth. Developers also gain automated handling for long/short video processing and flexible PDF extraction layers without manual duration checks.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Gemini Helium</i>\n<blockquote expandable><b>A. NEWS: Google Releases Gemini Helium: 1M Context and Configurable Thinking Levels</b>\n<i>Angle:</i> Gemini Helium launches to GA across free and paid tiers in Google AI Studio and Gemini API as the successor to gemini-4-hydrogen.\n<i>Why it's interesting:</i> It is a new model launch featuring built-in thinking controls and default auto video handling.\n<i>Research or testing needed:</i> Verify API availability across Google AI Studio and check rate limits and pricing documentation.\n\n<b>B. EDUCATION: Mastering Gemini Helium: Configurable Thinking Levels and Auto Video Processing</b>\n<i>Angle:</i> A practical technical walkthrough showing how to adjust thinking levels from minimal to xhigh and use the new auto video processing mode.\n<i>Why it's interesting:</i> Developers need to know how thinking levels affect output quality and how server-side video routing works.\n<i>Research or testing needed:</i> Test API requests demonstrating differences across minimal, medium, high, and xhigh thinking levels, as well as AUTO media_processing on short vs long videos.\n\n<b>C. ANALYSIS: Gemini Helium Deep Dive: Token Economics and Document Processing Changes</b>\n<i>Angle:</i> Evaluating the performance and cost impact of the default page-image extraction versus page_text billing in PDFs, alongside high-volume workload claims.\n<i>Why it's interesting:</i> Understanding token usage shifts in PDF handling and reasoning depth helps optimize API costs and speed.\n<i>Research or testing needed:</i> Benchmark token usage differences between page_image and page_text layers and test execution latency on parallel subagent tasks.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 3 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-18T19:09:33+00:00",
+    "message_id": 1582,
+    "status": "SENT"
+   },
+   "release_id": "google:gemini-helium",
+   "sent_at": "2026-12-18T19:09:32+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-18T19:09:32+00:00",
+     "message_id": 1580,
+     "telegram_date": 1797620972
+    },
+    "1": {
+     "at": "2026-12-18T19:09:32+00:00",
+     "message_id": 1581,
+     "telegram_date": 1797620972
     }
    },
    "status": "SENT",
@@ -9429,6 +10015,51 @@
      "at": "2026-11-19T22:22:20+00:00",
      "message_id": 771,
      "telegram_date": 1795126940
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "openai:gpt-live-1-2|release|df9ce58fe4": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-18T19:04:19+00:00",
+   "id": "openai:gpt-live-1-2|release|df9ce58fe4",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-18T19:09:30+00:00 SENT: Telegram confirmed message id(s) [1576, 1577, 1578]",
+    "2026-12-18T19:09:31+00:00 delivery receipt SENT (message id 1579)"
+   ],
+   "model_name": "GPT-Live-1.2",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nOpenAI (GPT)\n\n<b>NEW MODEL:</b>\nGPT-Live-1.2\n<code>gpt-live-1.2</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 18 December 2026\n• Availability date: 18 December 2026\n• Model category: New model release\n• Availability status: generally available\n• API access: Available in the OpenAI API under <code>v1/live/sessions</code> by setting <code>session.model</code> to <code>gpt-live-1.2</code> with video included in the WebRTC offer.\n\n<b>WHAT'S NEW:</b>\n• Native support for full-duplex video allows the model to listen, speak, and see at the same time.\n• Supports screen sharing on iOS and Android to talk through visible on-screen tasks.\n• Introduces 15 new voices in ChatGPT and 10 new voices in the API across multiple languages.\n• Adds an API parameter `speech_eagerness` to tune conversation response pacing.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> GPT-Live-1.2, a voice model that provides native support for full-duplex live video and screen sharing.\n<b>What it actually does:</b> It continuously listens, speaks, and analyzes incoming camera video frames or screen shares simultaneously, determining when to speak or pass complex reasoning tasks to frontier models.\n<b>What problem it solves:</b> Previous voice models were limited to audio interaction and could not visually inspect physical surroundings or digital screens in real time during a call.\n<b>How it differs from before:</b> It expands full-duplex capabilities from audio alone to simultaneous video and audio, and adds API controls like speech_eagerness to tune response speed.\n<b>Who benefits:</b> End users wanting real-time step-by-step visual guidance, developers creating multimodal voice agents via WebRTC, and individuals with visual impairments needing live visual assistance.\n<b>Why creators and developers should care:</b> Developers get an API interface (`v1/live/sessions`) where callers can share camera feeds over WebRTC without restarting sessions, allowing immediate creation of real-time visual troubleshooting agents.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: GPT-Live-1.1 (<code>gpt-live-1.1</code>)\nNew model: GPT-Live-1.2 (<code>gpt-live-1.2</code>)\n<i>How the previous model was chosen: named in the official sources (read by AI, quote checked)</i>\n\n<b>🏗 Architecture / family</b> <i>(company statement)</i>\n• Previous: Full-duplex audio architecture, allowing the model to listen and speak at the same time.\n• New: Extends full-duplex audio architecture to live video, continuously processing speech and video frames while listening, speaking, and seeing.\n\n<b>🧠 Reasoning</b> <i>(company statement)</i>\n• Previous: <i>not established</i>\n• New: Better at reasoning through what has been said, following instructions, and delegating complex reasoning to frontier models.\n\n<b>🖼 Multimodal</b> <i>(official specs + company statement)</i>\n• Previous: in: audio, text · out: audio, text\n• New: in: audio, text, video · out: audio, text — Accepts audio, text, and live video frames/screen sharing simultaneously.\n\n<b>⚡ Speed &amp; latency</b> <i>(company statement)</i>\n• Previous: <i>not established</i>\n• New: Supports adjustable response pacing via speech_eagerness parameter (low, medium, high).\n\n<b>🌍 Availability</b> <i>(official specs + company statement)</i>\n• Previous: listed as available\n• New: listed as available — Default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, Codex, and Dots; available in the OpenAI API.\n\n<b>📈 Benchmarks</b>\n<i>Company-reported (from the official announcement):</i>\n• ProactiveVideoQA (WEB+EGO subset): 50.6%\n• Independent: none collected (the agent only reads official sources)\n<i>(1/3)</i>",
+    "<b>💬 Qualitative claims by the company</b>\n• GPT-Live-1.2 is OpenAI&#x27;s smartest and most natural-sounding voice model yet.\n• GPT-Live-1.2 scored higher than or tied every other model evaluated on 4 out of 5 video benchmarks.\n• GPT-Live-1.2 scored higher than every other model on 4 out of 5 voice benchmarks.\n• Outperformed GPT-Live-1.1 on most audio safety evaluations.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• New input types: video <i>(official specs)</i>\n• GPT-Live-1.2 adds native full-duplex video processing to audio, letting it observe live camera feeds or shared phone screens in real time. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• Developers can adjust conversation turn-taking pace using the new speech_eagerness parameter in the API. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• The model can delegate complex reasoning tasks to frontier models while continuing real-time audio and video interaction. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Coding, Math &amp; problem-solving, Context window, Output limit, Tool use &amp; agents, API pricing\n• Independent benchmark results\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: <a href=\"https://openai.com/index/introducing-gpt-live-1-2\">OpenAI news</a>\n• Official documentation: <a href=\"https://developers.openai.com/api/docs/changelog.md\">OpenAI API changelog</a>\n• Model information / API page: <a href=\"https://developers.openai.com/api/docs/models/all.md\">OpenAI model catalog</a>\n\n<b>WHY THIS MATTERS:</b>\nGPT-Live-1.2 merges full-duplex voice with live video feeds and screen sharing, enabling real-time visual assistance and interactive coaching directly via WebRTC in the API. For creators and educators, this shifts voice agents from turn-based audio chats into visual assistants that proactively respond to what is on screen or in front of the camera.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: GPT-Live-1.2</i>\n<blockquote expandable><b>A. NEWS: OpenAI Releases GPT-Live-1.2: Full-Duplex Video and Voice Combined</b>\n<i>Angle:</i> Coverage of the launch of GPT-Live-1.2, its rollout across ChatGPT, Codex, and the API, and the retirement of Advanced Voice.\n<i>Why it's interesting:</i> It introduces native live video and screen sharing into OpenAI&#x27;s default voice experience and API.\n<i>Research or testing needed:</i> Verify WebRTC video integration in the OpenAI API documentation and test screen-sharing latency on mobile.\n\n<b>B. EDUCATION: How Full-Duplex Video Works in GPT-Live-1.2</b>\n<i>Angle:</i> An architectural walkthrough explaining continuous speech/video processing, delegation to frontier models, and tuning conversation pacing with speech_eagerness.\n<i>Why it's interesting:</i> Developers need to understand how full-duplex streaming differs from traditional turn-based multimodal request-response patterns.\n<i>Research or testing needed:</i> Experiment with the `speech_eagerness` setting (low vs high) and test `session.delegation.responses.include_input_audio` in the API.\n\n<b>C. ANALYSIS: Hands-On with GPT-Live-1.2: Live Video Troubleshooting and Pacing Tested</b>\n<i>Angle:</i> A practical test evaluating real-time step-by-step guidance, speaker separation in noisy environments, and potential failure modes like skipped steps or small-text misreading.\n<i>Why it's interesting:</i> OpenAI explicitly notes the model may make errors like missing quick movements or misreading small text, which developers must design around.\n<i>Research or testing needed:</i> Run stress tests on hardware assembly and screen-share assistance to document error rates on rapid motions and fine text.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n<i>(2/3)</i>",
+    "<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: OpenAI news (announcement), OpenAI API changelog (changelog), OpenAI model catalog (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 2 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(3/3)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-18T19:09:31+00:00",
+    "message_id": 1579,
+    "status": "SENT"
+   },
+   "release_id": "openai:gpt-live-1-2",
+   "sent_at": "2026-12-18T19:09:30+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-18T19:09:29+00:00",
+     "message_id": 1576,
+     "telegram_date": 1797620969
+    },
+    "1": {
+     "at": "2026-12-18T19:09:29+00:00",
+     "message_id": 1577,
+     "telegram_date": 1797620969
+    },
+    "2": {
+     "at": "2026-12-18T19:09:30+00:00",
+     "message_id": 1578,
+     "telegram_date": 1797620970
     }
    },
    "status": "SENT",
@@ -13161,6 +13792,19 @@
     },
     "status": "active"
    },
+   "gemini-4-helium": {
+    "first_seen": "2026-12-18T19:01:52+00:00",
+    "name": "Gemini 4 Helium",
+    "sources": [
+     "Gemini API model list"
+    ],
+    "specs": {
+     "context_tokens": 1048576,
+     "description": "Gemini 4 Helium",
+     "max_output_tokens": 65536
+    },
+    "status": "active"
+   },
    "gemini-4-hydrogen": {
     "first_seen": "2026-11-16T22:18:58+00:00",
     "name": "Gemini 4 Hydrogen",
@@ -13309,6 +13953,20 @@
     "specs": {
      "context_tokens": 1048576,
      "description": "Latest release of Gemini Flash-Lite",
+     "max_output_tokens": 65536
+    },
+    "status": "active"
+   },
+   "gemini-helium": {
+    "first_seen": "2026-12-18T19:01:52+00:00",
+    "name": "Gemini Helium",
+    "sources": [
+     "Gemini API models",
+     "Gemini API model list"
+    ],
+    "specs": {
+     "context_tokens": 1048576,
+     "description": "Gemini Helium",
      "max_output_tokens": 65536
     },
     "status": "active"
@@ -14930,6 +15588,20 @@
     "specs_checked": "2026-12-12T01:46:09+00:00",
     "status": "active"
    },
+   "gpt-live-1.2": {
+    "first_seen": "2026-12-18T19:01:52+00:00",
+    "name": "GPT-Live-1.2",
+    "sources": [
+     "OpenAI model catalog"
+    ],
+    "specs": {
+     "description": "Full-duplex voice model with live video input.",
+     "input_modalities": "audio, text, video",
+     "output_modalities": "audio, text"
+    },
+    "specs_checked": "2026-12-18T19:09:28+00:00",
+    "status": "active"
+   },
    "gpt-live-transcribe": {
     "first_seen": "2026-11-16T22:18:58+00:00",
     "name": "GPT-Live-Transcribe",
@@ -16544,6 +17216,9 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "a2b93b8a17dc857f",
+    "30aa9ce26b53539c",
+    "d0c1d419904a4e4a",
     "3659c556cab522e3",
     "5241fdd41c6a6018",
     "8e9188620bd0221f",
@@ -17394,6 +18069,10 @@
      "h": "be302a27d006",
      "status": "active"
     },
+    "gemini-4-helium": {
+     "h": "c1dcebed51a9",
+     "status": "active"
+    },
     "gemini-4-hydrogen": {
      "h": "b9a82854bc1e",
      "status": "active"
@@ -17436,6 +18115,10 @@
     },
     "gemini-flash-lite-latest": {
      "h": "6a6510c30e96",
+     "status": "active"
+    },
+    "gemini-helium": {
+     "h": "ee7129e6eaf0",
      "status": "active"
     },
     "gemini-live-1": {
@@ -17695,6 +18378,10 @@
      "h": "6093bb863b65",
      "status": "active"
     },
+    "gemini-helium": {
+     "h": "6093bb863b65",
+     "status": "active"
+    },
     "gemini-live-1": {
      "h": "6093bb863b65",
      "status": "active"
@@ -17748,6 +18435,8 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "768f67510cf3616d",
+    "0e569f87295c3fa3",
     "6f3df2465db1d11e",
     "f2eb633a67bf7b27",
     "0834791228dc0558",
@@ -18202,6 +18891,7 @@
   "Google DeepMind blog": {
    "initialized": true,
    "seen": [
+    "9fdea37385ce756c",
     "50678d79f401476c",
     "51042be2927e9c36",
     "36d8a2b49c3a1c01",
@@ -18323,6 +19013,9 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "e05c69b5842dc54c",
+    "728f7cb28a5b151c",
+    "8d6a637a86ca6884",
     "abd0e755a34b3181",
     "0c1da9b016608adb",
     "dfc4b0f1037bd104",
@@ -18380,6 +19073,7 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "b99836ba28d913b5",
     "28bc2c9504916933",
     "3d4e94defc5ffb22",
     "6e1b96641d62e3cf",
@@ -18587,6 +19281,7 @@
   "OpenAI API changelog": {
    "initialized": true,
    "seen": [
+    "283ee81f6a598bc2",
     "3ef997f9482d3b63",
     "cddd4677ef792f7e",
     "41171416d0ac3e22",
@@ -19126,6 +19821,10 @@
      "h": "a3f760c7f11e",
      "status": "active"
     },
+    "gpt-live-1.2": {
+     "h": "1ae31f82c567",
+     "status": "active"
+    },
     "gpt-live-transcribe": {
      "h": "3d4213e45fd1",
      "status": "active"
@@ -19255,6 +19954,9 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "c6b85e0cf831bb8e",
+    "6382678741ed849e",
+    "7e9996c5f042c3fe",
     "ae554893e3cee095",
     "f753024ecd719c86",
     "63e9d1adf92440eb",
@@ -20743,6 +21445,7 @@
   "OpenRouter model list (early signal)": {
    "initialized": true,
    "seen": [
+    "google/gemini-helium",
     "google/lyria-4",
     "qwen/qwen3.8-flash-next",
     "openai/gpt-6.3-astra",
@@ -20970,6 +21673,8 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "d71e5564a4b197a3",
+    "12d20b61e3f82e03",
     "912c6086be36674c",
     "036aecd3cd9951a4",
     "f36a12b39804f5d2",
@@ -21024,6 +21729,7 @@
   "models.dev listings (early signal)": {
    "initialized": true,
    "seen": [
+    "google/gemini-helium",
     "alibaba/glm-5.2-fast-preview",
     "alibaba/deepseek-v4.1-flash-1214",
     "openai/gpt-6.3-astra-healthcare",

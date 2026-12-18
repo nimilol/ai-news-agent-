@@ -24,17 +24,35 @@
    "priority": "P2",
    "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
   },
+  "model:anthropic:claude-opus-4-5": {
+   "at": "2026-12-18T19:09:45+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Claude model deprecations: 2026-11-23: Claude Opus 4.5 model"
+  },
   "model:google:gemini-4": {
    "at": "2026-12-16T04:34:49+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 4"
   },
+  "model:google:gemini-4-helium": {
+   "at": "2026-12-18T19:09:35+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini 4 Helium"
+  },
   "model:google:gemini-decision-2": {
    "at": "2026-12-16T04:34:50+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "Gemini Decision 2"
+  },
+  "model:google:gemini-helium": {
+   "at": "2026-12-18T19:09:32+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini Helium"
   },
   "model:google:gemini-live-1": {
    "at": "2026-12-16T23:08:36+00:00",
@@ -119,6 +137,12 @@
    "channel": "release",
    "priority": "P1",
    "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
+  },
+  "model:openai:gpt-live-1-2": {
+   "at": "2026-12-18T19:09:30+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-Live-1.2"
   },
   "model:xai:grok-4-8": {
    "at": "2026-12-06T10:33:59+00:00",
@@ -468,6 +492,12 @@
    "priority": "P2",
    "title": "OpenAI reports one billion weekly users in 2026 global election review"
   },
+  "title:2026-11-23 4.5 claude deprecations model opus": {
+   "at": "2026-12-18T19:09:45+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Claude model deprecations: 2026-11-23: Claude Opus 4.5 model"
+  },
   "title:2026.44.25 3 grok intel model shattered.io tesla update": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -653,6 +683,18 @@
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 4"
+  },
+  "title:4 gemini helium": {
+   "at": "2026-12-18T19:09:35+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini 4 Helium"
+  },
+  "title:4 gemini hydrogen": {
+   "at": "2026-12-18T19:09:36+00:00",
+   "channel": "release",
+   "priority": "P2",
+   "title": "Gemini 4 Hydrogen"
   },
   "title:4 gemini live": {
    "at": "2026-12-16T23:08:39+00:00",
@@ -1620,6 +1662,12 @@
    "priority": "P2",
    "title": "Anthropic takes Claude Duet out of research preview"
   },
+  "title:anthropic claude launches live quick translation write": {
+   "at": "2026-12-18T19:09:45+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Anthropic launches Claude Quick Write and live translation"
+  },
   "title:anthropic claude look out rolling web": {
    "at": "2026-12-04T19:19:14+00:00",
    "channel": "alerts",
@@ -1902,6 +1950,12 @@
    "priority": "P2",
    "title": "Composer predictions graduate out of beta for ChatGPT Pro"
   },
+  "title:beyond market means your": {
+   "at": "2026-12-18T19:09:45+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Market beyond your means"
+  },
   "title:biggo call capacity compute finance gb300 grok inference issues live musk nvidia public seeks spacex": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -1973,6 +2027,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "The judgement bubble"
+  },
+  "title:built chatgpt intelligent ui we": {
+   "at": "2026-12-18T19:09:45+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How we built Intelligent UI in ChatGPT"
   },
   "title:california chatgpt enterprise openai pilot plans six-week": {
    "at": "2026-12-08T02:00:00+00:00",
@@ -2304,6 +2364,12 @@
    "priority": "P3",
    "title": "NVIDIA GB300 for Grok: SpaceX's reported request - NeoTeo"
   },
+  "title:gemini helium": {
+   "at": "2026-12-18T19:09:32+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Gemini Helium"
+  },
   "title:global post-election report": {
    "at": "2026-12-17T21:21:25+00:00",
    "channel": "alerts",
@@ -2321,6 +2387,12 @@
    "channel": "release",
    "priority": "P1",
    "title": "GPT-6"
+  },
+  "title:gpt-live-1.2": {
+   "at": "2026-12-18T19:09:30+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-Live-1.2"
   },
   "title:internal models openai publishes reasoning research update-aware": {
    "at": "2026-12-09T11:22:13+00:00",
@@ -2389,16 +2461,16 @@
    "title": "Why Is ChatGPT So Slow? 5 Causes and How to Fix Each - Digital Boom"
   },
   "url:https://aistudio.google.com/docs/changelog.md": {
-   "at": "2026-12-16T23:08:39+00:00",
+   "at": "2026-12-18T19:09:36+00:00",
    "channel": "release",
    "priority": "P2",
-   "title": "Gemini 4 Live"
+   "title": "Gemini 4 Hydrogen"
   },
   "url:https://aistudio.google.com/docs/models.md": {
-   "at": "2026-12-16T23:08:38+00:00",
+   "at": "2026-12-18T19:09:32+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "Gemini Live Duplex 1"
+   "title": "Gemini Helium"
   },
   "url:https://alibabacloud.com/help/model-studio/newly-released-models": {
    "at": "2026-12-08T22:34:02+00:00",
@@ -2563,16 +2635,16 @@
    "title": "MedGemma 2"
   },
   "url:https://developers.openai.com/api/docs/changelog.md": {
-   "at": "2026-12-12T01:46:13+00:00",
+   "at": "2026-12-18T19:09:30+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
+   "title": "GPT-Live-1.2"
   },
   "url:https://developers.openai.com/api/docs/models/all.md": {
-   "at": "2026-12-12T01:46:11+00:00",
+   "at": "2026-12-18T19:09:30+00:00",
    "channel": "release",
-   "priority": "P0",
-   "title": "GPT-6.3 Astra"
+   "priority": "P1",
+   "title": "GPT-Live-1.2"
   },
   "url:https://digg.com/ai/1bvvao5r": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -2683,10 +2755,10 @@
    "title": "ChatGPT gets an official Apple Watch app with Dots support - Gadgets & Wearables"
   },
   "url:https://generativelanguage.googleapis.com/v1beta/models": {
-   "at": "2026-12-16T23:08:38+00:00",
+   "at": "2026-12-18T19:09:35+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "Gemini Live Duplex 1"
+   "title": "Gemini 4 Helium"
   },
   "url:https://ghollbeck.github.io/claude-coke-blog": {
    "at": "2026-12-06T07:31:41+00:00",
@@ -2830,11 +2902,6 @@
    "at": "2026-12-15T02:25:10+00:00",
    "channel": "discovery",
    "title": "artokun/comfyui-mcp"
-  },
-  "url:https://github.com/aryandinakaran/epochgo": {
-   "at": "2026-12-04T15:15:19+00:00",
-   "channel": "discovery",
-   "title": "AryanDinakaran/EpochGo"
   },
   "url:https://github.com/asobeast/asobeast": {
    "at": "2026-12-09T11:50:54+00:00",
@@ -3266,11 +3333,6 @@
    "channel": "discovery",
    "title": "jaylfc/taOS"
   },
-  "url:https://github.com/jfarcand/mirroir-mcp": {
-   "at": "2026-12-04T15:15:19+00:00",
-   "channel": "discovery",
-   "title": "jfarcand/mirroir-mcp"
-  },
   "url:https://github.com/jin-bo/agentao": {
    "at": "2026-12-18T05:44:44+00:00",
    "channel": "discovery",
@@ -3405,11 +3467,6 @@
    "at": "2026-12-16T21:19:39+00:00",
    "channel": "discovery",
    "title": "marselnenaj/tiny-voca-de"
-  },
-  "url:https://github.com/mattpocock/skills": {
-   "at": "2026-12-04T15:15:19+00:00",
-   "channel": "discovery",
-   "title": "mattpocock/skills"
   },
   "url:https://github.com/meka-im/google-trends-for-agent": {
    "at": "2026-12-10T18:47:23+00:00",
@@ -3604,11 +3661,6 @@
    "channel": "discovery",
    "title": "oumi-ai/oumi"
   },
-  "url:https://github.com/overmind-core/overmind": {
-   "at": "2026-12-04T15:15:19+00:00",
-   "channel": "discovery",
-   "title": "overmind-core/overmind"
-  },
   "url:https://github.com/ozguradmin/ahenk-turkish-tts": {
    "at": "2026-12-14T05:49:54+00:00",
    "channel": "discovery",
@@ -3628,11 +3680,6 @@
    "at": "2026-12-08T23:42:46+00:00",
    "channel": "discovery",
    "title": "promptfoo/promptfoo"
-  },
-  "url:https://github.com/promptise-com/foundry": {
-   "at": "2026-12-04T15:15:19+00:00",
-   "channel": "discovery",
-   "title": "promptise-com/Foundry"
   },
   "url:https://github.com/qianyiai/kurocat": {
    "at": "2026-12-05T08:13:58+00:00",
@@ -3663,11 +3710,6 @@
    "at": "2026-12-17T18:02:34+00:00",
    "channel": "discovery",
    "title": "rednafi/rexdiff"
-  },
-  "url:https://github.com/reticlehq/reticle": {
-   "at": "2026-12-04T15:15:19+00:00",
-   "channel": "discovery",
-   "title": "reticlehq/reticle"
   },
   "url:https://github.com/rgdevment/tisty": {
    "at": "2026-12-10T03:29:44+00:00",
@@ -3719,11 +3761,6 @@
    "channel": "discovery",
    "title": "sandbox-quantum/switch"
   },
-  "url:https://github.com/scenario-labs/skills": {
-   "at": "2026-12-04T15:15:19+00:00",
-   "channel": "discovery",
-   "title": "scenario-labs/skills"
-  },
   "url:https://github.com/senguk520/dsh-multitask": {
    "at": "2026-12-05T18:18:36+00:00",
    "channel": "discovery",
@@ -3738,11 +3775,6 @@
    "at": "2026-12-17T01:53:36+00:00",
    "channel": "discovery",
    "title": "sherwinvishesh/Intelligent-Model-Router"
-  },
-  "url:https://github.com/shuxiachai/academic-commercialization-agent": {
-   "at": "2026-12-04T15:15:19+00:00",
-   "channel": "discovery",
-   "title": "shuxiachai/academic-commercialization-agent"
   },
   "url:https://github.com/sikamikanikobg/homelab-monitor": {
    "at": "2026-12-18T13:10:29+00:00",
@@ -5460,11 +5492,23 @@
    "priority": "P1",
    "title": "How much water and electricity does AI use?"
   },
+  "url:https://openai.com/index/how-we-built-intelligent-ui": {
+   "at": "2026-12-18T19:09:45+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How we built Intelligent UI in ChatGPT"
+  },
   "url:https://openai.com/index/introducing-gpt-6-3-astra": {
    "at": "2026-12-12T01:46:23+00:00",
    "channel": "alerts",
    "priority": "P2",
    "title": "Introducing GPT‑6.3 Astra"
+  },
+  "url:https://openai.com/index/introducing-gpt-live-1-2": {
+   "at": "2026-12-18T19:09:30+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-Live-1.2"
   },
   "url:https://openai.com/index/investing-in-san-francisco-housing": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -5483,6 +5527,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
+  },
+  "url:https://openai.com/index/market-beyond-your-means": {
+   "at": "2026-12-18T19:09:45+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Market beyond your means"
   },
   "url:https://openai.com/index/mazda-openai-automotive-design-astra": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -5615,6 +5665,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic puts $100m on offer to test biology 'conjectures' - pharmaphorum"
+  },
+  "url:https://platform.claude.com/docs/about-claude/model-deprecations": {
+   "at": "2026-12-18T19:09:45+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Claude model deprecations: 2026-11-23: Claude Opus 4.5 model"
   },
   "url:https://platform.claude.com/docs/about-claude/models/overview": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -5885,6 +5941,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "SpaceX's Colossus 2 data center could double its IT power in about 30 days"
+  },
+  "url:https://testingcatalog.com/anthropic-launches-claude-quick-write-and-live-translation": {
+   "at": "2026-12-18T19:09:45+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Anthropic launches Claude Quick Write and live translation"
   },
   "url:https://testingcatalog.com/anthropic-paper-names-unreleased-model-7-at-186-aeci": {
    "at": "2026-12-11T15:07:27+00:00",
