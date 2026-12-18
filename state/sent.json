@@ -223,7 +223,7 @@
    "title": "HSI Climbs 133 pts to Close Above 22,000; Z.AI Surges 7%US Stocks - Global News Content - AAstocks"
   },
   "title:000 133 22 7 aastocks above climbs close financial hsi news pts surges z.ai": {
-   "at": "2026-12-18T12:45:22+00:00",
+   "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "HSI Climbs 133 pts to Close Above 22,000; Z.AI Surges 7%Financial News - AAstocks"
@@ -306,11 +306,11 @@
    "priority": "P3",
    "title": "Grok Bot 1.10.0 Adds Animated Profiles and Inbox Cleanup - TeslaNorth.com"
   },
-  "title:1.4 4m context free lists model opencode savant subq token": {
-   "at": "2026-12-04T20:50:47+00:00",
+  "title:1.2 chatgpt live notes release screen sharing video voice": {
+   "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
-   "priority": "P3",
-   "title": "OpenCode lists SubQ Savant 1.4 Free model with 4M token context"
+   "priority": "P1",
+   "title": "ChatGPT release notes: Live 1.2, video, and screen sharing in ChatGPT Voice"
   },
   "title:1.6t anonymized cursor data grok reveals training used workflow xai": {
    "at": "2026-12-13T04:26:06+00:00",
@@ -408,6 +408,12 @@
    "priority": "P2",
    "title": "Anthropic in talks to raise $17B for Nvidia chip purchases"
   },
+  "title:18 2026 claude december notes platform release": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Claude Platform release notes — December 18, 2026"
+  },
   "title:186 7 aeci anthropic model names paper unreleased": {
    "at": "2026-12-11T07:41:52+00:00",
    "channel": "alerts",
@@ -468,12 +474,6 @@
    "priority": "P2",
    "title": "Nano Banana 2.1"
   },
-  "title:20 amid gpt-6.2 misses nearly openai q4 reception revenue targets": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
-  },
   "title:200 commits foundation global healthcare initiatives million openai": {
    "at": "2026-12-17T05:53:43+00:00",
    "channel": "digest",
@@ -493,9 +493,9 @@
    "title": "OpenAI reports one billion weekly users in 2026 global election review"
   },
   "title:2026-11-23 4.5 claude deprecations model opus": {
-   "at": "2026-12-18T19:09:45+00:00",
-   "channel": "alerts",
-   "priority": "P2",
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
    "title": "Claude model deprecations: 2026-11-23: Claude Opus 4.5 model"
   },
   "title:2026.44.25 3 grok intel model shattered.io tesla update": {
@@ -732,6 +732,12 @@
    "priority": "P3",
    "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China"
   },
+  "title:401 after betting grok himself killed lawsuit losing man newsweek tips using": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Man Killed Himself After Losing 401(k) Using Grok Betting Tips—Lawsuit - Newsweek"
+  },
   "title:42 enterprise following gpt-6.2 launch openai reports shortfall target weak": {
    "at": "2026-12-13T04:26:06+00:00",
    "channel": "digest",
@@ -774,6 +780,12 @@
    "priority": "P3",
    "title": "Why Is ChatGPT So Slow? 5 Causes and How to Fix Each - Digital Boom"
   },
+  "title:5 chatgpt hackathon one-day openai plugins": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon"
+  },
   "title:5.0 java openai releases sdk": {
    "at": "2026-12-08T02:00:00+00:00",
    "channel": "digest",
@@ -798,11 +810,35 @@
    "priority": "P2",
    "title": "Testers say Anthropic is routing Fable 5.2 to Fable Next"
   },
+  "title:5.2 claude elevated errors fable mythos": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
+  },
   "title:5.3 adds free glm latest models openrouter z.ai": {
    "at": "2026-12-14T14:09:24+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "Z.ai adds GLM Latest and GLM 5.3 as free models on OpenRouter"
+  },
+  "title:5.4 amazon aws bedrock flagship glm launches loop-transformer mlq.ai z.ai": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "AWS Launches Z.ai's Loop-Transformer Flagship GLM 5.4 on Amazon Bedrock - MLQ.ai"
+  },
+  "title:5.4 amazon bedrock explainx.ai glm id model setup": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "GLM 5.4 on Amazon Bedrock: Model ID and Setup - explainx.ai"
+  },
+  "title:5.4 amazon bedrock glm introducing services web": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services - Amazon Web Services"
   },
   "title:6 6.2 ai astra breach complex finds gpt help human institute network security simulated uk without": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -870,6 +906,12 @@
    "priority": "P3",
    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
   },
+  "title:9to5mac agent ai bot call carplay grok lets you your": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Bot on CarPlay lets you call your AI agent - 9to5Mac"
+  },
   "title:9to5mac apple arrives bot getting grok keeps smarter watch": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -936,6 +978,12 @@
    "priority": "P2",
    "title": "OpenAI prepares model preview waitlist under Trusted Access"
   },
+  "title:according addiction destroyed detailed futurism gambling gave grok him his instructions into lawsuit life man pulled suicide then": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit - Futurism"
+  },
   "title:account admin api can changelog choose control creation description display key keys name openai optional organization profile project projects read service set settings tiers update use user-owned which your": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -972,6 +1020,12 @@
    "priority": "P2",
    "title": "How teams across MIXI build software with Codex"
   },
+  "title:across business chatgpt elevated errors plans plus pro team": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)"
+  },
   "title:act chatbots duties face grok land like online ppc safety standalone uk": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -995,6 +1049,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Musk, SpaceXSI sued over allegations Grok drove man to gambling addiction, suicide - Anadolu Ajansı"
+  },
+  "title:addiction alleged casino.org elon father gambling grok musk over role sued suicide": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Elon Musk Sued Over Grok’s Alleged Role in Father’s Gambling Addiction and Suicide - Casino.org"
   },
   "title:addiction being did elon fuel gambling grok man musk ndtv profit spacex sued suicide": {
    "at": "2026-12-18T12:45:22+00:00",
@@ -1116,6 +1176,12 @@
    "priority": "P2",
    "title": "PerfectTed is making AI everyone’s advantage"
   },
+  "title:advice after allegedly dealroom gambling gave grok musk sued suicide xai": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Musk's xAI sued after Grok allegedly gave gambling and suicide advice - Dealroom"
+  },
   "title:advice ai claims elon encouraged gambling global grok musk over provided spacex stratnews sued suicide": {
    "at": "2026-12-18T12:45:22+00:00",
    "channel": "digest",
@@ -1181,6 +1247,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI Dot agent makes unprompted mathematical discovery"
+  },
+  "title:agent-mediated ai human loop measuring oversight research staying": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
   },
   "title:agents ai andon benchmark fail finds labs leading profitability real-world": {
    "at": "2026-12-13T04:26:06+00:00",
@@ -1386,6 +1458,12 @@
    "priority": "P3",
    "title": "SpaceX's AI business, including xAI, shown in key numbers - qz.com"
   },
+  "title:ai can controls financial grok human opt out robinhood times trading users": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Robinhood users trading with Grok AI can opt out of human controls - Financial Times"
+  },
   "title:ai can grok images mashable uh-oh understand": {
    "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
@@ -1548,12 +1626,6 @@
    "priority": "P3",
    "title": "Grok Bot announces Apple Health support. Bring questions. - Digg"
   },
-  "title:announces california chatgpt enterprise openai partnership provide public servants statewide": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "OpenAI announces statewide partnership to provide ChatGPT Enterprise to California public servants"
-  },
   "title:annual christmas claude donald knuth lecture reflects": {
    "at": "2026-12-09T11:22:13+00:00",
    "channel": "digest",
@@ -1608,12 +1680,6 @@
    "priority": "P3",
    "title": "Nasdaq Inclusion Won’t Spark an Anthropic Rally. Here’s Why. - Barron's"
   },
-  "title:anthropic beta checks claude enterprise file hooks inference out rolls": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic rolls out beta file checks for Inference hooks in Claude Enterprise"
-  },
   "title:anthropic breach contractor data following halts mercor work": {
    "at": "2026-12-17T05:53:43+00:00",
    "channel": "digest",
@@ -1657,16 +1723,10 @@
    "title": "Anthropic takes Claude Duet out of research preview"
   },
   "title:anthropic claude launches live quick translation write": {
-   "at": "2026-12-18T19:09:45+00:00",
-   "channel": "alerts",
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
    "priority": "P2",
    "title": "Anthropic launches Claude Quick Write and live translation"
-  },
-  "title:anthropic confidential encryption openai post-quantum prompts research urgency": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Confidential Anthropic and OpenAI research prompts post-quantum encryption urgency"
   },
   "title:anthropic confirm cryptography found internet models openai weaknesses": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -1685,12 +1745,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "People worry they'll forget how to think for themselves, Anthropic survey finds - The Decoder"
-  },
-  "title:anthropic early index joins nasdaq-100 stock surges valuation": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic stock joins Nasdaq-100 index early as valuation surges"
   },
   "title:anthropic enterprise frontier inference introduces pricing safeguards us-only": {
    "at": "2026-12-17T22:05:32+00:00",
@@ -1715,6 +1769,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic is not living up to its ideals"
+  },
+  "title:anthropic language rattle": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic's Rattle Language"
   },
   "title:anthropic-found attack comes drupal flaw second securityweek under": {
    "at": "2026-12-18T12:45:22+00:00",
@@ -1746,6 +1806,12 @@
    "priority": "P1",
    "title": "OpenAI model release notes: GPT-6.3 Astra in the OpenAI API"
   },
+  "title:api automations chatgpt codex issues reviews webhooks": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks"
+  },
   "title:api build decision decisions workflows": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -1757,6 +1823,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Claude API pricing: Cost optimization strategies"
+  },
+  "title:api claude feature-specific pricing": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Claude API pricing: Feature-specific pricing"
   },
   "title:api claude models page using": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -1794,11 +1866,11 @@
    "priority": "P3",
    "title": "OpenAI launches Apple Watch app for ChatGPT Dots"
   },
-  "title:app beta claude interface introduces items library pinned redesign sidebar web": {
-   "at": "2026-12-04T20:50:47+00:00",
+  "title:apple appleinsider bot can carplay grok put users work": {
+   "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
-   "priority": "P2",
-   "title": "Claude web app introduces beta interface redesign with sidebar library and pinned items"
+   "priority": "P3",
+   "title": "Apple CarPlay users can now put Grok Bot to work - AppleInsider"
   },
   "title:appointments chatgpt connect find healthcare lab notes release results your": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -1806,11 +1878,23 @@
    "priority": "P1",
    "title": "ChatGPT release notes: Connect your lab results and find healthcare appointments in ChatGPT"
   },
+  "title:approval customers elon fortune grok human lets musk off robinhood startup switched trade": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Robinhood lets Elon Musk's Grok trade for customers with human approval switched off - Startup Fortune"
+  },
   "title:apps bot build can deploy grok hosted web": {
    "at": "2026-12-15T08:46:20+00:00",
    "channel": "alerts",
    "priority": "P2",
    "title": "Grok Bot can now build and deploy hosted web apps"
+  },
+  "title:apps build cloud gets grok iphone macs north tesla test": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Build Gets Cloud Macs to Build and Test iPhone Apps - Tesla North"
   },
   "title:arkansas consolidated exploitation faces grok lawsuits mlex sexual xai": {
    "at": "2026-12-16T08:35:39+00:00",
@@ -1823,6 +1907,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Claude launches Explore for sharing and remixing artifacts"
+  },
+  "title:ashley bloomberg clair finalizing grok lawsuit musk nudity settlement st": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit - Bloomberg"
   },
   "title:assistant bundles grok holiday intel older tesla update vehicles voice": {
    "at": "2026-12-09T11:22:13+00:00",
@@ -2017,9 +2107,9 @@
    "title": "The judgement bubble"
   },
   "title:built chatgpt intelligent ui we": {
-   "at": "2026-12-18T19:09:45+00:00",
-   "channel": "alerts",
-   "priority": "P2",
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
    "title": "How we built Intelligent UI in ChatGPT"
   },
   "title:california chatgpt enterprise openai pilot plans six-week": {
@@ -2142,6 +2232,12 @@
    "priority": "P1",
    "title": "ChatGPT release notes: Email your dot on ChatGPT Plus"
   },
+  "title:chatgpt down greatest hits lay own voice your": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Lay down your own greatest hits with ChatGPT Voice."
+  },
   "title:chatgpt elevencreative elevenlabs integration launches mcp": {
    "at": "2026-12-17T05:53:43+00:00",
    "channel": "digest",
@@ -2159,6 +2255,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Getting started with ChatGPT Space"
+  },
+  "title:chatgpt group next plan sites trip your": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Plan your next group trip with ChatGPT Sites"
   },
   "title:chatgpt like make sound you": {
    "at": "2026-12-16T08:35:39+00:00",
@@ -2195,6 +2297,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine"
+  },
+  "title:claude models output page performance prompt": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Claude models page: Prompt and output performance"
   },
   "title:cli codex dots openai preparing release support": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -2435,6 +2543,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "v2.1.348"
+  },
+  "title:v2.1.353": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "v2.1.353"
   },
   "url:https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter": {
    "at": "2026-12-17T05:53:43+00:00",
@@ -2718,12 +2832,6 @@
    "priority": "P2",
    "title": "Mistral Cloud serves Z.ai's GLM-5.4 with regional compliance endpoints"
   },
-  "url:https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
-  },
   "url:https://fourweekmba.com/ai-xai-lost-40-people-to-openai-and-got-14-meta-sent-it-81": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -2861,10 +2969,22 @@
    "priority": "P3",
    "title": "Claude Code v2.1.352 adds stacked PR reviews and MCP safety controls"
   },
+  "url:https://github.com/anthropics/claude-code/releases/tag/v2.1.353": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "v2.1.353"
+  },
   "url:https://github.com/anthropics/multi-agent-political-economy": {
    "at": "2026-12-15T23:37:08+00:00",
    "channel": "discovery",
    "title": "anthropics/multi-agent-political-economy"
+  },
+  "url:https://github.com/anthropics/rattle": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic's Rattle Language"
   },
   "url:https://github.com/antongulin/opencode-skill-creator": {
    "at": "2026-12-06T18:07:13+00:00",
@@ -4006,10 +4126,10 @@
    "title": "zhtyyx/codex-seo"
   },
   "url:https://help.openai.com/articles/6825453-chatgpt-release-notes": {
-   "at": "2026-12-18T05:22:23+00:00",
+   "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
-   "priority": "P3",
-   "title": "OpenAI launches Apple Watch app for ChatGPT Dots"
+   "priority": "P1",
+   "title": "ChatGPT release notes: Live 1.2, video, and screen sharing in ChatGPT Voice"
   },
   "url:https://help.openai.com/articles/9624314-model-release-notes": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -4200,12 +4320,6 @@
    "priority": "P3",
    "title": "Petition · SpaceX: Finish the Repairs xAI Promised Four Memphis Schools - United States - Change.org"
   },
-  "url:https://news.google.com/rss/articles/cbmi5wfbvv95cuxqwlnxqvetczd3swpeafbhdfhieflaoxkzm1bzsfbnuwzuee1xuurknffrrmvwv3jky1rsahvhdzrbq3njbfd5tgjvvg5nsjdwbhzquec2vgvmdtr6u3vbyxbhvkjbzhk0r3q3sev3uk15s2vjlw5iy2zbs2vov1zzdgzxmgxzwnhkrlpjdjdnvjrfbjrsys1wbhn3t2jpywv2ajzyqlfwnwzyeni1su5ozzhfqtribv9wzjuwr3luq0o1t1jzru1ocwlrbdfvcezqvhlvmezjwflrskotzwvndzb5tjnxuw8": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Confidential Anthropic and OpenAI research prompts post-quantum encryption urgency"
-  },
   "url:https://news.google.com/rss/articles/cbmi9wfbvv95cuxqetmybktgr2dosxd1avlizllinha2u1bkbxdmb1iyetratfhds1u5rwrpellet1lxuvdwd0nzb2zpzjk3nwu3t2fqdlvseunatxv3zvrxemfty2rulvfivujvcmd4cuj3s05ly0i4au4ytdawchfmag9iy20zqmvstxf3d0rptkfwrw9ktjnudlbbalfoa3njem0yr1iwu1zrujfwzfznruply2rzcmhnqvv2wtr0d2ltzl9jwfpyqmdfyvgxsl8tuupoum16ue1kcgfqqnhouwfmehlxm2fvvvo3vvrfvw5xq2roq1fdbdjys25wrtk0": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -4277,12 +4391,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Official Grok Bot app arrives on Apple Watch - Gadgets & Wearables"
-  },
-  "url:https://news.google.com/rss/articles/cbmid0fvx3lxte94luw4dvv2szvoowvqbwfrlwnuudr4qufamjzxrlz6bznvatzgowjeutzwdehfvfbqt3i5s3hbsehrzu5lvzz6ntjoswnjdvduamd4y0ttyzdbdhf4r2g5cdl3wujdtmjys2n5njzrvfp0cxmybelf": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic stock joins Nasdaq-100 index early as valuation surges"
   },
   "url:https://news.google.com/rss/articles/cbmidefvx3lxte4xtec3uufealo1b2nfampivdcty1cwy0pwwtftwhlwmvnvalpktu9lsdr1uw5mckzsv0twmwlen25tdjetqur0sefwnmdstw44wlv4wuh2ahzyzhp3emrmyzvmq1dqc0fkunpmlwo5ejdyznld": {
    "at": "2026-12-05T07:47:17+00:00",
@@ -4392,6 +4500,12 @@
    "priority": "P2",
    "title": "The New York Times sues SpaceX over Grok copyright infringement"
   },
+  "url:https://news.google.com/rss/articles/cbmif0fvx3lxte5jewzvauxxt2fgsgrtt3nyzmjumvzuv0u2lxdzmdlzcgkzzxpzvc1xzvvamhhzwfe1qkzpsdldei1temw0b3pdufrhykjkr3ftcm55agutdxjna282sdzrce9na3dyewriafzuymxqtkrla2vocuxncgxrudnib1e": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Build Gets Cloud Macs to Build and Test iPhone Apps - Tesla North"
+  },
   "url:https://news.google.com/rss/articles/cbmif0fvx3lxtfbna2dsq0rjzvjmszfzs3vlrtvgv0r0cwpnexpwdtrlm1f2aw4ysdh2blg4tnm1x0h1t282rmd2ungtawjfmllhc1fauunfwmoxluvzdedpmez1lu5zntkxwnbndkdorkxbykdalvowzznpdxnfutlxx2vsdnrxota": {
    "at": "2026-12-18T05:22:23+00:00",
    "channel": "digest",
@@ -4487,6 +4601,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Tesla's holiday update brings Grok to older Model 3 and Y cars - The Cool Down"
+  },
+  "url:https://news.google.com/rss/articles/cbmihafbvv95cuxpymttynblyldusmldqxnsuglwvxlwwjnlcy1utgvjyzdxvexrsu1pyjlctetxahotnulqrwjprjhmzzjfctj2n2lyees2n2tkrkd1m2njwmm2cxfslwxhrdbxztrbmk1odzf6cwrndetwemfkuw00mklpwjrzovhsaunfne8": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Robinhood users trading with Grok AI can opt out of human controls - Financial Times"
   },
   "url:https://news.google.com/rss/articles/cbmihgfbvv95cuxnwvhpn1g3x1divy1rbwzvewtkvnp1wmr0ovy5yvpwn1o5wevfss1fyxplrfr4b1rkwkpfmy1wujjiylzvc3jzeuvxys1fy2lfamu5bhnqd19iac1cu1mzdghpsfdoylrnszjqdzizexbtamnxtuvmudb5r0xitzlnnzy2cxfhdw": {
    "at": "2026-12-17T13:05:40+00:00",
@@ -4608,11 +4728,23 @@
    "priority": "P3",
    "title": "Grok Bot Can Now Help With Whatever You Point at on Your Mac - TeslaNorth.com"
   },
+  "url:https://news.google.com/rss/articles/cbmijafbvv95cuxodnpobutvawrmvexyuun4u1plx1a1zk0tnmxtamhfs1pgnw5edwlmcxdfqktpmxdybc1dmw9lsfzou19zmmzswu42cwhsdkdhtxruben6nmrdv09mqzm0a1nsv3hjaknazhv5vwhimzjuodi2t1u2nxpfoehooxz5nwvfuwzizwlwlvbcwa": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit - Futurism"
+  },
   "url:https://news.google.com/rss/articles/cbmijafbvv95cuxowdrbamroyvzczvyzlxd0cglhukh1rfpucuozqjfnufrochlwcg1cb2hkbwhdvgx2bnhieepoa2xummfnelj4alkzslvczefua0mytw9nduhtcne4mdzinvqzsgxhaxlhcu5magtmdw11vhppdvqxdw40vfhvttg2c1a0dddlz2twcnbenq": {
    "at": "2026-12-14T14:09:24+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "EU filing reveals SpaceX put Grok 1.6T on market"
+  },
+  "url:https://news.google.com/rss/articles/cbmijafbvv95cuxplwl6wvjlawdmdxb1wnjosgg3re5pmfk5eu9scjfbzjddzeotn2vjwlo2m2prtehsqxrqov9lnwxxqzzetznms0q1vvfycwrwmzd2r0peei1zd2ljafdcvzdlvmq0szdcdjdjtzd4lvo0yxdoymltzzfmew1xnhnlwxpjbe8tmjfzsktrva": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services - Amazon Web Services"
   },
   "url:https://news.google.com/rss/articles/cbmijafbvv95cuxpnfftn0jhbtf5b1blr1dyskvmzurucgoysmzzz2ljttlkqxfqn1lmehrpv0frckvtakreuhjnvu0ybzkyagniagrzzni3vl9qu1doty1jvvjfz3rbluhjlwtyns1ca2vvmho3zni3eucysvlgog0xmkm4ce1vs1dhu01htzizaefyy25xdq": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -4698,12 +4830,6 @@
    "priority": "P3",
    "title": "NVIDIA GB300 for Grok: SpaceX's reported request - NeoTeo"
   },
-  "url:https://news.google.com/rss/articles/cbmikafbvv95cuxqafh1xzy2awm5uk5eszztx1k5ekxnmuf0dxhqvupiazh3m2fkb0zibetzt3lmt0rbcvz3tc1rdi1cvnnkwk1stnjgogjuddfxq21idefmse5jtuv4vkzmquf0zfo5owiztjryadfmeejtbmdhshfkcufpse02bnzvrktstznrckq0wjjcm194wtk": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic stock joins Nasdaq-100 index early as valuation surges"
-  },
   "url:https://news.google.com/rss/articles/cbmikgfbvv95cuxox0ffsfdnu2jkrflryvrlrdz0dkriulhpclrkbhv2b1z2mknsmg44x1vtdmdbbzj0skzqufboq2yznvjizlvdunfxdgz6bfbqq1ozwg9pwhhgb3jeevvpbwpnv1d6tujoa1gtdmpkx1mzsg1potjpwktiuwvidgptzeryazg1v3jkmhlfa3ztbu9zzw": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -4721,6 +4847,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI formalizes proofs for Extended Riemann Hypothesis and open conjectures in Lean"
+  },
+  "url:https://news.google.com/rss/articles/cbmikwfbvv95cuxqeddoajf6wti3vhfrser4ved3v3fpzfftdtq4zdy1szbhutbhr0x0oephchh0sdjkmldtszfuze5yt1hqc3atmw9jmfmzcelfu0nizeoycgdovfi3x29ruzhmck45thhfc2xhdxprzm1qwld1q0nzdhbneffzueo5ddfbbznpd3hvquszekhxmnhla2c": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "AWS Launches Z.ai's Loop-Transformer Flagship GLM 5.4 on Amazon Bedrock - MLQ.ai"
   },
   "url:https://news.google.com/rss/articles/cbmilafbvv95cuxpunjisxu5nl94yzlsatvkrwxmbi1avxjhchjczk1hadnstnyyuzl4eenjcfvotlpoze82amk4rlhjce1hcnzaqmttnvzjohvhrnbxc1pncuvvsjhpbfo5cy1zb1nzr1dnodnteg0xuhhodxa2tkhhvzr6zzjymw5admkxc2vem1zxs2nhty1tx294qwpu": {
    "at": "2026-12-16T21:06:45+00:00",
@@ -4740,6 +4872,12 @@
    "priority": "P3",
    "title": "Google Unveils ‘Minis,’ Its Response to Muse, Dots, and Grok Bot - Gizmodo"
   },
+  "url:https://news.google.com/rss/articles/cbmilgfbvv95cuxoaxrdzjdzreprruc3ngzrvvc3sfbsmmhmwerdduvzrvphadzwzxk0czv2d3fmdhlcx3nynwxdyuvlzehlafzfa21trwxrzgzxm1cznecyyi1jdmjncnfswmjmbf9ydtldrldlb09us1rerdrtetcwwhlsvvf3m3njmkg1wjuxtjnyb0jtwlphelvad0vmtmc": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Apple CarPlay users can now put Grok Bot to work - AppleInsider"
+  },
   "url:https://news.google.com/rss/articles/cbmilgfbvv95cuxocvlva2tldzd6uektcufdykl5d2lnvjlqcdc3smvtb2myeenoszbhc0fja0mxelnumddzbxpxsvn6z0fftvfmtv8wavbivm9ezuzazdqtz3vws1g2amq5rhzzq21xmlbzz1b6mujzuljeau9icwnrnnfpunhkofztuvfrltkwm3rvx05kr0z5c0dnee10rle": {
    "at": "2026-12-11T15:07:27+00:00",
    "channel": "digest",
@@ -4751,6 +4889,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Zhipu shares surge over 7% amid Hang Seng tech rotation"
+  },
+  "url:https://news.google.com/rss/articles/cbmilgfbvv95cuxprf94albhnkltrdz4dvnttgdptgt0n0resktzry0xthvznejwvm8yq3nsuvvzumjssfvssgtfyutwyvrpn0wzbfm0zgxynxbsalvzn2f3vwd0ohi2vunqz3dwbjdhuktzr1dvctnzneowx085uja0ykrjb3nhulk3ovnunnnfexbxcxlez2rpy2tesmlfuhc": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "HSI Climbs 133 pts to Close Above 22,000; Z.AI Surges 7%Financial News - AAstocks"
   },
   "url:https://news.google.com/rss/articles/cbmilwfbvv95cuxpz2jea0npnk8waujswwdywvfvdejlrndda3dutk5krtvqwwhiwlrkrtjzehrgt2vid0numxvlx1hrcg5yoxetblc3b3jhc3n4wkpxtktzovpdsm5lt09xvffgvjbimuphyvhoqnd6sff1wevmwef3vud6stjuu2k0vgzzb2j0nmznvjl2efjwwwfznmnyu3b3": {
    "at": "2026-12-13T21:35:04+00:00",
@@ -4781,12 +4925,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "The New York Times sues SpaceX over Grok copyright infringement"
-  },
-  "url:https://news.google.com/rss/articles/cbmimwfbvv95cuxpqwtwqnvkmdywdfo5a3vpn3zkr25rmuxymtfyour5vk9imvnwauf0rglnwhc2megyc2vpvnlputjfawxceldsvffid3pxbzzfamj2tnizbfbhvw8wvvnqdjn0x0futxnnd3flvtfuz1pzzux5qvdodhlhnlrobkvpekl5mldyy2vketjouzlpx0veb2rkdhvscelrsq": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
   },
   "url:https://news.google.com/rss/articles/cbmimwfbvv95cuxqmjh0wjbwmenxs2z0sutfthfwmkrltmhxbjzhz1dgd01sdhezc0tkwtr5und2djb3n214rnrzvxnts0h0ctrfzujjexk5swjfy1zzt2ljtxg3tlpjr3f6ne05tk4zngjvtdbwvjfuejhrofpaaw5iu1nzbuxivuriumlqofnhewpdcdfsvvjlm2xxr3hvlu53cuv1ma": {
    "at": "2026-12-17T22:05:32+00:00",
@@ -4878,12 +5016,6 @@
    "priority": "P3",
    "title": "New York Times sues SpaceXSI over Grok training data - CDR News"
   },
-  "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxnsxq2lvlsz1liedrqmexzuuzsofrvovjcthhywxi1zs1ldvjirvvwaxnraklzetdheffwy2x3s2l6vvh0q2vnutryae55b0pzohl2enc5uk1ybjrubmlddhrqm0f1xzhrbnnwrnlrzg9jdu16bkjxahbpt3jowfk1b0dsvjd6r3n1dvndmvjpewrcoxlym2f5dzbpawpcbl9wbdhn": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic stock joins Nasdaq-100 index early as valuation surges"
-  },
   "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxpcugtevztsgfhlve4mndqvg5su1hscfrxdzuxejltrfnmlv92cupydnvmcvnbzudqd3jdzzdqu1bxuut4c0nxtxhub3jjakzdqwczutbpyxf5bfplqkzprkewqkjhvhpty0u4ekvcr1r1elhjv0xiu3zsx3nsa21ua1rna3b5shdxzfrbs2z4elrhc3nedk5eovh6x2tnvmlrakvr": {
    "at": "2026-12-08T18:24:19+00:00",
    "channel": "digest",
@@ -4902,6 +5034,12 @@
    "priority": "P1",
    "title": "Four US States Sue OpenAI, Anthropic, and Others to Halt Frontier AI"
   },
+  "url:https://news.google.com/rss/articles/cbmipafbvv95cuxnne5cr2u2clvrunhycmtlm0nqmuh0nhnvuwttserpvl9hb0w4y1h3rkzib1bhtuk1bkotvk5olvbjczheyufmn0nvm01uago4mlb5a0t6wjgxt0jbv0zzqxz4wmntcet4wvdjeth0rkvcntfos2cynglmlwhqwvnudnnilvfyudn1akm1she5aejin3zjsfi1cgznoeplajkzekntag": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Man Killed Himself After Losing 401(k) Using Grok Betting Tips—Lawsuit - Newsweek"
+  },
   "url:https://news.google.com/rss/articles/cbmipafbvv95cuxqmgnfxzqws0tontjirg5bbexlds1cnetpzmd3wudzwwljdhdputa0wfjzq2kzyy1pvlfdb2jhufdammdjnmz6bjj4z3bna0ndtkxzefnrofhyu0kxlthnsm1nmufzlw55tmf4ovpmzghvuwtwsepzehhun1lwu0i5burxytbluthvzfzwaejtn3pqa1j1rgfznjz6uzvpdnizykr5uq": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -4913,6 +5051,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI reportedly considers IPO filing as soon as February"
+  },
+  "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxoszdvd1d3c3fxtjaztvhdv3zwa2z4mgr3dllbtvrkd0foz1cyngxjwfdkn2nwznzuazmtam5vwgqwmzdcvuhsyu9qcfmwbfjnn1a5zwmza19pdvcys2tfd1bfu0vhtefyulj1nm1tu1jzvk1jczdinhntznvpow13am1szkixt3zfdmpzywpmclp0z3zfblj3b0xir2jrrhljdglhqxln": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Musk's xAI sued after Grok allegedly gave gambling and suicide advice - Dealroom"
   },
   "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxqdzdrbdz5rkxpehc3cmk0rmu2qs1wac05ejbzq0eyzvppmjjendflmfjdwlhfzulktjrosezcew1sbtvuujlxnvpqnnvrvhctdf9obhbqck41rfmysejswjj5aex0rkkwcviwuej3tzbuqxrpn2dibddsmu9by29sv1mtdgnuv1cxcgnkexhgbnlsavpitmptytf5thzodenyd1pnzkhn": {
    "at": "2026-12-18T12:45:22+00:00",
@@ -4931,6 +5075,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - ABC News - Breaking News, Latest News and Videos"
+  },
+  "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxncmxlb0vqcumzt3pwdhfns2v3ztc3zg5jogdan2dinkzddvvkalo4dms3ter4tmc1mmjcv2v6zk90nzjfmexat250tfbcddfyt2qzsvm4v3pwbjrhmkjbcktmvu42cm1uetjjctbode0xaxjumxg5elv1y043sxbamko4m2u0bzjqvdhgzgnotjm4tnk3mugwexy4cjlyd3zjb0y3a1vsn1o": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "GLM 5.4 on Amazon Bedrock: Model ID and Setup - explainx.ai"
   },
   "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxomvhjafzrqnp5c0pldwhimupom1l4wld1cmfjv3jvmfpvwu42ndmwtufrrkj2vzntuthqu3g0uwjycjeyq0dlqkrsmmpodxfhyxhxuljvy2v1v3e5uxpsszz5ylrhww1qyu9sq0f0zulmwgnob0lsshuyuu1umgl2zvjubup0z2m5s0tesej4m1lldkmwvk5jump6efjnz3hcvtrkwehwefg": {
    "at": "2026-12-18T05:22:23+00:00",
@@ -5016,11 +5166,23 @@
    "priority": "P1",
    "title": "Anthropic launches Claude Conjectures catalog with $100M in biology research grants"
   },
+  "url:https://news.google.com/rss/articles/cbmirgfbvv95cuxpzvr4lxlpehowt3dkouhhrnbqnxzfvvfpszlxyuf1yzbsmnf0es03zmo3ewnguzret1f3oet3rtf2yxdsby1sz0xvcey4vgjhzxvzdmzrujlyoexxmi0zdlnmc0jjdgrpa3jsd1fdcg1nahe3dnbud3fyblr5efbiduzbou5ra25ynwtlytrmekrcc3utv0vly3ftbhpsnul2vnjks0lrdmlmvmviuve": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Elon Musk Sued Over Grok’s Alleged Role in Father’s Gambling Addiction and Suicide - Casino.org"
+  },
   "url:https://news.google.com/rss/articles/cbmisafbvv95cuxnbtlkauhorg5eu3rfbew0du5zvehwdxv0wgzychrhvhfmovrnwtdfcgy2sljslwrfoek1uhdyehk2uev3re94eedbb1zadxpfnddkm0dyymm1alhir2xhu0dvqvfnrfn2vm9pwfjjwgdqqzrnc0rbehfoshrcqzdpslrrnklfy3nyr0y3beq0ehjrstetzwnjnfnyulv5tnzet1g2bfn4bzfhb1rnwf80uw": {
    "at": "2026-12-05T20:29:09+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "xAI seeks external GPU rental compute to supplement Colossus 2"
+  },
+  "url:https://news.google.com/rss/articles/cbmisafbvv95cuxpbmrjrmk3vnpenneyctnylxjkagdlnv9tvtbpntdswddht3fjmxh2bvpuowxiu1vwme5ockz0bhzuwxlut2lur0tevwhqqmvxyxfuwudlc1g4zddcx0dpuwfocgzmnzm3u05gte5johfaekrkq3zgew1vttlnvwpowuzkx3vfzmezejhlz185wwm3rkv2zhd6nfhqtfjxsmhettzfyu92bmzrwkfmltjjmw": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Robinhood lets Elon Musk's Grok trade for customers with human approval switched off - Startup Fortune"
   },
   "url:https://news.google.com/rss/articles/cbmisafbvv95cuxqavytqujenmrzzkvedgz5q1pmmxdhotq4ddrguwm4vgxhs1rkdws4vhctzxvjdxc3vtfwtmxna0vqs2hpagvinwxlbdn5nehdnvvjcmtdakfnrwrnb01lmgzltdg0r0ntys1tdep4txj3s1ztrtawa0lya0drrwzhegpvtegwqulowhniytu4ndzxt0fyqwhmqtvhdw1bcndyc2jkvfjis1d4unvcznzhaa": {
    "at": "2026-12-18T12:45:22+00:00",
@@ -5075,6 +5237,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Grok AI sexual exploitation lawsuits consolidated in Western District of Arkansas - KATV"
+  },
+  "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxnrhhtuzjim2wyq0ktztdfz1jxzgi2uldzcxyxdxd3bmn3defsylrfqmnzqtbtoghsm2lqedzrdvbpzwpjdzllzg5bnejiwfbzbtr4mm95egc2menzr0lrugjlctawumryzwzccuhkbvdjulqwakdfbli2tnk0axnobmo2oehvqmnxwlzpog13evdzauf2oefysjfqbfqwc01avmhnb0h0vkrrs3dgwxn1b1vmtq": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit - Bloomberg"
   },
   "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxpdgkxqnjhblpgqufjtvpnsuh2zdjfz0lyothvsmjmanlmcxror043dncxqmrmvnfuu21aqjl0amz3am9bbkvzy1ndrkc2m2itzmvfmvvrvvnvtmvzbf9zsevqtwdrnw1tee9lwdk0affccnjmnwfvnznhwhmxcw5yqwffrjrerg9eykh2umgzazbqu2nmem5aqzfivguwzmzmbzq3a1rkbjljbum4ufldmmmyyw": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -5214,12 +5382,6 @@
    "priority": "P3",
    "title": "Musk, SpaceXSI sued over allegations Grok drove man to gambling addiction, suicide - Anadolu Ajansı"
   },
-  "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxosgh4zuc3v25vs0lwylbfcjrnchriemzhr0x5wje1ewdzdgrivunwtddkyws0shdjbc1bv2tqmxblzkl5nnvrntdxnenfvfrlue84n2ryvdvsbjlhte9oov9qce1gnuhnvux4rkpus2duwwtpq2dhcfreblq4lxdkclfowmsyzl94skdqcwtdrg9irmtzotjvwln4ckpptg9vbvo0agl4ytl2egzhtfdfvl9vuhvprs1xmwlisllhma": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
-  },
   "url:https://news.google.com/rss/articles/cbmiw0fvx3lxte82rutky1ziykc1auhsxzjjswjntetmwm9yyxhjdulrv0u3zuzjvhq0mwpnekstt1jfcxzycllxqktwamg4x3bavk51bglonu1qsu56s3res2pvnja": {
    "at": "2026-12-16T21:06:45+00:00",
    "channel": "digest",
@@ -5322,18 +5484,6 @@
    "priority": "P2",
    "title": "OpenAI reports one billion weekly users in 2026 global election review"
   },
-  "url:https://news.google.com/rss/articles/cbmiyafbvv95cuxnwhdqtznox2zuvwtbddfbqwrzwfpza2hzaw9oddnwdxddwghkylkyc2c5z0hoy2rxu1pfwktzyy12zgn2x21qd2lvmehizzdxms1ctg5xbg40nen3ymzsz0hqx0roujhdrwwysuhqu1hna0viqlvna00xqzvtcxfawlvmaus4rwz5ndhqzkz3x09qu2vxz21vv0j6ws1ulxzgsvg1bhroc2jdmxbjodzit2pnvkkxvvbqww9btdlynnlnvfzgwf8zea": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic stock joins Nasdaq-100 index early as valuation surges"
-  },
-  "url:https://news.google.com/rss/articles/cbmiyafbvv95cuxoc19mtulibmuwz3h4ekxtt0zqvkx3vnjwwk9zu0xmvi1lthhod1lkx1hlne9yuzvnzvhszgpabxhvsgvrawvtyvbycwxqvednuviwzvk5r0voylb0b1njaxvmwnjueniwa2j0s2lqrzfauvzicmpmm2pjd215djrvcmm1rnvjq2d0q1b4whc4sgctt2jya3bcrkhpce1ic0lnclr6tjm4zfbcoum0yku5n1njbfltqjzrnm1qatbazw1zchb6aufoyq": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
-  },
   "url:https://news.google.com/rss/articles/cbmiyefvx3lxte9pm1jozegxvw54s2zjq1nit0nwn1z4cw5ia19ecujhqtdfzwy2ztdichrynmowyxnhwnrfqwnqzu02zm91n285atlrzkl5dueytvl1sujsn2xuynhivxhkwq": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -5369,6 +5519,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI launches Apple Watch app for ChatGPT Dots"
+  },
+  "url:https://news.google.com/rss/articles/cbmizefvx3lxte9ivkvkzmv5rth6udhyy0zvotdmcwvuqnv5lwrrazrlnwnadnrgethqotdtckh6zg5rcejoazfxanzjnwnxrxlcxzytbwlwlxrzujftexf2r0lod2jrow0zbg5yttk": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Bot on CarPlay lets you call your AI agent - 9to5Mac"
   },
   "url:https://news.google.com/rss/articles/cbmizgfbvv95cuxqmhljv0xtsud0ze5vemdfctricdfuu1nkwwptvlu2sgt1mmdjltnpavnxafzyzkrkdznpqxhvcmf5rtuwymlhalbsngjdztjlwxdjavvdudnnzgqwruf2vfpmm1rfm1rtrg5awgnzcfdddzf5nw9vmefazms4bfnowmvnqnnbqufaofmyawvkslfgsi1xwhljzmftmlhzrwhnc3lvcg04rkvma0zwqtb0zxcteva3z1bssmfxogvpbfjmsjfqm2vadhh3wlvuudibwkfvx3lxte9rx1hmajz1mdhrnhhrnwvfejztr2iyawlfyzj3r1vpm2fmzm1ieg4tzu1zqvp1d196dxq5wkvraddyank2uufbtxn0vc1uwvbzuwfjrmjhanrquq": {
    "at": "2026-12-16T08:35:39+00:00",
@@ -5496,12 +5652,6 @@
    "priority": "P2",
    "title": "AI use is accelerating. So is the gap between companies."
   },
-  "url:https://openai.com/index/expanding-ai-access-california-government": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "OpenAI announces statewide partnership to provide ChatGPT Enterprise to California public servants"
-  },
   "url:https://openai.com/index/global-post-election-report": {
    "at": "2026-12-17T22:05:32+00:00",
    "channel": "digest",
@@ -5521,10 +5671,16 @@
    "title": "How much water and electricity does AI use?"
   },
   "url:https://openai.com/index/how-we-built-intelligent-ui": {
-   "at": "2026-12-18T19:09:45+00:00",
-   "channel": "alerts",
-   "priority": "P2",
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
    "title": "How we built Intelligent UI in ChatGPT"
+  },
+  "url:https://openai.com/index/human-oversight-of-ai-research": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
   },
   "url:https://openai.com/index/introducing-gpt-6-3-astra": {
    "at": "2026-12-12T01:46:23+00:00",
@@ -5695,28 +5851,28 @@
    "title": "Anthropic puts $100m on offer to test biology 'conjectures' - pharmaphorum"
   },
   "url:https://platform.claude.com/docs/about-claude/model-deprecations": {
-   "at": "2026-12-18T19:09:45+00:00",
-   "channel": "alerts",
-   "priority": "P2",
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
    "title": "Claude model deprecations: 2026-11-23: Claude Opus 4.5 model"
   },
   "url:https://platform.claude.com/docs/about-claude/models/overview": {
-   "at": "2026-12-10T03:01:12+00:00",
+   "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
    "priority": "P1",
-   "title": "Claude models page: Using the Models API"
+   "title": "Claude models page: Prompt and output performance"
   },
   "url:https://platform.claude.com/docs/about-claude/pricing": {
-   "at": "2026-12-10T22:42:16+00:00",
+   "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
    "priority": "P1",
-   "title": "Claude API pricing: Cost optimization strategies"
+   "title": "Claude API pricing: Feature-specific pricing"
   },
   "url:https://platform.claude.com/docs/release-notes/overview": {
-   "at": "2026-12-17T22:05:32+00:00",
+   "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic introduces Enterprise Frontier Safeguards and US-only inference pricing"
+   "priority": "P1",
+   "title": "Claude Platform release notes — December 18, 2026"
   },
   "url:https://platform.openai.com/docs/changelog": {
    "at": "2026-12-16T21:06:45+00:00",
@@ -5856,6 +6012,12 @@
    "priority": "P1",
    "title": "OpenAI and Anthropic disclose cryptographic weaknesses while OpenAI faces safety evaluator scrutiny"
   },
+  "url:https://status.claude.com/incidents/2bh29nlrjdcv": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
+  },
   "url:https://status.openai.com//incidents/01m944191d1m1z7rx5s060k8y5": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -5885,6 +6047,18 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Some private plugin skills may not load in ChatGPT"
+  },
+  "url:https://status.openai.com//incidents/01ma4zbekatq731fn6hpe08yq9": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)"
+  },
+  "url:https://status.openai.com//incidents/01ma5bnv2rzzf6br4wxdgv5ecd": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks"
   },
   "url:https://stratnewsglobal.com/technology/grok-ai-lawsuit-spacex-wrongful-death-suicide-advice": {
    "at": "2026-12-18T12:45:22+00:00",
@@ -5971,8 +6145,8 @@
    "title": "SpaceX's Colossus 2 data center could double its IT power in about 30 days"
   },
   "url:https://testingcatalog.com/anthropic-launches-claude-quick-write-and-live-translation": {
-   "at": "2026-12-18T19:09:45+00:00",
-   "channel": "alerts",
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
    "priority": "P2",
    "title": "Anthropic launches Claude Quick Write and live translation"
   },
@@ -5987,12 +6161,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic tests unified Chat and Code composer in Claude desktop app"
-  },
-  "url:https://testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Claude web app introduces beta interface redesign with sidebar library and pinned items"
   },
   "url:https://testingcatalog.com/anthropic-takes-claude-duet-out-of-research-preview": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -6138,18 +6306,6 @@
    "priority": "P3",
    "title": "Claude desktop app adds system-wide Quick Write dictation and translation"
   },
-  "url:https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Confidential Anthropic and OpenAI research prompts post-quantum encryption urgency"
-  },
-  "url:https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Confidential Anthropic and OpenAI research prompts post-quantum encryption urgency"
-  },
   "url:https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china": {
    "at": "2026-12-18T12:45:22+00:00",
    "channel": "digest",
@@ -6167,12 +6323,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI denies rumors claiming models proved P equals BQP"
-  },
-  "url:https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
   },
   "url:https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat": {
    "at": "2026-12-15T13:56:07+00:00",
@@ -6251,12 +6401,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic reveals pretraining loss curve from Claude 1 to unreleased models"
-  },
-  "url:https://theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off": {
-   "at": "2026-12-04T20:50:47+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI misses Q4 revenue targets by nearly 20% amid GPT-6.2 reception"
   },
   "url:https://theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -6396,6 +6540,18 @@
    "priority": "P2",
    "title": "xAI and Elon Musk sued for wrongful death over Grok gambling advice"
   },
+  "url:https://youtube.com/shorts/5qsvefewsxc": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Plan your next group trip with ChatGPT Sites"
+  },
+  "url:https://youtube.com/shorts/dszyoxcd_zq": {
+   "at": "2026-12-18T21:59:58+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Lay down your own greatest hits with ChatGPT Voice."
+  },
   "url:https://youtube.com/shorts/inf8k0wtalq": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -6409,10 +6565,10 @@
    "title": "I Let Grok Bot Run My Day"
   },
   "url:https://youtube.com/watch": {
-   "at": "2026-12-18T05:22:23+00:00",
+   "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
-   "priority": "P3",
-   "title": "OpenAI adds camera and microphone device access for ChatGPT plugins"
+   "priority": "P1",
+   "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon"
   }
  }
 }
