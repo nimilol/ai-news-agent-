@@ -8808,45 +8808,6 @@
    "status": "SENT",
    "verification": "OFFICIAL_UPDATE"
   },
-  "google:gemini-4-neon|release|6e9d8aab4b": {
-   "attempts": 1,
-   "category": "NEW_MODEL_RELEASE",
-   "created": "2026-11-18T22:10:42+00:00",
-   "id": "google:gemini-4-neon|release|6e9d8aab4b",
-   "kind": "release",
-   "last_error": null,
-   "log": [
-    "2026-11-18T22:10:43+00:00 SENT: Telegram confirmed message id(s) [730, 731]",
-    "2026-11-18T22:10:44+00:00 delivery receipt SENT (message id 732)"
-   ],
-   "model_name": "Gemini 4 Neon",
-   "parts": [
-    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🔴 P0 Critical · flagship</i>\n\n<b>COMPANY:</b>\nGoogle (Gemini)\n\n<b>NEW MODEL:</b>\nGemini 4 Neon\n<code>gemini-4-neon</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 18 November 2026\n• Availability date: 18 November 2026\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Gemini API in Google AI Studio\n\n<b>WHAT'S NEW:</b>\n• Introduces four scalable thinking levels (low, medium, default high, and xhigh) to control intelligence and token spend.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Gemini 4 Neon\n<b>What it actually does:</b> Sustains performance through complex, tool-heavy tasks end-to-end, synthesizing across text, images, video, audio, and PDFs in a single 1 million-token context window.\n<b>What problem it solves:</b> High costs and slow execution speeds typically required by larger frontier models for complex, multi-step agentic workflows.\n<b>How it differs from before:</b> It introduces four scalable thinking levels (low, medium, default high, and xhigh) to dynamically balance depth and efficiency at a lower cost per task.\n<b>Who benefits:</b> Developers, enterprise teams, cybersecurity defenders, and consumers using the Gemini app or API.\n<b>Why creators and developers should care:</b> It offers an efficient balance of depth and execution speed with adjustable thinking levels for building advanced agentic workflows.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Gemini 4\nNew model: Gemini 4 Neon (<code>gemini-4-neon</code>)\n<i>How the previous model was chosen: named by the company in the announcement — \"ind Program . Gemini 4 Neon builds on improvements from our Gemini 4 safety and security\"</i>\n\n<b>🖼 Multimodal</b> <i>(official specs)</i>\n• Previous: <i>not established</i>\n• New: in: Text, Image, Video, Audio, and PDF · out: Text\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: <i>not established</i>\n• New: 1,048,576 tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: <i>not established</i>\n• New: 65,536 tokens\n\n<b>💰 API pricing</b> <i>(official specs)</i>\n• Previous: <i>not established</i>\n• New: $3 input / $15 output per 1M tokens\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: <i>not established</i>\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n<i>Company-reported (from the official announcement):</i>\n• Artificial Analysis Intelligence Index: 61\n• Vals Index: 70.9%\n• Agents&#x27; Last Exam v1.1: 75.8%\n• Zapier’s AutomationBench: 56.3%\n• Andon Labs&#x27; Vending-Bench 2: $16,843\n• Agent Arena Index: 1336\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Neon ranks ahead of comparable models and #3 overall with a score of 61 on the Artificial Analysis Intelligence Index at its xhigh thinking level, landing just behind larger, slower models.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Gemini 4 Neon delivers frontier-level intelligence with a 1 million-token context window and four scalable thinking levels. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n• It achieves competitive or top-tier scores across multiple benchmarks for software engineering, agentic execution, and cybersecurity. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Tool use &amp; agents, Speed &amp; latency\n• Independent benchmark results\n<i>(1/2)</i>",
-    "<b>OFFICIAL SOURCES:</b>\n• Original announcement: <a href=\"https://deepmind.google/blog/introducing-gemini-4-neon/\">Google DeepMind blog</a>\n• Official documentation: <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n• Model information / API page: <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n\n<b>WHY THIS MATTERS:</b>\nGemini 4 Neon provides builders with an efficient, lower-cost model that scales reasoning via configurable thinking levels for long-running agent workflows. Its 1 million-token context window and strong coding and cybersecurity agent benchmarks make it an important option for production-grade developer tasks.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Gemini 4 Neon</i>\n<blockquote expandable><b>A. NEWS: Google Announces Gemini 4 Neon: What You Need to Know</b>\n<i>Angle:</i> Covering the release, pricing, context window, and core benchmark placements of Gemini 4 Neon.\n<i>Why it's interesting:</i> It is a new model rollout with significant positioning in agentic workflows and coding benchmarks.\n<i>Research or testing needed:</i> Verify API pricing details and specific integration steps in Google AI Studio.\n\n<b>B. EDUCATION: How Thinking Levels Work in Gemini 4 Neon</b>\n<i>Angle:</i> Explaining the four thinking levels (low, medium, default high, xhigh) and how they scale compute and token spend.\n<i>Why it's interesting:</i> Understanding thinking levels helps developers optimize cost versus performance for different workloads.\n<i>Research or testing needed:</i> Review model card details regarding how each thinking level affects latency and token output.\n\n<b>C. ANALYSIS: Testing Gemini 4 Neon on Long-Horizon Coding and Cybersecurity Tasks</b>\n<i>Angle:</i> An evaluation of Neon&#x27;s claims on coding agent benchmarks and cybersecurity suites like SEC-bench Pro and CWE-bench v2.\n<i>Why it's interesting:</i> It claims state-of-the-art or competitive results against larger models at a fraction of the cost.\n<i>Research or testing needed:</i> Run practical tests on multi-file debugging and vulnerability patching using the API.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Google DeepMind blog (announcement), Google Gemini blog (announcement), Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)</i>\n<i>AI reading by gemini/gemini-flash-lite-latest; 3 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
-   ],
-   "priority": "P0",
-   "receipt": {
-    "at": "2026-11-18T22:10:44+00:00",
-    "message_id": 732,
-    "status": "SENT"
-   },
-   "release_id": "google:gemini-4-neon",
-   "sent_at": "2026-11-18T22:10:43+00:00",
-   "sent_parts": {
-    "0": {
-     "at": "2026-11-18T22:10:42+00:00",
-     "message_id": 730,
-     "telegram_date": 1795039842
-    },
-    "1": {
-     "at": "2026-11-18T22:10:43+00:00",
-     "message_id": 731,
-     "telegram_date": 1795039843
-    }
-   },
-   "status": "SENT",
-   "verification": "OFFICIAL_CONFIRMED"
-  },
   "google:gemini-4|review|28b81ab0d9": {
    "attempts": 1,
    "category": "NEW_MODEL_RELEASE",
@@ -17216,6 +17177,8 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "1efef98b3bbac52c",
+    "fe05185939004a15",
     "a2b93b8a17dc857f",
     "30aa9ce26b53539c",
     "d0c1d419904a4e4a",
@@ -19281,6 +19244,22 @@
   "OpenAI API changelog": {
    "initialized": true,
    "seen": [
+    "23eccc78b77b11fc",
+    "85f3c69d9277fa5e",
+    "67bc2515cc6cd564",
+    "a5d998345d7d8bd0",
+    "bdd30bab74ef49d1",
+    "bb693d5c12d50b3f",
+    "907b09846189044a",
+    "e72e4f46a261311e",
+    "ec7081369bf79e82",
+    "19ebee2218cb1910",
+    "a3be68de03dea642",
+    "55d010d187fb61cf",
+    "3a555b9902d05b74",
+    "1887a577d7f8f568",
+    "790ad6a35a8f2f38",
+    "57a74ece413e8bbd",
     "283ee81f6a598bc2",
     "3ef997f9482d3b63",
     "cddd4677ef792f7e",
@@ -19954,6 +19933,8 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "c65943fa3916239c",
+    "482ef84ca7263068",
     "c6b85e0cf831bb8e",
     "6382678741ed849e",
     "7e9996c5f042c3fe",

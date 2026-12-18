@@ -2028,6 +2028,12 @@
    "priority": "P2",
    "title": "Composer predictions graduate out of beta for ChatGPT Pro"
   },
+  "title:better etched faster inference models": {
+   "at": "2026-12-18T22:53:46+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "From better models to faster inference with Etched"
+  },
   "title:beyond market means your": {
    "at": "2026-12-18T19:09:45+00:00",
    "channel": "alerts",
@@ -3106,11 +3112,6 @@
    "channel": "discovery",
    "title": "cognizant-ai-lab/neuro-san-studio"
   },
-  "url:https://github.com/cortexkit/aft": {
-   "at": "2026-12-04T22:41:55+00:00",
-   "channel": "discovery",
-   "title": "cortexkit/aft"
-  },
   "url:https://github.com/crestalnetwork/intentkit": {
    "at": "2026-12-12T22:34:56+00:00",
    "channel": "discovery",
@@ -3255,11 +3256,6 @@
    "at": "2026-12-06T07:57:20+00:00",
    "channel": "discovery",
    "title": "fishmingyu/agent-infra-cookbook"
-  },
-  "url:https://github.com/flyhero/antumi": {
-   "at": "2026-12-04T22:41:55+00:00",
-   "channel": "discovery",
-   "title": "flyhero/antumi"
   },
   "url:https://github.com/forcedotcom/sf-skills": {
    "at": "2026-12-12T06:01:25+00:00",
@@ -3869,11 +3865,6 @@
    "channel": "discovery",
    "title": "rohitg00/ai-engineering-from-scratch"
   },
-  "url:https://github.com/rossark0/rossark-motion-skill": {
-   "at": "2026-12-04T22:41:55+00:00",
-   "channel": "discovery",
-   "title": "rossark0/rossark-motion-skill"
-  },
   "url:https://github.com/roy3838/observer": {
    "at": "2026-12-07T23:09:22+00:00",
    "channel": "discovery",
@@ -3918,16 +3909,6 @@
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
    "title": "SikamikanikoBG/homelab-monitor"
-  },
-  "url:https://github.com/simbasjungles/free-my-tv": {
-   "at": "2026-12-04T22:41:55+00:00",
-   "channel": "discovery",
-   "title": "simbasjungles/free-my-tv"
-  },
-  "url:https://github.com/sitor-ai/frametell": {
-   "at": "2026-12-04T22:41:55+00:00",
-   "channel": "discovery",
-   "title": "sitor-ai/frametell"
   },
   "url:https://github.com/spacering-net/codeg": {
    "at": "2026-12-07T08:50:06+00:00",
@@ -4019,11 +4000,6 @@
    "channel": "discovery",
    "title": "Vibha-Ramprakash/claude-video-effects"
   },
-  "url:https://github.com/video-db/director": {
-   "at": "2026-12-04T22:41:55+00:00",
-   "channel": "discovery",
-   "title": "video-db/Director"
-  },
   "url:https://github.com/vmoranv/jshookmcp": {
    "at": "2026-12-09T11:50:54+00:00",
    "channel": "discovery",
@@ -4100,11 +4076,6 @@
    "channel": "discovery",
    "title": "yicheng47/runner"
   },
-  "url:https://github.com/yologdev/yoagent": {
-   "at": "2026-12-04T22:41:55+00:00",
-   "channel": "discovery",
-   "title": "yologdev/yoagent"
-  },
   "url:https://github.com/yungsnat/reformed-agent": {
    "at": "2026-12-17T01:53:36+00:00",
    "channel": "discovery",
@@ -4119,11 +4090,6 @@
    "at": "2026-12-07T00:30:44+00:00",
    "channel": "discovery",
    "title": "zeekk0/OpenAmika"
-  },
-  "url:https://github.com/zhtyyx/codex-seo": {
-   "at": "2026-12-04T22:41:55+00:00",
-   "channel": "discovery",
-   "title": "zhtyyx/codex-seo"
   },
   "url:https://help.openai.com/articles/6825453-chatgpt-release-notes": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -5651,6 +5617,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "AI use is accelerating. So is the gap between companies."
+  },
+  "url:https://openai.com/index/faster-inference-with-etched": {
+   "at": "2026-12-18T22:53:46+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "From better models to faster inference with Etched"
   },
   "url:https://openai.com/index/global-post-election-report": {
    "at": "2026-12-17T22:05:32+00:00",
