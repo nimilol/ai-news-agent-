@@ -420,12 +420,6 @@
    "priority": "P3",
    "title": "Elon Musk Puts Out Urgent Call For Online NVIDIA GB300 Clusters, Says SpaceX “Desperately” Seeks Compute For Grok Inference So Colossus 2 Can Focus Entirely On "
   },
-  "title:2 colossus compute external gpu rental seeks supplement xai": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "xAI seeks external GPU rental compute to supplement Colossus 2"
-  },
   "title:2 decision gemini": {
    "at": "2026-12-16T04:34:50+00:00",
    "channel": "release",
@@ -804,12 +798,6 @@
    "priority": "P3",
    "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services - Amazon Web Services"
   },
-  "title:6 6.2 ai astra breach complex finds gpt help human institute network security simulated uk without": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "UK AI Security Institute finds GPT‑6 and GPT‑6.2 Astra breach complex simulated network without human help"
-  },
   "title:6 ai allegedly children depicting images mexico musk over sexualized side sues wate xai your": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -1116,12 +1104,6 @@
    "priority": "P1",
    "title": "ChatGPT plans and pricing: Advanced reasoning models with GPT-6.3"
   },
-  "title:advances anthropic cryptography joint openai recent statement": {
-   "at": "2026-12-05T19:23:57+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
-  },
   "title:advancing arm hardware model standard": {
    "at": "2026-12-16T16:07:10+00:00",
    "channel": "alerts",
@@ -1194,11 +1176,11 @@
    "priority": "P2",
    "title": "OpenAI Outlines Research Strategy to Preserve Human Agency Over Agents"
   },
-  "title:agent autonomous freehand harness microsoft release researchers": {
-   "at": "2026-12-05T20:29:09+00:00",
+  "title:agent autonomous decisions finds lose openai researchers study track": {
+   "at": "2026-12-19T21:18:23+00:00",
    "channel": "digest",
-   "priority": "P3",
-   "title": "Microsoft researchers release Freehand autonomous agent harness"
+   "priority": "P1",
+   "title": "OpenAI Study Finds Researchers Lose Track of Autonomous Agent Decisions"
   },
   "title:agent-mediated ai human loop measuring oversight research staying": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -1343,12 +1325,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic pauses some AI work and warns its technology has gotten riskier - The Washington Post"
-  },
-  "title:ai anthropic metr parliament refuses report safety uk unredacted": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic refuses UK Parliament unredacted METR AI safety report"
   },
   "title:ai apple bot can comes grok here iphone ndtv profit so talk watch without you your": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -1536,6 +1512,12 @@
    "priority": "P3",
    "title": "What OpenAI's Revenue Shortfall Means for Amazon and Alphabet - The Motley Fool"
   },
+  "title:altman cites could gary marcus openai replaced rumors sam": {
+   "at": "2026-12-19T21:18:23+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Gary Marcus Cites Rumors Sam Altman Could Be Replaced at OpenAI"
+  },
   "title:ambitions china first hardware mainland openai sets subsidiary up": {
    "at": "2026-12-11T15:07:27+00:00",
    "channel": "digest",
@@ -1644,18 +1626,6 @@
    "priority": "P2",
    "title": "Developers Uncover Syntax Bugs in Anthropic Formally Verified Rattle Parser"
   },
-  "title:anthropic checkpoints next opus sonnet stealth tests": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic tests new Opus Next and Sonnet Next stealth checkpoints"
-  },
-  "title:anthropic checkpoints next opus sonnet tests": {
-   "at": "2026-12-05T19:23:57+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Anthropic tests new Opus Next and Sonnet Next checkpoints"
-  },
   "title:anthropic claude code event expands mcp rust sdk subscriptions": {
    "at": "2026-12-16T21:06:45+00:00",
    "channel": "digest",
@@ -1691,12 +1661,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Open-Source Community Protests Anthropic Safeguards on Pretraining Research"
-  },
-  "title:anthropic confirm cryptography found internet models openai weaknesses": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
   "title:anthropic cryptographic disclose evaluator faces openai safety scrutiny weaknesses while": {
    "at": "2026-12-07T08:10:44+00:00",
@@ -1908,6 +1872,12 @@
    "priority": "P1",
    "title": "ChatGPT release notes: GPT-6.3 Astra in ChatGPT"
   },
+  "title:astra codex demonstrates gpt-6.3 mode openai persistent": {
+   "at": "2026-12-19T21:18:23+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenAI Demonstrates Persistent Mode for GPT-6.3 Astra in Codex"
+  },
   "title:astra gpt-6 gpt-6.1 gpt-6.3 healthcare luna terra": {
    "at": "2026-12-12T01:46:13+00:00",
    "channel": "release",
@@ -2063,12 +2033,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Tesla Deploys Grok Bots to Vehicle Cabins in Holiday Update"
-  },
-  "title:bqp claiming denies equals models openai proved rumors": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "OpenAI denies rumors claiming models proved P equals BQP"
   },
   "title:brex daybreak reviews security speed testing up": {
    "at": "2026-12-16T23:08:48+00:00",
@@ -2610,12 +2574,6 @@
    "priority": "P1",
    "title": "Anthropic to Block AI Pretraining Research on Next Claude Opus"
   },
-  "url:https://anthropic.com/news/joint-statement-cryptography": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
-  },
   "url:https://anthropic.com/news/model-hardware-standard-arm": {
    "at": "2026-12-16T21:06:45+00:00",
    "channel": "digest",
@@ -2807,6 +2765,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI reports 42% enterprise target shortfall following weak GPT-6.2 launch"
+  },
+  "url:https://finance.yahoo.com/technology/ai/articles/rumors-sam-might-replaced-openai-192106175.html": {
+   "at": "2026-12-19T21:18:23+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Gary Marcus Cites Rumors Sam Altman Could Be Replaced at OpenAI"
   },
   "url:https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html": {
    "at": "2026-12-14T14:09:24+00:00",
@@ -3050,11 +3014,6 @@
    "channel": "discovery",
    "title": "bigfish1913/pi-rust"
   },
-  "url:https://github.com/bittersecurity/decepticon": {
-   "at": "2026-12-05T18:18:36+00:00",
-   "channel": "discovery",
-   "title": "BitterSecurity/Decepticon"
-  },
   "url:https://github.com/bowen1314/inkdove": {
    "at": "2026-12-16T21:19:39+00:00",
    "channel": "discovery",
@@ -3095,11 +3054,6 @@
    "channel": "discovery",
    "title": "chrisryugj/korean-law-mcp"
   },
-  "url:https://github.com/clickhouse/loom": {
-   "at": "2026-12-05T18:18:36+00:00",
-   "channel": "discovery",
-   "title": "ClickHouse/loom"
-  },
   "url:https://github.com/clipy-recorder/clipy": {
    "at": "2026-12-07T00:30:44+00:00",
    "channel": "discovery",
@@ -3139,11 +3093,6 @@
    "at": "2026-12-12T22:34:56+00:00",
    "channel": "discovery",
    "title": "crestalnetwork/intentkit"
-  },
-  "url:https://github.com/crosspaste/crosspaste-desktop": {
-   "at": "2026-12-05T18:18:36+00:00",
-   "channel": "discovery",
-   "title": "CrossPaste/crosspaste-desktop"
   },
   "url:https://github.com/customermates/customermates": {
    "at": "2026-12-16T11:52:24+00:00",
@@ -3219,11 +3168,6 @@
    "at": "2026-12-15T23:37:08+00:00",
    "channel": "discovery",
    "title": "doorlessai/explainer-video"
-  },
-  "url:https://github.com/duyongan/dots-agent": {
-   "at": "2026-12-05T18:18:36+00:00",
-   "channel": "discovery",
-   "title": "duyongan/dots-agent"
   },
   "url:https://github.com/el4cteo/rust-blender-mcp": {
    "at": "2026-12-11T11:01:19+00:00",
@@ -3395,11 +3339,6 @@
    "channel": "discovery",
    "title": "HamSanders/soundbox"
   },
-  "url:https://github.com/hanzohanzhe/grandet": {
-   "at": "2026-12-05T18:18:36+00:00",
-   "channel": "discovery",
-   "title": "hanzohanzhe/Grandet"
-  },
   "url:https://github.com/harrypatria/senior-fde": {
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
@@ -3434,11 +3373,6 @@
    "at": "2026-12-12T22:34:56+00:00",
    "channel": "discovery",
    "title": "HKUDS/nanobot"
-  },
-  "url:https://github.com/hmmhmmhm/daiso-mcp": {
-   "at": "2026-12-05T18:18:36+00:00",
-   "channel": "discovery",
-   "title": "hmmhmmhm/daiso-mcp"
   },
   "url:https://github.com/hoanganh8389/open-silk": {
    "at": "2026-12-18T05:44:44+00:00",
@@ -3921,11 +3855,6 @@
    "channel": "discovery",
    "title": "sandbox-quantum/switch"
   },
-  "url:https://github.com/senguk520/dsh-multitask": {
-   "at": "2026-12-05T18:18:36+00:00",
-   "channel": "discovery",
-   "title": "Senguk520/dsh-multitask"
-  },
   "url:https://github.com/seraphimserapis/tool-eval-bench": {
    "at": "2026-12-16T11:52:24+00:00",
    "channel": "discovery",
@@ -4098,11 +4027,6 @@
    "channel": "discovery",
    "title": "withqwerty/football-docs"
   },
-  "url:https://github.com/wj-sidiss/otopilot": {
-   "at": "2026-12-05T18:18:36+00:00",
-   "channel": "discovery",
-   "title": "wj-sidiss/otopilot"
-  },
   "url:https://github.com/woldann/exoproc": {
    "at": "2026-12-07T00:30:44+00:00",
    "channel": "discovery",
@@ -4209,12 +4133,6 @@
    "at": "2026-12-15T23:37:08+00:00",
    "channel": "discovery",
    "title": "SteelmanLabs/Dexter-1-0.8B"
-  },
-  "url:https://inc.com/jason-aten/anthropic-and-openai-just-revealed-what-spooked-the-nsa/91447746": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
   "url:https://institute.anthropic.com/your-thoughts-on-ai": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -4456,12 +4374,6 @@
    "priority": "P1",
    "title": "OpenAI formalizes proofs for Extended Riemann Hypothesis and open conjectures in Lean"
   },
-  "url:https://news.google.com/rss/articles/cbmidkfvx3lxte1ucxbwdgfgzjjhq3ytsta4ylhmmujvs1p5rhzruufkbdlctmutr1b3vkmyeu15nwrzsxblbdrnnfpkow15azzhq2zlu1zwsg5muvrqnm93s3nls180t094dtk5q2ozs2hlwhdwuldiadrtlwlhaee": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
-  },
   "url:https://news.google.com/rss/articles/cbmidkfvx3lxte9pdkpvel80nlr5dtdbnlprvjzonnpasuxvu2lantlnswuymuj1n1juemvnmvpymuruvdllovnuqvhmzzjvsvdyq2qxuhfnu013ne1zcnprnurmc0ltm3pidelvbwg5ov9ryuvsntdwutj4n25zeue": {
    "at": "2026-12-13T04:26:06+00:00",
    "channel": "digest",
@@ -4503,12 +4415,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Nano Banana 3 vs Grok Imagine Image 2.0: 45 Elo for 44% Less - OrcaRouter"
-  },
-  "url:https://news.google.com/rss/articles/cbmiekfvx3lxte8xseiwcg4ycnfxzujoqmvkywxsx2lmbngyq1ftbwo1vzfwrwczwwhvmhktaksyzxgxqtfbbxf4t1ryvknetjjxytzsehzlsunmdezvatjsltvkdxfivtnfntlibfpfz3fmcc1qdjf5ndvic2zldu45egn3": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
   "url:https://news.google.com/rss/articles/cbmiekfvx3lxte9dduz1zlboctjqdfrzrc1valhyalbeofhvmnvdehotrtbqwvzytzu3dezqog9wlutddgfrvi1ztwlqr2vhthr2x2vqww8wuunna24wyjnpx1lytgryzgzfvfjrlwl6bxp3s1znuzjzmxnfadi5nxdva2dn": {
    "at": "2026-12-17T22:05:32+00:00",
@@ -4785,12 +4691,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services - Amazon Web Services"
-  },
-  "url:https://news.google.com/rss/articles/cbmijafbvv95cuxpnfftn0jhbtf5b1blr1dyskvmzurucgoysmzzz2ljttlkqxfqn1lmehrpv0frckvtakreuhjnvu0ybzkyagniagrzzni3vl9qu1doty1jvvjfz3rbluhjlwtyns1ca2vvmho3zni3eucysvlgog0xmkm4ce1vs1dhu01htzizaefyy25xdq": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
   "url:https://news.google.com/rss/articles/cbmijafbvv95cuxptmfgmwxtengzmupnn1q3q0xmc3dozepprmrudxrisk5pbllonjfkuk03vu95rmjsazrltknht2n4bewtb0jgwktfaed1qvdisy1kdfdomu1qautiwtlqwenmatfdew1xdnk2s0z2vu0xrxbzqvj6nhvmmudbtgfuuvdtsxfktu5wnnzhdg": {
    "at": "2026-12-13T04:26:06+00:00",
@@ -5158,12 +5058,6 @@
    "priority": "P3",
    "title": "Should You Buy Anthropic Stock Ahead of 2027? The Answer Might Surprise You. - The Motley Fool"
   },
-  "url:https://news.google.com/rss/articles/cbmiqkfvx3lxte5stwq3rxvruunqnwfxa2zzoxnes0zirc1zrkwttmtzvu5bedc0mlm1dwzrawx4c1j1ykxydlgwmhrudw": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "xAI seeks external GPU rental compute to supplement Colossus 2"
-  },
   "url:https://news.google.com/rss/articles/cbmiqkfvx3lxte9usgtmlxjhmvixwnrum0xkq1lwn0jhuu5tmu93ulhmsxlcz2dpverfzwn6te9bzgo5qw1qrhhjahrvqq": {
    "at": "2026-12-06T07:31:41+00:00",
    "channel": "digest",
@@ -5211,12 +5105,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Elon Musk Sued Over Grok’s Alleged Role in Father’s Gambling Addiction and Suicide - Casino.org"
-  },
-  "url:https://news.google.com/rss/articles/cbmisafbvv95cuxnbtlkauhorg5eu3rfbew0du5zvehwdxv0wgzychrhvhfmovrnwtdfcgy2sljslwrfoek1uhdyehk2uev3re94eedbb1zadxpfnddkm0dyymm1alhir2xhu0dvqvfnrfn2vm9pwfjjwgdqqzrnc0rbehfoshrcqzdpslrrnklfy3nyr0y3beq0ehjrstetzwnjnfnyulv5tnzet1g2bfn4bzfhb1rnwf80uw": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "xAI seeks external GPU rental compute to supplement Colossus 2"
   },
   "url:https://news.google.com/rss/articles/cbmisafbvv95cuxpbmrjrmk3vnpenneyctnylxjkagdlnv9tvtbpntdswddht3fjmxh2bvpuowxiu1vwme5ockz0bhzuwxlut2lur0tevwhqqmvxyxfuwudlc1g4zddcx0dpuwfocgzmnzm3u05gte5johfaekrkq3zgew1vttlnvwpowuzkx3vfzmezejhlz185wwm3rkv2zhd6nfhqtfjxsmhettzfyu92bmzrwkfmltjjmw": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -5277,12 +5165,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit - Bloomberg"
-  },
-  "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxpdgkxqnjhblpgqufjtvpnsuh2zdjfz0lyothvsmjmanlmcxror043dncxqmrmvnfuu21aqjl0amz3am9bbkvzy1ndrkc2m2itzmvfmvvrvvnvtmvzbf9zsevqtwdrnw1tee9lwdk0affccnjmnwfvnznhwhmxcw5yqwffrjrerg9eykh2umgzazbqu2nmem5aqzfivguwzmzmbzq3a1rkbjljbum4ufldmmmyyw": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
   "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxqbejhzwltnfzimue4v0xzckztz0xruwtwuun2mdvnsnfpx29tmktitej6mjj0dzr2vhvymflpb201bmdeog1xt24xunhcsnv2y0vpyjliagjuwmtldkven0lbrzduni1rvxzoq1jhltfjt2v6vdrmm2thdwu1mkfxuuk5m1jjrwpwtdlyy0rfzuf5dxjlcnjyy2oytmf0r1raunj6nkh6nzljtnrouvhsbur3ma": {
    "at": "2026-12-17T22:05:32+00:00",
@@ -5379,12 +5261,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Former OpenAI and Anthropic safety staff lobby lawmakers for strict regulations"
-  },
-  "url:https://news.google.com/rss/articles/cbmivafbvv95cuxqvtc4zhy1rfrgcu1mwvniqxlozvyxqs1luv84wmdgy1o2b2hxwxndwmjzdezyuw1iqvr2mthtyxburgzaqvrmmkpoyllpzy15s184yxuxwnjjqvc2ruktn3a0wvloyvetmw9relbta2jyzxdqmvf5mgpzzhmtwg84ovm1agrpuxfizwxtr2tuz1izd1r4rmzmeuhrd3hmn3examl2rjbhodhtmxh0uk9du0vjumfsagvqb2zhtg": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
   "url:https://news.google.com/rss/articles/cbmivefvx3lxte4wqtdltu1navgxmtjjnvnuym02ww1vm2xstjjyme9nqwdoagz0s1mwsdvoakzfze93ohhzmfitdnjiuthzs1nja1fkymvqdnhidtlibg": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -5572,12 +5448,6 @@
    "priority": "P3",
    "title": "xAI faces consolidated Grok sexual exploitation lawsuits in Arkansas - MLex"
   },
-  "url:https://news.sky.com/story/anthropic-and-openai-agressively-changing-their-systems-to-cope-with-ai-advances-13603481": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
-  },
   "url:https://news.stonybrook.edu/newsroom/press-release/general/stony-brook-university-partners-with-openai-to-understand-how-people-and-ai-work-together": {
    "at": "2026-12-18T12:45:22+00:00",
    "channel": "digest",
@@ -5763,12 +5633,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "Is insurance the answer?"
-  },
-  "url:https://openai.com/index/joint-statement-recent-advances-cryptography": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
   "url:https://openai.com/index/market-beyond-your-means": {
    "at": "2026-12-18T19:09:45+00:00",
@@ -6034,12 +5898,6 @@
    "priority": "P3",
    "title": "datasette-llm 0.2a0"
   },
-  "url:https://simonwillison.net/2026/dec/5/joint-statement-from-openai-and-anthropic": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
-  },
   "url:https://simonwillison.net/2026/dec/8/anthropic": {
    "at": "2026-12-09T11:22:13+00:00",
    "channel": "digest",
@@ -6123,12 +5981,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Elon Musk and SpaceX Sued Over Claims Grok AI Encouraged Gambling and Provided Suicide Advice - StratNews Global"
-  },
-  "url:https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
   "url:https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption": {
    "at": "2026-12-09T11:22:13+00:00",
@@ -6231,12 +6083,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic tests Auto model router for Claude Enterprise"
-  },
-  "url:https://testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic tests new Opus Next and Sonnet Next stealth checkpoints"
   },
   "url:https://testingcatalog.com/claude-launches-explore-for-sharing-and-remixing-artifacts": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -6346,12 +6192,6 @@
    "priority": "P1",
    "title": "Anthropic updates risk report, warning automated R&D risk is uncertain"
   },
-  "url:https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic refuses UK Parliament unredacted METR AI safety report"
-  },
   "url:https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models": {
    "at": "2026-12-13T04:26:06+00:00",
    "channel": "digest",
@@ -6382,18 +6222,6 @@
    "priority": "P3",
    "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China"
   },
-  "url:https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
-  },
-  "url:https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "OpenAI denies rumors claiming models proved P equals BQP"
-  },
   "url:https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat": {
    "at": "2026-12-15T13:56:07+00:00",
    "channel": "digest",
@@ -6412,6 +6240,12 @@
    "priority": "P2",
    "title": "OpenAI reports 42% enterprise target shortfall following weak GPT-6.2 launch"
   },
+  "url:https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track": {
+   "at": "2026-12-19T21:18:23+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI Study Finds Researchers Lose Track of Autonomous Agent Decisions"
+  },
   "url:https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues": {
    "at": "2026-12-17T22:05:32+00:00",
    "channel": "digest",
@@ -6424,12 +6258,6 @@
    "priority": "P1",
    "title": "OpenAI details Dynamic Weird Machine Programming for live exploits"
   },
-  "url:https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "UK AI Security Institute finds GPT‑6 and GPT‑6.2 Astra breach complex simulated network without human help"
-  },
   "url:https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -6441,12 +6269,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Perplexity wades into the AI coding wars with model-agnostic agents"
-  },
-  "url:https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Microsoft researchers release Freehand autonomous agent harness"
   },
   "url:https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money": {
    "at": "2026-12-13T04:26:06+00:00",
@@ -6466,23 +6288,11 @@
    "priority": "P1",
    "title": "OpenAI and Anthropic disclose cryptographic weaknesses while OpenAI faces safety evaluator scrutiny"
   },
-  "url:https://theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
-  },
   "url:https://theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "Claude likes to silently change your contracts"
-  },
-  "url:https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": {
-   "at": "2026-12-05T20:29:09+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic and OpenAI confirm models found internet cryptography weaknesses"
   },
   "url:https://theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": {
    "at": "2026-12-08T02:00:00+00:00",
@@ -6635,10 +6445,10 @@
    "title": "I Let Grok Bot Run My Day"
   },
   "url:https://youtube.com/watch": {
-   "at": "2026-12-18T21:59:58+00:00",
+   "at": "2026-12-19T21:18:23+00:00",
    "channel": "digest",
-   "priority": "P1",
-   "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon"
+   "priority": "P3",
+   "title": "OpenAI Demonstrates Persistent Mode for GPT-6.3 Astra in Codex"
   }
  }
 }
