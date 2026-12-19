@@ -12,18 +12,6 @@
    "priority": "P2",
    "title": "Testers say Anthropic is routing Fable 5.2 to Fable Next"
   },
-  "model:anthropic:claude-mythos-5": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
-  },
-  "model:anthropic:claude-mythos-5-2": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
-  },
   "model:anthropic:claude-opus-4-5": {
    "at": "2026-12-18T19:09:45+00:00",
    "channel": "alerts",
@@ -96,11 +84,11 @@
    "priority": "P1",
    "title": "Lyria 4"
   },
-  "model:openai:gpt-5-6-cyber": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: OpenAI: GPT-5.6 Cyber (openai/gpt-5.6-cyber)"
+  "model:openai:gpt-5-6": {
+   "at": "2026-12-19T02:19:58+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-5.6"
   },
   "model:openai:gpt-6": {
    "at": "2026-12-16T04:34:48+00:00",
@@ -425,12 +413,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Tinsel Alpha released free with 1M context window"
-  },
-  "title:2 3 codex completes days months sierra work": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Sierra completes 3 months of work in 2 days with Codex"
   },
   "title:2 30 about center colossus could data days double power spacex": {
    "at": "2026-12-06T20:33:24+00:00",
@@ -768,12 +750,6 @@
    "priority": "P3",
    "title": "Z.AI, MINIMAX-W Bounce back 5% Alongside US Tech Stocks - AAstocks"
   },
-  "title:5 anthropic claude claude-mythos-5 lists model mythos openrouter": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
-  },
   "title:5 boom causes chatgpt digital each fix slow so": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -791,18 +767,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI releases Java SDK 5.0"
-  },
-  "title:5.1 anthropic claude claude-mythos-5.1 lists model mythos openrouter": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
-  },
-  "title:5.2 anthropic claude claude-mythos-5.2 lists model mythos openrouter": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
   },
   "title:5.2 anthropic fable next routing say testers": {
    "at": "2026-12-16T16:07:10+00:00",
@@ -1512,6 +1476,12 @@
    "priority": "P1",
    "title": "How much water and electricity does AI use?"
   },
+  "title:ai expanding our research safeguards": {
+   "at": "2026-12-19T02:20:05+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Expanding our safeguards on AI research"
+  },
   "title:ai faces fails gain hardship model openai quadruple traction": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -2196,6 +2166,12 @@
    "priority": "P3",
    "title": "OpenAI Likely Developing Startup Hub Inside ChatGPT - citybiz"
   },
+  "title:chatgpt codex dots firm puts small wealth work": {
+   "at": "2026-12-19T02:20:05+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
+  },
   "title:chatgpt codex elevated error rates": {
    "at": "2026-12-14T14:09:24+00:00",
    "channel": "digest",
@@ -2370,12 +2346,6 @@
    "priority": "P2",
    "title": "The New York Times sues SpaceX over Grok copyright infringement"
   },
-  "title:cyber gpt-5.6 gpt-5.6-cyber lists model openai openrouter": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: OpenAI: GPT-5.6 Cyber (openai/gpt-5.6-cyber)"
-  },
   "title:cyber gpt-6": {
    "at": "2026-12-16T04:34:48+00:00",
    "channel": "release",
@@ -2483,6 +2453,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI’s Skydive is here, and Joanna Stern on the year of yap : Machine Gods - NPR"
+  },
+  "title:gpt-5.6": {
+   "at": "2026-12-19T02:19:58+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-5.6"
   },
   "title:gpt-6": {
    "at": "2026-12-08T22:33:58+00:00",
@@ -2615,6 +2591,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine"
+  },
+  "url:https://anthropic.com/news/expanding-safeguards-ai-research": {
+   "at": "2026-12-19T02:20:05+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Expanding our safeguards on AI research"
   },
   "url:https://anthropic.com/news/joint-statement-cryptography": {
    "at": "2026-12-05T20:29:09+00:00",
@@ -5580,6 +5562,12 @@
    "priority": "P3",
    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"
   },
+  "url:https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+   "at": "2026-12-19T02:20:05+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
+  },
   "url:https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
    "at": "2026-12-16T23:08:48+00:00",
    "channel": "alerts",
@@ -5634,11 +5622,11 @@
    "priority": "P1",
    "title": "GPT-6"
   },
-  "url:https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Sierra completes 3 months of work in 2 days with Codex"
+  "url:https://openai.com/business/customer-stories/qodo": {
+   "at": "2026-12-19T02:19:58+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-5.6"
   },
   "url:https://openai.com/chatgpt/pricing": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -5790,24 +5778,6 @@
    "priority": "P1",
    "title": "Additional privacy information for Australian users"
   },
-  "url:https://openrouter.ai/anthropic/claude-mythos-5": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
-  },
-  "url:https://openrouter.ai/anthropic/claude-mythos-5.1": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
-  },
-  "url:https://openrouter.ai/anthropic/claude-mythos-5.2": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: Anthropic: Claude Mythos 5.2 (anthropic/claude-mythos-5.2)"
-  },
   "url:https://openrouter.ai/google/lyria-4": {
    "at": "2026-12-16T08:35:39+00:00",
    "channel": "digest",
@@ -5819,12 +5789,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Meta Muse Ember 1.1 model available for free on OpenRouter and OpenCode"
-  },
-  "url:https://openrouter.ai/openai/gpt-5.6-cyber": {
-   "at": "2026-12-05T01:55:06+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenRouter lists new model: OpenAI: GPT-5.6 Cyber (openai/gpt-5.6-cyber)"
   },
   "url:https://openrouter.ai/scaledown/toolcall-fast:free": {
    "at": "2026-12-16T08:35:39+00:00",

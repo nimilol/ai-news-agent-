@@ -1,6 +1,17 @@
 {
  "changes": [
   {
+   "at": "2026-12-19T02:19:57+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "google",
+   "model": "Gemini 4 Neon",
+   "sources": [
+    "Gemini API release notes",
+    "Gemini API release notes"
+   ],
+   "title": "Gemini 4 Argon deprecation"
+  },
+  {
    "at": "2026-12-16T16:06:54+00:00",
    "category": "DOCUMENTATION_OR_PRICING_CHANGE",
    "company": "google",
@@ -3104,12 +3115,17 @@
     ],
     "text": "gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini 4 Carbon rates. New projects cannot call gemini-4-argon. Update your model string to gemini-4-carbon, or use gemini-4-neon for faster responses. Review the Gemini 4 Carbon migration guide."
    },
-   "duplicates": 0,
+   "duplicates": 1,
    "events": [
     {
      "at": "2026-12-16T16:06:54+00:00",
      "note": "official update to an existing model",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-19T02:19:57+00:00",
+     "note": "Gemini API release notes; Gemini API release notes; Gemini API release notes",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -3118,7 +3134,7 @@
    ],
    "first_detected": "2026-12-16T16:06:54+00:00",
    "id": "google:gemini-4-argon@MAJOR_MODEL_UPGRADE:gemini-4-argon",
-   "last_updated": "2026-12-16T16:06:55+00:00",
+   "last_updated": "2026-12-19T02:19:57+00:00",
    "model_ids": [
     "gemini-4-argon"
    ],
@@ -3357,7 +3373,7 @@
     ],
     "text": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide."
    },
-   "duplicates": 1,
+   "duplicates": 2,
    "events": [
     {
      "at": "2026-12-03T19:42:52+00:00",
@@ -3368,6 +3384,11 @@
      "at": "2026-12-16T16:06:54+00:00",
      "note": "Gemini API release notes; Gemini API release notes",
      "type": "duplicate"
+    },
+    {
+     "at": "2026-12-19T02:19:57+00:00",
+     "note": "Gemini API release notes; Gemini API release notes; Gemini API release notes",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -3376,7 +3397,7 @@
    ],
    "first_detected": "2026-12-03T19:42:52+00:00",
    "id": "google:gemini-4-carbon@MAJOR_MODEL_UPGRADE:gemini-4-carbon",
-   "last_updated": "2026-12-16T16:06:54+00:00",
+   "last_updated": "2026-12-19T02:19:57+00:00",
    "model_ids": [
     "gemini-4-carbon"
    ],
@@ -6110,6 +6131,152 @@
    "source_url": "https://developers.openai.com/api/docs/changelog.md",
    "verification": "OFFICIAL_UPDATE"
   },
+  "openai:gpt-5-6": {
+   "announcement_date": "2026-12-18",
+   "availability_date": null,
+   "availability_status": "Not stated in the official sources",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "openai",
+   "comparison_summary": "compared with GPT-5.5",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1604
+    ],
+    "notification": "openai:gpt-5-6|review|336cc33b17",
+    "sent_at": "2026-12-19T02:19:58+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-lite-latest",
+    "api_access": "direct API and Azure",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "OpenAI’s GPT‑5.6 cut token usage per review by roughly half and delivered reviews 1.5 times as fast as GPT‑5.5, while improving precision",
+      "source": 1,
+      "text": "GPT-5.6 cut token usage per review by roughly half and delivered reviews 1.5 times as fast as GPT-5.5, while improving precision."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "1.05M tokens",
+      "previous": "1.05M tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": "in: text, image · out: text",
+      "previous": "in: text, image · out: text",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "128K tokens",
+      "previous": "128K tokens",
+      "quote": ""
+     },
+     "pricing": {
+      "basis": "official specs",
+      "new": "$5 input / $30 output per 1M tokens",
+      "previous": "$5 input / $30 output per 1M tokens",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "It reduces operational costs and latency for large-scale AI code review workflows.",
+     "different": "It cuts token usage by roughly half and runs 1.5x as fast as its predecessor GPT-5.5 while improving precision.",
+     "does": "Provides reasoning for automated code review, issue detection, and enterprise software governance.",
+     "introduced": "GPT-5.6",
+     "problem": "Traditional code review processes cannot scale with the speed of AI-driven code generation in enterprises.",
+     "who": "Enterprise software developers, development teams, and code governance platforms like Qodo."
+    },
+    "flagship": true,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 1050000,
+     "description": "A new class of intelligence for coding and professional work.",
+     "input_modalities": "text, image",
+     "input_price": 5.0,
+     "knowledge_cutoff": "Dec 01, 2025",
+     "max_output_tokens": 128000,
+     "output_modalities": "text",
+     "output_price": 30.0
+    },
+    "priority": "P1",
+    "reasons": [
+     "an official source mentions a model the agent has not seen before, without introducing it"
+    ],
+    "regressed": [],
+    "specs": {
+     "GPT-5.6": {
+      "name": null,
+      "specs": {
+       "context_tokens": 1050000,
+       "input_modalities": "text, image",
+       "input_price": 5.0,
+       "knowledge_cutoff": "Feb 16, 2026",
+       "max_output_tokens": 128000,
+       "output_modalities": "text",
+       "output_price": 30.0
+      },
+      "status": null
+     }
+    },
+    "unchanged": [
+     "Context window unchanged (1.05M tokens)",
+     "Output limit unchanged (128K tokens)",
+     "Input price unchanged ($5 per 1M tokens)",
+     "Output price unchanged ($30 per 1M tokens)"
+    ],
+    "whats_new": [
+     "GPT-5.6 cuts token usage per code review by roughly half compared to GPT-5.5.",
+     "GPT-5.6 delivers code reviews 1.5 times as fast as GPT-5.5 while improving precision."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-19T02:19:57+00:00",
+     "note": "an official source mentions a model the agent has not seen before, without introducing it",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "1153d163578b9481",
+    "https://openai.com/business/customer-stories/qodo"
+   ],
+   "first_detected": "2026-12-19T02:19:57+00:00",
+   "id": "openai:gpt-5-6",
+   "last_updated": "2026-12-19T02:19:58+00:00",
+   "model_ids": [
+    "GPT-5.6"
+   ],
+   "model_name": "GPT-5.6",
+   "official_sources": [
+    {
+     "kind": "announcement",
+     "source": "OpenAI news",
+     "url": "https://openai.com/business/customer-stories/qodo"
+    }
+   ],
+   "previous_model": {
+    "id": "gpt-5.5",
+    "method": "named by the company in the announcement",
+    "name": "GPT-5.5"
+   },
+   "priority": "P1",
+   "source_url": "https://openai.com/business/customer-stories/qodo",
+   "verification": "REQUIRES_MANUAL_REVIEW"
+  },
   "openai:gpt-5-6-cyber": {
    "announcement_date": null,
    "availability_date": null,
@@ -8101,6 +8268,7 @@
   "google:genie-4": "google:genie-4",
   "google:lyria-4": "google:lyria-4",
   "google:medgemma-2": "google:medgemma-2",
+  "openai:gpt-5-6": "openai:gpt-5-6",
   "openai:gpt-5-6-cyber": "openai:gpt-5-6-cyber",
   "openai:gpt-6": "openai:gpt-6",
   "openai:gpt-6-1-sol-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
@@ -9527,6 +9695,36 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_UPDATE"
+  },
+  "openai:gpt-5-6|review|336cc33b17": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-19T02:19:57+00:00",
+   "id": "openai:gpt-5-6|review|336cc33b17",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-19T02:19:58+00:00 SENT: Telegram confirmed message id(s) [1604]"
+   ],
+   "model_name": "GPT-5.6",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: GPT-5.6</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 18 Dec 2026</i>\n🏢 OpenAI\n<b>What happened:</b> An official OpenAI source points to GPT-5.6 (GPT-5.6), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://openai.com/business/customer-stories/qodo\">OpenAI news</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "openai:gpt-5-6",
+   "sent_at": "2026-12-19T02:19:58+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-19T02:19:58+00:00",
+     "message_id": 1604,
+     "telegram_date": 1797646797
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare|release|374b516523": {
    "attempts": 1,
@@ -15546,7 +15744,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "audio, text"
     },
-    "specs_checked": "2026-12-12T01:46:09+00:00",
+    "specs_checked": "2026-12-19T02:19:57+00:00",
     "status": "active"
    },
    "gpt-live-1.2": {
@@ -17139,6 +17337,7 @@
   "Anthropic news": {
    "initialized": true,
    "seen": [
+    "73eb8153f1d15409",
     "197820b195d517af",
     "7fa3bf08f1140e8d",
     "c3d4460a8dcea3d6",
@@ -18398,6 +18597,12 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "a181ec15d919838c",
+    "7e165120ad2de4b6",
+    "e057767b8db14f4f",
+    "620a3f62a9214248",
+    "15adf67bb18cf2d9",
+    "243c3c95ea5cb0f7",
     "768f67510cf3616d",
     "0e569f87295c3fa3",
     "6f3df2465db1d11e",
@@ -19933,6 +20138,8 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "b0e55d2aa1587d83",
+    "3740d8efb95f9a44",
     "c65943fa3916239c",
     "482ef84ca7263068",
     "c6b85e0cf831bb8e",
