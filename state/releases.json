@@ -9699,36 +9699,6 @@
    "status": "SENT",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
-  "openai:gpt-6-1-terra@MODEL_AVAILABILITY:2026-11|update|14b19be9e5": {
-   "attempts": 1,
-   "category": "MODEL_AVAILABILITY",
-   "created": "2026-11-20T21:18:24+00:00",
-   "id": "openai:gpt-6-1-terra@MODEL_AVAILABILITY:2026-11|update|14b19be9e5",
-   "kind": "update",
-   "last_error": null,
-   "log": [
-    "2026-11-20T21:18:27+00:00 SENT: Telegram confirmed message id(s) [807]"
-   ],
-   "model_name": "GPT-6.1 Terra",
-   "parts": [
-    "<b>🔄 MODEL AVAILABILITY</b>\n<b>GPT-6.1 Terra: Feature · Model: gpt-6.2-astra · Model: gpt-6.2-sol · Model: gpt-6.1-terra · Model: gpt-6-luna · API: v1/responses</b>\n<i>🔵 P2 Normal · OFFICIAL UPDATE · 📅 17 Nov 2026</i>\n🏢 OpenAI\n<b>What happened:</b> Choose a two-hour or eight-hour background completion window in the Responses API public beta. Model token rates are 30% lower than Standard for the two-hour window and 40% lower for the eight-hour window. New models will not support Flex processing. Flex remains available on supported models while the beta winds down.\n<b>Why it matters:</b> More people can use this model now (a new API, app, region or tier).\n<b>Details:</b> gpt-6.1-terra\n🔗 <a href=\"https://developers.openai.com/api/docs/changelog.md\">OpenAI API changelog</a>\n<i>an existing model reaches more users, APIs or regions</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
-   ],
-   "priority": "P2",
-   "receipt": {
-    "status": "NOT_NEEDED"
-   },
-   "release_id": "openai:gpt-6-1-terra@MODEL_AVAILABILITY:2026-11",
-   "sent_at": "2026-11-20T21:18:27+00:00",
-   "sent_parts": {
-    "0": {
-     "at": "2026-11-20T21:18:27+00:00",
-     "message_id": 807,
-     "telegram_date": 1795209507
-    }
-   },
-   "status": "SENT",
-   "verification": "OFFICIAL_UPDATE"
-  },
   "openai:gpt-6-2@MAJOR_MODEL_UPGRADE:gpt-6-2|update|e1ea281c24": {
    "attempts": 1,
    "category": "MAJOR_MODEL_UPGRADE",
@@ -9801,69 +9771,6 @@
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
   },
-  "openai:gpt-6-astra@MAJOR_MODEL_UPGRADE:gpt-6-astra|update|da4b8ffb75": {
-   "attempts": 1,
-   "category": "MAJOR_MODEL_UPGRADE",
-   "created": "2026-11-20T21:18:24+00:00",
-   "id": "openai:gpt-6-astra@MAJOR_MODEL_UPGRADE:gpt-6-astra|update|da4b8ffb75",
-   "kind": "update",
-   "last_error": null,
-   "log": [
-    "2026-11-20T21:18:25+00:00 SENT: Telegram confirmed message id(s) [805]",
-    "2026-11-20T21:18:27+00:00 delivery receipt SENT (message id 806)"
-   ],
-   "model_name": "GPT-6 Astra",
-   "parts": [
-    "<b>🔄 MAJOR MODEL UPGRADE</b>\n<b>GPT-6 Astra: Hebbia sees improvements in financial research with GPT-6 Astra</b>\n<i>🟠 P1 High · OFFICIAL UPDATE · 📅 20 Nov 2026</i>\n🏢 OpenAI\n<b>What happened:</b> Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.\n<b>Why it matters:</b> A new version of a model people already use: behaviour, quality or price may change.\n<b>Details:</b> GPT-6 Astra\n🔗 <a href=\"https://openai.com/business/customer-stories/hebbia\">OpenAI news</a>\n<i>official update to an existing model</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
-   ],
-   "priority": "P1",
-   "receipt": {
-    "at": "2026-11-20T21:18:27+00:00",
-    "message_id": 806,
-    "status": "SENT"
-   },
-   "release_id": "openai:gpt-6-astra@MAJOR_MODEL_UPGRADE:gpt-6-astra",
-   "sent_at": "2026-11-20T21:18:25+00:00",
-   "sent_parts": {
-    "0": {
-     "at": "2026-11-20T21:18:25+00:00",
-     "message_id": 805,
-     "telegram_date": 1795209505
-    }
-   },
-   "status": "SENT",
-   "verification": "OFFICIAL_UPDATE"
-  },
-  "openai:gpt-6-luna@MODEL_AVAILABILITY:2026-11|update|287c9b708c": {
-   "attempts": 1,
-   "category": "MODEL_AVAILABILITY",
-   "created": "2026-11-20T21:18:24+00:00",
-   "id": "openai:gpt-6-luna@MODEL_AVAILABILITY:2026-11|update|287c9b708c",
-   "kind": "update",
-   "last_error": null,
-   "log": [
-    "2026-11-20T21:18:28+00:00 SENT: Telegram confirmed message id(s) [808]"
-   ],
-   "model_name": "GPT-6 Luna",
-   "parts": [
-    "<b>🔄 MODEL AVAILABILITY</b>\n<b>GPT-6 Luna: Feature · Model: gpt-6.2-astra · Model: gpt-6.2-sol · Model: gpt-6.1-terra · Model: gpt-6-luna · API: v1/responses</b>\n<i>🔵 P2 Normal · OFFICIAL UPDATE · 📅 17 Nov 2026</i>\n🏢 OpenAI\n<b>What happened:</b> Choose a two-hour or eight-hour background completion window in the Responses API public beta. Model token rates are 30% lower than Standard for the two-hour window and 40% lower for the eight-hour window. New models will not support Flex processing. Flex remains available on supported models while the beta winds down.\n<b>Why it matters:</b> More people can use this model now (a new API, app, region or tier).\n<b>Details:</b> gpt-6-luna\n🔗 <a href=\"https://developers.openai.com/api/docs/changelog.md\">OpenAI API changelog</a>\n<i>an existing model reaches more users, APIs or regions</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
-   ],
-   "priority": "P2",
-   "receipt": {
-    "status": "NOT_NEEDED"
-   },
-   "release_id": "openai:gpt-6-luna@MODEL_AVAILABILITY:2026-11",
-   "sent_at": "2026-11-20T21:18:28+00:00",
-   "sent_parts": {
-    "0": {
-     "at": "2026-11-20T21:18:28+00:00",
-     "message_id": 808,
-     "telegram_date": 1795209508
-    }
-   },
-   "status": "SENT",
-   "verification": "OFFICIAL_UPDATE"
-  },
   "openai:gpt-6|review|3b3e4fe176": {
    "attempts": 1,
    "category": "NEW_MODEL_RELEASE",
@@ -9919,36 +9826,6 @@
      "at": "2026-12-12T01:46:09+00:00",
      "message_id": 1371,
      "telegram_date": 1797039969
-    }
-   },
-   "status": "SENT",
-   "verification": "REQUIRES_MANUAL_REVIEW"
-  },
-  "openai:gpt-6|review|91db9bd4d7": {
-   "attempts": 1,
-   "category": "NEW_MODEL_RELEASE",
-   "created": "2026-11-20T21:18:24+00:00",
-   "id": "openai:gpt-6|review|91db9bd4d7",
-   "kind": "review",
-   "last_error": null,
-   "log": [
-    "2026-11-20T21:18:24+00:00 SENT: Telegram confirmed message id(s) [804]"
-   ],
-   "model_name": "GPT-6 Astra",
-   "parts": [
-    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: GPT-6 Astra</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 20 Nov 2026</i>\n🏢 OpenAI\n<b>What happened:</b> An official OpenAI source points to GPT-6 Astra (GPT-6), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://openai.com/business/customer-stories/hebbia\">OpenAI news</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
-   ],
-   "priority": "P1",
-   "receipt": {
-    "status": "NOT_NEEDED"
-   },
-   "release_id": "openai:gpt-6",
-   "sent_at": "2026-11-20T21:18:24+00:00",
-   "sent_parts": {
-    "0": {
-     "at": "2026-11-20T21:18:24+00:00",
-     "message_id": 804,
-     "telegram_date": 1795209504
     }
    },
    "status": "SENT",
