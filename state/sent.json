@@ -3135,11 +3135,6 @@
    "channel": "discovery",
    "title": "airshelf/toolbox-mcp"
   },
-  "url:https://github.com/alexgaoth/awesome-reverse-engineered": {
-   "at": "2026-12-06T18:07:13+00:00",
-   "channel": "discovery",
-   "title": "alexgaoth/awesome-reverse-engineered"
-  },
   "url:https://github.com/amrdab/clawdcursor": {
    "at": "2026-12-19T21:33:59+00:00",
    "channel": "discovery",
@@ -3223,11 +3218,6 @@
    "channel": "discovery",
    "title": "anthropics/rattle"
   },
-  "url:https://github.com/antongulin/opencode-skill-creator": {
-   "at": "2026-12-06T18:07:13+00:00",
-   "channel": "discovery",
-   "title": "antongulin/opencode-skill-creator"
-  },
   "url:https://github.com/apogeegit/apogee-mcp": {
    "at": "2026-12-14T05:49:54+00:00",
    "channel": "discovery",
@@ -3247,6 +3237,11 @@
    "at": "2026-12-19T09:32:36+00:00",
    "channel": "discovery",
    "title": "asgeirtj/system_prompts_leaks"
+  },
+  "url:https://github.com/asklokesh/loki-mode": {
+   "at": "2026-12-20T19:27:45+00:00",
+   "channel": "discovery",
+   "title": "asklokesh/loki-mode"
   },
   "url:https://github.com/asobeast/asobeast": {
    "at": "2026-12-09T11:50:54+00:00",
@@ -3278,11 +3273,6 @@
    "channel": "discovery",
    "title": "bakboem/ai-3d-character-pipeline"
   },
-  "url:https://github.com/beenuar/aisoc": {
-   "at": "2026-12-06T18:07:13+00:00",
-   "channel": "discovery",
-   "title": "beenuar/AiSOC"
-  },
   "url:https://github.com/bichengwang/ai-decision-system": {
    "at": "2026-12-08T23:42:46+00:00",
    "channel": "discovery",
@@ -3292,6 +3282,11 @@
    "at": "2026-12-10T03:29:44+00:00",
    "channel": "discovery",
    "title": "bigfish1913/pi-rust"
+  },
+  "url:https://github.com/blotato/contentskills": {
+   "at": "2026-12-20T19:27:45+00:00",
+   "channel": "discovery",
+   "title": "blotato/contentskills"
   },
   "url:https://github.com/bowen1314/inkdove": {
    "at": "2026-12-16T21:19:39+00:00",
@@ -3338,6 +3333,11 @@
    "channel": "discovery",
    "title": "ChatCut-Inc/agent-plugin"
   },
+  "url:https://github.com/chen9965/shift": {
+   "at": "2026-12-20T19:27:45+00:00",
+   "channel": "discovery",
+   "title": "chen9965/shift"
+  },
   "url:https://github.com/clipy-recorder/clipy": {
    "at": "2026-12-07T00:30:44+00:00",
    "channel": "discovery",
@@ -3382,11 +3382,6 @@
    "at": "2026-12-16T11:52:24+00:00",
    "channel": "discovery",
    "title": "customermates/customermates"
-  },
-  "url:https://github.com/danepps/legal-research-skills": {
-   "at": "2026-12-06T18:07:13+00:00",
-   "channel": "discovery",
-   "title": "danepps/legal-research-skills"
   },
   "url:https://github.com/dansugc/reverse-engineer-marketing": {
    "at": "2026-12-16T21:19:39+00:00",
@@ -3438,11 +3433,6 @@
    "channel": "discovery",
    "title": "Domush/antigravity-plugin-context-mode"
   },
-  "url:https://github.com/dongbumlee/ontosmith": {
-   "at": "2026-12-06T18:07:13+00:00",
-   "channel": "discovery",
-   "title": "Dongbumlee/ontosmith"
-  },
   "url:https://github.com/doorlessai/explainer-video": {
    "at": "2026-12-15T23:37:08+00:00",
    "channel": "discovery",
@@ -3483,6 +3473,11 @@
    "channel": "discovery",
    "title": "evaleval/every_eval_ever"
   },
+  "url:https://github.com/evermind-ai/raven": {
+   "at": "2026-12-20T19:27:45+00:00",
+   "channel": "discovery",
+   "title": "EverMind-AI/Raven"
+  },
   "url:https://github.com/evolvinglmms-lab/the-harness": {
    "at": "2026-12-12T06:01:25+00:00",
    "channel": "discovery",
@@ -3492,6 +3487,11 @@
    "at": "2026-12-20T12:46:29+00:00",
    "channel": "discovery",
    "title": "Exploit-Garbage/Plumb"
+  },
+  "url:https://github.com/fahniazz/claude-shorts-skills": {
+   "at": "2026-12-20T19:27:45+00:00",
+   "channel": "discovery",
+   "title": "fahniazz/claude-shorts-skills"
   },
   "url:https://github.com/fastrepl/anarlog": {
    "at": "2026-12-18T19:56:51+00:00",
@@ -3924,6 +3924,11 @@
    "channel": "discovery",
    "title": "mksglu/context-mode"
   },
+  "url:https://github.com/mnemon-dev/mnemon": {
+   "at": "2026-12-20T19:27:45+00:00",
+   "channel": "discovery",
+   "title": "mnemon-dev/mnemon"
+  },
   "url:https://github.com/modu-ai/moai-adk": {
    "at": "2026-12-20T05:29:49+00:00",
    "channel": "discovery",
@@ -3998,11 +4003,6 @@
    "at": "2026-12-10T03:29:44+00:00",
    "channel": "discovery",
    "title": "omelas-tech/brain"
-  },
-  "url:https://github.com/omnigent-ai/omnigent": {
-   "at": "2026-12-06T18:07:13+00:00",
-   "channel": "discovery",
-   "title": "omnigent-ai/omnigent"
   },
   "url:https://github.com/onlyreadai/onlyread": {
    "at": "2026-12-18T19:56:51+00:00",
@@ -4106,11 +4106,6 @@
    "channel": "discovery",
    "title": "rlaope/oh-my-hermes"
   },
-  "url:https://github.com/rocketride-org/rocketride-server": {
-   "at": "2026-12-06T18:07:13+00:00",
-   "channel": "discovery",
-   "title": "rocketride-org/rocketride-server"
-  },
   "url:https://github.com/rohitg00/ai-engineering-from-scratch": {
    "at": "2026-12-08T23:42:46+00:00",
    "channel": "discovery",
@@ -4170,6 +4165,11 @@
    "at": "2026-12-19T09:32:36+00:00",
    "channel": "discovery",
    "title": "simonlin1212/TradingAgents-astock"
+  },
+  "url:https://github.com/snailsploit/claude-red": {
+   "at": "2026-12-20T19:27:45+00:00",
+   "channel": "discovery",
+   "title": "SnailSploit/Claude-Red"
   },
   "url:https://github.com/spacering-net/codeg": {
    "at": "2026-12-07T08:50:06+00:00",
@@ -4282,11 +4282,6 @@
    "channel": "discovery",
    "title": "vstorm-co/agenticos"
   },
-  "url:https://github.com/vstorm-co/full-stack-ai-agent-template": {
-   "at": "2026-12-06T18:07:13+00:00",
-   "channel": "discovery",
-   "title": "vstorm-co/full-stack-ai-agent-template"
-  },
   "url:https://github.com/vstorm-co/pydantic-deepagents": {
    "at": "2026-12-19T21:33:59+00:00",
    "channel": "discovery",
@@ -4301,6 +4296,11 @@
    "at": "2026-12-12T22:34:56+00:00",
    "channel": "discovery",
    "title": "weave-os/router"
+  },
+  "url:https://github.com/weavon/weavon": {
+   "at": "2026-12-20T19:27:45+00:00",
+   "channel": "discovery",
+   "title": "weavon/weavon"
   },
   "url:https://github.com/web-casa/divemakeup": {
    "at": "2026-12-20T05:29:49+00:00",
