@@ -3161,11 +3161,6 @@
    "channel": "discovery",
    "title": "andrewngcanton-gif/MCP-SuperAssistant-G"
   },
-  "url:https://github.com/animeapi-ai/animeapi-mcp": {
-   "at": "2026-12-07T00:30:44+00:00",
-   "channel": "discovery",
-   "title": "animeapi-ai/animeapi-mcp"
-  },
   "url:https://github.com/anthropics/claude-code/releases/tag/v2.1.340": {
    "at": "2026-12-09T11:22:13+00:00",
    "channel": "digest",
@@ -3324,6 +3319,11 @@
    "channel": "discovery",
    "title": "bytesbay/pi-gpui"
   },
+  "url:https://github.com/ccarter01011/traxagent-plugin": {
+   "at": "2026-12-21T00:35:49+00:00",
+   "channel": "discovery",
+   "title": "ccarter01011/traxagent-plugin"
+  },
   "url:https://github.com/ccch1mneyyy/dsh-go": {
    "at": "2026-12-19T17:15:21+00:00",
    "channel": "discovery",
@@ -3343,11 +3343,6 @@
    "at": "2026-12-20T19:27:45+00:00",
    "channel": "discovery",
    "title": "chen9965/shift"
-  },
-  "url:https://github.com/clipy-recorder/clipy": {
-   "at": "2026-12-07T00:30:44+00:00",
-   "channel": "discovery",
-   "title": "clipy-recorder/clipy"
   },
   "url:https://github.com/clipy-recorder/video-to-markdown": {
    "at": "2026-12-16T21:19:39+00:00",
@@ -3443,6 +3438,11 @@
    "at": "2026-12-15T23:37:08+00:00",
    "channel": "discovery",
    "title": "doorlessai/explainer-video"
+  },
+  "url:https://github.com/eduwxyz/tucano": {
+   "at": "2026-12-21T00:35:49+00:00",
+   "channel": "discovery",
+   "title": "eduwxyz/tucano"
   },
   "url:https://github.com/el4cteo/rust-blender-mcp": {
    "at": "2026-12-11T11:01:19+00:00",
@@ -3614,11 +3614,6 @@
    "channel": "discovery",
    "title": "haiderfarooq3/paper-reel"
   },
-  "url:https://github.com/hamsanders/soundbox": {
-   "at": "2026-12-07T00:30:44+00:00",
-   "channel": "discovery",
-   "title": "HamSanders/soundbox"
-  },
   "url:https://github.com/harrypatria/senior-fde": {
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
@@ -3678,6 +3673,11 @@
    "at": "2026-12-17T22:22:57+00:00",
    "channel": "discovery",
    "title": "ifixai-ai/iFixAi"
+  },
+  "url:https://github.com/ink-q/agy-fast": {
+   "at": "2026-12-21T00:35:49+00:00",
+   "channel": "discovery",
+   "title": "INK-Q/agy-fast"
   },
   "url:https://github.com/jackulau/coding.sh": {
    "at": "2026-12-08T23:42:46+00:00",
@@ -3995,15 +3995,20 @@
    "channel": "discovery",
    "title": "nirholas/XActions"
   },
+  "url:https://github.com/nousresearch/hermes-agent-self-evolution": {
+   "at": "2026-12-21T00:35:49+00:00",
+   "channel": "discovery",
+   "title": "NousResearch/hermes-agent-self-evolution"
+  },
   "url:https://github.com/nvidia-ai-blueprints/video-search-and-summarization": {
    "at": "2026-12-17T22:22:57+00:00",
    "channel": "discovery",
    "title": "NVIDIA-AI-Blueprints/video-search-and-summarization"
   },
-  "url:https://github.com/old-friends-gathering/sedimem": {
-   "at": "2026-12-07T00:30:44+00:00",
+  "url:https://github.com/nvidia/autofa": {
+   "at": "2026-12-21T00:35:49+00:00",
    "channel": "discovery",
-   "title": "Old-Friends-Gathering/sedimem"
+   "title": "NVIDIA/AutoFA"
   },
   "url:https://github.com/omelas-tech/brain": {
    "at": "2026-12-10T03:29:44+00:00",
@@ -4082,6 +4087,11 @@
    "channel": "discovery",
    "title": "promptfoo/promptfoo"
   },
+  "url:https://github.com/quotemem/quotemem": {
+   "at": "2026-12-21T00:35:49+00:00",
+   "channel": "discovery",
+   "title": "QuoteMem/QuoteMem"
+  },
   "url:https://github.com/rafafunt/falconsdr": {
    "at": "2026-12-17T18:02:34+00:00",
    "channel": "discovery",
@@ -4126,6 +4136,11 @@
    "at": "2026-12-16T11:52:24+00:00",
    "channel": "discovery",
    "title": "RyanAlberts/best-of-Agent-Harnesses"
+  },
+  "url:https://github.com/saadkamal/opensky": {
+   "at": "2026-12-21T00:35:49+00:00",
+   "channel": "discovery",
+   "title": "saadkamal/opensky"
   },
   "url:https://github.com/sailry/sailry-harness": {
    "at": "2026-12-12T22:34:56+00:00",
@@ -4187,11 +4202,6 @@
    "channel": "discovery",
    "title": "spacesky-cell/TwinFix"
   },
-  "url:https://github.com/starlinghq/starling": {
-   "at": "2026-12-07T00:30:44+00:00",
-   "channel": "discovery",
-   "title": "starlinghq/starling"
-  },
   "url:https://github.com/stickerdaniel/linkedin-mcp-server": {
    "at": "2026-12-18T05:44:44+00:00",
    "channel": "discovery",
@@ -4227,11 +4237,6 @@
    "at": "2026-12-13T13:43:26+00:00",
    "channel": "discovery",
    "title": "traccia-ai/traccia-py"
-  },
-  "url:https://github.com/truongfelix/workflow": {
-   "at": "2026-12-07T00:30:44+00:00",
-   "channel": "discovery",
-   "title": "truongfelix/workflow"
   },
   "url:https://github.com/trustabl/agent-dashboard": {
    "at": "2026-12-17T01:53:36+00:00",
@@ -4333,11 +4338,6 @@
    "channel": "discovery",
    "title": "withqwerty/football-docs"
   },
-  "url:https://github.com/woldann/exoproc": {
-   "at": "2026-12-07T00:30:44+00:00",
-   "channel": "discovery",
-   "title": "woldann/exoproc"
-  },
   "url:https://github.com/xinatian/mroffice": {
    "at": "2026-12-20T05:29:49+00:00",
    "channel": "discovery",
@@ -4383,11 +4383,6 @@
    "channel": "discovery",
    "title": "yyexee/ai-stock-screener"
   },
-  "url:https://github.com/zeekk0/openamika": {
-   "at": "2026-12-07T00:30:44+00:00",
-   "channel": "discovery",
-   "title": "zeekk0/OpenAmika"
-  },
   "url:https://help.openai.com/articles/6825453-chatgpt-release-notes": {
    "at": "2026-12-19T05:12:08+00:00",
    "channel": "digest",
@@ -4420,6 +4415,11 @@
    "at": "2026-12-09T11:50:54+00:00",
    "channel": "discovery",
    "title": "CohereLabs/cohere-transcribe-2.0-nano"
+  },
+  "url:https://huggingface.co/datasets/arnieramesh/counterstrike-dataset": {
+   "at": "2026-12-21T00:35:49+00:00",
+   "channel": "discovery",
+   "title": "ArnieRamesh/CounterStrike-Dataset"
   },
   "url:https://huggingface.co/datasets/lumineresearch/lumine2-data": {
    "at": "2026-12-15T23:37:08+00:00",
