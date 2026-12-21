@@ -2466,6 +2466,12 @@
    "priority": "P1",
    "title": "xAI models and pricing: Which model should I choose?"
   },
+  "title:claude constitution updating": {
+   "at": "2026-12-21T19:13:37+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Updating Claude’s constitution"
+  },
   "title:claude deceptive disrupting operation recruitment russia ukraine use war": {
    "at": "2026-12-16T08:35:39+00:00",
    "channel": "digest",
@@ -2568,6 +2574,12 @@
    "priority": "P3",
    "title": "Elon Musk Sued Following Grok User’s Death - ForkLog"
   },
+  "title:decades-old gpt-ada helps make physicists problems progress": {
+   "at": "2026-12-21T19:13:37+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems"
+  },
   "title:defenders honoring human rights": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -2603,6 +2615,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI details Dynamic Weird Machine Programming for live exploits"
+  },
+  "title:development game generation next": {
+   "at": "2026-12-21T19:13:37+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "The next generation of game development"
   },
   "title:dot you": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -2855,6 +2873,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic updates risk report, warning automated R&D risk is uncertain"
+  },
+  "url:https://anthropic.com/news/updating-claudes-constitution": {
+   "at": "2026-12-21T19:13:37+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Updating Claude’s constitution"
   },
   "url:https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use": {
    "at": "2026-12-17T22:05:32+00:00",
@@ -6136,6 +6160,12 @@
    "priority": "P2",
    "title": "OpenAI reports one billion weekly users in 2026 global election review"
   },
+  "url:https://openai.com/index/gpt-ada-physics": {
+   "at": "2026-12-21T19:13:37+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems"
+  },
   "url:https://openai.com/index/honoring-human-rights-defenders": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -6207,6 +6237,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Millennium expands multiyear access agreement for OpenAI models and expertise"
+  },
+  "url:https://openai.com/index/next-generation-game-development": {
+   "at": "2026-12-21T19:13:37+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "The next generation of game development"
   },
   "url:https://openai.com/index/norad-tracks-santa-2026": {
    "at": "2026-12-15T08:46:20+00:00",

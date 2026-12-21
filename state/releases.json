@@ -678,7 +678,9 @@
    "title": "GPT-6 Astra: details changed on OpenAI model catalog"
   }
  ],
- "failures": {},
+ "failures": {
+  "OpenAI API changelog": 1
+ },
  "health": {},
  "history": {
   "alibaba:deepseek-v-4-1-flash": {
@@ -17079,6 +17081,7 @@
   "Anthropic news": {
    "initialized": true,
    "seen": [
+    "79112f0aae1ef027",
     "73eb8153f1d15409",
     "197820b195d517af",
     "7fa3bf08f1140e8d",
@@ -17118,6 +17121,7 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "b3d06cdb1585db2c",
     "5ca5b40017344e40",
     "4371d905e38f6ee5",
     "e9aeb6f04946e4c0",
@@ -18927,6 +18931,7 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "d1e097f4e5e00238",
     "e05c69b5842dc54c",
     "728f7cb28a5b151c",
     "8d6a637a86ca6884",
@@ -19884,6 +19889,9 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "d937b0384f945274",
+    "dd34c3d8bfaa77ef",
+    "642ffbbf60e3d838",
     "b0e55d2aa1587d83",
     "3740d8efb95f9a44",
     "c65943fa3916239c",
