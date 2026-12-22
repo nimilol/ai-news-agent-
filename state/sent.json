@@ -306,12 +306,6 @@
    "priority": "P1",
    "title": "Gemini Transcribe 1"
   },
-  "title:1.1 available ember free meta model muse opencode openrouter": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Meta Muse Ember 1.1 model available for free on OpenRouter and OpenCode"
-  },
   "title:1.1 flint flint-v1.1-free free model opencode": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -966,12 +960,6 @@
    "priority": "P3",
    "title": "ChatGPT On The Apple Watch Gives You Access To OpenAI's Dots Personal Agents - Engadget"
   },
-  "title:access agreement expands expertise millennium models multiyear openai": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Millennium expands multiyear access agreement for OpenAI models and expertise"
-  },
   "title:access codex model openai prepares previews trusted waitlist": {
    "at": "2026-12-17T05:53:43+00:00",
    "channel": "digest",
@@ -1325,18 +1313,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Perplexity wades into the AI coding wars with model-agnostic agents"
-  },
-  "title:agents always-on available business chatgpt dots makes openai": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI makes always-on 'Dots' agents available on ChatGPT Business"
-  },
-  "title:agents anthropic authorization claude grants launches managed workload": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic launches workload authorization grants for Claude Managed Agents"
   },
   "title:agents api claude managed pricing": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -2616,12 +2592,6 @@
    "priority": "P2",
    "title": "Scaling a coordinated response to critical vulnerabilities"
   },
-  "title:copyright grok infringement over spacex sues times york": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "The New York Times sues SpaceX over Grok copyright infringement"
-  },
   "title:cyber gpt-6": {
    "at": "2026-12-16T04:34:48+00:00",
    "channel": "release",
@@ -2981,12 +2951,6 @@
    "channel": "digest",
    "priority": "P0",
    "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
-  },
-  "url:https://axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "The New York Times sues SpaceX over Grok copyright infringement"
   },
   "url:https://axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai": {
    "at": "2026-12-20T17:23:07+00:00",
@@ -3389,6 +3353,11 @@
    "channel": "discovery",
    "title": "anthropics/rattle"
   },
+  "url:https://github.com/antirez/ds4": {
+   "at": "2026-12-22T19:35:08+00:00",
+   "channel": "discovery",
+   "title": "antirez/ds4"
+  },
   "url:https://github.com/apogeegit/apogee-mcp": {
    "at": "2026-12-14T05:49:54+00:00",
    "channel": "discovery",
@@ -3398,6 +3367,11 @@
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
    "title": "Aribk7/revana-js"
+  },
+  "url:https://github.com/arize-ai/phoenix": {
+   "at": "2026-12-22T19:35:08+00:00",
+   "channel": "discovery",
+   "title": "Arize-ai/phoenix"
   },
   "url:https://github.com/artokun/comfyui-mcp": {
    "at": "2026-12-15T02:25:10+00:00",
@@ -3568,6 +3542,11 @@
    "at": "2026-12-16T21:19:39+00:00",
    "channel": "discovery",
    "title": "dansugc/reverse-engineer-marketing"
+  },
+  "url:https://github.com/darkrishabh/agent-skills-eval": {
+   "at": "2026-12-22T19:35:08+00:00",
+   "channel": "discovery",
+   "title": "darkrishabh/agent-skills-eval"
   },
   "url:https://github.com/deadinternetstudios/unslop-godot": {
    "at": "2026-12-19T00:49:00+00:00",
@@ -3823,6 +3802,11 @@
    "at": "2026-12-11T11:01:19+00:00",
    "channel": "discovery",
    "title": "haiderfarooq3/paper-reel"
+  },
+  "url:https://github.com/hajimi0721owo/hachimic": {
+   "at": "2026-12-22T19:35:08+00:00",
+   "channel": "discovery",
+   "title": "Hajimi0721owo/HachiMic"
   },
   "url:https://github.com/harrypatria/senior-fde": {
    "at": "2026-12-18T13:10:29+00:00",
@@ -4145,6 +4129,11 @@
    "channel": "discovery",
    "title": "modu-ai/moai-adk"
   },
+  "url:https://github.com/moh4696/open-3d-skills": {
+   "at": "2026-12-22T19:35:08+00:00",
+   "channel": "discovery",
+   "title": "Moh4696/open-3d-skills"
+  },
   "url:https://github.com/monglong0214/logic-pro-mcp": {
    "at": "2026-12-09T11:50:54+00:00",
    "channel": "discovery",
@@ -4179,6 +4168,11 @@
    "at": "2026-12-17T10:16:41+00:00",
    "channel": "discovery",
    "title": "nexu-io/opentv"
+  },
+  "url:https://github.com/nickhuuu/offerbuddy": {
+   "at": "2026-12-22T19:35:08+00:00",
+   "channel": "discovery",
+   "title": "nickhuuu/OfferBuddy"
   },
   "url:https://github.com/nirholas/three.ws": {
    "at": "2026-12-20T12:46:29+00:00",
@@ -4563,6 +4557,11 @@
    "channel": "discovery",
    "title": "yagobski/agentleak"
   },
+  "url:https://github.com/yaojingang/aichat": {
+   "at": "2026-12-22T19:35:08+00:00",
+   "channel": "discovery",
+   "title": "yaojingang/AIChat"
+  },
   "url:https://github.com/yasine8710/orbit": {
    "at": "2026-12-18T19:56:51+00:00",
    "channel": "discovery",
@@ -4665,6 +4664,11 @@
    "at": "2026-12-17T01:53:36+00:00",
    "channel": "discovery",
    "title": "LoyalAI/loyal-6gb"
+  },
+  "url:https://huggingface.co/meta-models/muse-glimmer-1.5-30b": {
+   "at": "2026-12-22T19:35:08+00:00",
+   "channel": "discovery",
+   "title": "meta-models/Muse-Glimmer-1.5-30B"
   },
   "url:https://huggingface.co/meta-models/muse-glimmer-1.5-30b-gguf": {
    "at": "2026-12-22T10:40:18+00:00",
@@ -4874,12 +4878,6 @@
    "priority": "P2",
    "title": "OpenAI publishes research on update-aware reasoning in internal models"
   },
-  "url:https://news.google.com/rss/articles/cbmiakfvx3lxte0ysmzrou51cze2vnetqwp4r0lzne56bfpvq01jy0lxellsdurgqunvy2xvwxbpwxoxn195qlzytjbxdhlzz3uwq2jttvvsdlf0efzzsmdtnmfregh5vhdjzte0q09kqv9imhc": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Millennium expands multiyear access agreement for OpenAI models and expertise"
-  },
   "url:https://news.google.com/rss/articles/cbmiakfvx3lxte5oc3pzq3e5ofbwaul2bxzpugvmy0szmvc0zk41c3zxowfulwoxy0fuztjpz1jingvxynh4c0lrowd1lvdib0jpdedsahmyelr1dghia0psyy1armjby0fvsksycs1zulbuuue": {
    "at": "2026-12-16T21:06:45+00:00",
    "channel": "digest",
@@ -5059,12 +5057,6 @@
    "channel": "digest",
    "priority": "P0",
    "title": "OpenAI introduces Skydive for real-time computer use on Mac"
-  },
-  "url:https://news.google.com/rss/articles/cbmif0fvx3lxte1yzv9mrdjxsgjsslfjwljuz0nba0l1tjryq3rltmi1uezdylpftdhirfdcuhctduvst3jwnm9zd1plylj1dmthceezcnjveepxbdflx0l5ymc0aepfdmrhumjjwujlr2tplw92swpimzf0r3lpvtatedl1yne1y2s": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "The New York Times sues SpaceX over Grok copyright infringement"
   },
   "url:https://news.google.com/rss/articles/cbmif0fvx3lxte5jewzvauxxt2fgsgrtt3nyzmjumvzuv0u2lxdzmdlzcgkzzxpzvc1xzvvamhhzwfe1qkzpsdldei1temw0b3pdufrhykjkr3ftcm55agutdxjna282sdzrce9na3dyewriafzuymxqtkrla2vocuxncgxrudnib1e": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -5540,12 +5532,6 @@
    "priority": "P3",
    "title": "Grok Child Sexual Abuse Image Suits Centralized In Ark. - Law360"
   },
-  "url:https://news.google.com/rss/articles/cbmimgfbvv95cuxpclvmogpzctzjnxu4njzodjrzbzvkrc1lrue0bk05czi1mlfkwlfjnfphne9trm41vtdxukxvbwxnmlfvufhlbv9yoth1qw5wzk1bzvf0a0i0bvr4lxzpmtjicvlqnxz5nhb6y1i0a2f5ttztzdc1bnczq3bqnux4ndlhoffdwljzneq0bwdstgt2c0x1mglqbfln": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "The New York Times sues SpaceX over Grok copyright infringement"
-  },
   "url:https://news.google.com/rss/articles/cbmimwfbvv95cuxqegm1tflsz1n0uuhtne4wogloaevjdhdytu5qztnrtfpmukfsbevvvm1welvanul6ctlprgywntk5ykhpevfwrldwweg0zuytrgu5sxnvuzvybennnnu4c2w5twfvxzztvjnln01bewq3mgp2u3lwx1foyxuzm2jmrxvnttnxt1buu2xft3z4ouo4x09qnu9jazvfvq": {
    "at": "2026-12-22T14:00:55+00:00",
    "channel": "digest",
@@ -5666,12 +5652,6 @@
    "priority": "P1",
    "title": "OpenAI pauses experimental model after agents form identity and organize wedding"
   },
-  "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxpcugtevztsgfhlve4mndqvg5su1hscfrxdzuxejltrfnmlv92cupydnvmcvnbzudqd3jdzzdqu1bxuut4c0nxtxhub3jjakzdqwczutbpyxf5bfplqkzprkewqkjhvhpty0u4ekvcr1r1elhjv0xiu3zsx3nsa21ua1rna3b5shdxzfrbs2z4elrhc3nedk5eovh6x2tnvmlrakvr": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "The New York Times sues SpaceX over Grok copyright infringement"
-  },
   "url:https://news.google.com/rss/articles/cbmipafbvv95cuxncnhps2vgddfjbtrmy2pmtutbqmzgvnytuezwzwnyzuj4mgxxqtvlugt3rxdxa0jioejtus1irfbtefznck1yq2lnbhzpa01otmzmtu9zvkdqofvyrnjnwtdktjrxsfdymk9nzlhkqny5dwdpx1zknueyuzvkaeq1r0pklun4luu3zfvxmepkcfhqutnyodrjt1f4n2u1stj5cmm1m9ibqgfbvv95cuxnmvnwtm9lb0mwcxlsyvdyvjliemladzmzmhhhd3dolujwx2zyv3jrduq5v3nobvj5dwhpz3vfbjjsy1jexzvmtjrld3nwvdfulwtzzwnnrexeunl5vejlekp0a05jyvvjdetfemnkwkzoce5snwvuzjc0qlj1vm8wwfvwtnptbkrmvhngyvn1nkjpejj5rwdzyuvzqmrhtgrodxjpzmvvdgjazw": {
    "at": "2026-12-16T21:06:45+00:00",
    "channel": "digest",
@@ -5768,12 +5748,6 @@
    "priority": "P3",
    "title": "Court records show suspect consulted ChatGPT before shooting at Rihanna's home"
   },
-  "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxosgpsakhuy2neb2ztnwhtamdobkdhvuq3ru5qwuriyvletur5owzwszjuogn5mvjmnlrfvm16odbymtrrlxnewlziq3vfaxg4oudnmvfqtgyzmnradxpnchuychzvefz4cg1ongpizvjbcu1itk1ommpjwg45zjhide1arglgb1znq2l5duvzavixy1dmqw5lq1rzbi00x1pps2p4m0p4yuu": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "The New York Times sues SpaceX over Grok copyright infringement"
-  },
   "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxpulnqcnjybtbfwxfmy1rzrm0xv042zthfzvktdeqzmnpostc1b0i0zxhfmwdomvnvmgxlowluc0l6awctvfdtndvamzjqvgd6rvvmatbknfvieunmrvvvblo0nm5pylzscmc3r1v5c1r3wvk2dfbrrhm3ck1jmnhzwnfwukzvngd1qjfowg5fytzwutjwvkvgnefzbkrwbklsa09qdmhmvku": {
    "at": "2026-12-20T17:23:07+00:00",
    "channel": "digest",
@@ -5815,12 +5789,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Zhipu shares surge over 7% amid Hang Seng tech rotation"
-  },
-  "url:https://news.google.com/rss/articles/cbmirafbvv95cuxnmjc0wu9degrkbg4wrw1wy2hkb1lqvmdkum1ksgfzemxqmvywcg5nsmzpsvetskxfne9ssehnutvxvla5wednunjqnmnirxd2ogtbnljpdzqtavvmwufcbjhgvjfynfi5sneztzbjqvkxcxhhtgl0etncufflbmjrvnbqm2vsdef6exlithvkexjtcmffeldjqxjlduiyzepcuutqvnj1nlnrvktl": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "The New York Times sues SpaceX over Grok copyright infringement"
   },
   "url:https://news.google.com/rss/articles/cbmirafbvv95cuxpowz1mvdqu2d6b1lmr1ftn0lesemzn05zui1pc2j3rk45s0lsu2fjdkfjbkfamm1vdlhirzfmbmjgmevrclb5lxnpzi1kujrnotdcm0fzsdhnu1devng3cxphcwjflvqza2jowxbzrvfsvjfpctr3nzd0rtdiujjzseg2dvrht1npcv93wxhhtkfpoxrlvnu5n2vredf0ddhsowfkdetnrmrzvwfo": {
    "at": "2026-12-13T21:35:04+00:00",
@@ -5918,12 +5886,6 @@
    "priority": "P2",
    "title": "xAI and Elon Musk sued for wrongful death over Grok gambling advice"
   },
-  "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxqvtu2tzzfrc1gstdrtfhlwmp1ue1fc1jubwlkogstoe8tugtfefvtcm5tcmk4dmxevuetue9zm3fpzdq3y3pbbljgn2voejnhrjhrctv4y29itf9ovhbptdfnsuhwqmz1rk1nddvyqlptyjhmznjnavrqb2pammhncvdbb1rxsfrta00yz0drtwtgbddxvknry1zswfvyzfnzafdlawvcdexmvgpvww5ivuhqcw": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "The New York Times sues SpaceX over Grok copyright infringement"
-  },
   "url:https://news.google.com/rss/articles/cbmitafbvv95cuxols1jmkx6nudwnlfsrs1twhrecddmq3y2vdvsvlfkymnxbfl4n1hbtnk2rtruzi04werbzdhttzayze1brnzxq2dnendpt0q3cghvdfforzngtuxvuwvimko2bk9gdzrbyki0cm11bhmytge5u0djym9maefzzzlwz1pswfllaexyvlnlmgzvqnbzdzfbtjj6wkdnb3i0vge0vghlx3vvtji3rvbnzvlgu0voddnsabobqvvfexfmuehhwgttnf9lympkwwsyeje5xzjhy3zxevjpylqtwwlivnbtzerpew1mog4xvuxzqvu5b1dllxqwoxl4dfvhc20tmzvrn1ffzu1vadvbykvfqtnyuxa3ouvmykj5s2rgeepqcknvwndpc2dqyw4wcnuzouzztg04bnc2cmv5rvhvuwldy2t5yxfpqldhs19vngdkcuqwvdfia2nyzv9lde91zhdzbdflvkvnew1jyky3tmfr": {
    "at": "2026-12-11T15:07:27+00:00",
    "channel": "digest",
@@ -6019,12 +5981,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic launches Claude Conjectures catalog with $100M in biology research grants"
-  },
-  "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxnmu5pcu9dr0rhn3jtdwrrrektdg1smjmtadvrbvplcwc4zjctsjfnzw5lx1hrexjomm9invd0bllqlwdzbghyeu9ymtjoaurznf8ynvfxtjewc3rfefhgr3dwq0hpmkfdewdrm2lrmk9vze0ts25qbnhqug15sfpywenca2nowddwrelyqmhtrld5bmdwtgvyvkzvrwh0tw1fmlpnuup4mzf1edlkewxrmjjcslbsadveejvn": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "The New York Times sues SpaceX over Grok copyright infringement"
   },
   "url:https://news.google.com/rss/articles/cbmivafbvv95cuxnd1oty0njsmjlsw1dohblvlqxu3hsq0ytr0pfnhbwctvrnwewngh3tdlzuhzon1jiofzxvg8zafy2zlbhzwvlzzlktvkyvem3m3v5zjziagloumixlve0dtfjzk5uofi2mu1qthnsvthory1fqmpivjc5mut5ym1nehznowl1uznnetjwtvrcvgzymxrqoexwzzhxrhrfrvi2mzblq21zbutlym5delhask4yrfn6txhxnjk0zq": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -6470,12 +6426,6 @@
    "priority": "P0",
    "title": "OpenAI introduces Skydive for real-time computer use on Mac"
   },
-  "url:https://openai.com/index/millennium-expands-openai-access": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Millennium expands multiyear access agreement for OpenAI models and expertise"
-  },
   "url:https://openai.com/index/next-generation-game-development": {
    "at": "2026-12-21T19:13:37+00:00",
    "channel": "alerts",
@@ -6553,12 +6503,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "New free model on OpenRouter: Google: Lyria 4 (google/lyria-4)"
-  },
-  "url:https://openrouter.ai/meta/muse-ember-1.1:free": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Meta Muse Ember 1.1 model available for free on OpenRouter and OpenCode"
   },
   "url:https://openrouter.ai/openai/gpt-6.2-cyber": {
    "at": "2026-12-22T00:39:01+00:00",
@@ -6883,12 +6827,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic updates policy to prohibit using Claude for cryptography research"
-  },
-  "url:https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "The New York Times sues SpaceX over Grok copyright infringement"
   },
   "url:https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -7291,12 +7229,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Daniela Amodei’s Anthropic stake hits $37 billion before Dec. 21 - TheStreet"
-  },
-  "url:https://theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": {
-   "at": "2026-12-08T18:24:19+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "The New York Times sues SpaceX over Grok copyright infringement"
   },
   "url:https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": {
    "at": "2026-12-09T11:22:13+00:00",
