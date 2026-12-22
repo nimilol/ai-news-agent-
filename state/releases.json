@@ -1,6 +1,17 @@
 {
  "changes": [
   {
+   "at": "2026-12-22T01:37:56+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "anthropic",
+   "model": "Claude Sonnet 5.5",
+   "sources": [
+    "Claude Platform release notes",
+    "Claude models overview"
+   ],
+   "title": "Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages."
+  },
+  {
    "at": "2026-12-19T02:19:57+00:00",
    "category": "DOCUMENTATION_OR_PRICING_CHANGE",
    "company": "google",
@@ -679,7 +690,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 1
+  "OpenAI API changelog": 2
  },
  "health": {},
  "history": {
@@ -2415,25 +2426,231 @@
    "verification": "UNCONFIRMED"
   },
   "anthropic:claude-opus-5-6": {
-   "announcement_date": null,
-   "availability_date": null,
-   "availability_status": null,
-   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "announcement_date": "2026-12-21",
+   "availability_date": "2026-12-21",
+   "availability_status": "generally available",
+   "classification": "NEW_MODEL_RELEASE",
    "company": "anthropic",
-   "comparison_summary": "Early outputs: Anthropic is A/B testing Claude Opus 5.6",
+   "comparison_summary": "Input price rises from $2 to $4 per 1M tokens (+100%)",
    "delivery": {
-    "attempts": 0,
+    "attempts": 1,
     "last_error": null,
-    "message_ids": [],
-    "notification": null,
-    "sent_at": null,
-    "status": "NOT_SENT"
+    "message_ids": [
+     1734,
+     1735,
+     1736
+    ],
+    "notification": "anthropic:claude-opus-5-6|release|2bf6fb3cc9",
+    "receipt": {
+     "at": "2026-12-22T01:37:58+00:00",
+     "message_id": 1737,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-22T01:37:57+00:00",
+    "status": "SENT"
    },
    "details": {
-    "reasons": [
-     "only third-party sources so far: TestingCatalog (early signal)"
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry",
+    "benchmarks": [
+     {
+      "name": "Audit of 540 pages of company documents (planted errors found)",
+      "new": "94%",
+      "previous": "65%",
+      "quote": "In one evaluation, an external tester had it audit 540 pages of company documents, where it found 94% of planted errors, compared with just 65% for Sonnet 5.5.",
+      "source": 1
+     },
+     {
+      "name": "Investment bank mock slide deck edits",
+      "new": "1,048 correct edits out of 1,048",
+      "previous": "Missed 44 edits",
+      "quote": "Sonnet 5.6 got all 1,048 edits correct; Sonnet 5.5 missed 44 of them, often because it put a row or bullet in the wrong place.",
+      "source": 1
+     },
+     {
+      "name": "Drafting reports from data",
+      "new": "90.6%",
+      "previous": "86.9%",
+      "quote": "On drafting reports from data, it scored 90.6% in our evaluations, compared with 86.9% for Opus 5.5.",
+      "source": 1
+     },
+     {
+      "name": "Finding vulnerabilities with source code access",
+      "new": "75.4%",
+      "previous": "46%",
+      "quote": "Opus 5.5 found 46% of them, and Opus 5.6 found 75.4%.",
+      "source": 1
+     },
+     {
+      "name": "Checking construction drawings for errors (known issues found)",
+      "new": "36%",
+      "previous": "19%",
+      "quote": "On checking construction drawings for errors, it finds 36% of known issues, against 19% for Opus 5.5.",
+      "source": 1
+     },
+     {
+      "name": "Internal Q&A benchmark",
+      "new": "217 of 220 tasks",
+      "previous": "192 for Opus 5.5",
+      "quote": "The highest gain is on our internal Q&A benchmark, where it solved 217 of 220 tasks against 192 for Opus 5.5.",
+      "source": 1
+     }
     ],
-    "text": "Testers say a new Claude model, possibly Opus 5.6, is routing through Opus 5.5 Extra."
+    "claims": [
+     {
+      "quote": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work.",
+      "source": 1,
+      "text": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is more conscientious, reading sources deeply and checking its work."
+     },
+     {
+      "quote": "In our testing, Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5.",
+      "source": 1,
+      "text": "Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5."
+     },
+     {
+      "quote": "They found that it was on par with, or even stronger than, Claude Mythos 5.2 when it came to finding software vulnerabilities.",
+      "source": 1,
+      "text": "For customers in the Cyber Verification Program, Opus 5.6 was on par with or stronger than Claude Mythos 5.2 at finding vulnerabilities."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "coding": {
+      "basis": "company statement",
+      "new": "Opus 5.6 built a working virtual computer in 3 out of 5 attempts within 10 minutes (starting in 35 seconds over a 12-hour limit), while Sonnet 5.6 fixed 34% more design bugs",
+      "previous": "Opus 5.5 failed the 10-minute virtual computer task and took two minutes to start on a 12-hour limit",
+      "quote": "When we increased the time limit to 12 hours, both models succeeded, but Opus 5.6’s virtual computer started up in 35 seconds, compared with two minutes in the case of Opus 5.5."
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "1M tokens",
+      "previous": "1M tokens",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "128K tokens",
+      "previous": "128K tokens",
+      "quote": ""
+     },
+     "pricing": {
+      "basis": "official specs",
+      "new": "$4 input / $20 output per 1M tokens",
+      "previous": "$2 input / $10 output per 1M tokens",
+      "quote": ""
+     },
+     "reasoning": {
+      "basis": "official specs + company statement",
+      "new": "Adaptive (always on) — Always on, default effort is medium on Sonnet 5.6; thinking summaries arrive after reasoning ends",
+      "previous": "Adaptive",
+      "quote": "On Claude Sonnet 5.6, thinking is always on and the default effort is medium . If you rely on Claude Sonnet 5.5’s high default, test several levels and set one explicitly."
+     },
+     "speed": {
+      "basis": "official specs + company statement",
+      "new": "Moderate (official latency label) — Fast mode available on Claude Models on Google Cloud via speed: \"fast\"",
+      "previous": "Fast (official latency label)",
+      "quote": "On Claude Models on Google Cloud (Anthropic managed) , we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing , set speed: \"fast\" ."
+     },
+     "tools": {
+      "basis": "company statement",
+      "new": "Computer use skills allow pointing, clicking, and adjusting pieces to solve a jigsaw puzzle in 13–17 minutes",
+      "previous": "Opus 5.5 did not finish any jigsaw puzzle runs",
+      "quote": "Opus 5.6 finished in all five runs in 13–17 minutes; Opus 5.5 did not finish any."
+     }
+    },
+    "explain": {
+     "care": "Developers need to audit client code for breaking API changes regarding thinking parameters, conversation mutation, and UI indicators before migrating.",
+     "different": "Thinking cannot be disabled on Sonnet 5.6, thinking summaries arrive strictly after reasoning ends, and pricing remains the same per token ($4/$20 for Opus, $2/$10 for Sonnet).",
+     "does": "They execute complex agentic coding, computer use via mouse and keyboard, spatial design tasks, and automated auditing with always-on adaptive reasoning.",
+     "introduced": "Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6 across the Claude API, Claude.ai, and major cloud providers.",
+     "problem": "They address performance ceilings in complex physical/spatial designs, missed context in high-volume repetitive tasks, and long startup latencies in complex coding environments.",
+     "who": "Software engineers, security analysts, CAD/3D designers, and general users on Claude.ai's Free plan."
+    },
+    "flagship": true,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 1000000,
+     "description": "The best combination of speed and intelligence",
+     "input_price": 2.0,
+     "knowledge_cutoff": "Jun 2026",
+     "latency": "Fast",
+     "max_output_tokens": 128000,
+     "output_price": 10.0,
+     "reasoning": "Adaptive",
+     "retirement": "Not sooner than September 28, 2027"
+    },
+    "priority": "P0",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Anthropic news (announcement), Claude Platform release notes (changelog), Claude models overview (listed), Claude model deprecations (listed)",
+     "previously only an unconfirmed signal; now confirmed by Claude Platform release notes"
+    ],
+    "regressed": [
+     "Input price rises from $2 to $4 per 1M tokens (+100%)",
+     "Output price rises from $10 to $20 per 1M tokens (+100%)"
+    ],
+    "specs": {
+     "claude-opus-5-5": {
+      "name": "Claude Opus 5.5",
+      "specs": {
+       "context_tokens": 1000000,
+       "description": "For long-running agentic coding and knowledge work",
+       "input_price": 4.0,
+       "knowledge_cutoff": "Jun 2026",
+       "latency": "Moderate",
+       "max_output_tokens": 128000,
+       "output_price": 20.0,
+       "reasoning": "Adaptive (always on)",
+       "retirement": "Not sooner than September 22, 2027"
+      },
+      "status": "active"
+     },
+     "claude-opus-5-6": {
+      "name": "Claude Opus 5.6",
+      "specs": {
+       "context_tokens": 1000000,
+       "description": "For long-running agentic coding and knowledge work",
+       "input_price": 4.0,
+       "knowledge_cutoff": "Oct 2026",
+       "latency": "Moderate",
+       "max_output_tokens": 128000,
+       "output_price": 20.0,
+       "reasoning": "Adaptive (always on)",
+       "retirement": "Not sooner than December 21, 2027"
+      },
+      "status": "active"
+     },
+     "claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5.6",
+      "specs": {
+       "context_tokens": 1000000,
+       "description": "The best combination of speed and intelligence",
+       "input_price": 2.0,
+       "knowledge_cutoff": "Oct 2026",
+       "latency": "Fast",
+       "max_output_tokens": 128000,
+       "output_price": 10.0,
+       "reasoning": "Adaptive (always on)",
+       "retirement": "Not sooner than December 21, 2027"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [
+     "Context window unchanged (1M tokens)",
+     "Output limit unchanged (128K tokens)",
+     "Latency label changes from Fast to Moderate"
+    ],
+    "whats_new": [
+     "Claude Opus 5.6 improves in vision and spatial awareness for simulations, visualizations, 3D modeling, and generating images and videos via software.",
+     "Claude Sonnet 5.6 features always-on thinking with a medium default effort and acts as the new default model on the Free plan on claude.ai.",
+     "Thinking summaries arrive strictly after reasoning ends on both models, affecting how developers show real-time progress.",
+     "Claude Opus 5.6 requires 30-day data retention unless an organization is qualified for zero data retention."
+    ]
    },
    "duplicates": 0,
    "events": [
@@ -2441,28 +2658,133 @@
      "at": "2026-11-25T17:25:03+00:00",
      "note": "only third-party sources so far: TestingCatalog (early signal)",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-22T01:37:27+00:00",
+     "note": "UNCONFIRMED → OFFICIAL_CONFIRMED",
+     "type": "confirmed"
     }
    ],
    "fingerprints": [
-    "https://testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6"
+    "37f1bc252455b54b",
+    "6b80a526fe5685c0",
+    "6ce088c2323a90d3",
+    "76d1cf9bb9364189",
+    "86c06fdeee5333f6",
+    "a83ab4367ca2eae0",
+    "b1519a2e7ebe5081",
+    "cd079f7d5207cc82",
+    "fffd453fb2d7c23e",
+    "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://platform.claude.com/docs/about-claude/model-deprecations.md#claude-opus-5-6",
+    "https://platform.claude.com/docs/about-claude/model-deprecations.md#claude-sonnet-5-6",
+    "https://platform.claude.com/docs/models/overview.md#claude-opus-5-5",
+    "https://platform.claude.com/docs/models/overview.md#claude-opus-5-6",
+    "https://platform.claude.com/docs/models/overview.md#claude-sonnet-5-6",
+    "https://platform.claude.com/docs/release-notes/overview#claude-opus-5-6",
+    "https://platform.claude.com/docs/release-notes/overview#claude-sonnet-5-6",
+    "https://platform.claude.com/docs/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-anthropic-managed",
+    "https://platform.claude.com/docs/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-google-managed"
    ],
    "first_detected": "2026-11-25T17:25:03+00:00",
    "id": "anthropic:claude-opus-5-6",
-   "last_updated": "2026-11-25T17:25:03+00:00",
+   "last_updated": "2026-12-22T01:37:57+00:00",
    "model_ids": [
-    "Claude Opus 5.6"
+    "claude-opus-5-6",
+    "claude-sonnet-5-6",
+    "claude-opus-5-5"
    ],
-   "model_name": "Claude Opus 5.6",
+   "model_name": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5",
    "official_sources": [
     {
-     "source": "TestingCatalog (early signal)",
-     "url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/"
+     "kind": "announcement",
+     "source": "Anthropic news",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "kind": "changelog",
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6"
+    },
+    {
+     "kind": "changelog",
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6"
+    },
+    {
+     "kind": "changelog",
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6"
+    },
+    {
+     "kind": "changelog",
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-anthropic-managed"
+    },
+    {
+     "kind": "changelog",
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-google-managed"
+    },
+    {
+     "kind": "listed",
+     "source": "Claude models overview",
+     "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+    },
+    {
+     "kind": "listed",
+     "source": "Claude model deprecations",
+     "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+    },
+    {
+     "kind": "announcement",
+     "source": "Anthropic news",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "kind": "changelog",
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6"
+    },
+    {
+     "kind": "changelog",
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6"
+    },
+    {
+     "kind": "changelog",
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6"
+    },
+    {
+     "kind": "listed",
+     "source": "Claude models overview",
+     "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
+    },
+    {
+     "kind": "listed",
+     "source": "Claude model deprecations",
+     "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+    },
+    {
+     "kind": "changelog",
+     "source": "Claude Platform release notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6"
+    },
+    {
+     "kind": "spec_change",
+     "source": "Claude models overview",
+     "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview"
     }
    ],
-   "previous_model": null,
-   "priority": "P2",
-   "source_url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/",
-   "verification": "UNCONFIRMED"
+   "previous_model": {
+    "id": "claude-sonnet-5-5",
+    "method": "named by the company in the announcement",
+    "name": "Claude Sonnet 5.5"
+   },
+   "priority": "P0",
+   "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "verification": "OFFICIAL_CONFIRMED"
   },
   "google:gemini-3-1-flash-live@MODEL_AVAILABILITY:2026-12": {
    "announcement_date": null,
@@ -7163,6 +7485,148 @@
    "source_url": "https://openrouter.ai/openai/gpt-6.2-astra-pro",
    "verification": "UNCONFIRMED"
   },
+  "openai:gpt-6-2-cyber": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "openai",
+   "comparison_summary": "Input price rises from $20 to $40 per 1M tokens (+100%)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1739,
+     1740
+    ],
+    "notification": "openai:gpt-6-2-cyber|release|f2d00f3134",
+    "receipt": {
+     "at": "2026-12-22T01:38:00+00:00",
+     "message_id": 1741,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-22T01:37:59+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-lite-latest",
+    "api_access": "Yes: listed in OpenAI model catalog as `gpt-6.2-cyber`",
+    "benchmarks": [],
+    "claims": [],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "1.05M tokens",
+      "previous": "1.05M tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": "in: text · out: text",
+      "previous": "in: text, image · out: text",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": "128K tokens",
+      "previous": "128K tokens",
+      "quote": ""
+     },
+     "pricing": {
+      "basis": "official specs",
+      "new": "$40 input / $200 output per 1M tokens",
+      "previous": "$20 input / $100 output per 1M tokens",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "It provides a dedicated model update for security-focused code and binary investigations.",
+     "does": "Investigate vulnerabilities in code and binaries, then verify fixes.",
+     "introduced": "GPT-6.2 Cyber"
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 1050000,
+     "description": "Investigate a vulnerability, reproduce it in an authorized test environment, or verify a fix.",
+     "input_modalities": "text, image",
+     "input_price": 20.0,
+     "max_output_tokens": 128000,
+     "output_modalities": "text",
+     "output_price": 100.0
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: OpenAI model catalog (listed)"
+    ],
+    "regressed": [
+     "Input price rises from $20 to $40 per 1M tokens (+100%)",
+     "Output price rises from $100 to $200 per 1M tokens (+100%)",
+     "Input types no longer listed: image"
+    ],
+    "specs": {
+     "gpt-6.2-cyber": {
+      "name": "GPT-6.2 Cyber",
+      "specs": {
+       "context_tokens": 1050000,
+       "description": "Investigate vulnerabilities in code and binaries, then verify fixes.",
+       "input_modalities": "text",
+       "input_price": 40.0,
+       "max_output_tokens": 128000,
+       "output_modalities": "text",
+       "output_price": 200.0
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [
+     "Context window unchanged (1.05M tokens)",
+     "Output limit unchanged (128K tokens)"
+    ],
+    "whats_new": [
+     "Investigate vulnerabilities in code and binaries, then verify fixes."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-22T01:37:56+00:00",
+     "note": "not seen in any official catalog before; introduced by: OpenAI model catalog (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://developers.openai.com/api/docs/models/all.md#gpt-6.2-cyber"
+   ],
+   "first_detected": "2026-12-22T01:37:56+00:00",
+   "id": "openai:gpt-6-2-cyber",
+   "last_updated": "2026-12-22T01:37:59+00:00",
+   "model_ids": [
+    "gpt-6.2-cyber"
+   ],
+   "model_name": "GPT-6.2 Cyber",
+   "official_sources": [
+    {
+     "kind": "listed",
+     "source": "OpenAI model catalog",
+     "url": "https://developers.openai.com/api/docs/models/all.md"
+    }
+   ],
+   "previous_model": {
+    "id": "gpt-6-cyber",
+    "method": "model lineage: same family and tier, previous version in the official catalog",
+    "name": "GPT-6 Cyber"
+   },
+   "priority": "P1",
+   "source_url": "https://developers.openai.com/api/docs/models/all.md",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
   "openai:gpt-6-2-sol": {
    "announcement_date": "2026-11-17",
    "availability_date": "2026-11-17",
@@ -7438,7 +7902,7 @@
     ],
     "text": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
    },
-   "duplicates": 1,
+   "duplicates": 2,
    "events": [
     {
      "at": "2026-12-03T19:42:52+00:00",
@@ -7449,6 +7913,11 @@
      "at": "2026-12-11T07:41:39+00:00",
      "note": "OpenAI news",
      "type": "duplicate"
+    },
+    {
+     "at": "2026-12-22T01:37:56+00:00",
+     "note": "OpenAI news",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -7457,7 +7926,7 @@
    ],
    "first_detected": "2026-12-03T19:42:52+00:00",
    "id": "openai:gpt-6-2@MAJOR_MODEL_UPGRADE:gpt-6-2",
-   "last_updated": "2026-12-11T07:41:39+00:00",
+   "last_updated": "2026-12-22T01:37:56+00:00",
    "model_ids": [
     "GPT-6.2"
    ],
@@ -7474,25 +7943,113 @@
    "verification": "OFFICIAL_UPDATE"
   },
   "openai:gpt-6-3": {
-   "announcement_date": null,
+   "announcement_date": "2026-12-21",
    "availability_date": null,
-   "availability_status": null,
-   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "availability_status": "Not stated in the official sources",
+   "classification": "NEW_MODEL_RELEASE",
    "company": "openai",
-   "comparison_summary": "OpenAI routes some Codex users to GPT 6.3 Astra",
+   "comparison_summary": "compared with GPT-5.5",
    "delivery": {
-    "attempts": 0,
+    "attempts": 1,
     "last_error": null,
-    "message_ids": [],
-    "notification": null,
-    "sent_at": null,
-    "status": "NOT_SENT"
+    "message_ids": [
+     1738
+    ],
+    "notification": "openai:gpt-6-3|review|11a913bd37",
+    "sent_at": "2026-12-22T01:37:58+00:00",
+    "status": "SENT"
    },
    "details": {
-    "reasons": [
-     "only third-party sources so far: TestingCatalog (early signal)"
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Not stated in the official sources",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.",
+      "source": 1,
+      "text": "Investors can reach a verifiable answer in fewer steps."
+     },
+     {
+      "quote": "Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.",
+      "source": 1,
+      "text": "Hebbia can pass more source material and ask complex questions while maintaining output quality."
+     }
     ],
-    "text": "Testers say OpenAI is routing some Codex users on GPT-6.2 Astra to an unannounced model, potentially GPT-6.3 Astra that looks faster and leaner."
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "1.05M tokens",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "in: text, image · out: text",
+      "quote": ""
+     },
+     "output": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "128K tokens",
+      "quote": ""
+     },
+     "pricing": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "$5 input / $30 output per 1M tokens",
+      "quote": ""
+     },
+     "reasoning": {
+      "basis": "company statement",
+      "new": "took about five steps to complete certain financial analyses",
+      "previous": "typically took nine steps to complete certain financial analyses",
+      "quote": "In Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five."
+     }
+    },
+    "explain": {
+     "care": "Developers building agent workflows benefit from models that resolve complex multi-step document reasoning with fewer intermediate calls.",
+     "different": "It arrives at verifiable answers in about five steps rather than nine and sustains answer quality with larger amounts of source context.",
+     "does": "Analyzes complex documents, extracts definitions across separate files, and recalculates quantitative figures under amended terms.",
+     "introduced": "GPT-6.3 Astra, referenced in an OpenAI customer story with financial AI platform Hebbia.",
+     "problem": "Financial deal teams spend excessive time piecing together numbers across multiple agreements and compliance packages.",
+     "who": "Bankers, investors, consultants, lawyers, and deal teams analyzing M&A transactions and loan agreements."
+    },
+    "flagship": true,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 1050000,
+     "description": "A new class of intelligence for coding and professional work.",
+     "input_modalities": "text, image",
+     "input_price": 5.0,
+     "knowledge_cutoff": "Dec 01, 2025",
+     "max_output_tokens": 128000,
+     "output_modalities": "text",
+     "output_price": 30.0
+    },
+    "priority": "P1",
+    "reasons": [
+     "an official source mentions a model the agent has not seen before, without introducing it"
+    ],
+    "regressed": [],
+    "specs": {
+     "GPT-6.3": {
+      "name": null,
+      "specs": {},
+      "status": null
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "GPT-6.3 Astra completes financial analyses in roughly five steps compared to nine steps for earlier models.",
+     "It can apply definitions extracted from one document directly to figures found in another document."
+    ]
    },
    "duplicates": 0,
    "events": [
@@ -7510,31 +8067,39 @@
      "at": "2026-12-12T01:46:09+00:00",
      "note": "TestingCatalog (early signal); TestingCatalog (early signal)",
      "type": "signal"
+    },
+    {
+     "at": "2026-12-22T01:37:54+00:00",
+     "note": "UNCONFIRMED → REQUIRES_MANUAL_REVIEW",
+     "type": "confirmed"
     }
    ],
    "fingerprints": [
-    "https://testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt",
-    "https://testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode",
-    "https://testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option",
-    "https://testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra"
+    "bbdd9ddcfd4c6855",
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
    ],
    "first_detected": "2026-12-07T01:21:01+00:00",
    "id": "openai:gpt-6-3",
-   "last_updated": "2026-12-12T01:46:09+00:00",
+   "last_updated": "2026-12-22T01:37:58+00:00",
    "model_ids": [
     "GPT-6.3"
    ],
-   "model_name": "GPT-6.3",
+   "model_name": "GPT-6.3 Astra",
    "official_sources": [
     {
-     "source": "TestingCatalog (early signal)",
-     "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/"
+     "kind": "announcement",
+     "source": "OpenAI news",
+     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     }
    ],
-   "previous_model": null,
-   "priority": "P2",
-   "source_url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/",
-   "verification": "UNCONFIRMED"
+   "previous_model": {
+    "id": "gpt-5.5",
+    "method": "model lineage: same family and tier, previous version in the official catalog",
+    "name": "GPT-5.5"
+   },
+   "priority": "P1",
+   "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "openai:gpt-6-3-astra": {
    "announcement_date": "2026-12-11",
@@ -8248,8 +8813,9 @@
   "anthropic:claude-mythos-5": "anthropic:claude-mythos-5",
   "anthropic:claude-mythos-5-1": "anthropic:claude-mythos-5-1",
   "anthropic:claude-mythos-5-2": "anthropic:claude-mythos-5-2",
-  "anthropic:claude-opus-5-5": "anthropic:claude-opus-5-5",
+  "anthropic:claude-opus-5-5": "anthropic:claude-opus-5-6",
   "anthropic:claude-opus-5-6": "anthropic:claude-opus-5-6",
+  "anthropic:claude-sonnet-5-6": "anthropic:claude-opus-5-6",
   "google:gemini-3-6": "google:gemini-3-6",
   "google:gemini-4": "google:gemini-4",
   "google:gemini-4-carbon": "google:gemini-4-carbon",
@@ -8279,6 +8845,7 @@
   "openai:gpt-6-2-astra": "openai:gpt-6-2+gpt-6-2-astra",
   "openai:gpt-6-2-astra-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
   "openai:gpt-6-2-astra-pro": "openai:gpt-6-2-astra-pro",
+  "openai:gpt-6-2-cyber": "openai:gpt-6-2-cyber",
   "openai:gpt-6-2-sol": "openai:gpt-6-2-sol",
   "openai:gpt-6-2-sol-healthcare": "openai:gpt-6-1-sol-healthcare+gpt-6-2-astra-healthcare+gpt-6-2-sol-healthcare+gpt-6-astra-healthcare",
   "openai:gpt-6-2-sol-pro": "openai:gpt-6-2-sol-pro",
@@ -8467,6 +9034,51 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_UPDATE"
+  },
+  "anthropic:claude-opus-5-6|release|2bf6fb3cc9": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-22T01:37:27+00:00",
+   "id": "anthropic:claude-opus-5-6|release|2bf6fb3cc9",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-22T01:37:57+00:00 SENT: Telegram confirmed message id(s) [1734, 1735, 1736]",
+    "2026-12-22T01:37:58+00:00 delivery receipt SENT (message id 1737)"
+   ],
+   "model_name": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🔴 P0 Critical · flagship</i>\n\n<b>COMPANY:</b>\nAnthropic (Claude)\n\n<b>NEW MODEL:</b>\nClaude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5\n<code>claude-opus-5-6</code>, <code>claude-sonnet-5-6</code>, <code>claude-opus-5-5</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 21 December 2026\n• Availability date: 21 December 2026\n• Model category: New model release\n• Availability status: generally available\n• API access: Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry\n\n<b>WHAT'S NEW:</b>\n• Claude Opus 5.6 improves in vision and spatial awareness for simulations, visualizations, 3D modeling, and generating images and videos via software.\n• Claude Sonnet 5.6 features always-on thinking with a medium default effort and acts as the new default model on the Free plan on claude.ai.\n• Thinking summaries arrive strictly after reasoning ends on both models, affecting how developers show real-time progress.\n• Claude Opus 5.6 requires 30-day data retention unless an organization is qualified for zero data retention.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6 across the Claude API, Claude.ai, and major cloud providers.\n<b>What it actually does:</b> They execute complex agentic coding, computer use via mouse and keyboard, spatial design tasks, and automated auditing with always-on adaptive reasoning.\n<b>What problem it solves:</b> They address performance ceilings in complex physical/spatial designs, missed context in high-volume repetitive tasks, and long startup latencies in complex coding environments.\n<b>How it differs from before:</b> Thinking cannot be disabled on Sonnet 5.6, thinking summaries arrive strictly after reasoning ends, and pricing remains the same per token ($4/$20 for Opus, $2/$10 for Sonnet).\n<b>Who benefits:</b> Software engineers, security analysts, CAD/3D designers, and general users on Claude.ai&#x27;s Free plan.\n<b>Why creators and developers should care:</b> Developers need to audit client code for breaking API changes regarding thinking parameters, conversation mutation, and UI indicators before migrating.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Claude Sonnet 5.5 (<code>claude-sonnet-5-5</code>)\nNew model: Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5 (<code>claude-opus-5-6</code>)\n<i>How the previous model was chosen: named by the company in the announcement — \"5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the s\"</i>\n\n<b>🧠 Reasoning</b> <i>(official specs + company statement)</i>\n• Previous: Adaptive\n• New: Adaptive (always on) — Always on, default effort is medium on Sonnet 5.6; thinking summaries arrive after reasoning ends\n\n<b>💻 Coding</b> <i>(company statement)</i>\n• Previous: Opus 5.5 failed the 10-minute virtual computer task and took two minutes to start on a 12-hour limit\n• New: Opus 5.6 built a working virtual computer in 3 out of 5 attempts within 10 minutes (starting in 35 seconds over a 12-hour limit), while Sonnet 5.6 fixed 34% more design bugs\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 1M tokens\n• New: 1M tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: 128K tokens\n• New: 128K tokens\n\n<b>🛠 Tool use &amp; agents</b> <i>(company statement)</i>\n• Previous: Opus 5.5 did not finish any jigsaw puzzle runs\n• New: Computer use skills allow pointing, clicking, and adjusting pieces to solve a jigsaw puzzle in 13–17 minutes\n<i>(1/3)</i>",
+    "<b>⚡ Speed &amp; latency</b> <i>(official specs + company statement)</i>\n• Previous: Fast (official latency label)\n• New: Moderate (official latency label) — Fast mode available on Claude Models on Google Cloud via speed: &quot;fast&quot;\n\n<b>💰 API pricing</b> <i>(official specs)</i>\n• Previous: $2 input / $10 output per 1M tokens\n• New: $4 input / $20 output per 1M tokens\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n<i>Company-reported (from the official announcement):</i>\n• Audit of 540 pages of company documents (planted errors found): 94% vs 65% before\n• Investment bank mock slide deck edits: 1,048 correct edits out of 1,048 vs Missed 44 edits before\n• Drafting reports from data: 90.6% vs 86.9% before\n• Finding vulnerabilities with source code access: 75.4% vs 46% before\n• Checking construction drawings for errors (known issues found): 36% vs 19% before\n• Internal Q&amp;A benchmark: 217 of 220 tasks vs 192 for Opus 5.5 before\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is more conscientious, reading sources deeply and checking its work.\n• Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5.\n• For customers in the Cyber Verification Program, Opus 5.6 was on par with or stronger than Claude Mythos 5.2 at finding vulnerabilities.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Input price rises from $2 to $4 per 1M tokens (+100%) <i>(official specs, worse)</i>\n• Output price rises from $10 to $20 per 1M tokens (+100%) <i>(official specs, worse)</i>\n• Audit of 540 pages of company documents (planted errors found): 94% vs 65% <i>(company-reported)</i>\n• Investment bank mock slide deck edits: 1,048 correct edits out of 1,048 vs Missed 44 edits <i>(company-reported)</i>\n• Drafting reports from data: 90.6% vs 86.9% <i>(company-reported)</i>\n• Finding vulnerabilities with source code access: 75.4% vs 46% <i>(company-reported)</i>\n• Checking construction drawings for errors (known issues found): 36% vs 19% <i>(company-reported)</i>\n• Internal Q&amp;A benchmark: 217 of 220 tasks vs 192 for Opus 5.5 <i>(company-reported)</i>\n• Opus 5.6 significantly advances spatial and visual reasoning, demonstrated by completing computer use jigsaw puzzles and producing complex CAD and 3D scenes that Opus 5.5 failed. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• Sonnet 5.6 improves accuracy on repetitive and detail-oriented evaluation tasks like slide deck edits and document error auditing. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• Both models alter the developer workflow: thinking is mandatory and default effort is adjusted, while streaming thinking summaries are delayed until the reasoning block completes. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Math &amp; problem-solving, Multimodal\n• Independent benchmark results\n• Unchanged: Context window unchanged (1M tokens); Output limit unchanged (128K tokens); Latency label changes from Fast to Moderate\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">Anthropic news</a>\n• Official documentation: <a href=\"https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6\">Claude Platform release notes</a>\n• Model information / API page: <a href=\"https://platform.claude.com/docs/en/models/opus-5-6/overview\">Claude models overview</a>\n<i>(2/3)</i>",
+    "<b>WHY THIS MATTERS:</b>\nAnthropic has upgraded its flagship models at identical token pricing, bringing frontier-level Sonnet 5.6 capabilities to free users while expanding spatial engineering and UI agent workflows. However, developers must update their API integrations because thinking cannot be disabled and dynamic prompt editing in active sessions can now break.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5</i>\n<blockquote expandable><b>A. NEWS: Anthropic Drops Claude Opus 5.6 and Sonnet 5.6: Everything You Need to Know</b>\n<i>Angle:</i> A rundown of the simultaneous release of Opus 5.6 and Sonnet 5.6, their new capabilities, pricing parity, and rollout to Claude.ai Free tiers.\n<i>Why it's interesting:</i> It is a major frontier release affecting both API builders and everyday Claude users.\n<i>Research or testing needed:</i> Confirm API availability across Bedrock, Google Cloud, and Microsoft Foundry, and examine the new usage limit increases.\n\n<b>B. EDUCATION: Why Code Written for Claude 5.5 Will Break on 5.6 (Migration Guide)</b>\n<i>Angle:</i> A deep dive into mandatory thinking, the shift in thinking summary streaming timing, and restrictions on modifying system prompts mid-thread.\n<i>Why it's interesting:</i> Developers maintaining production Claude agents risk outages if they attempt a direct drop-in replacement without addressing architectural changes.\n<i>Research or testing needed:</i> Review the official migration checklist to demonstrate breaking tool/prompt edits and measure timing differences for thinking summaries.\n\n<b>C. ANALYSIS: Claude Opus 5.6 Computer Use &amp; Spatial Awareness: Tested on Real Workloads</b>\n<i>Angle:</i> An evaluation of the claims around UI automation, Blender 3D scene generation, and circuit board design compared to Opus 5.5.\n<i>Why it's interesting:</i> Anthropic highlighted spatial awareness and GUI automation rather than raw text math/coding as the primary leap forward.\n<i>Research or testing needed:</i> Replicate spatial tasks like UI layout bug fixes and evaluate error rates and token consumption differences between Medium and Low effort modes.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Anthropic news (announcement), Claude Platform release notes (changelog), Claude models overview (listed), Claude model deprecations (listed); previously only an unconfirmed signal; now confirmed by Claude Platform release notes</i>\n<i>AI reading by gemini/gemini-flash-latest; 1 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(3/3)</i>"
+   ],
+   "priority": "P0",
+   "receipt": {
+    "at": "2026-12-22T01:37:58+00:00",
+    "message_id": 1737,
+    "status": "SENT"
+   },
+   "release_id": "anthropic:claude-opus-5-6",
+   "sent_at": "2026-12-22T01:37:57+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-22T01:37:57+00:00",
+     "message_id": 1734,
+     "telegram_date": 1797903476
+    },
+    "1": {
+     "at": "2026-12-22T01:37:57+00:00",
+     "message_id": 1735,
+     "telegram_date": 1797903477
+    },
+    "2": {
+     "at": "2026-12-22T01:37:57+00:00",
+     "message_id": 1736,
+     "telegram_date": 1797903477
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
   },
   "google:gemini-3-1-flash-live@MODEL_AVAILABILITY:2026-12|update|e1b54b4289": {
    "attempts": 1,
@@ -9701,6 +10313,45 @@
    "status": "SENT",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
+  "openai:gpt-6-2-cyber|release|f2d00f3134": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-22T01:37:56+00:00",
+   "id": "openai:gpt-6-2-cyber|release|f2d00f3134",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-22T01:37:59+00:00 SENT: Telegram confirmed message id(s) [1739, 1740]",
+    "2026-12-22T01:38:00+00:00 delivery receipt SENT (message id 1741)"
+   ],
+   "model_name": "GPT-6.2 Cyber",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nOpenAI (GPT)\n\n<b>NEW MODEL:</b>\nGPT-6.2 Cyber\n<code>gpt-6.2-cyber</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: Not stated in the official sources\n• Availability date: Not stated in the official sources\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Yes: listed in OpenAI model catalog as <code>gpt-6.2-cyber</code>\n\n<b>WHAT'S NEW:</b>\n• Investigate vulnerabilities in code and binaries, then verify fixes.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> GPT-6.2 Cyber\n<b>What it actually does:</b> Investigate vulnerabilities in code and binaries, then verify fixes.\n<b>Why creators and developers should care:</b> It provides a dedicated model update for security-focused code and binary investigations.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: GPT-6 Cyber (<code>gpt-6-cyber</code>)\nNew model: GPT-6.2 Cyber (<code>gpt-6.2-cyber</code>)\n<i>How the previous model was chosen: model lineage: same family and tier, previous version in the official catalog</i>\n\n<b>🖼 Multimodal</b> <i>(official specs)</i>\n• Previous: in: text, image · out: text\n• New: in: text · out: text\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 1.05M tokens\n• New: 1.05M tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: 128K tokens\n• New: 128K tokens\n\n<b>💰 API pricing</b> <i>(official specs)</i>\n• Previous: $20 input / $100 output per 1M tokens\n• New: $40 input / $200 output per 1M tokens\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Input price rises from $20 to $40 per 1M tokens (+100%) <i>(official specs, worse)</i>\n• Output price rises from $100 to $200 per 1M tokens (+100%) <i>(official specs, worse)</i>\n• Input types no longer listed: image <i>(official specs, worse)</i>\n• GPT-6.2 Cyber was listed in the OpenAI model catalog. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Tool use &amp; agents, Speed &amp; latency\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• The availability date\n• Unchanged: Context window unchanged (1.05M tokens); Output limit unchanged (128K tokens)\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: no release note yet\n• Model information / API page: <a href=\"https://developers.openai.com/api/docs/models/all.md\">OpenAI model catalog</a>\n\n<b>WHY THIS MATTERS:</b>\nIt introduces a new specialized model version for investigating vulnerabilities in both code and binaries and verifying fixes. Developers working on cybersecurity workflows should note its capabilities and updated pricing.\n<i>(1/2)</i>",
+    "<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: GPT-6.2 Cyber</i>\n<blockquote expandable><b>A. NEWS: OpenAI Announces GPT-6.2 Cyber</b>\n<i>Angle:</i> Covering the new model catalog listing for GPT-6.2 Cyber and its updated capabilities.\n<i>Why it's interesting:</i> Security-focused models are critical for developer workflows.\n<i>Research or testing needed:</i> Verify API availability and exact pricing changes.\n\n<b>B. EDUCATION: How to Use GPT-6.2 Cyber for Vulnerability Verification</b>\n<i>Angle:</i> A walkthrough of investigating code and binary vulnerabilities using the new model.\n<i>Why it's interesting:</i> Helps developers understand practical application.\n<i>Research or testing needed:</i> Test binary investigation prompts.\n\n<b>C. ANALYSIS: GPT-6.2 Cyber vs. GPT-6 Cyber</b>\n<i>Angle:</i> Analyzing what changed between the versions.\n<i>Why it's interesting:</i> Code and binary capabilities have expanded.\n<i>Research or testing needed:</i> Check performance on real-world binaries.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: OpenAI model catalog (listed)</i>\n<i>AI reading by gemini/gemini-flash-lite-latest; 2 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-22T01:38:00+00:00",
+    "message_id": 1741,
+    "status": "SENT"
+   },
+   "release_id": "openai:gpt-6-2-cyber",
+   "sent_at": "2026-12-22T01:37:59+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-22T01:37:59+00:00",
+     "message_id": 1739,
+     "telegram_date": 1797903479
+    },
+    "1": {
+     "at": "2026-12-22T01:37:59+00:00",
+     "message_id": 1740,
+     "telegram_date": 1797903479
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
   "openai:gpt-6-2@MAJOR_MODEL_UPGRADE:gpt-6-2|update|e1ea281c24": {
    "attempts": 1,
    "category": "MAJOR_MODEL_UPGRADE",
@@ -9772,6 +10423,36 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
+  },
+  "openai:gpt-6-3|review|11a913bd37": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-22T01:37:54+00:00",
+   "id": "openai:gpt-6-3|review|11a913bd37",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-22T01:37:58+00:00 SENT: Telegram confirmed message id(s) [1738]"
+   ],
+   "model_name": "GPT-6.3 Astra",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: GPT-6.3 Astra</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 21 Dec 2026</i>\n🏢 OpenAI\n<b>What happened:</b> An official OpenAI source points to GPT-6.3 Astra (GPT-6.3), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra\">OpenAI news</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "openai:gpt-6-3",
+   "sent_at": "2026-12-22T01:37:58+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-22T01:37:58+00:00",
+     "message_id": 1738,
+     "telegram_date": 1797903478
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "openai:gpt-6|review|3b3e4fe176": {
    "attempts": 1,
@@ -12946,6 +13627,27 @@
     "status": "active",
     "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview"
    },
+   "claude-opus-5-6": {
+    "first_seen": "2026-12-22T01:37:10+00:00",
+    "name": "Claude Opus 5.6",
+    "sources": [
+     "Claude models overview",
+     "Claude model deprecations"
+    ],
+    "specs": {
+     "context_tokens": 1000000,
+     "description": "For long-running agentic coding and knowledge work",
+     "input_price": 4.0,
+     "knowledge_cutoff": "Oct 2026",
+     "latency": "Moderate",
+     "max_output_tokens": 128000,
+     "output_price": 20.0,
+     "reasoning": "Adaptive (always on)",
+     "retirement": "Not sooner than December 21, 2027"
+    },
+    "status": "active",
+    "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+   },
    "claude-sonnet-4-20250514": {
     "first_seen": "2026-11-16T22:18:58+00:00",
     "name": "claude-sonnet-4-20250514",
@@ -13037,6 +13739,27 @@
     },
     "status": "active",
     "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview"
+   },
+   "claude-sonnet-5-6": {
+    "first_seen": "2026-12-22T01:37:10+00:00",
+    "name": "Claude Sonnet 5.6",
+    "sources": [
+     "Claude models overview",
+     "Claude model deprecations"
+    ],
+    "specs": {
+     "context_tokens": 1000000,
+     "description": "The best combination of speed and intelligence",
+     "input_price": 2.0,
+     "knowledge_cutoff": "Oct 2026",
+     "latency": "Fast",
+     "max_output_tokens": 128000,
+     "output_price": 10.0,
+     "reasoning": "Adaptive (always on)",
+     "retirement": "Not sooner than December 21, 2027"
+    },
+    "status": "active",
+    "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
    }
   },
   "google": {
@@ -15253,6 +15976,24 @@
     "specs_checked": "2026-11-18T04:33:03+00:00",
     "status": "active"
    },
+   "gpt-6.2-cyber": {
+    "first_seen": "2026-12-22T01:37:10+00:00",
+    "name": "GPT-6.2 Cyber",
+    "sources": [
+     "OpenAI model catalog"
+    ],
+    "specs": {
+     "context_tokens": 1050000,
+     "description": "Investigate vulnerabilities in code and binaries, then verify fixes.",
+     "input_modalities": "text",
+     "input_price": 40.0,
+     "max_output_tokens": 128000,
+     "output_modalities": "text",
+     "output_price": 200.0
+    },
+    "specs_checked": "2026-12-22T01:37:56+00:00",
+    "status": "active"
+   },
    "gpt-6.2-sol": {
     "first_seen": "2026-11-17T22:59:05+00:00",
     "name": "GPT-6.2 Sol",
@@ -17081,6 +17822,8 @@
   "Anthropic news": {
    "initialized": true,
    "seen": [
+    "c6555e1eb690ce05",
+    "6914846bf267ec1d",
     "79112f0aae1ef027",
     "73eb8153f1d15409",
     "197820b195d517af",
@@ -17121,6 +17864,22 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "01e5df9a18b19820",
+    "3b9ba31ae80464d7",
+    "3aa8046b784858b8",
+    "a40de5c43068e8ed",
+    "befe9a8f0a848057",
+    "352086e42b250ddb",
+    "df25940b479fe103",
+    "100cff9c122c9174",
+    "989d423f52ec9b7a",
+    "f691a93f55d70667",
+    "a3ea7ea88cf034a4",
+    "29f381c7401eb9d8",
+    "b057d2530fbb612e",
+    "10245ce70545d00c",
+    "17b49f8afaecd7d7",
+    "5b15bfab32566f11",
     "b3d06cdb1585db2c",
     "5ca5b40017344e40",
     "4371d905e38f6ee5",
@@ -17707,6 +18466,10 @@
      "h": "fbf786980a75",
      "status": "active"
     },
+    "claude-opus-5-6": {
+     "h": "a0a593054429",
+     "status": "active"
+    },
     "claude-sonnet-4-20250514": {
      "h": "2bbd0d2cfc41",
      "status": "retired"
@@ -17725,6 +18488,10 @@
     },
     "claude-sonnet-5-5": {
      "h": "ad4aeeab7c3a",
+     "status": "active"
+    },
+    "claude-sonnet-5-6": {
+     "h": "a0a593054429",
      "status": "active"
     }
    }
@@ -17785,7 +18552,11 @@
      "status": "active"
     },
     "claude-opus-5-5": {
-     "h": "353690c86ef0",
+     "h": "37a06d4ba479",
+     "status": "active"
+    },
+    "claude-opus-5-6": {
+     "h": "192df0b1002f",
      "status": "active"
     },
     "claude-sonnet-4-5": {
@@ -17801,7 +18572,11 @@
      "status": "active"
     },
     "claude-sonnet-5-5": {
-     "h": "3b7eedb9fdaf",
+     "h": "039795155981",
+     "status": "active"
+    },
+    "claude-sonnet-5-6": {
+     "h": "c92427836fe9",
      "status": "active"
     }
    }
@@ -18992,6 +19767,7 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "5b9437b99af0a968",
     "b99836ba28d913b5",
     "28bc2c9504916933",
     "3d4e94defc5ffb22",
@@ -19688,6 +20464,10 @@
      "h": "4366b4039c25",
      "status": "active"
     },
+    "gpt-6.2-cyber": {
+     "h": "a0dfeef8d0d2",
+     "status": "active"
+    },
     "gpt-6.2-sol": {
      "h": "848273931de1",
      "status": "active"
@@ -19889,6 +20669,9 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "2d7491458dce583b",
+    "6424f60db0d6b47e",
+    "3a1316018202151d",
     "d937b0384f945274",
     "dd34c3d8bfaa77ef",
     "642ffbbf60e3d838",
@@ -21387,6 +22170,9 @@
   "OpenRouter model list (early signal)": {
    "initialized": true,
    "seen": [
+    "openai/gpt-6.2-cyber",
+    "anthropic/claude-opus-5.6",
+    "anthropic/claude-sonnet-5.6",
     "google/gemini-helium",
     "google/lyria-4",
     "qwen/qwen3.8-flash-next",
@@ -21615,6 +22401,8 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "b37f0d05564d1205",
+    "19c72b8a6cb72bbd",
     "d71e5564a4b197a3",
     "12d20b61e3f82e03",
     "912c6086be36674c",
@@ -21671,6 +22459,8 @@
   "models.dev listings (early signal)": {
    "initialized": true,
    "seen": [
+    "anthropic/claude-sonnet-5-6",
+    "anthropic/claude-opus-5-6",
     "google/gemini-helium",
     "alibaba/glm-5.2-fast-preview",
     "alibaba/deepseek-v4.1-flash-1214",

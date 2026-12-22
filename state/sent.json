@@ -18,6 +18,24 @@
    "priority": "P2",
    "title": "Claude model deprecations: 2026-11-23: Claude Opus 4.5 model"
   },
+  "model:anthropic:claude-opus-5-5": {
+   "at": "2026-12-22T01:37:57+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
+  },
+  "model:anthropic:claude-opus-5-6": {
+   "at": "2026-12-22T01:37:57+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
+  },
+  "model:anthropic:claude-sonnet-5-6": {
+   "at": "2026-12-22T01:37:57+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
+  },
   "model:google:gemini-4": {
    "at": "2026-12-16T04:34:49+00:00",
    "channel": "release",
@@ -102,11 +120,17 @@
    "priority": "P1",
    "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
   },
+  "model:openai:gpt-6-2-cyber": {
+   "at": "2026-12-22T01:37:59+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6.2 Cyber"
+  },
   "model:openai:gpt-6-3": {
-   "at": "2026-12-10T14:36:17+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option"
+   "at": "2026-12-22T01:37:58+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6.3 Astra"
   },
   "model:openai:gpt-6-3-astra": {
    "at": "2026-12-12T01:46:11+00:00",
@@ -809,6 +833,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services - Amazon Web Services"
+  },
+  "title:5.5 5.6 claude opus sonnet": {
+   "at": "2026-12-22T01:37:57+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
   },
   "title:500 bot credits grok month north offers referral tesla up": {
    "at": "2026-12-20T17:23:07+00:00",
@@ -2089,9 +2119,9 @@
    "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
   },
   "title:astra gpt-6.3": {
-   "at": "2026-12-12T09:35:02+00:00",
-   "channel": "digest",
-   "priority": "P3",
+   "at": "2026-12-22T01:37:58+00:00",
+   "channel": "release",
+   "priority": "P1",
    "title": "GPT-6.3 Astra"
   },
   "title:astra gpt-6.3 hidden level openai persistent reasoning tests": {
@@ -2598,6 +2628,12 @@
    "priority": "P1",
    "title": "GPT-6 Cyber"
   },
+  "title:cyber gpt-6.2": {
+   "at": "2026-12-22T01:37:59+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6.2 Cyber"
+  },
   "title:death elon following forklog grok musk sued user": {
    "at": "2026-12-18T12:45:22+00:00",
    "channel": "digest",
@@ -2862,6 +2898,12 @@
    "priority": "P3",
    "title": "Maryland family sues Grok over father's death - The American Bazaar"
   },
+  "url:https://anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+   "at": "2026-12-22T01:37:57+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
+  },
   "url:https://anthropic.com/conjectures": {
    "at": "2026-12-17T22:05:32+00:00",
    "channel": "digest",
@@ -3073,10 +3115,10 @@
    "title": "GPT-Live-1.2"
   },
   "url:https://developers.openai.com/api/docs/models/all.md": {
-   "at": "2026-12-18T19:09:30+00:00",
+   "at": "2026-12-22T01:37:59+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "GPT-Live-1.2"
+   "title": "GPT-6.2 Cyber"
   },
   "url:https://digg.com/ai/omismaxk": {
    "at": "2026-12-20T12:15:15+00:00",
@@ -6196,6 +6238,12 @@
    "priority": "P2",
    "title": "How Deutsche Telekom turns conversation into connection"
   },
+  "url:https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+   "at": "2026-12-22T01:37:58+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6.3 Astra"
+  },
   "url:https://openai.com/business/customer-stories/meesho-code-review-codex": {
    "at": "2026-12-16T04:35:02+00:00",
    "channel": "alerts",
@@ -6484,6 +6532,12 @@
    "priority": "P0",
    "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
+  "url:https://platform.claude.com/docs/about-claude/model-deprecations.md": {
+   "at": "2026-12-22T01:37:57+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
+  },
   "url:https://platform.claude.com/docs/about-claude/models/overview": {
    "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
@@ -6496,11 +6550,29 @@
    "priority": "P0",
    "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
-  "url:https://platform.claude.com/docs/release-notes/overview": {
-   "at": "2026-12-22T00:39:01+00:00",
-   "channel": "digest",
+  "url:https://platform.claude.com/docs/models/opus-5-5/overview": {
+   "at": "2026-12-22T01:37:57+00:00",
+   "channel": "release",
    "priority": "P0",
-   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
+   "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
+  },
+  "url:https://platform.claude.com/docs/models/opus-5-6/overview": {
+   "at": "2026-12-22T01:37:57+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
+  },
+  "url:https://platform.claude.com/docs/models/sonnet-5-6/overview": {
+   "at": "2026-12-22T01:37:57+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
+  },
+  "url:https://platform.claude.com/docs/release-notes/overview": {
+   "at": "2026-12-22T01:37:57+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
   },
   "url:https://platform.openai.com/docs/changelog": {
    "at": "2026-12-22T00:39:01+00:00",
