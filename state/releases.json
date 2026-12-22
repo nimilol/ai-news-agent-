@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 4
+  "OpenAI API changelog": 5
  },
  "health": {
   "OpenAI API changelog": {
@@ -8078,9 +8078,9 @@
    "verification": "OFFICIAL_UPDATE"
   },
   "openai:gpt-6-3": {
-   "announcement_date": "2026-12-21",
+   "announcement_date": "2026-12-22",
    "availability_date": null,
-   "availability_status": "Not stated in the official sources",
+   "availability_status": "generally available",
    "classification": "NEW_MODEL_RELEASE",
    "company": "openai",
    "comparison_summary": "compared with GPT-5.5",
@@ -8088,26 +8088,29 @@
     "attempts": 1,
     "last_error": null,
     "message_ids": [
-     1738
+     1765
     ],
-    "notification": "openai:gpt-6-3|review|11a913bd37",
-    "sent_at": "2026-12-22T01:37:58+00:00",
+    "notification": "openai:gpt-6-3|review|d39b650231",
+    "sent_at": "2026-12-22T22:11:09+00:00",
     "status": "SENT"
    },
    "details": {
     "ai_model": "gemini/gemini-flash-latest",
-    "api_access": "Not stated in the official sources",
-    "benchmarks": [],
+    "api_access": "Microsoft Foundry on Azure, Google Cloud, and Amazon Bedrock",
+    "benchmarks": [
+     {
+      "name": "56 internal investment banking tasks",
+      "new": "50.9%",
+      "previous": "",
+      "quote": "GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task.",
+      "source": 1
+     }
+    ],
     "claims": [
      {
-      "quote": "one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.",
+      "quote": "GPT‑6.3 Astra brings stronger reasoning and judgment to these questions, helping analysts connect information across financial documents to better understand what’s driving a company’s performance.",
       "source": 1,
-      "text": "Investors can reach a verifiable answer in fewer steps."
-     },
-     {
-      "quote": "Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.",
-      "source": 1,
-      "text": "Hebbia can pass more source material and ask complex questions while maintaining output quality."
+      "text": "GPT-6.3 Astra helps analysts connect information across financial documents to better understand company performance."
      }
     ],
     "comparison": {
@@ -8140,21 +8143,15 @@
       "new": null,
       "previous": "$5 input / $30 output per 1M tokens",
       "quote": ""
-     },
-     "reasoning": {
-      "basis": "company statement",
-      "new": "took about five steps to complete certain financial analyses",
-      "previous": "typically took nine steps to complete certain financial analyses",
-      "quote": "In Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five."
      }
     },
     "explain": {
-     "care": "Developers building agent workflows benefit from models that resolve complex multi-step document reasoning with fewer intermediate calls.",
-     "different": "It arrives at verifiable answers in about five steps rather than nine and sustains answer quality with larger amounts of source context.",
-     "does": "Analyzes complex documents, extracts definitions across separate files, and recalculates quantitative figures under amended terms.",
-     "introduced": "GPT-6.3 Astra, referenced in an OpenAI customer story with financial AI platform Hebbia.",
-     "problem": "Financial deal teams spend excessive time piecing together numbers across multiple agreements and compliance packages.",
-     "who": "Bankers, investors, consultants, lawyers, and deal teams analyzing M&A transactions and loan agreements."
+     "care": "It demonstrates how to combine model reasoning with custom enterprise retrieval systems across cloud platforms like Azure, Google Cloud, and AWS.",
+     "different": "It is trained to use financial search tools and search indexes more effectively across real financial transaction tasks.",
+     "does": "Finds and synthesizes information across complex financial documents, analyzing performance drivers and footnotes.",
+     "introduced": "GPT-6.3 Astra, an AI model integrated into ChatGPT for Financial Services.",
+     "problem": "Financial research requires connecting nuanced disclosures scattered across hundreds of filing pages, earnings transcripts, and footnotes.",
+     "who": "Financial professionals, investment bankers, hedge fund analysts, and firms building custom financial applications."
     },
     "flagship": true,
     "improved": [],
@@ -8182,8 +8179,8 @@
     },
     "unchanged": [],
     "whats_new": [
-     "GPT-6.3 Astra completes financial analyses in roughly five steps compared to nine steps for earlier models.",
-     "It can apply definitions extracted from one document directly to figures found in another document."
+     "GPT-6.3 Astra provides significant improvements in financial reasoning and judgment.",
+     "The model was specially trained to search financial indexes and reconcile information across documents."
     ]
    },
    "duplicates": 0,
@@ -8207,15 +8204,20 @@
      "at": "2026-12-22T01:37:54+00:00",
      "note": "UNCONFIRMED → REQUIRES_MANUAL_REVIEW",
      "type": "confirmed"
+    },
+    {
+     "at": "2026-12-22T22:11:09+00:00",
+     "note": "REQUIRES_MANUAL_REVIEW → REQUIRES_MANUAL_REVIEW",
+     "type": "updated"
     }
    ],
    "fingerprints": [
-    "bbdd9ddcfd4c6855",
-    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    "a635df9255636158",
+    "https://openai.com/index/chatgpt-financial-services-updates"
    ],
    "first_detected": "2026-12-07T01:21:01+00:00",
    "id": "openai:gpt-6-3",
-   "last_updated": "2026-12-22T01:37:58+00:00",
+   "last_updated": "2026-12-22T22:11:09+00:00",
    "model_ids": [
     "GPT-6.3"
    ],
@@ -8224,7 +8226,7 @@
     {
      "kind": "announcement",
      "source": "OpenAI news",
-     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+     "url": "https://openai.com/index/chatgpt-financial-services-updates"
     }
    ],
    "previous_model": {
@@ -8233,7 +8235,7 @@
     "name": "GPT-5.5"
    },
    "priority": "P1",
-   "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "openai:gpt-6-3-astra": {
@@ -8247,16 +8249,10 @@
     "attempts": 1,
     "last_error": null,
     "message_ids": [
-     1372,
-     1373
+     1766
     ],
-    "notification": "openai:gpt-6-3-astra|release|f43863e8ea",
-    "receipt": {
-     "at": "2026-12-12T01:46:12+00:00",
-     "message_id": 1374,
-     "status": "SENT"
-    },
-    "sent_at": "2026-12-12T01:46:11+00:00",
+    "notification": "openai:gpt-6-3-astra|followup|421404aa5d",
+    "sent_at": "2026-12-22T22:11:10+00:00",
     "status": "SENT"
    },
    "details": {
@@ -8357,17 +8353,24 @@
      "at": "2026-12-12T01:41:31+00:00",
      "note": "UNCONFIRMED → OFFICIAL_CONFIRMED",
      "type": "confirmed"
+    },
+    {
+     "at": "2026-12-22T22:11:09+00:00",
+     "note": "The official announcement is now published: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+     "type": "followup"
     }
    ],
    "fingerprints": [
     "24800f54d64e6ab6",
     "a00b25fb15e18b1f",
+    "a635df9255636158",
     "e1865c3fa47c2abe",
-    "https://developers.openai.com/api/docs/models/all.md#gpt-6.3-astra"
+    "https://developers.openai.com/api/docs/models/all.md#gpt-6.3-astra",
+    "https://openai.com/index/chatgpt-financial-services-updates"
    ],
    "first_detected": "2026-12-10T14:36:06+00:00",
    "id": "openai:gpt-6-3-astra",
-   "last_updated": "2026-12-12T01:46:11+00:00",
+   "last_updated": "2026-12-22T22:11:10+00:00",
    "model_ids": [
     "gpt-6.3-astra"
    ],
@@ -8392,6 +8395,11 @@
      "kind": "listed",
      "source": "OpenAI model catalog",
      "url": "https://developers.openai.com/api/docs/models/all.md"
+    },
+    {
+     "kind": "announcement",
+     "source": "OpenAI news",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates"
     }
    ],
    "previous_model": {
@@ -8400,7 +8408,7 @@
     "name": "GPT-6.2"
    },
    "priority": "P0",
-   "source_url": "https://developers.openai.com/api/docs/changelog.md",
+   "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
    "verification": "OFFICIAL_CONFIRMED"
   },
   "openai:gpt-6-astra": {
@@ -10587,6 +10595,36 @@
    "status": "SENT",
    "verification": "OFFICIAL_UPDATE"
   },
+  "openai:gpt-6-3-astra|followup|421404aa5d": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-22T22:11:09+00:00",
+   "id": "openai:gpt-6-3-astra|followup|421404aa5d",
+   "kind": "followup",
+   "last_error": null,
+   "log": [
+    "2026-12-22T22:11:10+00:00 SENT: Telegram confirmed message id(s) [1766]"
+   ],
+   "model_name": "GPT-6.3 Astra",
+   "parts": [
+    "<b>🚨 UPDATE: GPT-6.3 Astra</b>\n<b>GPT-6.3 Astra</b>\n<i>🟠 P1 High · OFFICIAL UPDATE · 📅 11 Dec 2026</i>\n🏢 OpenAI\n🔄 <b>Update:</b> The official announcement is now published: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra\n<b>What happened:</b> New official information about GPT-6.3 Astra, announced earlier.\n<b>Why it matters:</b> It completes or confirms the release alert you already received.\n🔗 <a href=\"https://openai.com/index/chatgpt-financial-services-updates\">OpenAI news</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "openai:gpt-6-3-astra",
+   "sent_at": "2026-12-22T22:11:10+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-22T22:11:10+00:00",
+     "message_id": 1766,
+     "telegram_date": 1797977470
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_UPDATE"
+  },
   "openai:gpt-6-3-astra|release|f43863e8ea": {
    "attempts": 1,
    "category": "NEW_MODEL_RELEASE",
@@ -10651,6 +10689,36 @@
      "at": "2026-12-22T01:37:58+00:00",
      "message_id": 1738,
      "telegram_date": 1797903478
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
+  },
+  "openai:gpt-6-3|review|d39b650231": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-22T22:11:09+00:00",
+   "id": "openai:gpt-6-3|review|d39b650231",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-22T22:11:09+00:00 SENT: Telegram confirmed message id(s) [1765]"
+   ],
+   "model_name": "GPT-6.3 Astra",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: GPT-6.3 Astra</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 22 Dec 2026</i>\n🏢 OpenAI\n<b>What happened:</b> An official OpenAI source points to GPT-6.3 Astra (GPT-6.3), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://openai.com/index/chatgpt-financial-services-updates\">OpenAI news</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "openai:gpt-6-3",
+   "sent_at": "2026-12-22T22:11:09+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-22T22:11:09+00:00",
+     "message_id": 1765,
+     "telegram_date": 1797977469
     }
    },
    "status": "SENT",
@@ -18066,6 +18134,10 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "34c8b1be7fd7c6be",
+    "194d79dd9843d9fd",
+    "b6c7cddb8a6ed999",
+    "309320e9f752eb8b",
     "01e5df9a18b19820",
     "3b9ba31ae80464d7",
     "3aa8046b784858b8",
@@ -19324,6 +19396,7 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "a0f1ffce93650294",
     "a181ec15d919838c",
     "7e165120ad2de4b6",
     "e057767b8db14f4f",
@@ -19909,6 +19982,7 @@
   "Google Developers Blog": {
    "initialized": true,
    "seen": [
+    "1ec1c9e5aa251ee5",
     "d1e097f4e5e00238",
     "e05c69b5842dc54c",
     "728f7cb28a5b151c",
@@ -19970,6 +20044,7 @@
   "Google Gemini blog": {
    "initialized": true,
    "seen": [
+    "bb45743850b78d21",
     "5b9437b99af0a968",
     "b99836ba28d913b5",
     "28bc2c9504916933",
@@ -20873,6 +20948,8 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "b840073b24ee7a21",
+    "f0cb2b732f294f46",
     "65ac0319c5c13572",
     "2d7491458dce583b",
     "6424f60db0d6b47e",

@@ -133,15 +133,15 @@
    "title": "GPT-6.2 Cyber"
   },
   "model:openai:gpt-6-3": {
-   "at": "2026-12-22T01:37:58+00:00",
+   "at": "2026-12-22T22:11:09+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "GPT-6.3 Astra"
   },
   "model:openai:gpt-6-3-astra": {
-   "at": "2026-12-12T01:46:11+00:00",
+   "at": "2026-12-22T22:11:10+00:00",
    "channel": "release",
-   "priority": "P0",
+   "priority": "P1",
    "title": "GPT-6.3 Astra"
   },
   "model:openai:gpt-6-3-astra-healthcare": {
@@ -1998,6 +1998,12 @@
    "priority": "P1",
    "title": "ChatGPT release notes: Connect your lab results and find healthcare appointments in ChatGPT"
   },
+  "title:approach cases openai safety update": {
+   "at": "2026-12-22T22:11:18+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "An update on OpenAI’s approach to safety cases"
+  },
   "title:approval customers elon fortune grok human lets musk off robinhood startup switched trade": {
    "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
@@ -2083,7 +2089,7 @@
    "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
   },
   "title:astra gpt-6.3": {
-   "at": "2026-12-22T01:37:58+00:00",
+   "at": "2026-12-22T22:11:10+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "GPT-6.3 Astra"
@@ -3085,16 +3091,16 @@
    "title": "MedGemma 2"
   },
   "url:https://developers.openai.com/api/docs/changelog.md": {
-   "at": "2026-12-18T19:09:30+00:00",
+   "at": "2026-12-22T22:11:10+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "GPT-Live-1.2"
+   "title": "GPT-6.3 Astra"
   },
   "url:https://developers.openai.com/api/docs/models/all.md": {
-   "at": "2026-12-22T01:37:59+00:00",
+   "at": "2026-12-22T22:11:10+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "GPT-6.2 Cyber"
+   "title": "GPT-6.3 Astra"
   },
   "url:https://digg.com/ai/omismaxk": {
    "at": "2026-12-20T12:15:15+00:00",
@@ -6324,6 +6330,12 @@
    "priority": "P1",
    "title": "ChatGPT plans and pricing: Advanced reasoning models with GPT-6.3"
   },
+  "url:https://openai.com/index/chatgpt-financial-services-updates": {
+   "at": "2026-12-22T22:11:10+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "GPT-6.3 Astra"
+  },
   "url:https://openai.com/index/dynamic-weird-machine-programming": {
    "at": "2026-12-16T04:34:48+00:00",
    "channel": "release",
@@ -6437,6 +6449,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+  },
+  "url:https://openai.com/index/openai-safety-cases-update": {
+   "at": "2026-12-22T22:11:18+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "An update on OpenAI’s approach to safety cases"
   },
   "url:https://openai.com/index/opening-an-openai-office-in-canada": {
    "at": "2026-12-22T16:58:30+00:00",
