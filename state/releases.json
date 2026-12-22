@@ -690,9 +690,14 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 2
+  "OpenAI API changelog": 3
  },
- "health": {},
+ "health": {
+  "OpenAI API changelog": {
+   "alerted": true,
+   "since": "2026-12-22T09:11:12+00:00"
+  }
+ },
  "history": {
   "alibaba:deepseek-v-4-1-flash": {
    "announcement_date": null,
@@ -6398,6 +6403,116 @@
    "source_url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
    "verification": "OFFICIAL_CONFIRMED"
   },
+  "moonshot:kimi-k-3-2": {
+   "announcement_date": "2026-12-22",
+   "availability_date": null,
+   "availability_status": "available today in Kimi Work , Kimi Code , Kimi.com , and the Kimi app (the rollout may take up to 12 hours to reach all users). We'll roll out API access and open the model weights in the coming weeks.",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "moonshot",
+   "comparison_summary": "compared with Kimi K3",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     1745
+    ],
+    "notification": "moonshot:kimi-k-3-2|review|4509abeb8c",
+    "sent_at": "2026-12-22T09:11:12+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-lite-latest",
+    "api_access": "available through the Kimi API Platform at $0.30 per million input tokens and $1.20 per million output tokens",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "Kimi K3.2 Flash delivers strong performance across coding, reasoning, and agentic tasks.",
+      "source": 1,
+      "text": "Kimi K3.2 Flash delivers strong performance across coding, reasoning, and agentic tasks."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "pricing": {
+      "basis": "official specs",
+      "new": "$0.30 input / $1.20 output per 1M tokens",
+      "previous": null,
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "It offers an affordable option at $0.30 per million input tokens and $1.20 per million output tokens with cached inputs priced even lower.",
+     "different": "It is Moonshot AI's first smaller model focused on speed and cost efficiency.",
+     "does": "Delivers strong performance across coding, reasoning, and agentic tasks with native visual understanding and a 1M context window.",
+     "introduced": "Kimi K3.2 Flash",
+     "problem": "Addresses the need for a faster, more affordable model for everyday use compared to larger frontier models.",
+     "who": "Developers, enterprise users, and researchers looking for high-volume data processing and latency-sensitive tasks."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "description": "Kimi's previous-generation flagship and the world's first open-source 3T-class model (2.8 trillion parameters); with native visual understanding and a 1M-token context window, designed for frontier intelligence scenarios such as long-horizon coding, knowledge work, and deep reasoning."
+    },
+    "priority": "P1",
+    "reasons": [
+     "an official source mentions a model the agent has not seen before, without introducing it"
+    ],
+    "regressed": [],
+    "specs": {
+     "Kimi K3.2": {
+      "name": null,
+      "specs": {
+       "input_price": 0.3,
+       "output_price": 1.2
+      },
+      "status": null
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "First smaller model from Moonshot AI focusing on speed and cost efficiency."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-22T09:11:12+00:00",
+     "note": "an official source mentions a model the agent has not seen before, without introducing it",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "d18664bfb8e92648",
+    "https://kimi.com/blog/kimi-k3-2-flash"
+   ],
+   "first_detected": "2026-12-22T09:11:12+00:00",
+   "id": "moonshot:kimi-k-3-2",
+   "last_updated": "2026-12-22T09:11:12+00:00",
+   "model_ids": [
+    "Kimi K3.2"
+   ],
+   "model_name": "Kimi K3.2 Flash",
+   "official_sources": [
+    {
+     "kind": "announcement",
+     "source": "Kimi blog",
+     "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+    }
+   ],
+   "previous_model": {
+    "id": "kimi-k3",
+    "method": "named in the official sources (read by AI, quote checked)",
+    "name": "Kimi K3"
+   },
+   "priority": "P1",
+   "source_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+   "verification": "REQUIRES_MANUAL_REVIEW"
+  },
   "openai:chat-latest@MAJOR_MODEL_UPGRADE:chat-latest": {
    "announcement_date": "2026-11-24",
    "availability_date": null,
@@ -8836,6 +8951,7 @@
   "google:genie-4": "google:genie-4",
   "google:lyria-4": "google:lyria-4",
   "google:medgemma-2": "google:medgemma-2",
+  "moonshot:kimi-k-3-2": "moonshot:kimi-k-3-2",
   "openai:gpt-5-6": "openai:gpt-5-6",
   "openai:gpt-5-6-cyber": "openai:gpt-5-6-cyber",
   "openai:gpt-6": "openai:gpt-6",
@@ -10180,6 +10296,66 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
+  },
+  "health:OpenAI API changelog|health|cbfe4b546c": {
+   "attempts": 1,
+   "category": "HEALTH",
+   "created": "2026-12-22T09:11:12+00:00",
+   "id": "health:OpenAI API changelog|health|cbfe4b546c",
+   "kind": "health",
+   "last_error": null,
+   "log": [
+    "2026-12-22T09:11:13+00:00 SENT: Telegram confirmed message id(s) [1746]"
+   ],
+   "model_name": "OpenAI API changelog",
+   "parts": [
+    "<b>⚙️ AGENT HEALTH AND SYSTEM NOTIFICATIONS</b>\n<b>Release monitor: OpenAI API changelog is failing</b>\n<i>🟠 P1 High · System notification</i>\n🏢 OpenAI\n<b>What happened:</b> It has failed 3 runs in a row: the openai_changelog_md parser found nothing (page layout changed?)\n<b>Why it matters:</b> New OpenAI models may be missed until it is fixed in releases.yaml. Other sources keep working."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "health:OpenAI API changelog",
+   "sent_at": "2026-12-22T09:11:13+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-22T09:11:13+00:00",
+     "message_id": 1746,
+     "telegram_date": 1797930673
+    }
+   },
+   "status": "SENT",
+   "verification": ""
+  },
+  "moonshot:kimi-k-3-2|review|4509abeb8c": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-22T09:11:12+00:00",
+   "id": "moonshot:kimi-k-3-2|review|4509abeb8c",
+   "kind": "review",
+   "last_error": null,
+   "log": [
+    "2026-12-22T09:11:12+00:00 SENT: Telegram confirmed message id(s) [1745]"
+   ],
+   "model_name": "Kimi K3.2 Flash",
+   "parts": [
+    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: Kimi K3.2 Flash</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 22 Dec 2026</i>\n🏢 Moonshot AI\n<b>What happened:</b> An official Moonshot AI source points to Kimi K3.2 Flash (Kimi K3.2), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://www.kimi.com/en/blog/kimi-k3-2-flash\">Kimi blog</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
+   ],
+   "priority": "P1",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "moonshot:kimi-k-3-2",
+   "sent_at": "2026-12-22T09:11:12+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-22T09:11:12+00:00",
+     "message_id": 1745,
+     "telegram_date": 1797930672
+    }
+   },
+   "status": "SENT",
+   "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "openai:chat-latest@MAJOR_MODEL_UPGRADE:chat-latest|update|c1b189326e": {
    "attempts": 1,
@@ -19932,6 +20108,7 @@
   "Kimi blog": {
    "initialized": true,
    "seen": [
+    "71ad539d981feb01",
     "8995606f372c67bd",
     "79aab300f8a0e92b",
     "c3188816d0d94d5d",
@@ -22401,6 +22578,7 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "e40ce7067cae8603",
     "b37f0d05564d1205",
     "19c72b8a6cb72bbd",
     "d71e5564a4b197a3",
