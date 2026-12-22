@@ -1,6 +1,26 @@
 {
  "changes": [
   {
+   "at": "2026-12-22T16:58:22+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "alibaba",
+   "model": "qwen3.5-omni-flash-2026-03-15",
+   "sources": [
+    "Alibaba Cloud Model Studio new models"
+   ],
+   "title": "qwen3.5-omni-flash-2026-03-15: details changed on Alibaba Cloud Model Studio new models"
+  },
+  {
+   "at": "2026-12-22T16:58:22+00:00",
+   "category": "DOCUMENTATION_OR_PRICING_CHANGE",
+   "company": "alibaba",
+   "model": "qwen3.5-omni-plus-2026-03-15",
+   "sources": [
+    "Alibaba Cloud Model Studio new models"
+   ],
+   "title": "qwen3.5-omni-plus-2026-03-15: details changed on Alibaba Cloud Model Studio new models"
+  },
+  {
    "at": "2026-12-22T01:37:56+00:00",
    "category": "DOCUMENTATION_OR_PRICING_CHANGE",
    "company": "anthropic",
@@ -690,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 3
+  "OpenAI API changelog": 4
  },
  "health": {
   "OpenAI API changelog": {
@@ -8875,14 +8895,20 @@
      "at": "2026-12-06T10:33:51+00:00",
      "note": "only third-party sources so far: TestingCatalog (early signal)",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-22T16:58:22+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "signal"
     }
    ],
    "fingerprints": [
-    "https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date"
+    "https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date",
+    "https://testingcatalog.com/spacexsi-testing-connected-bots-for-grok-bot-ahead-of-grok-4-8"
    ],
    "first_detected": "2026-12-06T10:33:51+00:00",
    "id": "xai:grok-4-8",
-   "last_updated": "2026-12-06T10:33:51+00:00",
+   "last_updated": "2026-12-22T16:58:22+00:00",
    "model_ids": [
     "Grok 4.8"
    ],
@@ -13033,7 +13059,7 @@
      "Alibaba Cloud Model Studio new models"
     ],
     "specs": {
-     "description": "Qwen 3.5-Omni is a multimodal large model from Qwen, supporting text, image, audio, and audio-visual understanding and interaction. As a comprehensive evolution of Qwen 3-Omni, it supports over 10 hours of audio understanding and over 400 seconds of 720P (1 FPS) audio-visual understanding and dialogue. It further expands the language range, supporting audio input in 60+ languages and speech…"
+     "description": "Qwen 3.5-Omni is a multimodal large model from Qwen, supporting text, image, audio, and audio-visual understanding and interaction. As a comprehensive evolution of Qwen 3-Omni, it supports up to 3 hours of audio understanding and over 400 seconds of 720P (1 FPS) audio-visual understanding and dialogue. It further expands the language range, supporting audio input in 60+ languages and speech…"
     },
     "status": "active"
    },
@@ -13073,7 +13099,7 @@
      "Alibaba Cloud Model Studio new models"
     ],
     "specs": {
-     "description": "Qwen 3.5-Omni is a multimodal large model from Qwen, supporting text, image, audio, and audio-visual understanding and interaction. As a comprehensive evolution of Qwen 3-Omni, it supports over 10 hours of audio understanding and over 400 seconds of 720P (1 FPS) audio-visual understanding and dialogue. It further expands the language range, supporting audio input in 60+ languages and speech…"
+     "description": "Qwen 3.5-Omni is a multimodal large model from Qwen, supporting text, image, audio, and audio-visual understanding and interaction. As a comprehensive evolution of Qwen 3-Omni, it supports up to 3 hours of audio understanding and over 400 seconds of 720P (1 FPS) audio-visual understanding and dialogue. It further expands the language range, supporting audio input in 60+ languages and speech…"
     },
     "status": "active"
    },
@@ -17830,7 +17856,7 @@
      "status": "active"
     },
     "qwen3.5-omni-flash-2026-03-15": {
-     "h": "c961929dc709",
+     "h": "620aa59d2cc1",
      "status": "active"
     },
     "qwen3.5-omni-flash-realtime": {
@@ -17846,7 +17872,7 @@
      "status": "active"
     },
     "qwen3.5-omni-plus-2026-03-15": {
-     "h": "c961929dc709",
+     "h": "620aa59d2cc1",
      "status": "active"
     },
     "qwen3.5-omni-plus-realtime": {
@@ -19760,6 +19786,7 @@
   "Google DeepMind blog": {
    "initialized": true,
    "seen": [
+    "07f9867c3e80394c",
     "9fdea37385ce756c",
     "50678d79f401476c",
     "51042be2927e9c36",
@@ -20846,6 +20873,7 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "65ac0319c5c13572",
     "2d7491458dce583b",
     "6424f60db0d6b47e",
     "3a1316018202151d",
@@ -22578,6 +22606,7 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "b8026d50a826ae70",
     "e40ce7067cae8603",
     "b37f0d05564d1205",
     "19c72b8a6cb72bbd",
