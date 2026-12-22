@@ -246,6 +246,12 @@
    "priority": "P3",
    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
   },
+  "title:1 5.6 anthropic claude context launches million opus sonnet token": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
+  },
   "title:1 duplex gemini live": {
    "at": "2026-12-16T23:08:38+00:00",
    "channel": "release",
@@ -413,6 +419,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)"
+  },
+  "title:2 anthropic claude constitution publishes version": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Anthropic publishes version 2 of Claude’s constitution"
   },
   "title:2 decision gemini": {
    "at": "2026-12-16T04:34:50+00:00",
@@ -810,6 +822,12 @@
    "priority": "P3",
    "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock - Yahoo Finance"
   },
+  "title:6.2 access cyber daybreak gpt openai security unveils": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
+  },
   "title:6.3 astra gpt introducing": {
    "at": "2026-12-12T01:46:23+00:00",
    "channel": "alerts",
@@ -1079,6 +1097,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Alpaca Plugin Adds Live and Paper Trading to Grok Build - Unite.AI"
+  },
+  "title:adds api endpoints live openai organization support video webhook webrtc": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenAI adds WebRTC live video support and organization webhook endpoints to its API"
   },
   "title:adds app claude desktop dictation quick system-wide translation write": {
    "at": "2026-12-17T22:05:32+00:00",
@@ -1416,6 +1440,12 @@
    "priority": "P3",
    "title": "Anthropic pauses some AI work and warns its technology has gotten riskier - The Washington Post"
   },
+  "title:ai anthropic limit pilot results self-improvement shares speed": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Anthropic shares results from AI self-improvement speed limit pilot"
+  },
   "title:ai apple bot can comes grok here iphone ndtv profit so talk watch without you your": {
    "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
@@ -1715,12 +1745,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "State attorneys general cite ex-staff over OpenAI and Anthropic safety"
-  },
-  "title:anthropic auto beta claude enterprise private router tests": {
-   "at": "2026-12-07T23:53:05+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Anthropic tests Auto router for Claude Enterprise in private beta"
   },
   "title:anthropic auto claude enterprise model router tests": {
    "at": "2026-12-08T02:00:00+00:00",
@@ -2273,6 +2297,12 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+  },
+  "title:brings build cli cross-platform grok vms xai": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "xAI brings Grok Build CLI to cross-platform VMs"
   },
   "title:bsd checked conjecture fortune has model no one openai proved rank says startup yet": {
    "at": "2026-12-20T05:00:30+00:00",
@@ -2862,6 +2892,12 @@
    "priority": "P1",
    "title": "Anthropic Expands Model Hardware Standard in Partnership with Arm"
   },
+  "url:https://anthropic.com/news/piloting-a-speed-limit": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Anthropic shares results from AI self-improvement speed limit pilot"
+  },
   "url:https://anthropic.com/news/policy-principles-embedded-evaluators": {
    "at": "2026-12-16T08:35:39+00:00",
    "channel": "digest",
@@ -2875,10 +2911,10 @@
    "title": "Anthropic updates risk report, warning automated R&D risk is uncertain"
   },
   "url:https://anthropic.com/news/updating-claudes-constitution": {
-   "at": "2026-12-21T19:13:37+00:00",
-   "channel": "alerts",
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
    "priority": "P2",
-   "title": "Updating Claude’s constitution"
+   "title": "Anthropic publishes version 2 of Claude’s constitution"
   },
   "url:https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use": {
    "at": "2026-12-17T22:05:32+00:00",
@@ -2891,6 +2927,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+  },
+  "url:https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit": {
    "at": "2026-12-08T18:24:19+00:00",
@@ -2965,10 +3007,10 @@
    "title": "OpenAI Likely Developing Startup Hub Inside ChatGPT - citybiz"
   },
   "url:https://claude.com/pricing": {
-   "at": "2026-12-17T22:05:32+00:00",
+   "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic introduces Enterprise Frontier Safeguards and US-only inference pricing"
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://claude.com/resources/articles/explore-artifacts": {
    "at": "2026-12-10T03:01:12+00:00",
@@ -3185,11 +3227,6 @@
    "channel": "discovery",
    "title": "0x4m4/hexstrike-ai"
   },
-  "url:https://github.com/0xtaoz/brain-recall": {
-   "at": "2026-12-07T23:09:22+00:00",
-   "channel": "discovery",
-   "title": "0xTaoZ/brain-recall"
-  },
   "url:https://github.com/abolfazlrwm/sokhan": {
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
@@ -3209,11 +3246,6 @@
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
    "title": "Aenvo/MuseLink"
-  },
-  "url:https://github.com/agentjido/jido": {
-   "at": "2026-12-07T23:09:22+00:00",
-   "channel": "discovery",
-   "title": "agentjido/jido"
   },
   "url:https://github.com/agentrail-co/software-factory": {
    "at": "2026-12-21T11:01:57+00:00",
@@ -3297,6 +3329,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "v2.1.353"
+  },
+  "url:https://github.com/anthropics/claude-code/releases/tag/v2.1.354": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://github.com/anthropics/multi-agent-political-economy": {
    "at": "2026-12-15T23:37:08+00:00",
@@ -3793,11 +3831,6 @@
    "channel": "discovery",
    "title": "jackulau/coding.sh"
   },
-  "url:https://github.com/jackwener/opencli": {
-   "at": "2026-12-07T23:09:22+00:00",
-   "channel": "discovery",
-   "title": "jackwener/OpenCLI"
-  },
   "url:https://github.com/jaksenc/icon-design": {
    "at": "2026-12-19T21:33:59+00:00",
    "channel": "discovery",
@@ -3953,11 +3986,6 @@
    "at": "2026-12-15T02:25:10+00:00",
    "channel": "discovery",
    "title": "majiayu000/spellbook"
-  },
-  "url:https://github.com/mankidev/antialgorithm": {
-   "at": "2026-12-07T23:09:22+00:00",
-   "channel": "discovery",
-   "title": "mankidev/antialgorithm"
   },
   "url:https://github.com/maobao-ai/banana3-25d-parallax": {
    "at": "2026-12-19T00:49:00+00:00",
@@ -4216,11 +4244,6 @@
    "channel": "discovery",
    "title": "rgdevment/Tisty"
   },
-  "url:https://github.com/rlaope/oh-my-hermes": {
-   "at": "2026-12-07T23:09:22+00:00",
-   "channel": "discovery",
-   "title": "rlaope/oh-my-hermes"
-  },
   "url:https://github.com/rohitg00/ai-engineering-from-scratch": {
    "at": "2026-12-08T23:42:46+00:00",
    "channel": "discovery",
@@ -4230,11 +4253,6 @@
    "at": "2026-12-21T21:15:41+00:00",
    "channel": "discovery",
    "title": "rohitg00/awesome-claude-code-toolkit"
-  },
-  "url:https://github.com/roy3838/observer": {
-   "at": "2026-12-07T23:09:22+00:00",
-   "channel": "discovery",
-   "title": "Roy3838/Observer"
   },
   "url:https://github.com/ryanalberts/best-of-agent-harnesses": {
    "at": "2026-12-16T11:52:24+00:00",
@@ -4356,11 +4374,6 @@
    "at": "2026-12-20T05:29:49+00:00",
    "channel": "discovery",
    "title": "trustabl/shadow-ai"
-  },
-  "url:https://github.com/tt-a1i/archify": {
-   "at": "2026-12-07T23:09:22+00:00",
-   "channel": "discovery",
-   "title": "tt-a1i/archify"
   },
   "url:https://github.com/tubelabhq/youtube-research-skills": {
    "at": "2026-12-15T23:37:08+00:00",
@@ -4530,11 +4543,6 @@
    "channel": "discovery",
    "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
   },
-  "url:https://huggingface.co/coherelabs/cohere-transcribe-2.0": {
-   "at": "2026-12-07T23:09:22+00:00",
-   "channel": "discovery",
-   "title": "CohereLabs/cohere-transcribe-2.0"
-  },
   "url:https://huggingface.co/coherelabs/cohere-transcribe-2.0-nano": {
    "at": "2026-12-09T11:50:54+00:00",
    "channel": "discovery",
@@ -4641,10 +4649,10 @@
    "title": "OpenAI formalizes proofs for Extended Riemann Hypothesis and open conjectures in Lean"
   },
   "url:https://models.dev/": {
-   "at": "2026-12-10T03:01:12+00:00",
+   "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
-   "priority": "P3",
-   "title": "New free model in OpenCode: Flint 1.1 Free (flint-v1.1-free)"
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://modulovalue.com/blog/bugs-in-a-verified-parser": {
    "at": "2026-12-19T05:12:08+00:00",
@@ -4748,6 +4756,12 @@
    "priority": "P3",
    "title": "COPYRIGHT NEWS: New York Times sues Grok operator over alleged article copying and paywall bypass - VitalLaw.com"
   },
+  "url:https://news.google.com/rss/articles/cbmia0fvx3lxte45lwnzew4wmk1vclh1smn0uzuwm0lgdfrbowlxbflrrgx0thlqzu8zq2ewq21jakhoctfhqk9sbnpszme0a0hcmhnznxo5m2ltzwpzykpvdha4telbndnzow9lzmlvrmfjd3h3": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "xAI brings Grok Build CLI to cross-platform VMs"
+  },
   "url:https://news.google.com/rss/articles/cbmia0fvx3lxte96etffakr6yzlfzlhgrghpr2syazzrsei4qvewd2flzdnlyvywz2jsls00wvo2mtzctjd6m1rkmvr0oulrbmnbnvnorkd3qmdtag1fwhbyqtlqvc04nnfmbgz6slv4b252anln": {
    "at": "2026-12-09T11:22:13+00:00",
    "channel": "digest",
@@ -4783,6 +4797,18 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Lawsuit alleges Grok gave gambling advice preceding suicide"
+  },
+  "url:https://news.google.com/rss/articles/cbmibefvx3lxte1rmc1jngprvnzhqmnnrxd0vvhrcenkselztgezzxnyy3jdyxyybtiysxlwymzwvmfzs01twkpqamtorjlmd1dfveztdudondhcstl4dglcd2oyngtxalfcc1vkrhl1s1fjt1jhvg": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "xAI brings Grok Build CLI to cross-platform VMs"
+  },
+  "url:https://news.google.com/rss/articles/cbmibefvx3lxte9quvhfcelrsmdmzkk2y05ptdvczvywt2rls3lzelpibjvrvwhiuuo5szlzmgctr3hbmdh5t0y1dzfdchnpmjdsek1xnk5icw1gvkvsswdntgt0u010b1i0skw3lwfhm2tkvxn2nw": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Anthropic publishes version 2 of Claude’s constitution"
   },
   "url:https://news.google.com/rss/articles/cbmic0fvx3lxte5qcflhu0xwynlwejjfmwl4we9cltrkee54vl9tvy1ilxbcemrod28wmxfrz09fnjzks3hsofzmeufndmr4thzfuhg4uen2rwlnufrty1jkzddwzwlrzfbpmthemkz3vtvocurfrkw5rzviyza": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -5107,6 +5133,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI reports 42% enterprise target shortfall following weak GPT-6.2 launch"
+  },
+  "url:https://news.google.com/rss/articles/cbmihwfbvv95cuxqddlhuud6ogppyk5hy09nekvmwgz2c002x1o2z2w4nvlurhhxb0ctnwhptvixlxveztryowdpymv6b3nlekhkthzhlwfob1puafzbelploet6dklpzkozwunznudwqth6ehdqnnq3zulicwlnbkpoaefzz3dqsmvoatduqm0wawc": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "xAI brings Grok Build CLI to cross-platform VMs"
   },
   "url:https://news.google.com/rss/articles/cbmihwfbvv95cuxqlwrqqnc5zjvkbxbdvl9cqlytsvjoumxsqxzvlvbymutpv1vcy1pstln6akdxrzzzmfhmwwlhejb6mdznqkdomgvgavzbymfuzwkwy3paylltmlf6mmlhz0dqtjlkdknlvu5zqwpan3b4qjhzlu5isxkwtv9ywfazrxbgcw9tvue": {
    "at": "2026-12-13T21:35:04+00:00",
@@ -5456,6 +5488,12 @@
    "priority": "P3",
    "title": "Southbound Capital Tracker | Net Buy-in Approaches HK$3.7 Billion; Increased Holdings in Zhipu and China Resources Land, Reduced Stake in BeiGene - 富途牛牛"
   },
+  "url:https://news.google.com/rss/articles/cbminwfbvv95cuxodhk3q2rovdhls043sfnxckzobupwdnhyv183utvrzlgta1lta3h4cnbjvuhusujstxniu2thttl2bvmtrelvzgozwgdirgy2zelqujz5bhruuhdtt3jts1mxvedqt2fsc0jqddleri1mdhpnnwpsaenonwhhoda4qm45u21lcwqwmm5pltgxa1pdwvdwedbvrxb5v1nhsza": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Anthropic shares results from AI self-improvement speed limit pilot"
+  },
   "url:https://news.google.com/rss/articles/cbminwfbvv95cuxovjdoz2viqkt1x0dtvhyzdvy5smhxng9tckm0evlsdvdxnkviqjbjwkzid1bkcnlmszm5ufpvrhjgem1anuvgak5lajf5emtowhk5vee3rghjykfsquphu3vmogjvtxfqrxfwunpnb25jdy1id2lzatjruefcaflydex2r1jxofnyu09scde5anbzsxdwrffzcgrpr2zbtnm": {
    "at": "2026-12-21T15:20:04+00:00",
    "channel": "digest",
@@ -5534,6 +5572,12 @@
    "priority": "P3",
    "title": "What OpenAI's Revenue Shortfall Means for Amazon and Alphabet - The Motley Fool"
   },
+  "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxntml6bjqxrmhlrmh2z1z6bfvnbzzlrnbxdfrsr0zuuvl1qtrdy3hjm3nhwlhnc2xotmvtalgtrulsbzblztawruz3zwflq3bcvhd1xzlaltvfwfjdagl0uxvnb2qwuxotdnzrthz0lvnvdhk0cknyqmnndnr2udbxsvlkslb5evjublhkvew1v29dmkkyq2duuzdlagjxwu1ltgnpamlb": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Anthropic publishes version 2 of Claude’s constitution"
+  },
   "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxoeujvmjdbtgm1wjlfq3y0otvbsxlerneyn3jeudu2ym8xr2c0swtqtjcxdwlabnzvvhaywu5hr3r3cet2surfwk1pn3zgqw9nmtvyzvrslwoydhzmtxvvntiym3nyrudmy1bmuty2uglqbgzxewjfzdhwy0utwfdrm1hhvu1yxzf5rffycmdoquvcdg5yz2dyr0zzwwdinjfmvdvbavlr": {
    "at": "2026-12-17T13:05:40+00:00",
    "channel": "digest",
@@ -5558,11 +5602,23 @@
    "priority": "P2",
    "title": "Anthropic added to Nasdaq‑100, stock expected to slip"
   },
+  "url:https://news.google.com/rss/articles/cbmipwfbvv95cuxndkzly0j3cgy0nfbvltvnodliv1ndagjiqzngdxoywdrvtln2qwhythvwykprd0x0v251wwlft3pkqi1pnuvvy2lhcjboatc3dhv1cjlkd2vdzjznqwvzuhdktxdoy0jkcehwyvviwkjfnnu1uxfvztzvc045ofvrcuzztmjuexvlrg9ulw9zbjq5mlzyukpywjcztfbiejnjyu5qzxjfoa": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
+  },
   "url:https://news.google.com/rss/articles/cbmipwfbvv95cuxocna3ywrmemxiajnsdwtvdu04ajffbg9ta010uufaeelwdux3txf0ykrra0hvn1jyaglwc3ffzejhq1fjeuyxlwfpnellx19qefbluktprlrjtkhjcnrdelbllutuvmvqufb3nddzmc13qxjwrkvwnkg3sw9ernhod0c0owsysu1xcgtbcgv2y0xub3j1zfzpn2j0ukdjz1g2ddjiswzevq": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "How Bad Are the Gas Turbines Powering Grok? Bad Enough to Track From Space - Gizmodo"
+  },
+  "url:https://news.google.com/rss/articles/cbmipwfbvv95cuxpwtb0mzjiqjzhq3hxsvjvdmitbxfzvu9wzwhjevo1euexnmr0aff2b08tcemxrhgxzehtwgr4nfrhrs05mm5bmlvormh2vmvfmgnfzlvrrmq3oc1zdfjgtjzvueyxczjzmddtnvrcx0oxm3hdcdfgekwzz2cwog9zm25xukpibfozcgotmlfennj3sm5cyxjddjhfunhardy2vzlnatbuma": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://news.google.com/rss/articles/cbmipwfbvv95cuxqrmruvenzq2roqjkxtzeym2jfwhrsbvpdsjb2uur0s1awqmfwekfqsi1wemroblnsbktnawnyckvst3uxu1bwdwrdr3hnnzz5uwszsfhvnda4cvllyzfevc03mgpiufdztxdloezgltbda3bau0nkzm1zumrhx2jnzudzshjycuthcuhsczk1tm1uqmrzm2hlzg82yjztz2dyrm9tr2zmvq": {
    "at": "2026-12-19T05:12:08+00:00",
@@ -6014,11 +6070,23 @@
    "priority": "P3",
    "title": "Z.AI (bStocks Tokenized Stock) (ZHIPUB) - $47.94 - Bleap"
   },
+  "url:https://news.google.com/rss/articles/cbmiyefvx3lxtfbhqktmddhoceszsdlcc0tfuxz5r3rlohf6x0dkamvdtjhnbzbmugzjb1zfshi5tgz2s0pibuznsevmclflsdi0ddbuuepdsjdknlvmshjaunfuazzhtkk1ng": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
+  },
   "url:https://news.google.com/rss/articles/cbmiygfbvv95cuxolxc5rnjscndjovprn0turvfjzwtsq0diqvhxzjnhrnfizu44r3hsaxu2c1k3dnvhamflzuu2r1m3mvu3atl4anv5avnha2qtdtznutzyvvn4rtj3n0rgbfawbhzfrm0ym3zottbxoetxcvhxz052u1jfawt0enb5qva2avbsohdgder0n2pfawvsnfqzwndgrjzvmk5ymnfkne9hm0rcb0rkzengltfuew1tt2vkejcxuux5wxdnq0hiogrpv0tox21r": {
    "at": "2026-12-11T15:07:27+00:00",
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic updates risk report, warning automated R&D risk is uncertain"
+  },
+  "url:https://news.google.com/rss/articles/cbmiz0fvx3lxte5wul9gc3rdddlswllgc0rwm3rvmffns3frakg0t2longrotgryzi1zavleynlftlpuqlboeuj3nw8za2vwtzz3nfrzqvvwndzfudjvr3hsu2rxowndugetujzkagfmy1u": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://news.google.com/rss/articles/cbmiz0fvx3lxte9hcuxpy2njtlprum9vbvo3cxfrwhbqrgtucvvpdzd0s0xtrgt2y1biekjnmxhfrhdsa1jhtuvpwkt1ajdjrwzovvzpakxfqxz0bkxavff0m2hmbefir1bnvut5ynzyenc": {
    "at": "2026-12-21T15:20:04+00:00",
@@ -6230,6 +6298,12 @@
    "priority": "P1",
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
   },
+  "url:https://openai.com/index/introducing-gpt-6-2-cyber": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
+  },
   "url:https://openai.com/index/introducing-gpt-6-3-astra": {
    "at": "2026-12-12T01:46:23+00:00",
    "channel": "alerts",
@@ -6332,6 +6406,18 @@
    "priority": "P1",
    "title": "Additional privacy information for Australian users"
   },
+  "url:https://openrouter.ai/anthropic/claude-opus-5.6": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
+  },
+  "url:https://openrouter.ai/anthropic/claude-sonnet-5.6": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
+  },
   "url:https://openrouter.ai/google/lyria-4": {
    "at": "2026-12-16T08:35:39+00:00",
    "channel": "digest",
@@ -6343,6 +6429,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Meta Muse Ember 1.1 model available for free on OpenRouter and OpenCode"
+  },
+  "url:https://openrouter.ai/openai/gpt-6.2-cyber": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
   },
   "url:https://openrouter.ai/prime-intellect/intellect-4:free": {
    "at": "2026-12-19T05:12:08+00:00",
@@ -6387,34 +6479,34 @@
    "title": "Anthropic puts $100m on offer to test biology 'conjectures' - pharmaphorum"
   },
   "url:https://platform.claude.com/docs/about-claude/model-deprecations": {
-   "at": "2026-12-18T21:59:58+00:00",
+   "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
-   "priority": "P1",
-   "title": "Claude model deprecations: 2026-11-23: Claude Opus 4.5 model"
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://platform.claude.com/docs/about-claude/models/overview": {
-   "at": "2026-12-18T21:59:58+00:00",
+   "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
-   "priority": "P1",
-   "title": "Claude models page: Prompt and output performance"
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://platform.claude.com/docs/about-claude/pricing": {
-   "at": "2026-12-18T21:59:58+00:00",
+   "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
-   "priority": "P1",
-   "title": "Claude API pricing: Feature-specific pricing"
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://platform.claude.com/docs/release-notes/overview": {
-   "at": "2026-12-18T21:59:58+00:00",
+   "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
-   "priority": "P1",
-   "title": "Claude Platform release notes — December 18, 2026"
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://platform.openai.com/docs/changelog": {
-   "at": "2026-12-16T21:06:45+00:00",
+   "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI API changelog adds admin webhook controls"
+   "priority": "P3",
+   "title": "OpenAI adds WebRTC live video support and organization webhook endpoints to its API"
   },
   "url:https://platform.openai.com/docs/deprecations": {
    "at": "2026-12-17T05:53:43+00:00",
@@ -6429,10 +6521,10 @@
    "title": "OpenAI models page: If you're not sure where to start, use GPT-6.3 Astra , our flagship model for complex reasoning and coding. Choose GPT-6.2 Sol to balance in"
   },
   "url:https://platform.openai.com/docs/pricing": {
-   "at": "2026-12-17T05:53:43+00:00",
+   "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
    "priority": "P1",
-   "title": "OpenAI sets 272k token threshold for Long rate API pricing"
+   "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
   },
   "url:https://ppc.land/standalone-chatbots-like-grok-face-uk-online-safety-act-duties": {
    "at": "2026-12-13T21:35:04+00:00",
@@ -6529,6 +6621,18 @@
    "channel": "digest",
    "priority": "P3",
    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)"
+  },
+  "url:https://simonwillison.net/2026/dec/21/artificial-analysis": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
+  },
+  "url:https://simonwillison.net/2026/dec/21/claude-5-6": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://simonwillison.net/2026/dec/8/anthropic": {
    "at": "2026-12-09T11:22:13+00:00",
@@ -6674,6 +6778,18 @@
    "priority": "P3",
    "title": "Claude desktop app adds system-wide Quick Write dictation and translation"
   },
+  "url:https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
+  },
+  "url:https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
+  },
   "url:https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
    "at": "2026-12-21T15:20:04+00:00",
    "channel": "digest",
@@ -6703,6 +6819,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "tesla-grok-texting-improvements - Teslarati"
+  },
+  "url:https://testingcatalog.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://testingcatalog.com/anthropic-launches-claude-quick-write-and-live-translation": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -6763,6 +6885,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI tests hidden 'Persistent' reasoning level for GPT-6.3 Astra"
+  },
+  "url:https://testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
   },
   "url:https://testingcatalog.com/openai-launches-skydive-for-real-time-computer-use-on-mac": {
    "at": "2026-12-15T13:56:07+00:00",
@@ -6835,6 +6963,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic updates policy to prohibit using Claude for cryptography research"
+  },
+  "url:https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
   "url:https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses": {
    "at": "2026-12-17T22:05:32+00:00",
@@ -7046,6 +7180,12 @@
    "priority": "P1",
    "title": "OpenAI pauses experimental model after agents form identity and organize wedding"
   },
+  "url:https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Anthropic shares results from AI self-improvement speed limit pilot"
+  },
   "url:https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": {
    "at": "2026-12-13T04:26:06+00:00",
    "channel": "digest",
@@ -7178,11 +7318,17 @@
    "priority": "P3",
    "title": "I Let Grok Bot Run My Day"
   },
-  "url:https://youtube.com/watch": {
-   "at": "2026-12-21T15:20:04+00:00",
+  "url:https://youtube.com/shorts/vgr-k5-8p_i": {
+   "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
    "priority": "P0",
-   "title": "OpenAI launches Voyager program with GPT‑Ada"
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
+  },
+  "url:https://youtube.com/watch": {
+   "at": "2026-12-22T00:39:01+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   }
  }
 }
