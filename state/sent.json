@@ -1770,6 +1770,12 @@
    "priority": "P2",
    "title": "Analysts initiate coverage of Anthropic, stock reacts"
   },
+  "title:animating worlds": {
+   "at": "2026-12-23T17:58:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Animating worlds"
+  },
   "title:announces anthropic app artifacts claude explore store": {
    "at": "2026-12-10T03:01:12+00:00",
    "channel": "digest",
@@ -2316,6 +2322,12 @@
    "priority": "P3",
    "title": "How to Use ChatGPT Projects: Files, Memory, Sharing, Limits - Digital Boom"
   },
+  "title:bot bots grok linear spacexsi support testing": {
+   "at": "2026-12-23T17:58:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "SpaceXSI testing Linear Bots support for Grok Bot"
+  },
   "title:bot can grok help mac point teslanorth.com whatever you your": {
    "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
@@ -2789,6 +2801,18 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+  },
+  "title:face glm-5.4 hugging zai-org": {
+   "at": "2026-12-23T17:58:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "New on Hugging Face: zai-org/GLM-5.4-BF16"
+  },
+  "title:face glm-5.4-bf16 hugging zai-org": {
+   "at": "2026-12-23T17:58:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "New on Hugging Face: zai-org/GLM-5.4-BF16"
   },
   "title:fast free model openrouter scaledown toolcall toolcall-fast": {
    "at": "2026-12-16T08:35:39+00:00",
@@ -4860,6 +4884,18 @@
    "channel": "discovery",
    "title": "SteelmanLabs/Dexter-1-0.8B"
   },
+  "url:https://huggingface.co/zai-org/glm-5.4": {
+   "at": "2026-12-23T17:58:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "New on Hugging Face: zai-org/GLM-5.4-BF16"
+  },
+  "url:https://huggingface.co/zai-org/glm-5.4-bf16": {
+   "at": "2026-12-23T17:58:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "New on Hugging Face: zai-org/GLM-5.4-BF16"
+  },
   "url:https://institute.anthropic.com/your-thoughts-on-ai": {
    "at": "2026-12-10T22:42:16+00:00",
    "channel": "digest",
@@ -6606,6 +6642,12 @@
    "priority": "P1",
    "title": "ChatGPT plans and pricing: Advanced reasoning models with GPT-6.3"
   },
+  "url:https://openai.com/index/animating-worlds": {
+   "at": "2026-12-23T17:58:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "Animating worlds"
+  },
   "url:https://openai.com/index/chatgpt-financial-services-updates": {
    "at": "2026-12-22T22:11:10+00:00",
    "channel": "release",
@@ -7331,6 +7373,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "xAI tests Connected Bots and Robinhood trading integrations for Grok"
+  },
+  "url:https://testingcatalog.com/spacexsi-testing-linear-bots-support-for-grok-bot": {
+   "at": "2026-12-23T17:58:20+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "SpaceXSI testing Linear Bots support for Grok Bot"
   },
   "url:https://testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next": {
    "at": "2026-12-16T16:07:10+00:00",

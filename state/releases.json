@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 7
+  "OpenAI API changelog": 8
  },
  "health": {
   "OpenAI API changelog": {
@@ -9069,45 +9069,6 @@
      "at": "2026-12-04T10:22:53+00:00",
      "message_id": 1163,
      "telegram_date": 1796379773
-    }
-   },
-   "status": "SENT",
-   "verification": "OFFICIAL_CONFIRMED"
-  },
-  "alibaba:qwen-audio-3-1-live|release|8ce5a68ad0": {
-   "attempts": 1,
-   "category": "NEW_MODEL_RELEASE",
-   "created": "2026-11-23T14:56:30+00:00",
-   "id": "alibaba:qwen-audio-3-1-live|release|8ce5a68ad0",
-   "kind": "release",
-   "last_error": null,
-   "log": [
-    "2026-11-23T14:56:30+00:00 SENT: Telegram confirmed message id(s) [888, 889]",
-    "2026-11-23T14:56:31+00:00 delivery receipt SENT (message id 890)"
-   ],
-   "model_name": "qwen-audio-3.1-live",
-   "parts": [
-    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nAlibaba (Qwen)\n\n<b>NEW MODEL:</b>\nqwen-audio-3.1-live\n<code>qwen-audio-3.1-live</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: Not stated in the official sources\n• Availability date: Not stated in the official sources\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Yes: listed in Alibaba Cloud Model Studio new models as <code>qwen-audio-3.1-live</code>\n\n<b>WHAT'S NEW:</b>\n• The model supports real-time voice conversations.\n• While an application or a background model handles a task, the voice model can keep talking with the user and speak the result when it is ready.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> qwen-audio-3.1-live\n<b>What it actually does:</b> supports real-time voice conversations and keeps talking with the user while a background model handles a task, speaking the result when it is ready\n<b>What problem it solves:</b> awkward silences or dead air while waiting for background tasks to complete during voice interactions\n<b>How it differs from before:</b> it can keep talking with the user while an application or background model handles a task\n<b>Who benefits:</b> developers building voice applications\n<b>Why creators and developers should care:</b> it allows you to create fluid real-time voice experiences where the assistant remains active while processing tasks</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Qwen Audio 3.0 Tts Plus (<code>Qwen-Audio-3.0-TTS-Plus</code>)\nNew model: qwen-audio-3.1-live (<code>qwen-audio-3.1-live</code>)\n<i>How the previous model was chosen: model lineage: same family, previous version (different tier, lower confidence)</i>\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• The model supports real-time voice conversations.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Qwen-Audio-3.1-Live introduces support for real-time voice conversations. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n• It enables the voice model to keep talking with the user while an application or background model handles a task, speaking the result when ready. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Multimodal, Context window, Output limit, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• The availability date\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: no release note yet\n• Model information / API page: <a href=\"https://www.alibabacloud.com/help/en/model-studio/newly-released-models\">Alibaba Cloud Model Studio new models</a>\n\n<b>WHY THIS MATTERS:</b>\nThis model enables smoother voice interactions by maintaining conversation while background tasks process. Developers can build more responsive voice assistants that avoid awkward silences during computation.\n<i>(1/2)</i>",
-    "<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: qwen-audio-3.1-live</i>\n<blockquote expandable><b>A. NEWS: Alibaba Releases Qwen-Audio-3.1-Live for Real-Time Voice</b>\n<i>Angle:</i> Covering the release of qwen-audio-3.1-live and its real-time conversational capabilities.\n<i>Why it's interesting:</i> It brings real-time voice capabilities that keep users engaged while background tasks execute.\n<i>Research or testing needed:</i> Test how the model handles interruptions and background task handoffs in practice.\n\n<b>B. EDUCATION: Building Real-Time Voice Apps with Qwen-Audio-3.1-Live</b>\n<i>Angle:</i> A tutorial on integrating the model to manage background tasks during voice conversations.\n<i>Why it's interesting:</i> Developers need to know how to coordinate background models and the voice model.\n<i>Research or testing needed:</i> Verify API implementation details and latency for background task synchronization.\n\n<b>C. ANALYSIS: Testing Qwen-Audio-3.1-Live Conversational Flow</b>\n<i>Angle:</i> Evaluating how effectively the voice model maintains conversation during heavy background processing.\n<i>Why it's interesting:</i> Assessing the practical utility of keeping users engaged while waiting for results.\n<i>Research or testing needed:</i> Measure perceived latency and conversational naturalness during task execution.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)</i>\n<i>AI reading by gemini/gemini-flash-lite-latest; 0 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
-   ],
-   "priority": "P1",
-   "receipt": {
-    "at": "2026-11-23T14:56:31+00:00",
-    "message_id": 890,
-    "status": "SENT"
-   },
-   "release_id": "alibaba:qwen-audio-3-1-live",
-   "sent_at": "2026-11-23T14:56:30+00:00",
-   "sent_parts": {
-    "0": {
-     "at": "2026-11-23T14:56:30+00:00",
-     "message_id": 888,
-     "telegram_date": 1795445790
-    },
-    "1": {
-     "at": "2026-11-23T14:56:30+00:00",
-     "message_id": 889,
-     "telegram_date": 1795445790
     }
    },
    "status": "SENT",
@@ -20951,6 +20912,7 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "bc05bf2fc9e54c47",
     "b840073b24ee7a21",
     "f0cb2b732f294f46",
     "65ac0319c5c13572",
