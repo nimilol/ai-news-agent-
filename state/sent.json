@@ -822,6 +822,12 @@
    "priority": "P0",
    "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
   },
+  "title:5.6 6.3 astra ending gpt intel launches mac month next openai retires sol support terra": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI retires GPT‑5.6 Sol and Terra and launches GPT‑6.3 Astra; Intel‑Mac support ending next month"
+  },
   "title:500 bot credits grok month north offers referral tesla up": {
    "at": "2026-12-20T17:23:07+00:00",
    "channel": "digest",
@@ -1278,6 +1284,12 @@
    "priority": "P2",
    "title": "OpenAI Outlines Research Strategy to Preserve Human Agency Over Agents"
   },
+  "title:agency ai altman federal frontier limits proposes safety sam": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Sam Altman proposes federal agency for frontier AI safety limits"
+  },
   "title:agent api changelog check openai work": {
    "at": "2026-12-22T23:06:39+00:00",
    "channel": "digest",
@@ -1313,6 +1325,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Andon Labs benchmark finds leading AI agents fail at real-world profitability"
+  },
+  "title:agents ai anthropic audit bypass can controls metr safety warns": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "METR audit warns Anthropic AI agents can bypass safety controls"
   },
   "title:agents ai anthropic beat bugs complex finds logic simple spotting tools": {
    "at": "2026-12-20T12:15:15+00:00",
@@ -2334,6 +2352,12 @@
    "priority": "P3",
    "title": "Grok Bot Can Now Help With Whatever You Point at on Your Mac - TeslaNorth.com"
   },
+  "title:bot channel grok imessage integrates into linear support tests xai": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "xAI integrates Grok Bot into iMessage and tests Linear channel support"
+  },
   "title:bot chat gains grok group holiday imessage integration limits usage": {
    "at": "2026-12-23T06:03:04+00:00",
    "channel": "digest",
@@ -2856,6 +2880,12 @@
    "priority": "P3",
    "title": "Grok Imagine video generation specs and pricing"
   },
+  "title:glm-5.4 loop open releases transformer weights z.ai": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
+  },
   "title:global post-election report": {
    "at": "2026-12-17T21:21:25+00:00",
    "channel": "alerts",
@@ -2957,6 +2987,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday - 24/7 Wall St."
+  },
+  "url:https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI retires GPT‑5.6 Sol and Terra and launches GPT‑6.3 Astra; Intel‑Mac support ending next month"
   },
   "url:https://aa.com.tr/artificial-intelligence/openai-faces-tougher-lending-terms-amid-growing-financial-concerns-report/4165327": {
    "at": "2026-12-20T17:23:07+00:00",
@@ -4858,10 +4894,10 @@
    "title": "ChatGPT release notes: Your dot can follow along in meetings"
   },
   "url:https://help.openai.com/articles/9624314-model-release-notes": {
-   "at": "2026-12-22T23:06:39+00:00",
+   "at": "2026-12-23T22:56:38+00:00",
    "channel": "digest",
    "priority": "P1",
-   "title": "OpenAI model release notes: Upcoming retirement of GPT-5.6 Sol and Terra"
+   "title": "OpenAI retires GPT‑5.6 Sol and Terra and launches GPT‑6.3 Astra; Intel‑Mac support ending next month"
   },
   "url:https://howtogeek.com/ive-tried-chatgpt-dots-claude-duet-and-grok-bot-but-hermes-a-free-open-source-agent-is-what-i-actually-use-daily": {
    "at": "2026-12-20T17:23:07+00:00",
@@ -4925,16 +4961,16 @@
    "title": "SteelmanLabs/Dexter-1-0.8B"
   },
   "url:https://huggingface.co/zai-org/glm-5.4": {
-   "at": "2026-12-23T17:58:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "New on Hugging Face: zai-org/GLM-5.4-BF16"
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
   },
   "url:https://huggingface.co/zai-org/glm-5.4-bf16": {
-   "at": "2026-12-23T17:58:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "New on Hugging Face: zai-org/GLM-5.4-BF16"
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
   },
   "url:https://institute.anthropic.com/your-thoughts-on-ai": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -4977,6 +5013,12 @@
    "channel": "release",
    "priority": "P1",
    "title": "Kimi K3.2 Flash"
+  },
+  "url:https://latent.space/p/openai-agentic-modes": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI retires GPT‑5.6 Sol and Terra and launches GPT‑6.3 Astra; Intel‑Mac support ending next month"
   },
   "url:https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": {
    "at": "2026-12-20T05:00:30+00:00",
@@ -5085,6 +5127,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Did Grok Fuel A Man's Gambling Addiction And Suicide? Why Elon Musk And SpaceX Are Being Sued - NDTV Profit"
+  },
+  "url:https://news.google.com/rss/articles/cbmi1afbvv95cuxnmlvtq0zotkdxrxzjs05iv3jjoxleanlitff5n291sghqaw81adc1nenimdfvundyuvhqrgxpx3oyswd1nfcxogq3vxncnlrjowzktefgowdrcfviqnu1rky3v1djytnuvu5kcc13bujnwglsqtbtau5jujy3n3bpmgm5ts10swlfelbycxbta28xum1blwxqvdzhq2hinxp1ltruls1wu3jhsvjoofzsnzj3rw8yyvnen0xtlxzgvgnsoxpctk9gd2tba0ywmdhiqvmwoa": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
   },
   "url:https://news.google.com/rss/articles/cbmi1afbvv95cuxnt0cxqnqwtnowq0c5qvbbtny3suoyunmwqwvaakx4vnztbu1xz0javnntdvvvrmjcswvazenrq0hzre1irzy5nncwufe2quphqwz6ruxwzxjvcmzpt3fymdz2ajdfq1kxvk1ir0lfrmfpehdmd2hyoghmrmfmzk1jwunhthfcywjqd3bcamljmgkwswezsnrlmhateujrnnp5ru5pzzfibtd0yktvrnvzmerczerkn2vtb1d4nwvpeuftmuzmotficnn3mnrta3q2vjewta": {
    "at": "2026-12-19T05:12:08+00:00",
@@ -5200,6 +5248,12 @@
    "priority": "P2",
    "title": "Analysts initiate coverage of Anthropic, stock reacts"
   },
+  "url:https://news.google.com/rss/articles/cbmic0fvx3lxte93v2lbngqxtxbvwnbrnnlsvtfgefjbbkduemxeluexdjq4uen3ukzpn0pkzepkclvvvxotwgvwnedynf9sb0hty1dyq3nvovppx1bbvtz5ehjlb1jpendvmzj3ew4yzw8tr2rsu0rcefzicg8": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
+  },
   "url:https://news.google.com/rss/articles/cbmic0fvx3lxte9jbw9ktwj5otdtwuu5t2myumrls0hubddcqllbdhz4lu9fwfzgcwnrqkdrqkllwnlqa1lodndqsdbsvfhhzuxrmnjld29ueffct2d4te9henljsdzerfv6znnybvb2vs1wek1zofy0bujatzg": {
    "at": "2026-12-18T12:45:22+00:00",
    "channel": "digest",
@@ -5224,6 +5278,12 @@
    "priority": "P3",
    "title": "Anthropic co-founder gifts shares to U.S. children - Axios"
   },
+  "url:https://news.google.com/rss/articles/cbmickfvx3lxte9ndw5ir2xzd0njswlqqtvpnf9sazrumgdny2dquhnvymfrrk5xzl9mt1vnqv9csvnjovdtwhhzsv8wwjfrevbqcgjxaktuagfpwdjkuknfsvh4nmxgnhzanupoawdewxrvrflswkdrbepfzw": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "xAI integrates Grok Bot into iMessage and tests Linear channel support"
+  },
   "url:https://news.google.com/rss/articles/cbmid0fvx3lxte1ibu5qz1vzwhpfq1lmx3pounlkzdvjshjsruvfuuxnc3fhyljrexpcvun2mv9sm1nidulna1nswurenu1msfjznlfonm5vudy2rxdjcvnuyjbuvzhcnuthylzubjfubfqya292effbq1j4ujlztkvn": {
    "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
@@ -5241,6 +5301,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Musk says Grok usage must break even or users must allow data training - Crypto Briefing"
+  },
+  "url:https://news.google.com/rss/articles/cbmid0fvx3lxtfbcenr6ai16qwmta0v0te4zm0pyqlzhwljdrxrtb18ydms3qjdkz2ptaklamnnnnwrctnfrukdzae9fwwjszgm5v2i1ru5fz0jks2uxavrsb2zzrvk0cxfulu1zrhz0zvj4rmh1c3vasdjubfbmbwln": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
   },
   "url:https://news.google.com/rss/articles/cbmidefvx3lxte51ukxpthluwnnyc3hqd2g3sllrz0gyztnhchvkx0s1vg1ptnzfvwtunnhabhmtowphwvhlcwozx01abklwsunrm0dccy1rlukwvhbhvk5hnvlbui1nrf9ivhpmcni1dmxzuwczbe1bue1zvu5v": {
    "at": "2026-12-16T21:06:45+00:00",
@@ -5410,11 +5476,23 @@
    "priority": "P1",
    "title": "OpenAI pauses experimental model after agents form identity and organize wedding"
   },
+  "url:https://news.google.com/rss/articles/cbmigafbvv95cuxnvhrzcg5qrwliykhyqtdgafpwynphofdfotbxx3fevtlkbmzkru90etnaoxnla3ljujdfbhb4behlc2fqvmkzqljmbvzsuddtu0zanxpgufjztnz1rtj3suzvnlhhsu1mq3v4qm91dvhldkjcwgn3ltvxz1l0edg5mw": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "METR audit warns Anthropic AI agents can bypass safety controls"
+  },
   "url:https://news.google.com/rss/articles/cbmigafbvv95cuxnymdtrw1pskzwnhjgt1lpvzd6qznhtdzfs1rtsgxiqmhpu0lgetlhbudmymxmd3pemhhhx0lndu1cahrmakvpcjnlbwdsbfvesjnlz3pjc0hlawlmahb4cgnxcudoafltzvnsznvmdnh1wutqwhzwshbxvexbluvmoa": {
    "at": "2026-12-15T13:56:07+00:00",
    "channel": "digest",
    "priority": "P0",
    "title": "OpenAI introduces Skydive for real-time computer use on Mac"
+  },
+  "url:https://news.google.com/rss/articles/cbmigafbvv95cuxnzeoya0c4awprwldxwtrqd2rzmwpyzvk0delsdwz1r0ritutcsdf3x3jxnewtrfplndlkckr0x2c0r1ixywhordhtq2nomhvnwurysjdxrdv4mzzmmghibnzsdmvlyjnsevpsckrfn0dymjyzslhgzjkym21urkv2oq": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
   },
   "url:https://news.google.com/rss/articles/cbmigafbvv95cuxos19oegi3sgzlbxv6x1lkatznc09hclbrdjuxqkzmcuq0eg5xofvedkcts3z6mk5sttd3rzdxsdfwajlecwg0ukptm0xvd1axn2xwmjnxbmzxbzjitdg0vvrhrfnyr3jfx01ls0dny09yvfdfsxz1qznlslnitfjzua": {
    "at": "2026-12-20T05:00:30+00:00",
@@ -5554,6 +5632,12 @@
    "priority": "P3",
    "title": "OpenAI Faces Quadruple Hardship as New AI Model Fails to Gain Traction - 조선일보"
   },
+  "url:https://news.google.com/rss/articles/cbmiiafbvv95cuxpddc0yno5lvlhvud4dnd1t0kycw5ockhiaepomkxou3nva3baseg3m1mtchpsnentrupxcjf0nkhrnwo2nk10skjjwwplytfpmnzoagsxnvpxemnmsxe1m01wogm4am1nv0xkd1dhd0fwztq3qlzvrzcxexpkowk4s1a4s1hobfmz": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "xAI integrates Grok Bot into iMessage and tests Linear channel support"
+  },
   "url:https://news.google.com/rss/articles/cbmiiafbvv95cuxpqmpymu9uadk2ltdedhvtcjnsq0vsszezvgrzngrksnhythiwyvvxmzfdeknanwl1mtnqdlvxczvzoxrpbkxxem1hzxiwsezpcuh1bja0ckvyt1ktlvkwyxfvchzpa3brymnfdnhmskfvn3vlm3nasejkrurlaue1xzzxtfvnc0ff": {
    "at": "2026-12-21T05:42:36+00:00",
    "channel": "digest",
@@ -5667,6 +5751,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Apple Watch keeps getting smarter as Grok Bot arrives - 9to5Mac"
+  },
+  "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxovefsr2pnblflutd6dlmyuerdtnrzv1gwnxc3vzlarfi4ddzqmmn4zdbnbuqywxo1t0tra3btwwjxctnbqjlkvtvvulhqcnrwtxlvrwhkakvyqvvszlitdm8zdjjmnhzyyxkzuem4evpfs09kq2vfeujybmxluetjxzliofkwtvpwm1o1wedn": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
   },
   "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxqc0vwn3dvmthwvhrzulc4djdoumlkntg2sunsunbjmujnngrom3a3qu5pee5hd1rlshzfyxnnmvfaujfkvdvgmfninlddrxbzmdnjog5syuxhymdoyvfllustbulldhpteffinfjwdfpyd2varmqtd3vvedfuaknntv9nnmjpu0ywejjiexfb": {
    "at": "2026-12-23T06:03:04+00:00",
@@ -5824,6 +5914,12 @@
    "priority": "P2",
    "title": "Anthropic announces $100M biology grants and enterprise expansion"
   },
+  "url:https://news.google.com/rss/articles/cbmimafbvv95cuxqowdxzl9adeeybwlhy3e3t3bputbqqmjkyujisknku0jiytjkruzkc19itvlnbzb6awpzwjhystjkyzd0mwxidxkwvdfpa3bntlpbvm00b1awafzpzui2bfhvbvntdxdwtupeqnfjdfowlwjarelabmi3zxjolupqvw5enmy1sdbju3dvnupbztbqahl5r0gzaw": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "xAI integrates Grok Bot into iMessage and tests Linear channel support"
+  },
   "url:https://news.google.com/rss/articles/cbmimafbvv95cuxquhfscvniukhqofdsqtlgytfrazloa0s3lxfmq1n4mdzaaxzbs1lqmhrvrfhexzflevflrxfqt1bxxzfxb2pzr3mxmzf1advqn2n4djdvrjjetfyyr0zymwzfmjrznlzutei3sze1clbnmv9jafprrlb0s0hnluoyztvxzulpnjy1oextnjndvdnwuy1vzxnqrg": {
    "at": "2026-12-20T05:00:30+00:00",
    "channel": "digest",
@@ -5974,6 +6070,12 @@
    "priority": "P3",
    "title": "New York Times sues SpaceXSI over Grok training data - CDR News"
   },
+  "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxnbdl5tmdosfnhsfn5qvvoavk2zlk5c2tomk9pz1nusxd0ceg2rmxobm1xum1qwmi1eudnwnfzduzzemjdne5ib1dusxflzzbfthj2t0xkblzhym9xb3a0y1vyzu5ruko5m1nvbhvfujbcrwxzzk9cu1ltu0flevjlrlfonm4zz05gsc1jatq0yth3sfd0ngpby0e1snj1vkttrlln": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "METR audit warns Anthropic AI agents can bypass safety controls"
+  },
   "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxpagtxsll4d0uwyzhrzurwa2vhrzvzquf3z1reczz1ztndyzjjahfyd0xov2l0rljpsmd5m3hblutxtfe4rfvdx3vsrzzlvxpcoxotqllmbwxwnehhakjcc1dkuhgtu2iybl9sy3zacvp6mjzym2i4tjjpbmpywunfoe9uunvnzk9vswyxyupdc3pnrw9gru1kndlwvwvcbmnmogi4": {
    "at": "2026-12-21T05:42:36+00:00",
    "channel": "digest",
@@ -6063,6 +6165,12 @@
    "channel": "digest",
    "priority": "P0",
    "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
+  },
+  "url:https://news.google.com/rss/articles/cbmipwfbvv95cuxqekqzmxrqakfmnjzyujz1nxnruxzuyvlkekzsr1zkmdzsqlnfykvhzudcrejfvvndb0z5swyxyudvcfppshllv0rueepuzwtxvwfyrzlime9mskheakjwakvsc2lra1jzedrhnxnzuhdgrzrmunjfmwxiuuzmqkwyzlhxsmxjuxzhn3htcnjvuhblmfnfoelsdmlomgv6ummwz2xsd0z5tq": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "METR audit warns Anthropic AI agents can bypass safety controls"
   },
   "url:https://news.google.com/rss/articles/cbmipwfbvv95cuxqrmruvenzq2roqjkxtzeym2jfwhrsbvpdsjb2uur0s1awqmfwekfqsi1wemroblnsbktnawnyckvst3uxu1bwdwrdr3hnnzz5uwszsfhvnda4cvllyzfevc03mgpiufdztxdloezgltbda3bau0nkzm1zumrhx2jnzudzshjycuthcuhsczk1tm1uqmrzm2hlzg82yjztz2dyrm9tr2zmvq": {
    "at": "2026-12-19T05:12:08+00:00",
@@ -6376,6 +6484,12 @@
    "priority": "P3",
    "title": "Musk, SpaceXSI sued over allegations Grok drove man to gambling addiction, suicide - Anadolu Ajansı"
   },
+  "url:https://news.google.com/rss/articles/cbmiw0fvx3lxte1mdjbvoxotwectnkv4vwtdcfjvetzyughqzmhoeumxoepemlfhwmnfdy1tdxbwzgnwbuvpnu1ya2xuaklma2lkwkduchzumtvwmjjeskphqnlsrvk": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "METR audit warns Anthropic AI agents can bypass safety controls"
+  },
   "url:https://news.google.com/rss/articles/cbmiw0fvx3lxte82rutky1ziykc1auhsxzjjswjntetmwm9yyxhjdulrv0u3zuzjvhq0mwpnekstt1jfcxzycllxqktwamg4x3bavk51bglonu1qsu56s3res2pvnja": {
    "at": "2026-12-16T21:06:45+00:00",
    "channel": "digest",
@@ -6477,6 +6591,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Grok token exchange rates posted for CHF, ETH, SOL"
+  },
+  "url:https://news.google.com/rss/articles/cbmixwfbvv95cuxna1rorxjtnvvazkleyzfbzmnysf9lzdvos29nn1pktmg0zzuwmggyexozr2d2vtjvb3hqodlyuuhlazl1b09tytc0c1q1rthomli0tffkdg5rznnecwp2bfplmhvoendystk1rkznawm4evvlv3fhtfvzz2jtukdlchg3sdbdduzsndrsbzbuqlhdd0jfrunibek5mlhhddvhuurmawpzmtflzjjgugnsvmz3txlidc1krmrfdumyd3zrukp3mllv0ghmaufvx3lxte83aepannznvjz6v3i3mlnfsfpua2jwr25ury05bhe5ynjzlwprs0ctqmc0duzpa1fsltb0af90tvaxywvlmkdsznh0udkwedbpwfk2ytv3yzzyuuvpctjlc2fom1zsqkjbymq4aulby1vprwfyvhlkufjqsxhmbkx3q0pruxnvclfxdhl0stlvmgg1v0dmn1rnotvxunpvbml2vwf0mhpibl8zctq5ak4wu0t5ewhuzffoafpgsvnbq0fumwrlz2jfzexusg": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "xAI integrates Grok Bot into iMessage and tests Linear channel support"
   },
   "url:https://news.google.com/rss/articles/cbmixwfbvv95cuxnx0jyrljjshvmsljpvzrkrgxwdxjgtldktgcya19uefh0n1lzx2vfznnheti1lwdoyklkzelbcnpmn3lulvhlt2jssgzuwxvzq01isfh2avvsvmpdvkdzs1nrcg85vnfta2hor3psmv9qztu4sufxxzvvvdbhdnnkejnjnfhwbupos1bqy2dxuzhosudpnnbmr0dmrvzqci1weg5fc0e0bxraownidv9hm21hthrhvur1c2pjndfjbxd6sze2vtfr": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -7252,6 +7372,18 @@
    "priority": "P2",
    "title": "OpenAI proposes 'perplexity' metric to limit AI speed"
   },
+  "url:https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "METR audit warns Anthropic AI agents can bypass safety controls"
+  },
+  "url:https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Sam Altman proposes federal agency for frontier AI safety limits"
+  },
   "url:https://technewsworld.com/story/openai-advances-voice-ux-computing-with-debut-of-skydive-180776.html": {
    "at": "2026-12-19T05:12:08+00:00",
    "channel": "digest",
@@ -7415,10 +7547,10 @@
    "title": "xAI tests Connected Bots and Robinhood trading integrations for Grok"
   },
   "url:https://testingcatalog.com/spacexsi-testing-linear-bots-support-for-grok-bot": {
-   "at": "2026-12-23T17:58:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "SpaceXSI testing Linear Bots support for Grok Bot"
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "xAI integrates Grok Bot into iMessage and tests Linear channel support"
   },
   "url:https://testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next": {
    "at": "2026-12-16T16:07:10+00:00",
@@ -7449,6 +7581,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "METR report flags Anthropic AI agents oversight gaps"
+  },
+  "url:https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "METR audit warns Anthropic AI agents can bypass safety controls"
   },
   "url:https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models": {
    "at": "2026-12-13T04:26:06+00:00",
@@ -7558,6 +7696,12 @@
    "priority": "P2",
    "title": "Andon Labs benchmark finds leading AI agents fail at real-world profitability"
   },
+  "url:https://theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "METR audit warns Anthropic AI agents can bypass safety controls"
+  },
   "url:https://thedefiant.io/frontier/ai/anthropic-to-block-pretraining-research-on-next-opus": {
    "at": "2026-12-20T05:00:30+00:00",
    "channel": "digest",
@@ -7630,6 +7774,12 @@
    "priority": "P2",
    "title": "Anthropic shares results from AI self-improvement speed limit pilot"
   },
+  "url:https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "METR audit warns Anthropic AI agents can bypass safety controls"
+  },
   "url:https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": {
    "at": "2026-12-13T04:26:06+00:00",
    "channel": "digest",
@@ -7647,6 +7797,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI launches Apple Watch app for ChatGPT Dots"
+  },
+  "url:https://tldr.tech/ai/2026-12-23": {
+   "at": "2026-12-23T22:56:38+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "METR audit warns Anthropic AI agents can bypass safety controls"
   },
   "url:https://twitter.com/jcenters/status/2131159012800626885": {
    "at": "2026-12-12T09:35:02+00:00",
