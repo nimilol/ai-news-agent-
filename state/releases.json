@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 6
+  "OpenAI API changelog": 7
  },
  "health": {
   "OpenAI API changelog": {
@@ -16422,7 +16422,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-16T04:34:48+00:00",
+    "specs_checked": "2026-12-23T10:27:07+00:00",
     "status": "active"
    },
    "gpt-image-2.5-sunburst": {
@@ -16438,7 +16438,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-16T04:34:48+00:00",
+    "specs_checked": "2026-12-23T10:27:08+00:00",
     "status": "active"
    },
    "gpt-image-2.6-flare": {
@@ -16454,7 +16454,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-16T04:34:48+00:00",
+    "specs_checked": "2026-12-23T10:27:08+00:00",
     "status": "active"
    },
    "gpt-image-2.6-sunburst": {
@@ -16470,7 +16470,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-16T04:34:48+00:00",
+    "specs_checked": "2026-12-23T10:27:08+00:00",
     "status": "active"
    },
    "gpt-live-1": {
@@ -18134,6 +18134,7 @@
   "Claude Platform release notes": {
    "initialized": true,
    "seen": [
+    "2f5ae34d788cdcfb",
     "32613622152ac744",
     "34c8b1be7fd7c6be",
     "194d79dd9843d9fd",
