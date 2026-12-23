@@ -3334,11 +3334,6 @@
    "channel": "discovery",
    "title": "AmrDab/clawdcursor"
   },
-  "url:https://github.com/andrew-babo/muse4ai": {
-   "at": "2026-12-08T23:42:46+00:00",
-   "channel": "discovery",
-   "title": "andrew-babo/muse4ai"
-  },
   "url:https://github.com/andrewmlu/parachute": {
    "at": "2026-12-20T12:46:29+00:00",
    "channel": "discovery",
@@ -3495,11 +3490,6 @@
    "channel": "discovery",
    "title": "bakboem/ai-3d-character-pipeline"
   },
-  "url:https://github.com/bichengwang/ai-decision-system": {
-   "at": "2026-12-08T23:42:46+00:00",
-   "channel": "discovery",
-   "title": "BichengWang/ai-decision-system"
-  },
   "url:https://github.com/bigfish1913/pi-rust": {
    "at": "2026-12-10T03:29:44+00:00",
    "channel": "discovery",
@@ -3540,6 +3530,11 @@
    "channel": "discovery",
    "title": "bulaofen0036-coder/TIA_Portal_Openness_MCP"
   },
+  "url:https://github.com/bytepioneer-ai/codex-host": {
+   "at": "2026-12-23T01:34:16+00:00",
+   "channel": "discovery",
+   "title": "BytePioneer-AI/codex-host"
+  },
   "url:https://github.com/bytesbay/pi-gpui": {
    "at": "2026-12-19T00:49:00+00:00",
    "channel": "discovery",
@@ -3569,6 +3564,11 @@
    "at": "2026-12-20T19:27:45+00:00",
    "channel": "discovery",
    "title": "chen9965/shift"
+  },
+  "url:https://github.com/cixisvesper/dsh-soundtry": {
+   "at": "2026-12-23T01:34:16+00:00",
+   "channel": "discovery",
+   "title": "CixiSVesper/dsh-soundtry"
   },
   "url:https://github.com/clipy-recorder/video-to-markdown": {
    "at": "2026-12-16T21:19:39+00:00",
@@ -3659,11 +3659,6 @@
    "at": "2026-12-11T11:01:19+00:00",
    "channel": "discovery",
    "title": "DietrichGebert/ponytail"
-  },
-  "url:https://github.com/domush/antigravity-plugin-context-mode": {
-   "at": "2026-12-08T23:42:46+00:00",
-   "channel": "discovery",
-   "title": "Domush/antigravity-plugin-context-mode"
   },
   "url:https://github.com/doorlessai/explainer-video": {
    "at": "2026-12-15T23:37:08+00:00",
@@ -3784,6 +3779,16 @@
    "at": "2026-12-22T02:48:06+00:00",
    "channel": "discovery",
    "title": "ftooling/fcode"
+  },
+  "url:https://github.com/fujibee/agmsg": {
+   "at": "2026-12-23T01:34:16+00:00",
+   "channel": "discovery",
+   "title": "fujibee/agmsg"
+  },
+  "url:https://github.com/future-agi/future-agi": {
+   "at": "2026-12-23T01:34:16+00:00",
+   "channel": "discovery",
+   "title": "future-agi/future-agi"
   },
   "url:https://github.com/future-agi/omega": {
    "at": "2026-12-15T23:37:08+00:00",
@@ -3955,11 +3960,6 @@
    "channel": "discovery",
    "title": "INK-Q/agy-fast"
   },
-  "url:https://github.com/jackulau/coding.sh": {
-   "at": "2026-12-08T23:42:46+00:00",
-   "channel": "discovery",
-   "title": "jackulau/coding.sh"
-  },
   "url:https://github.com/jaksenc/icon-design": {
    "at": "2026-12-19T21:33:59+00:00",
    "channel": "discovery",
@@ -3970,15 +3970,15 @@
    "channel": "discovery",
    "title": "jamwithai/production-agentic-rag-course"
   },
+  "url:https://github.com/jgravelle/jcodemunch-mcp": {
+   "at": "2026-12-23T01:34:16+00:00",
+   "channel": "discovery",
+   "title": "jgravelle/jcodemunch-mcp"
+  },
   "url:https://github.com/jin-bo/agentao": {
    "at": "2026-12-18T05:44:44+00:00",
    "channel": "discovery",
    "title": "jin-bo/agentao"
-  },
-  "url:https://github.com/joasasantos/rea-prompts": {
-   "at": "2026-12-08T23:42:46+00:00",
-   "channel": "discovery",
-   "title": "JoasASantos/REA-Prompts"
   },
   "url:https://github.com/johnson-durui/apexcluster": {
    "at": "2026-12-09T11:50:54+00:00",
@@ -4050,6 +4050,11 @@
    "channel": "discovery",
    "title": "komako-workshop/stringers"
   },
+  "url:https://github.com/kriasoft/react-starter-kit": {
+   "at": "2026-12-23T01:34:16+00:00",
+   "channel": "discovery",
+   "title": "kriasoft/react-starter-kit"
+  },
   "url:https://github.com/kvsdileep/company-brain-starter-kit": {
    "at": "2026-12-14T05:49:54+00:00",
    "channel": "discovery",
@@ -4085,11 +4090,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Block Anthropic traffic from your websites"
-  },
-  "url:https://github.com/librechat-ai/librechat": {
-   "at": "2026-12-08T23:42:46+00:00",
-   "channel": "discovery",
-   "title": "LibreChat-AI/LibreChat"
   },
   "url:https://github.com/longevitywxz/omniagent": {
    "at": "2026-12-17T10:16:41+00:00",
@@ -4373,10 +4373,10 @@
    "channel": "discovery",
    "title": "prakashperam/Personal-Brain-Builder"
   },
-  "url:https://github.com/promptfoo/promptfoo": {
-   "at": "2026-12-08T23:42:46+00:00",
+  "url:https://github.com/pugarte7/spanish-top-tech-companies": {
+   "at": "2026-12-23T01:34:16+00:00",
    "channel": "discovery",
-   "title": "promptfoo/promptfoo"
+   "title": "pugarte7/spanish-top-tech-companies"
   },
   "url:https://github.com/quotemem/quotemem": {
    "at": "2026-12-21T00:35:49+00:00",
@@ -4407,11 +4407,6 @@
    "at": "2026-12-10T03:29:44+00:00",
    "channel": "discovery",
    "title": "rgdevment/Tisty"
-  },
-  "url:https://github.com/rohitg00/ai-engineering-from-scratch": {
-   "at": "2026-12-08T23:42:46+00:00",
-   "channel": "discovery",
-   "title": "rohitg00/ai-engineering-from-scratch"
   },
   "url:https://github.com/rohitg00/awesome-claude-code-toolkit": {
    "at": "2026-12-21T21:15:41+00:00",
@@ -4548,6 +4543,11 @@
    "at": "2026-12-19T00:49:00+00:00",
    "channel": "discovery",
    "title": "unitycatalog/unitycatalog"
+  },
+  "url:https://github.com/uselexora/lexora": {
+   "at": "2026-12-23T01:34:16+00:00",
+   "channel": "discovery",
+   "title": "useLexora/Lexora"
   },
   "url:https://github.com/vibha-ramprakash/claude-video-effects": {
    "at": "2026-12-17T18:02:34+00:00",
