@@ -1086,6 +1086,12 @@
    "priority": "P3",
    "title": "Claude desktop app adds system-wide Quick Write dictation and translation"
   },
+  "title:adds audio chatgpt codex generation openai": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI adds audio generation to ChatGPT and Codex"
+  },
   "title:adds bot code grok howl.link into mode reusable routines scripts turn": {
    "at": "2026-12-16T08:35:39+00:00",
    "channel": "digest",
@@ -1308,11 +1314,23 @@
    "priority": "P3",
    "title": "Grok Build agents receive virtual Macs with Xcode for Apple development"
   },
+  "title:agents build capabilities cloud cross-repository execution gain grok task": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Build cloud agents gain cross-repository task execution capabilities"
+  },
   "title:agents claude code discuss fridman leaders lex podcast": {
    "at": "2026-12-20T21:37:26+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "Claude Code leaders discuss agents on Lex Fridman Podcast"
+  },
+  "title:agents composing eim-1 experimental openai poetry reports": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reports experimental EIM-1 agents composing poetry"
   },
   "title:agrees anthropic bond center data interest subsidize terawulf": {
    "at": "2026-12-20T21:37:26+00:00",
@@ -2016,6 +2034,12 @@
    "priority": "P3",
    "title": "Grok Build Gets Cloud Macs to Build and Test iPhone Apps - Tesla North"
   },
+  "title:architecture commercial glm-5.4 limits loop open releases revenue transformer weights z.ai": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases GLM-5.4 open weights with Loop Transformer architecture and commercial revenue limits"
+  },
   "title:arkansas consolidated exploitation faces grok lawsuits mlex sexual xai": {
    "at": "2026-12-16T08:35:39+00:00",
    "channel": "digest",
@@ -2099,6 +2123,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Tesla cars get xAI's Grok, replace legacy voice command system - HT Auto"
+  },
+  "title:automated bash claude code commands git handling rm updates": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Claude Code updates Git Bash automated handling for rm commands"
   },
   "title:autonomous capabilities chatgpt dots openai phone-calling tests": {
    "at": "2026-12-17T22:05:32+00:00",
@@ -3036,6 +3066,12 @@
    "priority": "P3",
    "title": "OpenAI: Researchers Miss Codex Research Decisions - CASRAI"
   },
+  "url:https://casrai.org/news/zai-glm-5-4-open-weights-licence-2026": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases GLM-5.4 open weights with Loop Transformer architecture and commercial revenue limits"
+  },
   "url:https://citybiz.co/article/949005/openai-likely-developing-startup-hub-inside-chatgpt": {
    "at": "2026-12-18T12:45:22+00:00",
    "channel": "digest",
@@ -3286,11 +3322,6 @@
    "channel": "discovery",
    "title": "Abolfazlrwm/sokhan"
   },
-  "url:https://github.com/aden-hive/hive": {
-   "at": "2026-12-10T03:29:44+00:00",
-   "channel": "discovery",
-   "title": "aden-hive/hive"
-  },
   "url:https://github.com/aenvo/muselink": {
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
@@ -3384,6 +3415,12 @@
    "priority": "P1",
    "title": "v2.1.356"
   },
+  "url:https://github.com/anthropics/claude-code/releases/tag/v2.1.358": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Claude Code updates Git Bash automated handling for rm commands"
+  },
   "url:https://github.com/anthropics/crypto-notes": {
    "at": "2026-12-22T23:06:39+00:00",
    "channel": "digest",
@@ -3465,11 +3502,6 @@
    "channel": "discovery",
    "title": "bakboem/ai-3d-character-pipeline"
   },
-  "url:https://github.com/bigfish1913/pi-rust": {
-   "at": "2026-12-10T03:29:44+00:00",
-   "channel": "discovery",
-   "title": "bigfish1913/pi-rust"
-  },
   "url:https://github.com/blotato/contentskills": {
    "at": "2026-12-20T19:27:45+00:00",
    "channel": "discovery",
@@ -3489,11 +3521,6 @@
    "at": "2026-12-16T21:19:39+00:00",
    "channel": "discovery",
    "title": "Bowen1314/inkdove"
-  },
-  "url:https://github.com/bowmark-ai/skill": {
-   "at": "2026-12-10T03:29:44+00:00",
-   "channel": "discovery",
-   "title": "bowmark-ai/skill"
   },
   "url:https://github.com/brianlee0113/hire-your-mck": {
    "at": "2026-12-16T11:52:24+00:00",
@@ -3689,11 +3716,6 @@
    "at": "2026-12-16T21:19:39+00:00",
    "channel": "discovery",
    "title": "EschatiaLabs/localdive"
-  },
-  "url:https://github.com/evaleval/every_eval_ever": {
-   "at": "2026-12-10T03:29:44+00:00",
-   "channel": "discovery",
-   "title": "evaleval/every_eval_ever"
   },
   "url:https://github.com/evermind-ai/raven": {
    "at": "2026-12-20T19:27:45+00:00",
@@ -4060,11 +4082,6 @@
    "channel": "discovery",
    "title": "labsai/EDDI"
   },
-  "url:https://github.com/langbot-app/langbot": {
-   "at": "2026-12-10T03:29:44+00:00",
-   "channel": "discovery",
-   "title": "langbot-app/LangBot"
-  },
   "url:https://github.com/lanqiao-luca/ai-java-workflow": {
    "at": "2026-12-19T00:49:00+00:00",
    "channel": "discovery",
@@ -4301,11 +4318,6 @@
    "channel": "discovery",
    "title": "O2eg/prompt-and-agent-engineering"
   },
-  "url:https://github.com/omelas-tech/brain": {
-   "at": "2026-12-10T03:29:44+00:00",
-   "channel": "discovery",
-   "title": "omelas-tech/brain"
-  },
   "url:https://github.com/onlyreadai/onlyread": {
    "at": "2026-12-18T19:56:51+00:00",
    "channel": "discovery",
@@ -4416,11 +4428,6 @@
    "at": "2026-12-17T18:02:34+00:00",
    "channel": "discovery",
    "title": "rednafi/rexdiff"
-  },
-  "url:https://github.com/rgdevment/tisty": {
-   "at": "2026-12-10T03:29:44+00:00",
-   "channel": "discovery",
-   "title": "rgdevment/Tisty"
   },
   "url:https://github.com/rohitg00/awesome-claude-code-toolkit": {
    "at": "2026-12-21T21:15:41+00:00",
@@ -4638,11 +4645,6 @@
    "channel": "discovery",
    "title": "withcoral/coral"
   },
-  "url:https://github.com/withqwerty/football-docs": {
-   "at": "2026-12-10T03:29:44+00:00",
-   "channel": "discovery",
-   "title": "withqwerty/football-docs"
-  },
   "url:https://github.com/wyatt-happy/mcp-rag-agent": {
    "at": "2026-12-23T10:38:31+00:00",
    "channel": "discovery",
@@ -4730,10 +4732,10 @@
    "title": "Anthropic publishes 222 crypto and quantum security notes authored by Claude"
   },
   "url:https://help.openai.com/articles/6825453-chatgpt-release-notes": {
-   "at": "2026-12-22T23:06:39+00:00",
+   "at": "2026-12-24T06:05:45+00:00",
    "channel": "digest",
    "priority": "P1",
-   "title": "ChatGPT release notes: Your dot can follow along in meetings"
+   "title": "OpenAI adds audio generation to ChatGPT and Codex"
   },
   "url:https://help.openai.com/articles/9624314-model-release-notes": {
    "at": "2026-12-23T22:56:38+00:00",
@@ -4813,6 +4815,12 @@
    "channel": "digest",
    "priority": "P0",
    "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
+  },
+  "url:https://huggingface.co/zai-org/glm-5.4-fp8": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases GLM-5.4 open weights with Loop Transformer architecture and commercial revenue limits"
   },
   "url:https://institute.anthropic.com/your-thoughts-on-ai": {
    "at": "2026-12-10T22:42:16+00:00",
@@ -5047,6 +5055,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Lawsuit alleges Grok gave gambling advice preceding suicide"
+  },
+  "url:https://news.google.com/rss/articles/cbmib0fvx3lxtfbyq1bzsfpjbjq4udqxsko2wdzwnudsvl9tc0hhzvexaenvnhdbn0nizgm4zkxmawwzrmu5ne84sxcwqlc3wfvox2tfedhrbmixvlpmy0i5nvnxu3dknjltyzaytjc1wmvfaw9bvgd1zw": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases GLM-5.4 open weights with Loop Transformer architecture and commercial revenue limits"
   },
   "url:https://news.google.com/rss/articles/cbmibefvx3lxte1rmc1jngprvnzhqmnnrxd0vvhrcenkselztgezzxnyy3jdyxyybtiysxlwymzwvmfzs01twkpqamtorjlmd1dfveztdudondhcstl4dglcd2oyngtxalfcc1vkrhl1s1fjt1jhvg": {
    "at": "2026-12-22T00:39:01+00:00",
@@ -6416,6 +6430,12 @@
    "priority": "P1",
    "title": "Anthropic updates risk report, warning automated R&D risk is uncertain"
   },
+  "url:https://news.google.com/rss/articles/cbmiz0fvx3lxte5wmhjvwktzc3o4ytbibxr5rufycki2znrjmxretfvlv0jqdvfznzcyx29bduhzmhctb0yxenhxnjbkmk5oveu0werttvdxzlherurvtuyttfq1ym95stc4c3itznvumdg": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases GLM-5.4 open weights with Loop Transformer architecture and commercial revenue limits"
+  },
   "url:https://news.google.com/rss/articles/cbmiz0fvx3lxte5wul9gc3rdddlswllgc0rwm3rvmffns3frakg0t2longrotgryzi1zavleynlftlpuqlboeuj3nw8za2vwtzz3nfrzqvvwndzfudjvr3hsu2rxowndugetujzkagfmy1u": {
    "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
@@ -6717,10 +6737,10 @@
    "title": "Reconstructing molecular structures with AI"
   },
   "url:https://openai.com/index/surprising-agent-behavior-in-eim1": {
-   "at": "2026-12-24T03:28:05+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "A Sonnet for Another Machine"
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "OpenAI reports experimental EIM-1 agents composing poetry"
   },
   "url:https://openai.com/index/the-judgement-bubble": {
    "at": "2026-12-16T08:35:39+00:00",
@@ -6787,6 +6807,18 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Z.ai adds GLM Latest and GLM 5.3 as free models on OpenRouter"
+  },
+  "url:https://orcarouter.ai/blog/glm-5-4-uncensored-benchmark": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases GLM-5.4 open weights with Loop Transformer architecture and commercial revenue limits"
+  },
+  "url:https://orcarouter.ai/blog/how-to-run-glm-5-4-uncensored": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases GLM-5.4 open weights with Loop Transformer architecture and commercial revenue limits"
   },
   "url:https://pasqualepillitteri.it/news/44355/grok-bots-tesla-work-while-driving": {
    "at": "2026-12-19T17:05:05+00:00",
@@ -6907,6 +6939,18 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Grok Build adds central cloud agent management controls"
+  },
+  "url:https://remio.ai/articles/grok-build-cloud-agents-add-cross-repo-tasks": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok Build cloud agents gain cross-repository task execution capabilities"
+  },
+  "url:https://remio.ai/articles/z-ai-releases-glm-5-4-open-weights": {
+   "at": "2026-12-24T06:05:45+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Z.ai releases GLM-5.4 open weights with Loop Transformer architecture and commercial revenue limits"
   },
   "url:https://reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19": {
    "at": "2026-12-19T05:12:08+00:00",
