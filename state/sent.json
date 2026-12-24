@@ -2160,12 +2160,6 @@
    "priority": "P2",
    "title": "OpenAI prepares Biz, a private management assistant for Business Hub"
   },
-  "title:astra automotive design mazda openai rethinking": {
-   "at": "2026-12-09T23:32:58+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
-  },
   "title:astra balance choose coding complex cost cost-sensitive flagship gpt-6 gpt-6.2 gpt-6.3 high-volume if intelligence luna model models not openai our page re reasoning sol start sure use where workloads you": {
    "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
@@ -3192,12 +3186,6 @@
    "priority": "P1",
    "title": "Gemini 4"
   },
-  "url:https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
-   "at": "2026-12-09T23:32:48+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 4"
-  },
   "url:https://breakingthenews.net/article/musk:-user-data-would-help-grok-fix-its-errors/67814254": {
    "at": "2026-12-20T17:23:07+00:00",
    "channel": "digest",
@@ -3938,6 +3926,11 @@
    "channel": "discovery",
    "title": "first-fluke/oh-my-agent"
   },
+  "url:https://github.com/flufy3d/memkernel": {
+   "at": "2026-12-24T01:39:51+00:00",
+   "channel": "discovery",
+   "title": "flufy3d/MemKernel"
+  },
   "url:https://github.com/forcedotcom/sf-skills": {
    "at": "2026-12-12T06:01:25+00:00",
    "channel": "discovery",
@@ -4108,6 +4101,11 @@
    "channel": "discovery",
    "title": "hoanganh8389/open-silk"
   },
+  "url:https://github.com/huggingface/open-defense": {
+   "at": "2026-12-24T01:39:51+00:00",
+   "channel": "discovery",
+   "title": "huggingface/open-defense"
+  },
   "url:https://github.com/huggingface/pi-swarm": {
    "at": "2026-12-11T11:01:19+00:00",
    "channel": "discovery",
@@ -4258,6 +4256,11 @@
    "channel": "discovery",
    "title": "Lanqiao-Luca/ai-java-workflow"
   },
+  "url:https://github.com/lanqiao-luca/ai-video-marker": {
+   "at": "2026-12-24T01:39:51+00:00",
+   "channel": "discovery",
+   "title": "Lanqiao-Luca/ai-video-marker"
+  },
   "url:https://github.com/leafen-org/leafen": {
    "at": "2026-12-18T19:56:51+00:00",
    "channel": "discovery",
@@ -4384,6 +4387,11 @@
    "channel": "discovery",
    "title": "Moh4696/open-3d-skills"
   },
+  "url:https://github.com/morganlinton/vulcanbench": {
+   "at": "2026-12-24T01:39:51+00:00",
+   "channel": "discovery",
+   "title": "morganlinton/VulcanBench"
+  },
   "url:https://github.com/mrzoyo/deslop-gpt": {
    "at": "2026-12-13T13:43:26+00:00",
    "channel": "discovery",
@@ -4468,6 +4476,16 @@
    "at": "2026-12-23T10:38:31+00:00",
    "channel": "discovery",
    "title": "NYL3E/cobblemon-mcp"
+  },
+  "url:https://github.com/nyosegawa/muse-talk": {
+   "at": "2026-12-24T01:39:51+00:00",
+   "channel": "discovery",
+   "title": "nyosegawa/muse-talk"
+  },
+  "url:https://github.com/o2eg/prompt-and-agent-engineering": {
+   "at": "2026-12-24T01:39:51+00:00",
+   "channel": "discovery",
+   "title": "O2eg/prompt-and-agent-engineering"
   },
   "url:https://github.com/omelas-tech/brain": {
    "at": "2026-12-10T03:29:44+00:00",
@@ -4620,6 +4638,11 @@
    "channel": "discovery",
    "title": "sandbox-quantum/switch"
   },
+  "url:https://github.com/scrolltide/ai-studio-skill": {
+   "at": "2026-12-24T01:39:51+00:00",
+   "channel": "discovery",
+   "title": "scrolltide/ai-studio-skill"
+  },
   "url:https://github.com/seeyasisyphus/cyberslots": {
    "at": "2026-12-21T11:01:57+00:00",
    "channel": "discovery",
@@ -4745,6 +4768,11 @@
    "at": "2026-12-17T18:02:34+00:00",
    "channel": "discovery",
    "title": "Vibha-Ramprakash/claude-video-effects"
+  },
+  "url:https://github.com/vllm-project/vllm": {
+   "at": "2026-12-24T01:39:51+00:00",
+   "channel": "discovery",
+   "title": "vllm-project/vllm"
   },
   "url:https://github.com/voska/hass-mcp": {
    "at": "2026-12-20T12:46:29+00:00",
