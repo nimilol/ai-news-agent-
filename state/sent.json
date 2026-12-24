@@ -2148,12 +2148,6 @@
    "priority": "P1",
    "title": "OpenAI tests hidden 'Persistent' reasoning level for GPT-6.3 Astra"
   },
-  "title:astra gpt-6.3 openai option persistent preps reasoning": {
-   "at": "2026-12-10T14:36:17+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option"
-  },
   "title:astra gpt-6.3 work": {
    "at": "2026-12-12T09:35:02+00:00",
    "channel": "digest",
@@ -3388,6 +3382,11 @@
    "channel": "discovery",
    "title": "Abolfazlrwm/sokhan"
   },
+  "url:https://github.com/adaptyteam/paywall-expert": {
+   "at": "2026-12-24T19:04:44+00:00",
+   "channel": "discovery",
+   "title": "adaptyteam/paywall-expert"
+  },
   "url:https://github.com/aenvo/muselink": {
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
@@ -3713,11 +3712,6 @@
    "channel": "discovery",
    "title": "debpalash/OpenGTM"
   },
-  "url:https://github.com/debpalash/voicestudio": {
-   "at": "2026-12-10T18:47:23+00:00",
-   "channel": "discovery",
-   "title": "debpalash/VoiceStudio"
-  },
   "url:https://github.com/deepseek-ai/3fs": {
    "at": "2026-12-21T11:01:57+00:00",
    "channel": "discovery",
@@ -3782,11 +3776,6 @@
    "at": "2026-12-12T06:01:25+00:00",
    "channel": "discovery",
    "title": "Enderfga/claw-orchestrator"
-  },
-  "url:https://github.com/erkamyaman/sleepytoken": {
-   "at": "2026-12-10T18:47:23+00:00",
-   "channel": "discovery",
-   "title": "erkamyaman/sleepytoken"
   },
   "url:https://github.com/eschatialabs/localdive": {
    "at": "2026-12-16T21:19:39+00:00",
@@ -3888,6 +3877,11 @@
    "channel": "discovery",
    "title": "genieincodebottle/generative-ai"
   },
+  "url:https://github.com/geniuspath/apipod-agent-plugins": {
+   "at": "2026-12-24T19:04:44+00:00",
+   "channel": "discovery",
+   "title": "geniuspath/apipod-agent-plugins"
+  },
   "url:https://github.com/gensecaihq/wazuh-mcp-server": {
    "at": "2026-12-18T05:44:44+00:00",
    "channel": "discovery",
@@ -3922,6 +3916,11 @@
    "at": "2026-12-17T10:16:41+00:00",
    "channel": "discovery",
    "title": "google-deepmind/liveav_bench"
+  },
+  "url:https://github.com/google-gemini/demolab": {
+   "at": "2026-12-24T19:04:44+00:00",
+   "channel": "discovery",
+   "title": "google-gemini/demolab"
   },
   "url:https://github.com/google-gemini/gemini-skills": {
    "at": "2026-12-17T18:02:34+00:00",
@@ -3982,11 +3981,6 @@
    "at": "2026-12-21T11:01:57+00:00",
    "channel": "discovery",
    "title": "henryk149/langchain-ai-sdk-kit"
-  },
-  "url:https://github.com/heyvhuang/copybook-skills": {
-   "at": "2026-12-10T18:47:23+00:00",
-   "channel": "discovery",
-   "title": "Heyvhuang/copybook-skills"
   },
   "url:https://github.com/himanshumohanty-git24/gitaviswa": {
    "at": "2026-12-11T11:01:19+00:00",
@@ -4092,11 +4086,6 @@
    "at": "2026-12-12T06:01:25+00:00",
    "channel": "discovery",
    "title": "jundot/omlx"
-  },
-  "url:https://github.com/justin-sky/experience-engine-skill": {
-   "at": "2026-12-10T18:47:23+00:00",
-   "channel": "discovery",
-   "title": "Justin-sky/experience-engine-skill"
   },
   "url:https://github.com/kalil0321/reverse-api-engineer": {
    "at": "2026-12-22T10:40:18+00:00",
@@ -4234,11 +4223,6 @@
    "channel": "discovery",
    "title": "mcpware/cross-code-organizer"
   },
-  "url:https://github.com/meka-im/google-trends-for-agent": {
-   "at": "2026-12-10T18:47:23+00:00",
-   "channel": "discovery",
-   "title": "meka-im/google-trends-for-agent"
-  },
   "url:https://github.com/melih-unsal/nightskill": {
    "at": "2026-12-17T22:22:57+00:00",
    "channel": "discovery",
@@ -4253,6 +4237,11 @@
    "at": "2026-12-18T05:44:44+00:00",
    "channel": "discovery",
    "title": "microsoft/agent-framework"
+  },
+  "url:https://github.com/microsoft/coveragegen": {
+   "at": "2026-12-24T19:04:44+00:00",
+   "channel": "discovery",
+   "title": "microsoft/CoverageGen"
   },
   "url:https://github.com/microsoft/dira": {
    "at": "2026-12-15T02:25:10+00:00",
@@ -4273,11 +4262,6 @@
    "at": "2026-12-13T13:43:26+00:00",
    "channel": "discovery",
    "title": "mikutyan4/P-Accept"
-  },
-  "url:https://github.com/minimax-ai/minimax-code": {
-   "at": "2026-12-10T18:47:23+00:00",
-   "channel": "discovery",
-   "title": "MiniMax-AI/minimax-code"
   },
   "url:https://github.com/mirabase/mirabase": {
    "at": "2026-12-19T00:49:00+00:00",
@@ -4490,6 +4474,11 @@
    "channel": "discovery",
    "title": "pugarte7/spanish-top-tech-companies"
   },
+  "url:https://github.com/pydantic/monty": {
+   "at": "2026-12-24T19:04:44+00:00",
+   "channel": "discovery",
+   "title": "pydantic/monty"
+  },
   "url:https://github.com/quotemem/quotemem": {
    "at": "2026-12-21T00:35:49+00:00",
    "channel": "discovery",
@@ -4509,6 +4498,11 @@
    "at": "2026-12-15T02:25:10+00:00",
    "channel": "discovery",
    "title": "razzant/claudexor"
+  },
+  "url:https://github.com/redai-studio/relax": {
+   "at": "2026-12-24T19:04:44+00:00",
+   "channel": "discovery",
+   "title": "redai-studio/Relax"
   },
   "url:https://github.com/rednafi/rexdiff": {
    "at": "2026-12-17T18:02:34+00:00",
@@ -4595,6 +4589,11 @@
    "channel": "discovery",
    "title": "spences10/mcp-omnisearch"
   },
+  "url:https://github.com/stablyai/orca": {
+   "at": "2026-12-24T19:04:44+00:00",
+   "channel": "discovery",
+   "title": "stablyai/orca"
+  },
   "url:https://github.com/stickerdaniel/linkedin-mcp-server": {
    "at": "2026-12-18T05:44:44+00:00",
    "channel": "discovery",
@@ -4609,6 +4608,11 @@
    "at": "2026-12-14T05:49:54+00:00",
    "channel": "discovery",
    "title": "sybil-solutions/inference-optimisation-skill"
+  },
+  "url:https://github.com/synvia-corp/open-higgsfield": {
+   "at": "2026-12-24T19:04:44+00:00",
+   "channel": "discovery",
+   "title": "synvia-corp/Open-Higgsfield"
   },
   "url:https://github.com/tensorblock/awesome-mcp-servers": {
    "at": "2026-12-24T10:48:52+00:00",
@@ -4670,11 +4674,6 @@
    "at": "2026-12-15T23:37:08+00:00",
    "channel": "discovery",
    "title": "TubeLabHQ/youtube-research-skills"
-  },
-  "url:https://github.com/ukanwat/overtime": {
-   "at": "2026-12-10T18:47:23+00:00",
-   "channel": "discovery",
-   "title": "ukanwat/overtime"
   },
   "url:https://github.com/unitycatalog/unitycatalog": {
    "at": "2026-12-19T00:49:00+00:00",
@@ -4770,11 +4769,6 @@
    "at": "2026-12-23T19:15:19+00:00",
    "channel": "discovery",
    "title": "xqcherry/Codex-WebUI"
-  },
-  "url:https://github.com/yagobski/agentleak": {
-   "at": "2026-12-10T18:47:23+00:00",
-   "channel": "discovery",
-   "title": "yagobski/agentleak"
   },
   "url:https://github.com/yaojingang/aichat": {
    "at": "2026-12-22T19:35:08+00:00",
@@ -7447,12 +7441,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI tests phone-calling capabilities for ChatGPT autonomous dots"
-  },
-  "url:https://testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option": {
-   "at": "2026-12-10T14:36:17+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option"
   },
   "url:https://testingcatalog.com/openai-works-on-new-social-features-for-chatgpt-profiles": {
    "at": "2026-12-17T13:05:40+00:00",

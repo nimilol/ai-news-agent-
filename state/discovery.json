@@ -8,6 +8,7 @@
   "gh:1alexander-ai/ai-visibility-tracker-mcp": "github:R_kgDOVz7I_A",
   "gh:1alexander-ai/watchfire-mcp": "github:R_kgDOVz7I_A",
   "gh:1jehuang/jcode": "github:R_kgDOQz8JRg",
+  "gh:1mv-ai/music-video-mcp": "github:R_kgDOWgQOKQ",
   "gh:21stware/bowel": "github:R_kgDOVmcYFQ",
   "gh:3dneweraai/3d-new-era-ai": "github:R_kgDOUZhXjw",
   "gh:3droomdesign/3droomdesign-mcp": "github:R_kgDOV4JH5Q",
@@ -24,6 +25,7 @@
   "gh:acquisity/skills": "github:R_kgDOVE-7iQ",
   "gh:adam0307a/freemux": "github:R_kgDOWKwEbA",
   "gh:adaptionlabs/adaption-api-docs": "github:R_kgDOUScwLA",
+  "gh:adaptyteam/paywall-expert": "github:R_kgDOWfhUyw",
   "gh:aden-hive/hive": "github:R_kgDOQ3-Kfw",
   "gh:adgeai/adge-mcp-skills": "github:R_kgDOWRzvOA",
   "gh:adgence/skills": "github:R_kgDOV5qAJw",
@@ -98,6 +100,7 @@
   "gh:anthropics/flashprove": "github:R_kgDOVdb1-Q",
   "gh:anthropics/multi-agent-political-economy": "github:R_kgDOWHAnoQ",
   "gh:anthropics/rattle": "github:R_kgDOWXTwag",
+  "gh:anthropics/skills": "github:R_kgDOP0wfhg",
   "gh:anthropics/via-align": "github:R_kgDOWTgN2w",
   "gh:antirez/ds4": "github:R_kgDOSWHWUg",
   "gh:antongulin/opencode-skill-creator": "github:R_kgDOR-YTBA",
@@ -109,6 +112,7 @@
   "gh:aribk7/revana-js": "github:R_kgDOVc8Xig",
   "gh:arize-ai/phoenix": "github:R_kgDOIZ8Rag",
   "gh:arsentev-ai/arsguard": "github:R_kgDOWBStEQ",
+  "gh:artem-castro/composio": "github:R_kgDOWd_FOw",
   "gh:artemnovichkov/xcode-27-system-prompts": "github:R_kgDOPmcqFg",
   "gh:artemnovitckii/claude-animation-skills": "github:R_kgDOVeqKbQ",
   "gh:artokun/comfyui-mcp": "github:R_kgDORQ8nvQ",
@@ -144,12 +148,14 @@
   "gh:beenuar/aisoc": "github:R_kgDOSSIbRw",
   "gh:benchflow-ai/awesome-evals": "github:R_kgDOTDrvdg",
   "gh:benloai/benlo-mcp": "github:R_kgDOWcXUCg",
+  "gh:berriai/litellm": "github:R_kgDOKALCgQ",
   "gh:bethington/ghidra-mcp": "github:R_kgDOPmzXZA",
   "gh:better-vault/better-vault": "github:R_kgDOVU0w-w",
   "gh:beverly-web-74/openai-codex-cli": "github:R_kgDOWeBlEQ",
   "gh:bichengwang/ai-decision-system": "github:R_kgDONKixcg",
   "gh:bigfish1913/pi-rust": "github:R_kgDOT5DfjA",
   "gh:bil0000/hill-climb": "github:R_kgDOVgkktA",
+  "gh:binkljinokef/hyperframes": "github:R_kgDOWWoc9w",
   "gh:biomklfasery/decepticon": "github:R_kgDOWY5wdg",
   "gh:bittersecurity/decepticon": "github:R_kgDOO3L3cg",
   "gh:bjarneo/shoulder": "github:R_kgDOVZvGUQ",
@@ -346,6 +352,7 @@
   "gh:exploit-garbage/plumb": "github:R_kgDOWQqBEA",
   "gh:expo/exact": "github:R_kgDOVfkMyg",
   "gh:extelligence-ai/bagel": "github:R_kgDOPDHqGg",
+  "gh:f/prompts.chat": "github:R_kgDOIj6G7A",
   "gh:fabric-runtime/pi-fabric": "github:R_kgDOTXMizA",
   "gh:fahniazz/claude-shorts-skills": "github:R_kgDOVyt5wA",
   "gh:fainir/most-capable-agent-system-prompt": "github:R_kgDORzRc2g",
@@ -394,6 +401,7 @@
   "gh:gary23w/f-ck_data_brokers": "github:R_kgDOV9PUog",
   "gh:gebruder/wirken": "github:R_kgDORwMz3g",
   "gh:genieincodebottle/generative-ai": "github:R_kgDOLCmz3A",
+  "gh:geniuspath/apipod-agent-plugins": "github:R_kgDOVhQnkg",
   "gh:gensecaihq/wazuh-mcp-server": "github:R_kgDOOH1t_A",
   "gh:gentleman-programming/gentle-shell-gpui": "github:R_kgDOVlqVrA",
   "gh:geonodecom/integration-crewai": "github:R_kgDOVaWBzA",
@@ -406,7 +414,6 @@
   "gh:gih2yun/bareun-mcp": "github:R_kgDOS1EXLw",
   "gh:girishsystems1994/reverso-context": "github:R_kgDOV58-xA",
   "gh:giskard-ai/giskard-oss": "github:R_kgDOG9PI5A",
-  "gh:gizclaw/flowcraft": "github:R_kgDOSCKK9Q",
   "gh:glade-tool/glade-mcp": "github:R_kgDOR8lwGg",
   "gh:glen-web-app/best-memory-plugins": "github:R_kgDOVjYtnA",
   "gh:glincker/awesome-selfhosted-ai": "github:R_kgDOVd0Usw",
@@ -438,6 +445,7 @@
   "gh:google-deepmind/robotics-antigravity-plugin": "github:R_kgDOVwxjKA",
   "gh:google-deepmind/seese3": "github:R_kgDOWBSEbQ",
   "gh:google-deepmind/xyeval": "github:R_kgDOVobzAQ",
+  "gh:google-gemini/demolab": "github:R_kgDOVQvlIg",
   "gh:google-gemini/gemini-managed-agents-workshop": "github:R_kgDOVog1uA",
   "gh:google-gemini/gemini-skills": "github:R_kgDORJyZjA",
   "gh:google-labs-code/stitch-skills": "github:R_kgDOQ7Opvg",
@@ -560,6 +568,7 @@
   "gh:jingyaogong/minimind": "github:R_kgDOMbt5gA",
   "gh:jmanico/grim-prompter": "github:R_kgDOVadiUw",
   "gh:joasasantos/rea-prompts": "github:R_kgDOVQKzRQ",
+  "gh:johngoel2000/ragas": "github:R_kgDOWeBKjg",
   "gh:johnson-durui/apexcluster": "github:R_kgDOVzu5mA",
   "gh:jonigl/mcp-client-for-ollama": "github:R_kgDOOeox5Q",
   "gh:joranemla/codex": "github:R_kgDOWbHMug",
@@ -587,7 +596,6 @@
   "gh:keanu77/htmlpptskill": "github:R_kgDOUxePCw",
   "gh:keirioriawy1989/freelane": "github:R_kgDOWJarrw",
   "gh:keli-wen/cospan": "github:R_kgDOVvgLOQ",
-  "gh:kentucky-ai/opentakeoff": "github:R_kgDOS84j3A",
   "gh:kenzz-devv/open-webui-talora-ai-workspace": "github:R_kgDOVzILkg",
   "gh:kettuai/kettu": "github:R_kgDOVROqjQ",
   "gh:kevin-2023-code/job-agent": "github:R_kgDOV9PQGQ",
@@ -602,7 +610,6 @@
   "gh:kkjiangk/agent-py": "github:R_kgDOU7GStg",
   "gh:kkkkhazix/agent-autoloop": "github:R_kgDOVhF2rg",
   "gh:kkkkhazix/khazix-skills": "github:R_kgDOR643pQ",
-  "gh:klosk/adloop": "github:R_kgDORgBG6g",
   "gh:kneelinghorse/reasonbook": "github:R_kgDOS0zocA",
   "gh:knockoutez/wigolo": "github:R_kgDOSApr6Q",
   "gh:koala73/worldmonitor": "github:R_kgDOQ2MNCA",
@@ -649,6 +656,7 @@
   "gh:ling-stack-org/ling-stack": "github:R_kgDOSimCXQ",
   "gh:lingcore/winshun": "github:R_kgDOVAW3Eg",
   "gh:lioensky/vcptoolbox": "github:R_kgDOOorsZg",
+  "gh:liromanov2002/agent-e": "github:R_kgDOWd-qLg",
   "gh:lishize20040802-rgb/dsh-deep-ptc-mode": "github:R_kgDOVZjPag",
   "gh:liuhaisi2026212-maker/taishang-laojun": "github:R_kgDOVTMPKQ",
   "gh:liyupi/ai-promo-video-maker": "github:R_kgDOVCJ46A",
@@ -659,6 +667,7 @@
   "gh:locvel/voite": "github:R_kgDOV1NSVQ",
   "gh:lodyai/lody": "github:R_kgDOTwqrzw",
   "gh:lofcz/llmtornado": "github:R_kgDOKdlH0w",
+  "gh:logic4ppred/smithery-ai": "github:R_kgDOWeAorA",
   "gh:longevitywxz/omniagent": "github:R_kgDOWRR8ww",
   "gh:loopgain-ai/loopgain": "github:R_kgDOSbYVDQ",
   "gh:loopx-project/loopx": "github:R_kgDOStEbEg",
@@ -681,6 +690,7 @@
   "gh:mars-1438/indextts2-longform-workbench": "github:R_kgDOVYG82w",
   "gh:marselnenaj/tiny-voca-de": "github:R_kgDOWCm__Q",
   "gh:masonmosen/muse-video-prompt-skill": "github:R_kgDOU8JjqA",
+  "gh:masonzhou848/agno-agents": "github:R_kgDOWd-qdQ",
   "gh:masslab-sii/harness2": "github:R_kgDOWBROFw",
   "gh:matebenyovszky/agentplaybooks": "github:R_kgDOQylmZg",
   "gh:mattpocock/skills": "github:R_kgDORHkddg",
@@ -689,14 +699,15 @@
   "gh:mcpware/cross-code-organizer": "github:R_kgDORqySrA",
   "gh:mdalamin5/end-to-end-agentic-ai-automation-lab": "github:R_kgDOOr79Dg",
   "gh:mdiri-ai/soduwork": "github:R_kgDOVbQmEQ",
+  "gh:mehmet-team16/llm-cli-simonw": "github:R_kgDOWd9MtA",
   "gh:meka-im/google-trends-for-agent": "github:R_kgDOV7j1iA",
   "gh:melih-unsal/nightskill": "github:R_kgDOWOv2IA",
   "gh:memrohq/memro": "github:R_kgDOVOrS4w",
   "gh:mengto/skills": "github:R_kgDORHhxQA",
   "gh:mengv0320/muse-hub": "github:R_kgDOWQXlLw",
   "gh:mengxiangsama/feishu-codex-bot": "github:R_kgDOVyqOhA",
+  "gh:mervew2003/langgraph": "github:R_kgDOWeBAag",
   "gh:mervinpraison/praisonai": "github:R_kgDOLinjCA",
-  "gh:metavert-io/lastsaas": "github:R_kgDORWOckw",
   "gh:mf-consulting-opensource/notion-custom-blocks": "github:R_kgDOWJR_YA",
   "gh:microsoft/agent-framework": "github:R_kgDOOhTcGA",
   "gh:microsoft/agent-friendly-repos": "github:R_kgDOWB-qIg",
@@ -814,6 +825,7 @@
   "gh:okimesem1983/blender-ai-mcp-addon": "github:R_kgDOWG7rsw",
   "gh:old-friends-gathering/sedimem": "github:R_kgDOVfyvlg",
   "gh:oldcircle/geo-sleuth": "github:R_kgDOUf44tQ",
+  "gh:olddat4bird05/langsmith": "github:R_kgDOWeAuug",
   "gh:oliverhees/paibot": "github:R_kgDOVmR0fA",
   "gh:omelas-tech/brain": "github:R_kgDORPZJYQ",
   "gh:omnigent-ai/omnigent": "github:R_kgDOS3jeow",
@@ -863,6 +875,7 @@
   "gh:piebald-ai/claude-code-system-prompts": "github:R_kgDOQYZtxg",
   "gh:piebald-ai/tweakcc": "github:R_kgDOPP23Fg",
   "gh:pierridotite/mobile-agent-testers": "github:R_kgDOVwy9GQ",
+  "gh:pingdotgg/t3code": "github:R_kgDORLtfbQ",
   "gh:playa-cyrene/cyrene-agent": "github:R_kgDOTPrI9Q",
   "gh:pm-shawn/abu-cowork": "github:R_kgDORihw2g",
   "gh:poojaalvarez/filmora-business": "github:R_kgDOWVCKxw",
@@ -879,6 +892,7 @@
   "gh:punit2911/hirepanel": "github:R_kgDOVsN0dA",
   "gh:purpledoubled/locally-uncensored": "github:R_kgDORv4DoQ",
   "gh:pvjbuilds/delegate-router": "github:R_kgDOU01nQg",
+  "gh:pydantic/monty": "github:R_kgDOJoet9A",
   "gh:pydantic/pydantic-ai": "github:R_kgDOMMa-Pg",
   "gh:q00/ouroboros": "github:R_kgDOQ5X3RQ",
   "gh:qianshuixia/shrimpreel": "github:R_kgDOVRRIDw",
@@ -894,6 +908,7 @@
   "gh:rapidaai/voice-ai": "github:R_kgDOK2z8fg",
   "gh:rasidi3112/pondok-ai": "github:R_kgDOVBouwg",
   "gh:ratnesh-181998/ai-engineer": "github:R_kgDOQ1eoLA",
+  "gh:rawilliams486/langfuse-evals": "github:R_kgDOWeByUQ",
   "gh:razzant/claudexor": "github:R_kgDOSxoQDA",
   "gh:reacher-z/awesome-rea": "github:R_kgDOVLn4jQ",
   "gh:reason-machines/reason-network": "github:R_kgDOVMdAHw",
@@ -987,6 +1002,7 @@
   "gh:srpadmanabhuni/agentest": "github:R_kgDOVU_pPw",
   "gh:srvrsoorg/serveravatar-core": "github:R_kgDOWcT3oA",
   "gh:sshah03/recalc": "github:R_kgDOVh6FXg",
+  "gh:stablyai/orca": "github:R_kgDORpCz1g",
   "gh:stackql/stackql": "github:R_kgDOGna2Vg",
   "gh:stanislavv01/pdfctx": "github:R_kgDOV9kKIg",
   "gh:starlinghq/starling": "github:R_kgDOVG5NzQ",
@@ -1008,6 +1024,7 @@
   "gh:sylphxai/anymd": "github:R_kgDOOUDSTg",
   "gh:symboleagleseek/n8n-cloud-automation-tool": "github:R_kgDOWXyByQ",
   "gh:syngnat/gonavi": "github:R_kgDORFcByA",
+  "gh:synvia-corp/open-higgsfield": "github:R_kgDOWGJfKg",
   "gh:syydaniel/kaikou": "github:R_kgDOVqsweQ",
   "gh:t3dotgg/tstack": "github:R_kgDOVVf_hg",
   "gh:talsiach/take-one": "github:R_kgDOVHC-9w",
@@ -1029,6 +1046,7 @@
   "gh:thetahealth/health-agent-environment": "github:R_kgDOUoWSVQ",
   "gh:thom-heinrich/piratecontextprotocol": "github:R_kgDOWapW9A",
   "gh:threerocks/article2media": "github:R_kgDOVm6lxg",
+  "gh:thysrael/horizon": "github:R_kgDORUj52g",
   "gh:tiger-ai-lab/clawbench": "github:R_kgDOR-oG6w",
   "gh:tiger-ai-lab/websitebench": "github:R_kgDOVisUYg",
   "gh:timoncool/speech-studio": "github:R_kgDOVKVTZA",
@@ -1169,6 +1187,7 @@
   "url:https://github.com/1alexander-ai/ai-visibility-tracker-mcp": "github:R_kgDOVz7I_A",
   "url:https://github.com/1alexander-ai/watchfire-mcp": "github:R_kgDOVz7I_A",
   "url:https://github.com/1jehuang/jcode": "github:R_kgDOQz8JRg",
+  "url:https://github.com/1mv-ai/music-video-mcp": "github:R_kgDOWgQOKQ",
   "url:https://github.com/21stware/bowel": "github:R_kgDOVmcYFQ",
   "url:https://github.com/3dneweraai/3d-new-era-ai": "github:R_kgDOUZhXjw",
   "url:https://github.com/3droomdesign/3droomdesign-mcp": "github:R_kgDOV4JH5Q",
@@ -1185,6 +1204,7 @@
   "url:https://github.com/acquisity/skills": "github:R_kgDOVE-7iQ",
   "url:https://github.com/adam0307a/freemux": "github:R_kgDOWKwEbA",
   "url:https://github.com/adaptionlabs/adaption-api-docs": "github:R_kgDOUScwLA",
+  "url:https://github.com/adaptyteam/paywall-expert": "github:R_kgDOWfhUyw",
   "url:https://github.com/aden-hive/hive": "github:R_kgDOQ3-Kfw",
   "url:https://github.com/adgeai/adge-mcp-skills": "github:R_kgDOWRzvOA",
   "url:https://github.com/adgence/skills": "github:R_kgDOV5qAJw",
@@ -1259,6 +1279,7 @@
   "url:https://github.com/anthropics/flashprove": "github:R_kgDOVdb1-Q",
   "url:https://github.com/anthropics/multi-agent-political-economy": "github:R_kgDOWHAnoQ",
   "url:https://github.com/anthropics/rattle": "github:R_kgDOWXTwag",
+  "url:https://github.com/anthropics/skills": "github:R_kgDOP0wfhg",
   "url:https://github.com/anthropics/via-align": "github:R_kgDOWTgN2w",
   "url:https://github.com/antirez/ds4": "github:R_kgDOSWHWUg",
   "url:https://github.com/antongulin/opencode-skill-creator": "github:R_kgDOR-YTBA",
@@ -1270,6 +1291,7 @@
   "url:https://github.com/aribk7/revana-js": "github:R_kgDOVc8Xig",
   "url:https://github.com/arize-ai/phoenix": "github:R_kgDOIZ8Rag",
   "url:https://github.com/arsentev-ai/arsguard": "github:R_kgDOWBStEQ",
+  "url:https://github.com/artem-castro/composio": "github:R_kgDOWd_FOw",
   "url:https://github.com/artemnovichkov/xcode-27-system-prompts": "github:R_kgDOPmcqFg",
   "url:https://github.com/artemnovitckii/claude-animation-skills": "github:R_kgDOVeqKbQ",
   "url:https://github.com/artokun/comfyui-mcp": "github:R_kgDORQ8nvQ",
@@ -1305,12 +1327,14 @@
   "url:https://github.com/beenuar/aisoc": "github:R_kgDOSSIbRw",
   "url:https://github.com/benchflow-ai/awesome-evals": "github:R_kgDOTDrvdg",
   "url:https://github.com/benloai/benlo-mcp": "github:R_kgDOWcXUCg",
+  "url:https://github.com/berriai/litellm": "github:R_kgDOKALCgQ",
   "url:https://github.com/bethington/ghidra-mcp": "github:R_kgDOPmzXZA",
   "url:https://github.com/better-vault/better-vault": "github:R_kgDOVU0w-w",
   "url:https://github.com/beverly-web-74/openai-codex-cli": "github:R_kgDOWeBlEQ",
   "url:https://github.com/bichengwang/ai-decision-system": "github:R_kgDONKixcg",
   "url:https://github.com/bigfish1913/pi-rust": "github:R_kgDOT5DfjA",
   "url:https://github.com/bil0000/hill-climb": "github:R_kgDOVgkktA",
+  "url:https://github.com/binkljinokef/hyperframes": "github:R_kgDOWWoc9w",
   "url:https://github.com/biomklfasery/decepticon": "github:R_kgDOWY5wdg",
   "url:https://github.com/bittersecurity/decepticon": "github:R_kgDOO3L3cg",
   "url:https://github.com/bjarneo/shoulder": "github:R_kgDOVZvGUQ",
@@ -1507,6 +1531,7 @@
   "url:https://github.com/exploit-garbage/plumb": "github:R_kgDOWQqBEA",
   "url:https://github.com/expo/exact": "github:R_kgDOVfkMyg",
   "url:https://github.com/extelligence-ai/bagel": "github:R_kgDOPDHqGg",
+  "url:https://github.com/f/prompts.chat": "github:R_kgDOIj6G7A",
   "url:https://github.com/fabric-runtime/pi-fabric": "github:R_kgDOTXMizA",
   "url:https://github.com/fahniazz/claude-shorts-skills": "github:R_kgDOVyt5wA",
   "url:https://github.com/fainir/most-capable-agent-system-prompt": "github:R_kgDORzRc2g",
@@ -1555,6 +1580,7 @@
   "url:https://github.com/gary23w/f-ck_data_brokers": "github:R_kgDOV9PUog",
   "url:https://github.com/gebruder/wirken": "github:R_kgDORwMz3g",
   "url:https://github.com/genieincodebottle/generative-ai": "github:R_kgDOLCmz3A",
+  "url:https://github.com/geniuspath/apipod-agent-plugins": "github:R_kgDOVhQnkg",
   "url:https://github.com/gensecaihq/wazuh-mcp-server": "github:R_kgDOOH1t_A",
   "url:https://github.com/gentleman-programming/gentle-shell-gpui": "github:R_kgDOVlqVrA",
   "url:https://github.com/geonodecom/integration-crewai": "github:R_kgDOVaWBzA",
@@ -1567,7 +1593,6 @@
   "url:https://github.com/gih2yun/bareun-mcp": "github:R_kgDOS1EXLw",
   "url:https://github.com/girishsystems1994/reverso-context": "github:R_kgDOV58-xA",
   "url:https://github.com/giskard-ai/giskard-oss": "github:R_kgDOG9PI5A",
-  "url:https://github.com/gizclaw/flowcraft": "github:R_kgDOSCKK9Q",
   "url:https://github.com/glade-tool/glade-mcp": "github:R_kgDOR8lwGg",
   "url:https://github.com/glen-web-app/best-memory-plugins": "github:R_kgDOVjYtnA",
   "url:https://github.com/glincker/awesome-selfhosted-ai": "github:R_kgDOVd0Usw",
@@ -1599,6 +1624,7 @@
   "url:https://github.com/google-deepmind/robotics-antigravity-plugin": "github:R_kgDOVwxjKA",
   "url:https://github.com/google-deepmind/seese3": "github:R_kgDOWBSEbQ",
   "url:https://github.com/google-deepmind/xyeval": "github:R_kgDOVobzAQ",
+  "url:https://github.com/google-gemini/demolab": "github:R_kgDOVQvlIg",
   "url:https://github.com/google-gemini/gemini-managed-agents-workshop": "github:R_kgDOVog1uA",
   "url:https://github.com/google-gemini/gemini-skills": "github:R_kgDORJyZjA",
   "url:https://github.com/google-labs-code/stitch-skills": "github:R_kgDOQ7Opvg",
@@ -1721,6 +1747,7 @@
   "url:https://github.com/jingyaogong/minimind": "github:R_kgDOMbt5gA",
   "url:https://github.com/jmanico/grim-prompter": "github:R_kgDOVadiUw",
   "url:https://github.com/joasasantos/rea-prompts": "github:R_kgDOVQKzRQ",
+  "url:https://github.com/johngoel2000/ragas": "github:R_kgDOWeBKjg",
   "url:https://github.com/johnson-durui/apexcluster": "github:R_kgDOVzu5mA",
   "url:https://github.com/jonigl/mcp-client-for-ollama": "github:R_kgDOOeox5Q",
   "url:https://github.com/joranemla/codex": "github:R_kgDOWbHMug",
@@ -1748,7 +1775,6 @@
   "url:https://github.com/keanu77/htmlpptskill": "github:R_kgDOUxePCw",
   "url:https://github.com/keirioriawy1989/freelane": "github:R_kgDOWJarrw",
   "url:https://github.com/keli-wen/cospan": "github:R_kgDOVvgLOQ",
-  "url:https://github.com/kentucky-ai/opentakeoff": "github:R_kgDOS84j3A",
   "url:https://github.com/kenzz-devv/open-webui-talora-ai-workspace": "github:R_kgDOVzILkg",
   "url:https://github.com/kettuai/kettu": "github:R_kgDOVROqjQ",
   "url:https://github.com/kevin-2023-code/job-agent": "github:R_kgDOV9PQGQ",
@@ -1763,7 +1789,6 @@
   "url:https://github.com/kkjiangk/agent-py": "github:R_kgDOU7GStg",
   "url:https://github.com/kkkkhazix/agent-autoloop": "github:R_kgDOVhF2rg",
   "url:https://github.com/kkkkhazix/khazix-skills": "github:R_kgDOR643pQ",
-  "url:https://github.com/klosk/adloop": "github:R_kgDORgBG6g",
   "url:https://github.com/kneelinghorse/reasonbook": "github:R_kgDOS0zocA",
   "url:https://github.com/knockoutez/wigolo": "github:R_kgDOSApr6Q",
   "url:https://github.com/koala73/worldmonitor": "github:R_kgDOQ2MNCA",
@@ -1810,6 +1835,7 @@
   "url:https://github.com/ling-stack-org/ling-stack": "github:R_kgDOSimCXQ",
   "url:https://github.com/lingcore/winshun": "github:R_kgDOVAW3Eg",
   "url:https://github.com/lioensky/vcptoolbox": "github:R_kgDOOorsZg",
+  "url:https://github.com/liromanov2002/agent-e": "github:R_kgDOWd-qLg",
   "url:https://github.com/lishize20040802-rgb/dsh-deep-ptc-mode": "github:R_kgDOVZjPag",
   "url:https://github.com/liuhaisi2026212-maker/taishang-laojun": "github:R_kgDOVTMPKQ",
   "url:https://github.com/liyupi/ai-promo-video-maker": "github:R_kgDOVCJ46A",
@@ -1820,6 +1846,7 @@
   "url:https://github.com/locvel/voite": "github:R_kgDOV1NSVQ",
   "url:https://github.com/lodyai/lody": "github:R_kgDOTwqrzw",
   "url:https://github.com/lofcz/llmtornado": "github:R_kgDOKdlH0w",
+  "url:https://github.com/logic4ppred/smithery-ai": "github:R_kgDOWeAorA",
   "url:https://github.com/longevitywxz/omniagent": "github:R_kgDOWRR8ww",
   "url:https://github.com/loopgain-ai/loopgain": "github:R_kgDOSbYVDQ",
   "url:https://github.com/loopx-project/loopx": "github:R_kgDOStEbEg",
@@ -1842,6 +1869,7 @@
   "url:https://github.com/mars-1438/indextts2-longform-workbench": "github:R_kgDOVYG82w",
   "url:https://github.com/marselnenaj/tiny-voca-de": "github:R_kgDOWCm__Q",
   "url:https://github.com/masonmosen/muse-video-prompt-skill": "github:R_kgDOU8JjqA",
+  "url:https://github.com/masonzhou848/agno-agents": "github:R_kgDOWd-qdQ",
   "url:https://github.com/masslab-sii/harness2": "github:R_kgDOWBROFw",
   "url:https://github.com/matebenyovszky/agentplaybooks": "github:R_kgDOQylmZg",
   "url:https://github.com/mattpocock/skills": "github:R_kgDORHkddg",
@@ -1850,14 +1878,15 @@
   "url:https://github.com/mcpware/cross-code-organizer": "github:R_kgDORqySrA",
   "url:https://github.com/mdalamin5/end-to-end-agentic-ai-automation-lab": "github:R_kgDOOr79Dg",
   "url:https://github.com/mdiri-ai/soduwork": "github:R_kgDOVbQmEQ",
+  "url:https://github.com/mehmet-team16/llm-cli-simonw": "github:R_kgDOWd9MtA",
   "url:https://github.com/meka-im/google-trends-for-agent": "github:R_kgDOV7j1iA",
   "url:https://github.com/melih-unsal/nightskill": "github:R_kgDOWOv2IA",
   "url:https://github.com/memrohq/memro": "github:R_kgDOVOrS4w",
   "url:https://github.com/mengto/skills": "github:R_kgDORHhxQA",
   "url:https://github.com/mengv0320/muse-hub": "github:R_kgDOWQXlLw",
   "url:https://github.com/mengxiangsama/feishu-codex-bot": "github:R_kgDOVyqOhA",
+  "url:https://github.com/mervew2003/langgraph": "github:R_kgDOWeBAag",
   "url:https://github.com/mervinpraison/praisonai": "github:R_kgDOLinjCA",
-  "url:https://github.com/metavert-io/lastsaas": "github:R_kgDORWOckw",
   "url:https://github.com/mf-consulting-opensource/notion-custom-blocks": "github:R_kgDOWJR_YA",
   "url:https://github.com/microsoft/agent-framework": "github:R_kgDOOhTcGA",
   "url:https://github.com/microsoft/agent-friendly-repos": "github:R_kgDOWB-qIg",
@@ -1975,6 +2004,7 @@
   "url:https://github.com/okimesem1983/blender-ai-mcp-addon": "github:R_kgDOWG7rsw",
   "url:https://github.com/old-friends-gathering/sedimem": "github:R_kgDOVfyvlg",
   "url:https://github.com/oldcircle/geo-sleuth": "github:R_kgDOUf44tQ",
+  "url:https://github.com/olddat4bird05/langsmith": "github:R_kgDOWeAuug",
   "url:https://github.com/oliverhees/paibot": "github:R_kgDOVmR0fA",
   "url:https://github.com/omelas-tech/brain": "github:R_kgDORPZJYQ",
   "url:https://github.com/omnigent-ai/omnigent": "github:R_kgDOS3jeow",
@@ -2024,6 +2054,7 @@
   "url:https://github.com/piebald-ai/claude-code-system-prompts": "github:R_kgDOQYZtxg",
   "url:https://github.com/piebald-ai/tweakcc": "github:R_kgDOPP23Fg",
   "url:https://github.com/pierridotite/mobile-agent-testers": "github:R_kgDOVwy9GQ",
+  "url:https://github.com/pingdotgg/t3code": "github:R_kgDORLtfbQ",
   "url:https://github.com/playa-cyrene/cyrene-agent": "github:R_kgDOTPrI9Q",
   "url:https://github.com/pm-shawn/abu-cowork": "github:R_kgDORihw2g",
   "url:https://github.com/poojaalvarez/filmora-business": "github:R_kgDOWVCKxw",
@@ -2040,6 +2071,7 @@
   "url:https://github.com/punit2911/hirepanel": "github:R_kgDOVsN0dA",
   "url:https://github.com/purpledoubled/locally-uncensored": "github:R_kgDORv4DoQ",
   "url:https://github.com/pvjbuilds/delegate-router": "github:R_kgDOU01nQg",
+  "url:https://github.com/pydantic/monty": "github:R_kgDOJoet9A",
   "url:https://github.com/pydantic/pydantic-ai": "github:R_kgDOMMa-Pg",
   "url:https://github.com/q00/ouroboros": "github:R_kgDOQ5X3RQ",
   "url:https://github.com/qianshuixia/shrimpreel": "github:R_kgDOVRRIDw",
@@ -2055,6 +2087,7 @@
   "url:https://github.com/rapidaai/voice-ai": "github:R_kgDOK2z8fg",
   "url:https://github.com/rasidi3112/pondok-ai": "github:R_kgDOVBouwg",
   "url:https://github.com/ratnesh-181998/ai-engineer": "github:R_kgDOQ1eoLA",
+  "url:https://github.com/rawilliams486/langfuse-evals": "github:R_kgDOWeByUQ",
   "url:https://github.com/razzant/claudexor": "github:R_kgDOSxoQDA",
   "url:https://github.com/reacher-z/awesome-rea": "github:R_kgDOVLn4jQ",
   "url:https://github.com/reason-machines/reason-network": "github:R_kgDOVMdAHw",
@@ -2148,6 +2181,7 @@
   "url:https://github.com/srpadmanabhuni/agentest": "github:R_kgDOVU_pPw",
   "url:https://github.com/srvrsoorg/serveravatar-core": "github:R_kgDOWcT3oA",
   "url:https://github.com/sshah03/recalc": "github:R_kgDOVh6FXg",
+  "url:https://github.com/stablyai/orca": "github:R_kgDORpCz1g",
   "url:https://github.com/stackql/stackql": "github:R_kgDOGna2Vg",
   "url:https://github.com/stanislavv01/pdfctx": "github:R_kgDOV9kKIg",
   "url:https://github.com/starlinghq/starling": "github:R_kgDOVG5NzQ",
@@ -2169,6 +2203,7 @@
   "url:https://github.com/sylphxai/anymd": "github:R_kgDOOUDSTg",
   "url:https://github.com/symboleagleseek/n8n-cloud-automation-tool": "github:R_kgDOWXyByQ",
   "url:https://github.com/syngnat/gonavi": "github:R_kgDORFcByA",
+  "url:https://github.com/synvia-corp/open-higgsfield": "github:R_kgDOWGJfKg",
   "url:https://github.com/syydaniel/kaikou": "github:R_kgDOVqsweQ",
   "url:https://github.com/t3dotgg/tstack": "github:R_kgDOVVf_hg",
   "url:https://github.com/talsiach/take-one": "github:R_kgDOVHC-9w",
@@ -2190,6 +2225,7 @@
   "url:https://github.com/thetahealth/health-agent-environment": "github:R_kgDOUoWSVQ",
   "url:https://github.com/thom-heinrich/piratecontextprotocol": "github:R_kgDOWapW9A",
   "url:https://github.com/threerocks/article2media": "github:R_kgDOVm6lxg",
+  "url:https://github.com/thysrael/horizon": "github:R_kgDORUj52g",
   "url:https://github.com/tiger-ai-lab/clawbench": "github:R_kgDOR-oG6w",
   "url:https://github.com/tiger-ai-lab/websitebench": "github:R_kgDOVisUYg",
   "url:https://github.com/timoncool/speech-studio": "github:R_kgDOVKVTZA",
@@ -2370,7 +2406,6 @@
   "url:https://huggingface.co/datasets/HuggingFaceFW/fineweb": "hf:dataset:huggingfacefw/fineweb",
   "url:https://huggingface.co/datasets/ILSVRC/imagenet-1k": "hf:dataset:ilsvrc/imagenet-1k",
   "url:https://huggingface.co/datasets/Inception3D/HABI-12K": "hf:dataset:inception3d/habi-12k",
-  "url:https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill": "hf:dataset:jackrong/deepseek-v4.1-flash-nemotron-competitive-coding-distill",
   "url:https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill": "hf:dataset:jackrong/qwen3.8-2.4t-a95b-distill",
   "url:https://huggingface.co/datasets/Lego-X/UXInteract": "hf:dataset:lego-x/uxinteract",
   "url:https://huggingface.co/datasets/LiquidAI/audio-fc": "hf:dataset:liquidai/audio-fc",
@@ -2390,6 +2425,7 @@
   "url:https://huggingface.co/datasets/baselabs/nibbling-environments": "hf:dataset:baselabs/nibbling-environments",
   "url:https://huggingface.co/datasets/biglam/europeana-newspaper-photographs": "hf:dataset:biglam/europeana-newspaper-photographs",
   "url:https://huggingface.co/datasets/biglam/historical-newspaper-photographs": "hf:dataset:biglam/historical-newspaper-photographs",
+  "url:https://huggingface.co/datasets/bones-studio/seed": "hf:dataset:bones-studio/seed",
   "url:https://huggingface.co/datasets/ccore/CCORE-Web-Designs": "hf:dataset:ccore/ccore-web-designs",
   "url:https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2": "hf:dataset:ccore/threejs-3d-scenes-v2",
   "url:https://huggingface.co/datasets/codepawl/kicad-3d-glb": "hf:dataset:codepawl/kicad-3d-glb",
@@ -2435,10 +2471,9 @@
   "url:https://huggingface.co/ibm-granite/granite-docling-v2-2b": "hf:model:ibm-granite/granite-docling-v2-2b",
   "url:https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": "hf:model:ideogram-ai/ideogram-4.6-dev",
   "url:https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy": "hf:model:ideogram-ai/ideogram-4.6-dev-comfy",
-  "url:https://huggingface.co/inclusionAI/Ling-3.2-air": "hf:model:inclusionai/ling-3.2-air",
-  "url:https://huggingface.co/inclusionAI/LingSante-3.1-flash": "hf:model:inclusionai/lingsante-3.1-flash",
   "url:https://huggingface.co/inclusionAI/Ming-Image-0.2-Design": "hf:model:inclusionai/ming-image-0.2-design",
   "url:https://huggingface.co/inworld/voice-isolator": "hf:model:inworld/voice-isolator",
+  "url:https://huggingface.co/jesdga/Mistral-5-Nano-Basalt": "hf:model:jesdga/mistral-5-nano-basalt",
   "url:https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt": "hf:model:jesdga/qwen4-35b-a3b-basalt",
   "url:https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0": "hf:model:kandinskylab/kandinsky-imagesr-2.0",
   "url:https://huggingface.co/llamaindex/OCRia-nano-1": "hf:model:llamaindex/ocria-nano-1",
@@ -2471,6 +2506,7 @@
   "url:https://huggingface.co/spaces/Agents-MCP-Hackathon/consilium_mcp": "hf:space:agents-mcp-hackathon/consilium_mcp",
   "url:https://huggingface.co/spaces/Agents-MCP-Hackathon/gradio_workflowbuilder": "hf:space:agents-mcp-hackathon/gradio_workflowbuilder",
   "url:https://huggingface.co/spaces/Agents-MCP-Hackathon/web-scraper": "hf:space:agents-mcp-hackathon/web-scraper",
+  "url:https://huggingface.co/spaces/AlexSinHF/MiniMax-H3-Turbo-Loras": "hf:space:alexsinhf/minimax-h3-turbo-loras",
   "url:https://huggingface.co/spaces/Amazon-FAR/Ora": "hf:space:amazon-far/ora",
   "url:https://huggingface.co/spaces/Avinohera/qwen-image-2.2": "hf:space:avinohera/qwen-image-2.2",
   "url:https://huggingface.co/spaces/Bambangd3/Qwen-Image-Edit-2509-Custom": "hf:space:bambangd3/qwen-image-edit-2509-custom",
@@ -2512,6 +2548,7 @@
   "url:https://huggingface.co/spaces/Simzy/Wan_2.2_I2V_14B_Custom_Lora": "hf:space:simzy/wan_2.2_i2v_14b_custom_lora",
   "url:https://huggingface.co/spaces/TTS-AGI/TTS-Arena-V2": "hf:space:tts-agi/tts-arena-v2",
   "url:https://huggingface.co/spaces/X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras": "hf:space:x-highvoltage-x/qwen-image-2.1-uncensored-aio-loras",
+  "url:https://huggingface.co/spaces/Zenx122/Krea2T-Revamped": "hf:space:zenx122/krea2t-revamped",
   "url:https://huggingface.co/spaces/agent-memory-leaderboard/leaderboard": "hf:space:agent-memory-leaderboard/leaderboard",
   "url:https://huggingface.co/spaces/agents-course/Final_Assignment_Template": "hf:space:agents-course/final_assignment_template",
   "url:https://huggingface.co/spaces/agents-course/First_agent_template": "hf:space:agents-course/first_agent_template",
@@ -2564,7 +2601,6 @@
   "url:https://huggingface.co/spaces/mcp-tools/Z-Image-Turbo": "hf:space:mcp-tools/z-image-turbo",
   "url:https://huggingface.co/spaces/mediasynthesismuseum/stable-video-diffusion": "hf:space:mediasynthesismuseum/stable-video-diffusion",
   "url:https://huggingface.co/spaces/mrfakename/E2-F5-TTS": "hf:space:mrfakename/e2-f5-tts",
-  "url:https://huggingface.co/spaces/mrfakename/voice-isolator": "hf:space:mrfakename/voice-isolator",
   "url:https://huggingface.co/spaces/neuphonic/neutts-mini-1": "hf:space:neuphonic/neutts-mini-1",
   "url:https://huggingface.co/spaces/nvidia/simready-central": "hf:space:nvidia/simready-central",
   "url:https://huggingface.co/spaces/observantdistressed/minimax-h3-turbo": "hf:space:observantdistressed/minimax-h3-turbo",
@@ -2597,6 +2633,7 @@
   "url:https://huggingface.co/speridlabs/idol": "hf:model:speridlabs/idol",
   "url:https://huggingface.co/strata-engine/Inkling-2-Mini-Strata": "hf:model:strata-engine/inkling-2-mini-strata",
   "url:https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata": "hf:model:strata-engine/qwen4-35b-a3b-strata",
+  "url:https://huggingface.co/tencent/Hy4.1-flash": "hf:model:tencent/hy4.1-flash",
   "url:https://huggingface.co/thinkingmachines/Inkling-2-Mini": "hf:model:thinkingmachines/inkling-2-mini",
   "url:https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base": "hf:model:thinkingmachines/inkling-2-mini-base",
   "url:https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B": "hf:model:ukisai/swift-qwen4-35b-a3b",
@@ -2608,67 +2645,13 @@
   "url:https://huggingface.co/zai-org/GLM-5.4": "hf:model:zai-org/glm-5.4"
  },
  "failures": {
-  "Codeberg": 90
+  "Codeberg": 91
  },
  "meta": {
-  "last_batch_at": "2026-12-24T10:48:50+00:00",
+  "last_batch_at": "2026-12-24T19:04:43+00:00",
   "pending_updates": []
  },
  "outbox": {
-  "discovery|2026-11-24T14:05:36+00:00": {
-   "applied": true,
-   "attempts": 1,
-   "category": "DISCOVERY",
-   "created": "2026-11-24T14:05:36+00:00",
-   "id": "discovery|2026-11-24T14:05:36+00:00",
-   "kind": "discovery",
-   "last_error": null,
-   "log": [
-    "2026-11-24T14:05:37+00:00 SENT: Telegram confirmed message id(s) [916, 917, 918]"
-   ],
-   "model_name": "AI skills & open-source discoveries",
-   "parts": [
-    "<b>🚀 AI SKILLS &amp; OPEN-SOURCE DISCOVERIES</b>\n<b>Date:</b> 24 Nov 2026, 14:05 UTC\n<b>Discovery period:</b> 24 Nov 02:29 – 24 Nov 14:05 UTC\n<b>New discoveries:</b> 8\n\n<b>🧠 AI AGENT BUILDING</b>\n<b>1. awslabs/cli-agent-orchestrator</b>\n<i>🔴 P0 Exceptional discovery · score 86/100</i>\n<i>★ 1,666 · 352 forks · 200 open issues · 98 contributors · updated today</i>\n<b>Developer:</b> awslabs\n<b>What it does:</b> Coordinates multiple AI coding CLI tools (e.g., Claude Code, Codex) in isolated tmux sessions.\n<b>Why it matters:</b> Enables parallel or sequential delegation, improving developer productivity.\n<b>Practical application:</b> Run `cao-server` and launch agents via a single command line to orchestrate tasks.\n<b>Compatibility:</b> Claude Code, Codex, Cursor, MCP, Python\n<b>Cost:</b> Free and open source\n<b>Licence:</b> Apache-2.0\n💼 <i>Fits your Claude Code, Codex and Gemini development by orchestrating those CLIs.</i>\n<i>Also useful for: skills and instructions, automation</i>\n🔗 <b>Repository:</b> <a href=\"https://github.com/awslabs/cli-agent-orchestrator\">github.com/awslabs/cli-agent-orchestrator</a>\n\n<b>2. hidai25/eval-view</b>\n<i>🟠 P1 Highly useful · score 78/100</i>\n<i>★ 142 · 26 forks · 4 open issues · 19 contributors · updated 4 days ago</i>\n<b>Developer:</b> hidai25\n<b>What it does:</b> Provides snapshot regression testing for AI agents, tracking tool calls and outputs.\n<b>Why it matters:</b> Detects regressions early, preventing degraded user experiences.\n<b>Practical application:</b> Add the library to your Python agent project and define expected snapshots.\n<b>Compatibility:</b> MCP, LangChain, LangGraph, CrewAI, Ollama, OpenAI API\n<b>Cost:</b> Open source, with paid services it can use (needs: paid API)\n<b>Licence:</b> Apache-2.0 code; uses paid API (a free/local option is mentioned)\n💼 <i>How this could help your AI News Agent: it covers source monitoring, summarising or Telegram delivery, which your news agent does every day.</i>\n<i>Also useful for: developer productivity, automation</i>\n🔗 <b>Repository:</b> <a href=\"https://github.com/hidai25/eval-view\">github.com/hidai25/eval-view</a>\n\n<b>3. loopx-project/loopx</b>\n<i>🟠 P1 Highly useful · score 78/100</i>\n<i>★ 6,726 · 638 forks · 279 open issues · 143 contributors · updated 4 days ago</i>\n<b>Developer:</b> loopx-project\n<b>What it does:</b> Control plane that manages long‑running, always‑on agents and persists goals across sessions.\n<b>Why it matters:</b> Persisting goals and results enables autonomous agents to work continuously.\n<b>Practical application:</b> Deploy the Python server and configure agents to report progress to LoopX.\n<b>Compatibility:</b> Claude Code, Codex, Python, Node.js\n<b>Cost:</b> Free and open source\n<b>Licence:</b> Apache-2.0\n💼 <i>Relevant to your Claude Code, Codex and Gemini development by providing persistent agent control.</i>\n<i>Also useful for: skills and instructions</i>\n🔗 <b>Repository:</b> <a href=\"https://github.com/loopx-project/loopx\">github.com/loopx-project/loopx</a>\n<i>(1/3)</i>",
-    "<b>🛠 AI SKILLS AND PROMPTS</b>\n<b>4. wangrongding/SuperHive</b>\n<i>🔴 P0 Exceptional discovery · score 86/100</i>\n<i>★ 798 · 45 forks · 2 open issues · 3 contributors · updated today</i>\n<b>What it does:</b> Provides a self‑hosted web workspace where humans and AI coding agents share a chat room.\n<b>Why it is useful:</b> Allows real‑time interaction and shared context while keeping each agent’s environment isolated.\n<b>Where it can be integrated:</b> Connect Claude Code, Codex, Gemini CLI etc., as agents joining the shared room.\n<b>Installation:</b> <code>npm i -g superhive</code>\n<b>Cost:</b> Free and open source\n💼 <i>Matches your Claude Code, Codex and Gemini development by supporting those agents.</i>\n<i>Also useful for: agent building, automation</i>\n🔗 <b>Original link:</b> <a href=\"https://github.com/wangrongding/superhive\">github.com/wangrongding/superhive</a>\n\n<b>5. jiji262/claude-design-skill</b>\n<i>🔴 P0 Exceptional discovery · score 86/100</i>\n<i>★ 225 · 35 forks · 3 open issues · 1 contributors · updated 1 day ago</i>\n<b>What it does:</b> Adds a Claude skill that generates HTML‑based design artifacts like decks and landing pages.\n<b>Why it is useful:</b> Leverages Claude’s language model to produce ready‑to‑use HTML designs from prompts.\n<b>Where it can be integrated:</b> Use within Claude Code or any compatible CLI that supports skills.\n<b>Installation:</b> <code>npx skills add jiji262/claude-design-skill -g</code>\n<b>Cost:</b> Free and open source\n💼 <i>Applicable to your Claude Code, Codex and Gemini development.</i>\n<i>Also useful for: app development</i>\n🔗 <b>Original link:</b> <a href=\"https://github.com/jiji262/claude-design-skill\">github.com/jiji262/claude-design-skill</a>\n\n<b>6. tonhowtf/omniget</b>\n<i>🟠 P1 Highly useful · score 82/100</i>\n<i>★ 14,629 · 1,275 forks · 31 open issues · 31 contributors · updated today</i>\n<b>What it does:</b> Runs a local MCP server that lets coding agents access your computer’s files, browsers, and media downloads.\n<b>Why it is useful:</b> Keeps all interactions and downloads on the user’s machine, enhancing privacy and speed.\n<b>Where it can be integrated:</b> Connect via MCP in any supported CLI (Claude Code, Codex, Cursor, VS Code).\n<b>Installation:</b> <code>claude mcp add --transport http --scope project omniget http://127.0.0.1:47720/mcp \\</code>\n<b>Cost:</b> Free and open source\n💼 <i>How this could help your AI News Agent: it covers source monitoring, summarising or Telegram delivery, which your news agent does every day.</i>\n<i>Also useful for: creator tools, developer productivity</i>\n🔗 <b>Original link:</b> <a href=\"https://github.com/tonhowtf/omniget\">github.com/tonhowtf/omniget</a>\n\n<b>⚡ AI AUTOMATION AND WORKFLOWS</b>\n<b>7. zereight/gitlab-mcp</b>\n<i>🟠 P1 Highly useful · score 79/100</i>\n<i>★ 2,124 · 374 forks · 11 open issues · 165 contributors · updated today</i>\n<b>What it does:</b> Exposes GitLab project data (issues, MRs, pipelines) to agents via an MCP server.\n<b>Workflow it improves:</b> Automates repetitive GitLab operations within CI/CD pipelines.\n<b>Practical use:</b> Run the TypeScript server and configure Claude Code or Codex to use the GitLab MCP endpoint.\n<b>Requirements:</b> no paid API, subscription or GPU mentioned in its README\n💼 <i>Fits your Claude Code, Codex and Gemini development by exposing those agents to GitLab.</i>\n<i>Also useful for: skills and instructions, developer productivity</i>\n🔗 <b>Original link:</b> <a href=\"https://github.com/zereight/gitlab-mcp\">github.com/zereight/gitlab-mcp</a>\n<i>(2/3)</i>",
-    "<b>🎬 AI CREATOR RESOURCES</b>\n<b>8. locvel/voite</b>\n<i>🟠 P1 Highly useful · score 81/100</i>\n<i>★ 80 · 1 forks · 2 open issues · 3 contributors · updated 3 days ago</i>\n<b>What it does:</b> Offline‑first Flutter app for private voice recording with on‑device Whisper transcription.\n<b>How creators can use it:</b> Record narration snippets directly on device for tutorial videos.\n<b>Requirements:</b> no paid API, subscription or GPU mentioned in its README\n💼 <i>Supports your AI educational videos by providing private voice capture and transcription.</i>\n🔗 <b>Original link:</b> <a href=\"https://github.com/locvel/voite\">github.com/locvel/voite</a>\n\n<b>🏆 BEST DISCOVERY</b>\n<b>awslabs/cli-agent-orchestrator</b> · <a href=\"https://github.com/awslabs/cli-agent-orchestrator\">open</a>\n<b>Why it ranked first:</b> Provides immediate, well‑documented orchestration of multiple coding CLIs, making multi‑agent prototypes easy to build.\n<b>What problem it solves:</b> Lacks a simple way to coordinate several coding agents in parallel.\n<b>What you could build or improve:</b> You could build a hackathon‑ready multi‑agent coding assistant that distributes tasks across Claude Code, Codex, and other CLIs.\n\n<i>Discovered, checked and ranked automatically; nothing was installed or run. Read a repository&#x27;s code and licence before using it. Explanations by groq/openai/gpt-oss-120b.</i>\n<i>(3/3)</i>"
-   ],
-   "priority": "P0",
-   "receipt": {
-    "status": "NOT_NEEDED"
-   },
-   "release_id": "discovery|2026-11-24T14:05:36+00:00",
-   "resource_ids": [
-    "github:R_kgDOPUyhNQ",
-    "github:R_kgDOKQcBgA",
-    "github:R_kgDOSHsvDQ",
-    "github:R_kgDOROPqOg",
-    "github:R_kgDOV1NSVQ",
-    "github:R_kgDON3ilYw",
-    "github:R_kgDOQXsl2g",
-    "github:R_kgDOStEbEg"
-   ],
-   "sent_at": "2026-11-24T14:05:37+00:00",
-   "sent_parts": {
-    "0": {
-     "at": "2026-11-24T14:05:37+00:00",
-     "message_id": 916,
-     "telegram_date": 1795529136
-    },
-    "1": {
-     "at": "2026-11-24T14:05:37+00:00",
-     "message_id": 917,
-     "telegram_date": 1795529137
-    },
-    "2": {
-     "at": "2026-11-24T14:05:37+00:00",
-     "message_id": 918,
-     "telegram_date": 1795529137
-    }
-   },
-   "status": "SENT",
-   "updates": [],
-   "verification": ""
-  },
   "discovery|2026-11-25T00:04:26+00:00": {
    "applied": true,
    "attempts": 1,
@@ -6373,6 +6356,60 @@
    "status": "SENT",
    "updates": [],
    "verification": ""
+  },
+  "discovery|2026-12-24T19:04:43+00:00": {
+   "applied": true,
+   "attempts": 1,
+   "category": "DISCOVERY",
+   "created": "2026-12-24T19:04:43+00:00",
+   "id": "discovery|2026-12-24T19:04:43+00:00",
+   "kind": "discovery",
+   "last_error": null,
+   "log": [
+    "2026-12-24T19:04:44+00:00 SENT: Telegram confirmed message id(s) [1833, 1834, 1835]"
+   ],
+   "model_name": "AI skills & open-source discoveries",
+   "parts": [
+    "<b>🚀 AI SKILLS &amp; OPEN-SOURCE DISCOVERIES</b>\n<b>Date:</b> 24 Dec 2026, 19:04 UTC\n<b>Discovery period:</b> 24 Dec 10:48 – 24 Dec 19:04 UTC\n<b>New discoveries:</b> 8\n\n<b>🧠 AI AGENT BUILDING</b>\n<b>1. pydantic/monty</b>\n<i>🟠 P1 Highly useful · score 73/100</i>\n<i>★ 9,813 · 581 forks · 318 open issues · 102 contributors · updated today</i>\n<b>Developer:</b> pydantic\n<b>What it does:</b> A lightweight, secure Python sandbox written in Rust that boots in sub-millisecond time and isolates AI-generated code from host filesystems, network, and environment variables.\n<b>Why it matters:</b> It offers safe, native execution with deterministic external function mocking at under 1ms cold start, removing the heavy overhead of Docker containers.\n<b>Practical application:</b> Wrap an LLM&#x27;s generated data-processing scripts inside Monty&#x27;s checkout session and explicitly expose only safe host functions.\n<b>Compatibility:</b> Python, Node.js, Docker\n<b>Cost:</b> Free and open source\n<b>Licence:</b> MIT\n💼 <i>Enables safe, low-latency execution of dynamic Python scripts inside your AI News Agent and backend automation pipelines.</i>\n<i>Also useful for: hackathon projects</i>\n🔗 <b>Repository:</b> <a href=\"https://github.com/pydantic/monty\">github.com/pydantic/monty</a>\n\n<b>2. redai-studio/Relax</b>\n<i>🔵 P2 Worth exploring · score 68/100</i>\n<i>★ 735 · 287 forks · 304 open issues · updated today</i>\n<b>Developer:</b> redai-studio\n<b>What it does:</b> A service-oriented, asynchronous reinforcement learning framework designed for omni-modal (text, vision, audio) LLM post-training at scale using Ray Serve, Megatron-LM, and SGLang.\n<b>Why it matters:</b> It decouples distributed rollout generation from actor training via streaming queues, enabling agentic multi-turn RL across omni-modal architectures.\n<b>Practical application:</b> Deploy as a distributed cluster to run algorithms like GRPO or PPO over multi-turn agent interaction traces with vision-language models.\n<b>Compatibility:</b> Python, Docker\n<b>Cost:</b> Free and open source\n<b>Licence:</b> Apache-2.0\n💼 <i>Provides underlying technical architecture and training mechanics relevant to scaling autonomous pipelines like your AI News Agent.</i>\n<i>Also useful for: creator tools</i>\n🔗 <b>Repository:</b> <a href=\"https://github.com/redai-studio/relax\">github.com/redai-studio/relax</a>\n\n<b>3. stablyai/orca</b>\n<i>🔵 P2 Worth exploring · score 68/100</i>\n<i>★ 210,451 · 13,661 forks · 14,473 open issues · updated today</i>\n<b>Developer:</b> stablyai\n<b>What it does:</b> An agent development environment (ADE) and orchestration tool that deploys and manages fleets of coding bots across local, desktop, and remote workspaces using existing LLM subscriptions.\n<b>Why it matters:</b> It provides a unified chat and terminal interface that breaks down tasks, runs parallel agents across git worktrees, and integrates into team channels like Slack or GitHub.\n<b>Practical application:</b> Assign a task from mobile or chat, letting Orca spawn worker agents to generate and test code changes across isolated workspaces before creating a pull request.\n<b>Compatibility:</b> Claude Code, Codex\n<b>Cost:</b> Free and open source\n<b>Licence:</b> MIT\n💼 <i>Complements your Claude Code and Codex setups by orchestrating multi-agent tasks for autonomous systems like the AI News Agent.</i>\n<i>Also useful for: skills and instructions, developer productivity</i>\n🔗 <b>Repository:</b> <a href=\"https://github.com/stablyai/orca\">github.com/stablyai/orca</a>\n<i>(1/3)</i>",
+    "<b>🛠 AI SKILLS AND PROMPTS</b>\n<b>4. google-gemini/demolab</b>\n<i>🔴 P0 Exceptional discovery · score 87/100</i>\n<i>★ 9,240 · 584 forks · 7 open issues · 4 contributors · updated today</i>\n<b>What it does:</b> A collection of agent skills, design guidelines, and scripts created by the Gemini team for frontend development, 2.5D parallax sites, and multi-agent deep research.\n<b>Why it is useful:</b> It provides vetted skills that measurably improve frontend generation and structured research outputs across coding agents like Claude Code, Cursor, and Codex.\n<b>Where it can be integrated:</b> Coding agent skills folder (Claude Code, Cursor, or Codex) and Node.js environments.\n<b>Installation:</b> <code>npx skills add google-gemini/demolab --skill deep-research</code>\n<b>Cost:</b> Free and open source\n💼 <i>Directly enhances your Claude Code, Codex, and Gemini development workflows with specialized frontend design and deep research skills.</i>\n<i>Also useful for: hackathon projects</i>\n🔗 <b>Original link:</b> <a href=\"https://github.com/google-gemini/demolab\">github.com/google-gemini/demolab</a>\n\n<b>5. adaptyteam/paywall-expert</b>\n<i>🔴 P0 Exceptional discovery · score 85/100</i>\n<i>★ 994 · 61 forks · 0 open issues · 1 contributors · updated today</i>\n<b>What it does:</b> A Claude Code skill that evaluates paywall conversion, A/B pricing split tests, and App Review risks using an included zero-dependency Python calculator.\n<b>Why it is useful:</b> It brings rigorous net revenue and sample-size statistical checks directly into conversational coding environments without requiring third-party analytics libraries.\n<b>Where it can be integrated:</b> Claude Code skills directory (~/.claude/skills/paywall-expert), Codex, or Cursor via npx skills.\n<b>Installation:</b> <code>git clone https://github.com/ABurakk/paywall-expert ~/.claude/skills/paywall-expert</code>\n<b>Cost:</b> Free and open source\n💼 <i>Integrates into your Claude Code and Codex development workflows to handle pricing audits and paywall mechanics.</i>\n🔗 <b>Original link:</b> <a href=\"https://github.com/adaptyteam/paywall-expert\">github.com/adaptyteam/paywall-expert</a>\n\n<b>6. geniuspath/apipod-agent-plugins</b>\n<i>🟠 P1 Highly useful · score 75/100</i>\n<i>★ 1 · 0 open issues · 1 contributors · updated today</i>\n<b>What it does:</b> Manifests and configurations that connect coding assistants to APIPod&#x27;s remote Model Context Protocol (MCP) server for image, video, and audio generation without managing individual provider keys.\n<b>Why it is useful:</b> It standardizes access to external generative media endpoints across multiple agent environments through a single unified remote MCP setup.\n<b>Where it can be integrated:</b> MCP configuration files across Claude Code, Cursor, Codex, ChatGPT connectors, or OpenClaw.\n<b>Installation:</b> <code>claude plugin marketplace add geniuspath/apipod-agent-plugins</code>\n<b>Cost:</b> Free and open source\n💼 <i>Supplies direct media generation capabilities to assistants, speeding up asset creation for your AI educational videos.</i>\n<i>Also useful for: creator tools, automation</i>\n🔗 <b>Original link:</b> <a href=\"https://github.com/geniuspath/apipod-agent-plugins\">github.com/geniuspath/apipod-agent-plugins</a>\n<i>(2/3)</i>",
+    "<b>🏗 HACKATHON AND PROJECT RESOURCES</b>\n<b>7. microsoft/CoverageGen</b>\n<i>🔵 P2 Worth exploring · score 66/100</i>\n<i>0 open issues · updated 16 days ago</i>\n<b>What you can build:</b> Systematic evaluation suites and benchmark matrices to measure tool-use competence and agent failure modes in hackathons.\n<b>Why it is worth exploring:</b> It enforces rigorous combinatorial coverage while preventing synthetic judge bias by blinding validators to the target generation cell.\n<b>Technologies:</b> Python, OpenAI API, Python\n<b>Getting started:</b> <code>pip install -r requirements.txt</code>\n💼 <i>Directly supports your autonomous research systems by providing a framework to rigorously evaluate and benchmark agent capabilities.</i>\n🔗 <b>Original link:</b> <a href=\"https://github.com/microsoft/coveragegen\">github.com/microsoft/coveragegen</a>\n\n<b>🎬 AI CREATOR RESOURCES</b>\n<b>8. synvia-corp/Open-Higgsfield</b>\n<i>🟠 P1 Highly useful · score 72/100</i>\n<i>★ 643 · 116 forks · 2 open issues · 1 contributors · updated today</i>\n<b>What it does:</b> An open-source media production studio offering an AI agent, Ads/Shorts generation interfaces, CLI, and MCP support for over 240 image, video, and audio models.\n<b>How creators can use it:</b> Create promotional short-form clips, thumbnails, and custom b-roll using dozens of top video and image models in one interface.\n<b>Requirements:</b> no paid API, subscription or GPU mentioned in its README\n💼 <i>Plugs directly into your Claude Code and Cursor environments via MCP to automate media production pipelines.</i>\n<i>Also useful for: automation, developer productivity</i>\n⚠️ <i>pipes a remote script straight into the shell (read it before running)</i>\n🔗 <b>Original link:</b> <a href=\"https://github.com/synvia-corp/open-higgsfield\">github.com/synvia-corp/open-higgsfield</a>\n\n<b>🏆 BEST DISCOVERY</b>\n<b>pydantic/monty</b> · <a href=\"https://github.com/pydantic/monty\">open</a>\n<b>Why it ranked first:</b> It solves the universal, critical problem of executing untrusted AI-generated code securely with near-zero latency (&lt;1ms cold start), eliminating the overhead and friction of Docker containers across all agent projects.\n<b>What problem it solves:</b> Running LLM-generated code safely typically requires spinning up heavy, slow, and complex containerized environments.\n<b>What you could build or improve:</b> Safe, responsive agentic code interpreters, dynamic data analysis tools, and real-time execution sandboxes for hackathons.\n\n<i>Discovered, checked and ranked automatically; nothing was installed or run. Read a repository&#x27;s code and licence before using it. Explanations by gemini/gemini-flash-latest.</i>\n<i>(3/3)</i>"
+   ],
+   "priority": "P0",
+   "receipt": {
+    "status": "NOT_NEEDED"
+   },
+   "release_id": "discovery|2026-12-24T19:04:43+00:00",
+   "resource_ids": [
+    "github:R_kgDOVQvlIg",
+    "github:R_kgDOWfhUyw",
+    "github:R_kgDOVhQnkg",
+    "github:R_kgDOJoet9A",
+    "github:R_kgDOWGJfKg",
+    "github:R_kgDOSBAwrw",
+    "github:R_kgDORpCz1g",
+    "github:R_kgDOWHAR-g"
+   ],
+   "sent_at": "2026-12-24T19:04:44+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-24T19:04:43+00:00",
+     "message_id": 1833,
+     "telegram_date": 1798139083
+    },
+    "1": {
+     "at": "2026-12-24T19:04:44+00:00",
+     "message_id": 1834,
+     "telegram_date": 1798139084
+    },
+    "2": {
+     "at": "2026-12-24T19:04:44+00:00",
+     "message_id": 1835,
+     "telegram_date": 1798139084
+    }
+   },
+   "status": "SENT",
+   "updates": [],
+   "verification": ""
   }
  },
  "resources": {
@@ -6571,7 +6608,7 @@
     "sent_at": null,
     "status": "NOT_SENT"
    },
-   "evaluated_at": "2026-12-07T23:07:47+00:00",
+   "evaluated_at": "2026-12-24T19:03:26+00:00",
    "evaluation": {
     "categories": [
      "productivity",
@@ -6606,7 +6643,7 @@
    "id": "github:MDEwOlJlcG9zaXRvcnk4MDE2MzE0OA==",
    "identifier": "MDEwOlJlcG9zaXRvcnk4MDE2MzE0OA==",
    "kind": "repository",
-   "last_checked": "2026-12-07T23:07:47+00:00",
+   "last_checked": "2026-12-24T19:03:26+00:00",
    "last_notified": null,
    "licence_class": "FREE AND OPEN SOURCE",
    "name": "tinystruct/tinystruct",
@@ -6632,7 +6669,7 @@
     "owner": "tinystruct",
     "platform": "github",
     "platform_id": 80163148,
-    "pushed_at": "2026-12-07T15:28:52Z",
+    "pushed_at": "2026-12-24T16:45:07Z",
     "rid": "github:MDEwOlJlcG9zaXRvcnk4MDE2MzE0OA==",
     "stars": 368,
     "topics": [
@@ -6659,7 +6696,7 @@
     ],
     "url": "https://github.com/tinystruct/tinystruct"
    },
-   "status": "expired",
+   "status": "pool",
    "url": "https://github.com/tinystruct/tinystruct"
   },
   "github:MDEwOlJlcG9zaXRvcnkxMDU5MTgyMDM=": {
@@ -8614,6 +8651,109 @@
    "url": "https://github.com/arize-ai/phoenix",
    "version": "arize-phoenix-v23.2.0"
   },
+  "github:R_kgDOIj6G7A": {
+   "categories": [
+    "prompting",
+    "app_development",
+    "agent_building"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:25+00:00",
+   "evaluation": {
+    "categories": [
+     "prompting",
+     "app_development",
+     "agent_building"
+    ],
+    "compatibility": [
+     "Claude Code",
+     "MCP",
+     "OpenAI API",
+     "Hugging Face",
+     "Node.js",
+     "Docker"
+    ],
+    "contributors": null,
+    "docs": "basic",
+    "install": "npx prompts.chat new my-prompt-library",
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "prompting",
+    "priority": "P2",
+    "reject": null,
+    "relevance": {
+     "hint": "it covers source monitoring, summarising or Telegram delivery, which your news agent does every day",
+     "project": "your AI News Agent"
+    },
+    "requirements": [],
+    "score": 63,
+    "warnings": [
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "github:R_kgDOIj6G7A",
+   "identifier": "R_kgDOIj6G7A",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "f/prompts.chat",
+   "owner": "f",
+   "platform": "github",
+   "priority": "P2",
+   "score": 63,
+   "snapshot": {
+    "created_at": "2022-12-05T13:54:13Z",
+    "default_branch": "main",
+    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "display": "prompts.chat",
+    "forks": 22922,
+    "found_by": [
+     "GitHub Trending"
+    ],
+    "kind": "repository",
+    "language": "MDX",
+    "license_spdx": "NOASSERTION",
+    "name": "f/prompts.chat",
+    "node_id": "R_kgDOIj6G7A",
+    "open_issues": 123,
+    "owner": "f",
+    "platform": "github",
+    "platform_id": 574523116,
+    "pushed_at": "2026-12-24T07:09:33Z",
+    "rid": "github:R_kgDOIj6G7A",
+    "stars": 180979,
+    "topics": [
+     "ai",
+     "artificial-intelligence",
+     "awesome-list",
+     "chatgpt",
+     "chatgpt-prompts",
+     "claude",
+     "gemini",
+     "gpt",
+     "gpt-4",
+     "llm",
+     "machine-learning",
+     "nextjs",
+     "open-source",
+     "openai",
+     "prompt-engineering",
+     "prompts",
+     "prompts-chat",
+     "typescript"
+    ],
+    "url": "https://github.com/f/prompts.chat"
+   },
+   "status": "pool",
+   "url": "https://github.com/f/prompts.chat"
+  },
   "github:R_kgDOIkq04Q": {
    "categories": [
     "automation",
@@ -9405,6 +9545,65 @@
    "status": "pool",
    "url": "https://github.com/langfuse/langfuse"
   },
+  "github:R_kgDOJoet9A": {
+   "categories": [
+    "agent_building",
+    "hackathon"
+   ],
+   "delivery": {
+    "message_ids": [
+     1833,
+     1834,
+     1835
+    ],
+    "sent_at": "2026-12-24T19:04:44+00:00",
+    "status": "SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:26+00:00",
+   "first_discovered": "2026-12-24T19:03:26+00:00",
+   "id": "github:R_kgDOJoet9A",
+   "identifier": "R_kgDOJoet9A",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:26+00:00",
+   "last_notified": "2026-12-24T19:04:44+00:00",
+   "licence_class": "FREE AND OPEN SOURCE",
+   "name": "pydantic/monty",
+   "owner": "pydantic",
+   "platform": "github",
+   "priority": "P1",
+   "score": 73,
+   "snapshot": {
+    "created_at": "2023-05-28T11:13:38Z",
+    "default_branch": "main",
+    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "display": "monty",
+    "forks": 581,
+    "found_by": [
+     "GitHub Trending"
+    ],
+    "kind": "repository",
+    "language": "Rust",
+    "license_spdx": "MIT",
+    "name": "pydantic/monty",
+    "node_id": "R_kgDOJoet9A",
+    "open_issues": 318,
+    "owner": "pydantic",
+    "platform": "github",
+    "platform_id": 646426100,
+    "pushed_at": "2026-12-24T17:10:34Z",
+    "rid": "github:R_kgDOJoet9A",
+    "stars": 9813,
+    "topics": [
+     "python",
+     "rust",
+     "sandbox",
+     "sandboxing"
+    ],
+    "url": "https://github.com/pydantic/monty"
+   },
+   "status": "delivered",
+   "url": "https://github.com/pydantic/monty"
+  },
   "github:R_kgDOK2z8fg": {
    "categories": [
     "creator_tools",
@@ -9675,6 +9874,111 @@
    },
    "status": "pool",
    "url": "https://github.com/jenqyang/awesome-ai-agents"
+  },
+  "github:R_kgDOKALCgQ": {
+   "categories": [
+    "automation",
+    "app_development",
+    "hackathon",
+    "creator_tools"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:26+00:00",
+   "evaluation": {
+    "categories": [
+     "automation",
+     "app_development",
+     "hackathon",
+     "creator_tools"
+    ],
+    "compatibility": [
+     "MCP",
+     "LangChain",
+     "LangGraph",
+     "OpenAI API",
+     "Python",
+     "Docker"
+    ],
+    "contributors": null,
+    "docs": "basic",
+    "install": "uv add litellm",
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "automation",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it explains or tests prompting techniques you can apply directly",
+     "project": "your prompting"
+    },
+    "requirements": [
+     "paid API"
+    ],
+    "score": 56,
+    "warnings": [
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:26+00:00",
+   "id": "github:R_kgDOKALCgQ",
+   "identifier": "R_kgDOKALCgQ",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:26+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "BerriAI/litellm",
+   "owner": "BerriAI",
+   "platform": "github",
+   "priority": "P3",
+   "score": 56,
+   "snapshot": {
+    "created_at": "2023-07-27T00:09:52Z",
+    "default_branch": "main",
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "display": "litellm",
+    "forks": 14376,
+    "found_by": [
+     "GitHub Trending"
+    ],
+    "kind": "repository",
+    "language": "Python",
+    "license_spdx": "NOASSERTION",
+    "name": "BerriAI/litellm",
+    "node_id": "R_kgDOKALCgQ",
+    "open_issues": 6447,
+    "owner": "BerriAI",
+    "platform": "github",
+    "platform_id": 671269505,
+    "pushed_at": "2026-12-24T18:58:01Z",
+    "rid": "github:R_kgDOKALCgQ",
+    "stars": 65744,
+    "topics": [
+     "ai-gateway",
+     "anthropic",
+     "azure-openai",
+     "bedrock",
+     "gateway",
+     "langchain",
+     "litellm",
+     "llm",
+     "llm-gateway",
+     "llmops",
+     "mcp-gateway",
+     "openai",
+     "openai-proxy",
+     "rust",
+     "rust-ai",
+     "vertex-ai"
+    ],
+    "url": "https://github.com/berriai/litellm"
+   },
+   "status": "pool",
+   "url": "https://github.com/berriai/litellm"
   },
   "github:R_kgDOKFeYBA": {
    "categories": [
@@ -12058,6 +12362,7 @@
    "kind": "repository",
    "last_checked": "2026-12-24T10:46:50+00:00",
    "last_notified": "2026-12-24T10:48:51+00:00",
+   "last_update_check": "2026-12-24T19:03:27+00:00",
    "licence_class": "FREE AND OPEN SOURCE",
    "name": "Wh1isper/mcp-email-server",
    "owner": "Wh1isper",
@@ -12110,7 +12415,8 @@
     "url": "https://github.com/wh1isper/mcp-email-server"
    },
    "status": "delivered",
-   "url": "https://github.com/wh1isper/mcp-email-server"
+   "url": "https://github.com/wh1isper/mcp-email-server",
+   "version": "1.21.1"
   },
   "github:R_kgDON03SWA": {
    "categories": [
@@ -14613,6 +14919,7 @@
    "kind": "repository",
    "last_checked": "2026-12-24T10:46:51+00:00",
    "last_notified": "2026-12-24T10:48:51+00:00",
+   "last_update_check": "2026-12-24T19:03:27+00:00",
    "licence_class": "FREE AND OPEN SOURCE",
    "name": "spences10/mcp-omnisearch",
    "owner": "spences10",
@@ -14655,7 +14962,8 @@
     "url": "https://github.com/spences10/mcp-omnisearch"
    },
    "status": "delivered",
-   "url": "https://github.com/spences10/mcp-omnisearch"
+   "url": "https://github.com/spences10/mcp-omnisearch",
+   "version": "v0.3.0"
   },
   "github:R_kgDOOH1t_A": {
    "categories": [
@@ -15230,6 +15538,7 @@
    "kind": "repository",
    "last_checked": "2026-12-24T10:46:49+00:00",
    "last_notified": "2026-12-24T10:48:51+00:00",
+   "last_update_check": "2026-12-24T19:03:28+00:00",
    "licence_class": "FREE AND OPEN SOURCE",
    "name": "TensorBlock/awesome-mcp-servers",
    "owner": "TensorBlock",
@@ -15270,7 +15579,8 @@
     "url": "https://github.com/tensorblock/awesome-mcp-servers"
    },
    "status": "delivered",
-   "url": "https://github.com/tensorblock/awesome-mcp-servers"
+   "url": "https://github.com/tensorblock/awesome-mcp-servers",
+   "version": "remote-probe-latest"
   },
   "github:R_kgDOOUDSTg": {
    "categories": [
@@ -16701,6 +17011,89 @@
    "status": "delivered",
    "url": "https://github.com/evaleval/every_eval_ever",
    "version": "v0.3.0"
+  },
+  "github:R_kgDOP0wfhg": {
+   "categories": [
+    "skills",
+    "agent_building",
+    "hackathon",
+    "automation"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:25+00:00",
+   "evaluation": {
+    "categories": [
+     "skills",
+     "agent_building",
+     "hackathon",
+     "automation"
+    ],
+    "compatibility": [
+     "Claude Code",
+     "MCP"
+    ],
+    "contributors": null,
+    "docs": "good",
+    "install": null,
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated 1 day ago",
+    "primary": "skills",
+    "priority": "P2",
+    "reject": null,
+    "relevance": {
+     "hint": "it shows how to package know-how as reusable skills or instructions",
+     "project": "your reusable AI skills"
+    },
+    "requirements": [],
+    "score": 65,
+    "warnings": [
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "github:R_kgDOP0wfhg",
+   "identifier": "R_kgDOP0wfhg",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "anthropics/skills",
+   "owner": "anthropics",
+   "platform": "github",
+   "priority": "P2",
+   "score": 65,
+   "snapshot": {
+    "created_at": "2025-09-22T15:53:31Z",
+    "default_branch": "main",
+    "description": "Public repository for Agent Skills",
+    "display": "skills",
+    "forks": 24692,
+    "found_by": [
+     "GitHub Trending"
+    ],
+    "kind": "repository",
+    "language": "Python",
+    "name": "anthropics/skills",
+    "node_id": "R_kgDOP0wfhg",
+    "open_issues": 1673,
+    "owner": "anthropics",
+    "platform": "github",
+    "platform_id": 1061953414,
+    "pushed_at": "2026-12-22T19:50:01Z",
+    "rid": "github:R_kgDOP0wfhg",
+    "stars": 211751,
+    "topics": [
+     "agent-skills"
+    ],
+    "url": "https://github.com/anthropics/skills"
+   },
+   "status": "pool",
+   "url": "https://github.com/anthropics/skills"
   },
   "github:R_kgDOP1FeWw": {
    "categories": [
@@ -26495,6 +26888,99 @@
    "url": "https://github.com/ucsandman/dashclaw",
    "version": "platform-v5.40.7"
   },
+  "github:R_kgDORLtfbQ": {
+   "categories": [
+    "skills",
+    "agent_building",
+    "productivity"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:26+00:00",
+   "evaluation": {
+    "categories": [
+     "skills",
+     "agent_building",
+     "productivity"
+    ],
+    "compatibility": [
+     "Claude Code",
+     "Codex",
+     "Cursor",
+     "MCP",
+     "OpenAI API",
+     "Node.js"
+    ],
+    "contributors": null,
+    "docs": "good",
+    "install": null,
+    "licence_class": "FREE AND OPEN SOURCE",
+    "licence_note": "MIT",
+    "maintenance": "updated today",
+    "primary": "skills",
+    "priority": "P2",
+    "reject": null,
+    "relevance": {
+     "hint": "it plugs into the coding agents you already use",
+     "project": "your Claude Code, Codex and Gemini development"
+    },
+    "requirements": [],
+    "score": 69,
+    "warnings": [
+     "pipes a remote script straight into the shell (read it before running)"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:26+00:00",
+   "id": "github:R_kgDORLtfbQ",
+   "identifier": "R_kgDORLtfbQ",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:26+00:00",
+   "last_notified": null,
+   "licence_class": "FREE AND OPEN SOURCE",
+   "name": "pingdotgg/t3code",
+   "owner": "pingdotgg",
+   "platform": "github",
+   "priority": "P2",
+   "score": 69,
+   "snapshot": {
+    "created_at": "2026-02-08T23:46:22Z",
+    "default_branch": "main",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "display": "t3code",
+    "forks": 18321,
+    "found_by": [
+     "GitHub Trending"
+    ],
+    "kind": "repository",
+    "language": "TypeScript",
+    "license_spdx": "MIT",
+    "name": "pingdotgg/t3code",
+    "node_id": "R_kgDORLtfbQ",
+    "open_issues": 2595,
+    "owner": "pingdotgg",
+    "platform": "github",
+    "platform_id": 1153130349,
+    "pushed_at": "2026-12-24T19:03:17Z",
+    "rid": "github:R_kgDORLtfbQ",
+    "stars": 110740,
+    "topics": [
+     "agent-orchestration",
+     "agents",
+     "ai",
+     "chatgpt",
+     "claude",
+     "claude-code",
+     "code",
+     "vibe-coding"
+    ],
+    "url": "https://github.com/pingdotgg/t3code"
+   },
+   "status": "pool",
+   "url": "https://github.com/pingdotgg/t3code"
+  },
   "github:R_kgDORLwbhA": {
    "categories": [
     "skills",
@@ -27781,6 +28267,91 @@
    "url": "https://github.com/mnemon-dev/mnemon",
    "version": "v1.0.0"
   },
+  "github:R_kgDORUj52g": {
+   "categories": [
+    "automation"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:26+00:00",
+   "evaluation": {
+    "categories": [
+     "automation"
+    ],
+    "compatibility": [
+     "MCP",
+     "Ollama",
+     "Python"
+    ],
+    "contributors": null,
+    "docs": "basic",
+    "install": null,
+    "licence_class": "FREE AND OPEN SOURCE",
+    "licence_note": "MIT",
+    "maintenance": "updated today",
+    "primary": "automation",
+    "priority": "P2",
+    "reject": null,
+    "relevance": {
+     "hint": "it covers source monitoring, summarising or Telegram delivery, which your news agent does every day",
+     "project": "your AI News Agent"
+    },
+    "requirements": [],
+    "score": 63,
+    "warnings": []
+   },
+   "first_discovered": "2026-12-24T19:03:26+00:00",
+   "id": "github:R_kgDORUj52g",
+   "identifier": "R_kgDORUj52g",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:26+00:00",
+   "last_notified": null,
+   "licence_class": "FREE AND OPEN SOURCE",
+   "name": "Thysrael/Horizon",
+   "owner": "Thysrael",
+   "platform": "github",
+   "priority": "P2",
+   "score": 63,
+   "snapshot": {
+    "created_at": "2026-02-20T08:22:45Z",
+    "default_branch": "main",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "display": "Horizon",
+    "forks": 2449,
+    "found_by": [
+     "GitHub Trending"
+    ],
+    "kind": "repository",
+    "language": "Python",
+    "license_spdx": "MIT",
+    "name": "Thysrael/Horizon",
+    "node_id": "R_kgDORUj52g",
+    "open_issues": 9,
+    "owner": "Thysrael",
+    "platform": "github",
+    "platform_id": 1162410458,
+    "pushed_at": "2026-12-24T12:58:41Z",
+    "rid": "github:R_kgDORUj52g",
+    "stars": 16820,
+    "topics": [
+     "aggregator",
+     "feishu-bot",
+     "llm",
+     "mcp",
+     "news",
+     "openclaw",
+     "personal-assistant",
+     "python",
+     "webhook"
+    ],
+    "url": "https://github.com/thysrael/horizon"
+   },
+   "status": "pool",
+   "url": "https://github.com/thysrael/horizon"
+  },
   "github:R_kgDORV5mpg": {
    "categories": [
     "agent_building",
@@ -28149,99 +28720,6 @@
    "status": "delivered",
    "url": "https://github.com/foryourhealth111-pixel/vibe-skills",
    "version": "v4.1.2"
-  },
-  "github:R_kgDORWOckw": {
-   "categories": [
-    "app_development",
-    "hackathon",
-    "agent_building",
-    "automation",
-    "productivity"
-   ],
-   "delivery": {
-    "message_ids": [],
-    "sent_at": null,
-    "status": "NOT_SENT"
-   },
-   "evaluated_at": "2026-11-24T14:04:31+00:00",
-   "evaluation": {
-    "categories": [
-     "app_development",
-     "hackathon",
-     "agent_building",
-     "automation",
-     "productivity"
-    ],
-    "compatibility": [
-     "Claude Code",
-     "MCP",
-     "Node.js"
-    ],
-    "contributors": null,
-    "docs": "basic",
-    "install": null,
-    "licence_class": "FREE AND OPEN SOURCE",
-    "licence_note": "MIT",
-    "maintenance": "updated 5 days ago",
-    "primary": "app_development",
-    "priority": "P2",
-    "reject": null,
-    "relevance": {
-     "hint": "it saves setup time so you can spend a hackathon on the idea",
-     "project": "your hackathon projects"
-    },
-    "requirements": [],
-    "score": 68,
-    "warnings": []
-   },
-   "first_discovered": "2026-11-24T14:04:31+00:00",
-   "id": "github:R_kgDORWOckw",
-   "identifier": "R_kgDORWOckw",
-   "kind": "repository",
-   "last_checked": "2026-11-24T14:04:31+00:00",
-   "last_notified": null,
-   "licence_class": "FREE AND OPEN SOURCE",
-   "name": "metavert-io/lastsaas",
-   "owner": "metavert-io",
-   "platform": "github",
-   "priority": "P2",
-   "score": 68,
-   "snapshot": {
-    "created_at": "2026-02-22T18:11:44Z",
-    "default_branch": "master",
-    "description": "SaaS boilerplate/starter-kit in Go+React with Stripe integration, multi-tenant support, comprehensive features and AI-agent ready",
-    "display": "lastsaas",
-    "forks": 65,
-    "found_by": [
-     "search: ai saas starter in:name,description"
-    ],
-    "kind": "repository",
-    "language": "Go",
-    "license_spdx": "MIT",
-    "name": "metavert-io/lastsaas",
-    "node_id": "R_kgDORWOckw",
-    "open_issues": 2,
-    "owner": "metavert-io",
-    "platform": "github",
-    "platform_id": 1164156051,
-    "pushed_at": "2026-11-18T22:39:51Z",
-    "rid": "github:R_kgDORWOckw",
-    "stars": 184,
-    "topics": [
-     "ai-agents",
-     "go",
-     "golang",
-     "mcp-server",
-     "react",
-     "saas-boilerplate",
-     "saas-platform",
-     "saas-template",
-     "stripe-payments"
-    ],
-    "url": "https://github.com/metavert-io/lastsaas"
-   },
-   "status": "expired",
-   "url": "https://github.com/metavert-io/lastsaas"
   },
   "github:R_kgDORWiFDA": {
    "categories": [
@@ -29495,102 +29973,6 @@
    "url": "https://github.com/erikdarlingdata/performancestudio",
    "version": "v1.33.0"
   },
-  "github:R_kgDORgBG6g": {
-   "categories": [
-    "automation",
-    "productivity"
-   ],
-   "delivery": {
-    "message_ids": [],
-    "sent_at": null,
-    "status": "NOT_SENT"
-   },
-   "evaluated_at": "2026-11-24T14:04:30+00:00",
-   "evaluation": {
-    "categories": [
-     "automation",
-     "productivity"
-    ],
-    "compatibility": [
-     "Claude Code",
-     "Cursor",
-     "VS Code",
-     "MCP",
-     "Python"
-    ],
-    "contributors": null,
-    "docs": "basic",
-    "install": null,
-    "licence_class": "FREE TIER AVAILABLE",
-    "licence_note": "MIT code; a hosted version has a free tier",
-    "maintenance": "updated today",
-    "primary": "automation",
-    "priority": "P3",
-    "reject": null,
-    "relevance": {
-     "hint": "it covers source monitoring, summarising or Telegram delivery, which your news agent does every day",
-     "project": "your AI News Agent"
-    },
-    "requirements": [],
-    "score": 52,
-    "warnings": []
-   },
-   "first_discovered": "2026-11-24T14:04:30+00:00",
-   "id": "github:R_kgDORgBG6g",
-   "identifier": "R_kgDORgBG6g",
-   "kind": "repository",
-   "last_checked": "2026-11-24T14:04:30+00:00",
-   "last_notified": null,
-   "licence_class": "FREE TIER AVAILABLE",
-   "name": "kLOsk/adloop",
-   "owner": "kLOsk",
-   "platform": "github",
-   "priority": "P3",
-   "score": 52,
-   "snapshot": {
-    "created_at": "2026-03-06T12:28:36Z",
-    "default_branch": "main",
-    "description": "Google Ads MCP server for Claude, ChatGPT and Cursor, with Reddit Ads, GA4 and Tag Manager. Every change is previewed first.",
-    "display": "adloop",
-    "forks": 74,
-    "found_by": [
-     "search: topic:model-context-protocol"
-    ],
-    "kind": "repository",
-    "language": "Python",
-    "license_spdx": "MIT",
-    "name": "kLOsk/adloop",
-    "node_id": "R_kgDORgBG6g",
-    "open_issues": 6,
-    "owner": "kLOsk",
-    "platform": "github",
-    "platform_id": 1174423274,
-    "pushed_at": "2026-11-24T13:41:54Z",
-    "rid": "github:R_kgDORgBG6g",
-    "stars": 304,
-    "topics": [
-     "ai",
-     "chatgpt",
-     "claude",
-     "cursor",
-     "ga4",
-     "google-ads",
-     "google-ads-api",
-     "google-ads-mcp",
-     "google-analytics",
-     "google-tag-manager",
-     "marketing",
-     "mcp",
-     "mcp-server",
-     "model-context-protocol",
-     "python",
-     "reddit-ads"
-    ],
-    "url": "https://github.com/klosk/adloop"
-   },
-   "status": "expired",
-   "url": "https://github.com/klosk/adloop"
-  },
   "github:R_kgDORgO1-w": {
    "categories": [
     "creator_tools"
@@ -30515,6 +30897,7 @@
    "kind": "repository",
    "last_checked": "2026-12-24T10:46:50+00:00",
    "last_notified": "2026-12-24T10:48:51+00:00",
+   "last_update_check": "2026-12-24T19:03:28+00:00",
    "licence_class": "FREE AND OPEN SOURCE",
    "name": "emiliaprotocol/emilia-protocol",
    "owner": "emiliaprotocol",
@@ -30567,7 +30950,8 @@
     "url": "https://github.com/emiliaprotocol/emilia-protocol"
    },
    "status": "delivered",
-   "url": "https://github.com/emiliaprotocol/emilia-protocol"
+   "url": "https://github.com/emiliaprotocol/emilia-protocol",
+   "version": "v1.0.0"
   },
   "github:R_kgDORlS_jw": {
    "categories": [
@@ -30943,6 +31327,83 @@
    "url": "https://github.com/cortexkit/aft",
    "version": "v0.69.0"
   },
+  "github:R_kgDORpCz1g": {
+   "categories": [
+    "agent_building",
+    "skills",
+    "productivity",
+    "automation"
+   ],
+   "delivery": {
+    "message_ids": [
+     1833,
+     1834,
+     1835
+    ],
+    "sent_at": "2026-12-24T19:04:44+00:00",
+    "status": "SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:25+00:00",
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "github:R_kgDORpCz1g",
+   "identifier": "R_kgDORpCz1g",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": "2026-12-24T19:04:44+00:00",
+   "licence_class": "FREE AND OPEN SOURCE",
+   "name": "stablyai/orca",
+   "owner": "stablyai",
+   "platform": "github",
+   "priority": "P2",
+   "score": 68,
+   "snapshot": {
+    "created_at": "2026-03-17T03:28:57Z",
+    "default_branch": "main",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "display": "orca",
+    "forks": 13661,
+    "found_by": [
+     "GitHub Trending"
+    ],
+    "kind": "repository",
+    "language": "TypeScript",
+    "license_spdx": "MIT",
+    "name": "stablyai/orca",
+    "node_id": "R_kgDORpCz1g",
+    "open_issues": 14473,
+    "owner": "stablyai",
+    "platform": "github",
+    "platform_id": 1183888342,
+    "pushed_at": "2026-12-24T19:03:16Z",
+    "rid": "github:R_kgDORpCz1g",
+    "stars": 210451,
+    "topics": [
+     "ade",
+     "agent-ide",
+     "ai-agents",
+     "automation",
+     "bot",
+     "claude-code",
+     "codex",
+     "ghostty",
+     "grok-bot",
+     "hermes-agent",
+     "mobile-app",
+     "openclaw",
+     "opencode",
+     "orchestration",
+     "pi",
+     "runtime",
+     "swarm",
+     "terminal",
+     "worktrees",
+     "yc-backed"
+    ],
+    "url": "https://github.com/stablyai/orca"
+   },
+   "status": "delivered",
+   "url": "https://github.com/stablyai/orca"
+  },
   "github:R_kgDORqqs2A": {
    "categories": [
     "agent_building",
@@ -31043,6 +31504,7 @@
    "kind": "repository",
    "last_checked": "2026-12-24T10:46:50+00:00",
    "last_notified": "2026-12-24T10:48:51+00:00",
+   "last_update_check": "2026-12-24T19:03:28+00:00",
    "licence_class": "FREE AND OPEN SOURCE",
    "name": "mcpware/cross-code-organizer",
    "owner": "mcpware",
@@ -31095,7 +31557,8 @@
     "url": "https://github.com/mcpware/cross-code-organizer"
    },
    "status": "delivered",
-   "url": "https://github.com/mcpware/cross-code-organizer"
+   "url": "https://github.com/mcpware/cross-code-organizer",
+   "version": "v0.21.0"
   },
   "github:R_kgDORr16YQ": {
    "categories": [
@@ -32800,111 +33263,6 @@
    "url": "https://github.com/lacs-project/sysknife",
    "version": "v0.30.5"
   },
-  "github:R_kgDOS84j3A": {
-   "categories": [
-    "automation",
-    "agent_building",
-    "skills",
-    "productivity"
-   ],
-   "delivery": {
-    "message_ids": [],
-    "sent_at": null,
-    "status": "NOT_SENT"
-   },
-   "evaluated_at": "2026-11-24T14:04:28+00:00",
-   "evaluation": {
-    "categories": [
-     "automation",
-     "agent_building",
-     "skills",
-     "productivity"
-    ],
-    "compatibility": [
-     "Claude Code",
-     "Codex",
-     "Cursor",
-     "VS Code",
-     "MCP",
-     "Node.js"
-    ],
-    "contributors": null,
-    "docs": "basic",
-    "install": null,
-    "licence_class": "FREE AND OPEN SOURCE",
-    "licence_note": "AGPL-3.0",
-    "maintenance": "updated today",
-    "primary": "automation",
-    "priority": "P2",
-    "reject": null,
-    "relevance": {
-     "hint": "it plugs into the coding agents you already use",
-     "project": "your Claude Code, Codex and Gemini development"
-    },
-    "requirements": [],
-    "score": 67,
-    "warnings": []
-   },
-   "first_discovered": "2026-11-24T14:04:28+00:00",
-   "id": "github:R_kgDOS84j3A",
-   "identifier": "R_kgDOS84j3A",
-   "kind": "repository",
-   "last_checked": "2026-11-24T14:04:28+00:00",
-   "last_notified": null,
-   "licence_class": "FREE AND OPEN SOURCE",
-   "name": "Kentucky-ai/opentakeoff",
-   "owner": "Kentucky-ai",
-   "platform": "github",
-   "priority": "P2",
-   "score": 67,
-   "snapshot": {
-    "created_at": "2026-06-17T02:54:38Z",
-    "default_branch": "main",
-    "description": "Open-source (AGPL-3.0) PDF takeoff for construction & flooring — the first engine an AI agent drives natively over MCP, not bolted on. Rooms measured on the wall faces, symbol sweeps, materials + quantities with full provenance, built for preconstruction. Runs entirely in your browser.",
-    "display": "opentakeoff",
-    "forks": 197,
-    "found_by": [
-     "search: topic:model-context-protocol"
-    ],
-    "kind": "repository",
-    "language": "TypeScript",
-    "license_spdx": "AGPL-3.0",
-    "name": "Kentucky-ai/opentakeoff",
-    "node_id": "R_kgDOS84j3A",
-    "open_issues": 39,
-    "owner": "Kentucky-ai",
-    "platform": "github",
-    "platform_id": 1271800796,
-    "pushed_at": "2026-11-24T13:43:58Z",
-    "rid": "github:R_kgDOS84j3A",
-    "stars": 888,
-    "topics": [
-     "aec",
-     "ai-agent",
-     "blueprint",
-     "construction",
-     "construction-estimating",
-     "construction-tech",
-     "cost-estimation",
-     "estimating",
-     "flooring",
-     "flooring-takeoff",
-     "mcp",
-     "measurement",
-     "model-context-protocol",
-     "pdf",
-     "pdfjs",
-     "project-management",
-     "quantity-surveying",
-     "quantity-takeoff",
-     "self-hosted",
-     "takeoff"
-    ],
-    "url": "https://github.com/kentucky-ai/opentakeoff"
-   },
-   "status": "expired",
-   "url": "https://github.com/kentucky-ai/opentakeoff"
-  },
   "github:R_kgDOSApr6Q": {
    "categories": [
     "automation",
@@ -32992,43 +33350,21 @@
     "creator_tools"
    ],
    "delivery": {
-    "message_ids": [],
-    "sent_at": null,
-    "status": "NOT_SENT"
+    "message_ids": [
+     1833,
+     1834,
+     1835
+    ],
+    "sent_at": "2026-12-24T19:04:44+00:00",
+    "status": "SENT"
    },
    "evaluated_at": "2026-12-24T10:46:49+00:00",
-   "evaluation": {
-    "categories": [
-     "agent_building",
-     "creator_tools"
-    ],
-    "compatibility": [
-     "Python",
-     "Docker"
-    ],
-    "contributors": null,
-    "docs": "basic",
-    "install": null,
-    "licence_class": "FREE AND OPEN SOURCE",
-    "licence_note": "Apache-2.0",
-    "maintenance": "updated today",
-    "primary": "agent_building",
-    "priority": "P2",
-    "reject": null,
-    "relevance": {
-     "hint": "it covers source monitoring, summarising or Telegram delivery, which your news agent does every day",
-     "project": "your AI News Agent"
-    },
-    "requirements": [],
-    "score": 68,
-    "warnings": []
-   },
    "first_discovered": "2026-12-24T10:46:49+00:00",
    "id": "github:R_kgDOSBAwrw",
    "identifier": "R_kgDOSBAwrw",
    "kind": "repository",
    "last_checked": "2026-12-24T10:46:49+00:00",
-   "last_notified": null,
+   "last_notified": "2026-12-24T19:04:44+00:00",
    "licence_class": "FREE AND OPEN SOURCE",
    "name": "redai-studio/Relax",
    "owner": "redai-studio",
@@ -33069,110 +33405,8 @@
     ],
     "url": "https://github.com/redai-studio/relax"
    },
-   "status": "pool",
+   "status": "delivered",
    "url": "https://github.com/redai-studio/relax"
-  },
-  "github:R_kgDOSCKK9Q": {
-   "categories": [
-    "agent_building",
-    "app_development",
-    "automation",
-    "hackathon",
-    "creator_tools"
-   ],
-   "delivery": {
-    "message_ids": [],
-    "sent_at": null,
-    "status": "NOT_SENT"
-   },
-   "evaluated_at": "2026-11-24T14:04:29+00:00",
-   "evaluation": {
-    "categories": [
-     "agent_building",
-     "app_development",
-     "automation",
-     "hackathon",
-     "creator_tools"
-    ],
-    "compatibility": [
-     "Codex",
-     "Cursor",
-     "MCP",
-     "OpenAI API"
-    ],
-    "contributors": null,
-    "docs": "good",
-    "install": null,
-    "licence_class": "OPEN SOURCE WITH PAID OPTIONAL SERVICES",
-    "licence_note": "MIT code; uses paid API",
-    "maintenance": "updated today",
-    "primary": "agent_building",
-    "priority": "P2",
-    "reject": null,
-    "relevance": {
-     "hint": "it is a building block for agents that remember, use tools and act on their own",
-     "project": "your personal AI agents"
-    },
-    "requirements": [
-     "paid API"
-    ],
-    "score": 69,
-    "warnings": []
-   },
-   "first_discovered": "2026-11-24T14:04:29+00:00",
-   "id": "github:R_kgDOSCKK9Q",
-   "identifier": "R_kgDOSCKK9Q",
-   "kind": "repository",
-   "last_checked": "2026-11-24T14:04:29+00:00",
-   "last_notified": null,
-   "licence_class": "OPEN SOURCE WITH PAID OPTIONAL SERVICES",
-   "name": "GizClaw/flowcraft",
-   "owner": "GizClaw",
-   "platform": "github",
-   "priority": "P2",
-   "score": 69,
-   "snapshot": {
-    "created_at": "2026-04-14T07:49:44Z",
-    "default_branch": "main",
-    "description": "Production-grade Go SDK for building AI agents with long-term memory, knowledge retrieval, and voice — runnable as a library, a daemon, or a real-time pipeline.",
-    "display": "flowcraft",
-    "forks": 13,
-    "found_by": [
-     "search: topic:multi-agent"
-    ],
-    "kind": "repository",
-    "language": "Go",
-    "license_spdx": "MIT",
-    "name": "GizClaw/flowcraft",
-    "node_id": "R_kgDOSCKK9Q",
-    "open_issues": 0,
-    "owner": "GizClaw",
-    "platform": "github",
-    "platform_id": 1210223349,
-    "pushed_at": "2026-11-24T14:01:30Z",
-    "rid": "github:R_kgDOSCKK9Q",
-    "stars": 410,
-    "topics": [
-     "agent-framework",
-     "agent-runtime",
-     "agents",
-     "ai",
-     "ai-agents",
-     "anthropic",
-     "go",
-     "golang",
-     "llm",
-     "llm-orchestration",
-     "memory",
-     "multi-agent",
-     "openai",
-     "rag",
-     "voice-agent"
-    ],
-    "url": "https://github.com/gizclaw/flowcraft"
-   },
-   "status": "expired",
-   "url": "https://github.com/gizclaw/flowcraft"
   },
   "github:R_kgDOSDCHbQ": {
    "categories": [
@@ -39170,6 +39404,7 @@
    "kind": "repository",
    "last_checked": "2026-12-24T10:46:49+00:00",
    "last_notified": "2026-12-24T10:48:51+00:00",
+   "last_update_check": "2026-12-24T19:03:28+00:00",
    "licence_class": "FREE AND OPEN SOURCE",
    "name": "Aletheore/Aletheore",
    "owner": "Aletheore",
@@ -39222,7 +39457,8 @@
     "url": "https://github.com/aletheore/aletheore"
    },
    "status": "delivered",
-   "url": "https://github.com/aletheore/aletheore"
+   "url": "https://github.com/aletheore/aletheore",
+   "version": "v0.19.1"
   },
   "github:R_kgDOTXMizA": {
    "categories": [
@@ -50802,6 +51038,7 @@
    "kind": "repository",
    "last_checked": "2026-12-21T00:34:24+00:00",
    "last_notified": "2026-12-24T10:48:51+00:00",
+   "last_update_check": "2026-12-24T19:03:28+00:00",
    "licence_class": "OPEN SOURCE WITH PAID OPTIONAL SERVICES",
    "name": "kuk-888/aws-quick2api",
    "owner": "kuk-888",
@@ -50849,7 +51086,8 @@
     "url": "https://github.com/kuk-888/aws-quick2api"
    },
    "status": "delivered",
-   "url": "https://github.com/kuk-888/aws-quick2api"
+   "url": "https://github.com/kuk-888/aws-quick2api",
+   "version": "v0.1.47"
   },
   "github:R_kgDOV4YSaQ": {
    "categories": [
@@ -62024,6 +62262,62 @@
    "status": "delivered",
    "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill"
   },
+  "github:R_kgDOVQvlIg": {
+   "categories": [
+    "skills",
+    "prompting",
+    "hackathon",
+    "agent_building",
+    "automation"
+   ],
+   "delivery": {
+    "message_ids": [
+     1833,
+     1834,
+     1835
+    ],
+    "sent_at": "2026-12-24T19:04:44+00:00",
+    "status": "SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:27+00:00",
+   "first_discovered": "2026-12-24T19:03:27+00:00",
+   "id": "github:R_kgDOVQvlIg",
+   "identifier": "R_kgDOVQvlIg",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:27+00:00",
+   "last_notified": "2026-12-24T19:04:44+00:00",
+   "licence_class": "FREE AND OPEN SOURCE",
+   "name": "google-gemini/demolab",
+   "owner": "google-gemini",
+   "platform": "github",
+   "priority": "P0",
+   "score": 87,
+   "snapshot": {
+    "created_at": "2026-10-20T10:05:59Z",
+    "default_branch": "main",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "display": "demolab",
+    "forks": 584,
+    "found_by": [
+     "GitHub Trending"
+    ],
+    "kind": "repository",
+    "language": "JavaScript",
+    "license_spdx": "Apache-2.0",
+    "name": "google-gemini/demolab",
+    "node_id": "R_kgDOVQvlIg",
+    "open_issues": 7,
+    "owner": "google-gemini",
+    "platform": "github",
+    "platform_id": 1426842914,
+    "pushed_at": "2026-12-24T15:00:21Z",
+    "rid": "github:R_kgDOVQvlIg",
+    "stars": 9240,
+    "url": "https://github.com/google-gemini/demolab"
+   },
+   "status": "delivered",
+   "url": "https://github.com/google-gemini/demolab"
+  },
   "github:R_kgDOVRA2_g": {
    "categories": [
     "skills",
@@ -68276,7 +68570,7 @@
     "sent_at": null,
     "status": "NOT_SENT"
    },
-   "evaluated_at": "2026-12-13T13:42:19+00:00",
+   "evaluated_at": "2026-12-24T19:03:25+00:00",
    "evaluation": {
     "categories": [
      "skills",
@@ -68294,7 +68588,7 @@
     "install": null,
     "licence_class": "FREE AND OPEN SOURCE",
     "licence_note": "MIT",
-    "maintenance": "updated today",
+    "maintenance": "updated 1 day ago",
     "primary": "skills",
     "priority": "P2",
     "reject": null,
@@ -68312,7 +68606,7 @@
    "id": "github:R_kgDOVbsvhQ",
    "identifier": "R_kgDOVbsvhQ",
    "kind": "repository",
-   "last_checked": "2026-12-13T13:42:19+00:00",
+   "last_checked": "2026-12-24T19:03:25+00:00",
    "last_notified": null,
    "licence_class": "FREE AND OPEN SOURCE",
    "name": "phuryn/product-engineering",
@@ -68325,9 +68619,9 @@
     "default_branch": "main",
     "description": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.",
     "display": "product-engineering",
-    "forks": 126,
+    "forks": 144,
     "found_by": [
-     "search: \"claude code\" skills in:name,description"
+     "search: topic:claude-skills"
     ],
     "kind": "repository",
     "language": "Python",
@@ -68338,9 +68632,9 @@
     "owner": "phuryn",
     "platform": "github",
     "platform_id": 1438330757,
-    "pushed_at": "2026-12-13T12:11:03Z",
+    "pushed_at": "2026-12-23T18:13:03Z",
     "rid": "github:R_kgDOVbsvhQ",
-    "stars": 1165,
+    "stars": 1284,
     "topics": [
      "agent-skills",
      "ai-agents",
@@ -68355,7 +68649,7 @@
     ],
     "url": "https://github.com/phuryn/product-engineering"
    },
-   "status": "expired",
+   "status": "pool",
    "url": "https://github.com/phuryn/product-engineering"
   },
   "github:R_kgDOVc1e6Q": {
@@ -71833,6 +72127,68 @@
    },
    "status": "delivered",
    "url": "https://github.com/wgjsg/agilex-docs-mcp"
+  },
+  "github:R_kgDOVhQnkg": {
+   "categories": [
+    "skills",
+    "creator_tools",
+    "automation",
+    "agent_building"
+   ],
+   "delivery": {
+    "message_ids": [
+     1833,
+     1834,
+     1835
+    ],
+    "sent_at": "2026-12-24T19:04:44+00:00",
+    "status": "SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:25+00:00",
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "github:R_kgDOVhQnkg",
+   "identifier": "R_kgDOVhQnkg",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": "2026-12-24T19:04:44+00:00",
+   "licence_class": "FREE AND OPEN SOURCE",
+   "name": "geniuspath/apipod-agent-plugins",
+   "owner": "geniuspath",
+   "platform": "github",
+   "priority": "P1",
+   "score": 75,
+   "snapshot": {
+    "created_at": "2026-11-03T10:55:21Z",
+    "default_branch": "main",
+    "description": "Generate images and video inside Claude, Claude Code, ChatGPT, Codex, Cursor, Grok and OpenClaw through one APIPod account — no provider API keys.",
+    "display": "apipod-agent-plugins",
+    "forks": 0,
+    "found_by": [
+     "MCP registry"
+    ],
+    "kind": "repository",
+    "language": "JavaScript",
+    "license_spdx": "Apache-2.0",
+    "name": "geniuspath/apipod-agent-plugins",
+    "node_id": "R_kgDOVhQnkg",
+    "open_issues": 0,
+    "owner": "geniuspath",
+    "platform": "github",
+    "platform_id": 1444161426,
+    "pushed_at": "2026-12-24T10:56:01Z",
+    "rid": "github:R_kgDOVhQnkg",
+    "stars": 1,
+    "topics": [
+     "agent",
+     "ai",
+     "mcp",
+     "plugins",
+     "skills"
+    ],
+    "url": "https://github.com/geniuspath/apipod-agent-plugins"
+   },
+   "status": "delivered",
+   "url": "https://github.com/geniuspath/apipod-agent-plugins"
   },
   "github:R_kgDOVhso8g": {
    "categories": [
@@ -85033,6 +85389,83 @@
    "status": "expired",
    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
   },
+  "github:R_kgDOWGJfKg": {
+   "categories": [
+    "creator_tools",
+    "automation",
+    "productivity",
+    "agent_building",
+    "app_development",
+    "skills"
+   ],
+   "delivery": {
+    "message_ids": [
+     1833,
+     1834,
+     1835
+    ],
+    "sent_at": "2026-12-24T19:04:44+00:00",
+    "status": "SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:26+00:00",
+   "first_discovered": "2026-12-24T19:03:26+00:00",
+   "id": "github:R_kgDOWGJfKg",
+   "identifier": "R_kgDOWGJfKg",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:26+00:00",
+   "last_notified": "2026-12-24T19:04:44+00:00",
+   "licence_class": "FREE AND OPEN SOURCE",
+   "name": "synvia-corp/Open-Higgsfield",
+   "owner": "synvia-corp",
+   "platform": "github",
+   "priority": "P1",
+   "score": 72,
+   "snapshot": {
+    "created_at": "2026-12-04T00:36:38Z",
+    "default_branch": "main",
+    "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+    "display": "Open-Higgsfield",
+    "forks": 116,
+    "found_by": [
+     "search: topic:ai-video"
+    ],
+    "kind": "repository",
+    "language": "JavaScript",
+    "license_spdx": "MIT",
+    "name": "synvia-corp/Open-Higgsfield",
+    "node_id": "R_kgDOWGJfKg",
+    "open_issues": 2,
+    "owner": "synvia-corp",
+    "platform": "github",
+    "platform_id": 1482841898,
+    "pushed_at": "2026-12-24T17:56:01Z",
+    "rid": "github:R_kgDOWGJfKg",
+    "stars": 643,
+    "topics": [
+     "ai-agent",
+     "ai-video",
+     "fastapi",
+     "flux",
+     "generative-ai",
+     "higgsfield",
+     "higgsfield-alternative",
+     "image-generation",
+     "kling",
+     "mcp",
+     "open-higgsfield",
+     "open-source",
+     "seedance",
+     "self-hosted",
+     "text-to-image",
+     "text-to-video",
+     "video-generation",
+     "wan"
+    ],
+    "url": "https://github.com/synvia-corp/open-higgsfield"
+   },
+   "status": "delivered",
+   "url": "https://github.com/synvia-corp/open-higgsfield"
+  },
   "github:R_kgDOWGpiNg": {
    "categories": [
     "app_development",
@@ -85205,42 +85638,21 @@
     "hackathon"
    ],
    "delivery": {
-    "message_ids": [],
-    "sent_at": null,
-    "status": "NOT_SENT"
+    "message_ids": [
+     1833,
+     1834,
+     1835
+    ],
+    "sent_at": "2026-12-24T19:04:44+00:00",
+    "status": "SENT"
    },
    "evaluated_at": "2026-12-18T13:09:19+00:00",
-   "evaluation": {
-    "categories": [
-     "hackathon"
-    ],
-    "compatibility": [
-     "OpenAI API",
-     "Python"
-    ],
-    "contributors": null,
-    "docs": "good",
-    "install": "pip install -r requirements.txt",
-    "licence_class": "FREE AND OPEN SOURCE",
-    "licence_note": "MIT",
-    "maintenance": "updated 10 days ago",
-    "primary": "hackathon",
-    "priority": "P2",
-    "reject": null,
-    "relevance": {
-     "hint": "it automates searching, reading and citing sources",
-     "project": "your autonomous research systems"
-    },
-    "requirements": [],
-    "score": 66,
-    "warnings": []
-   },
    "first_discovered": "2026-12-18T13:09:19+00:00",
    "id": "github:R_kgDOWHAR-g",
    "identifier": "R_kgDOWHAR-g",
    "kind": "repository",
    "last_checked": "2026-12-18T13:09:19+00:00",
-   "last_notified": null,
+   "last_notified": "2026-12-24T19:04:44+00:00",
    "licence_class": "FREE AND OPEN SOURCE",
    "name": "microsoft/CoverageGen",
    "owner": "microsoft",
@@ -85271,7 +85683,7 @@
     "stars": 0,
     "url": "https://github.com/microsoft/coveragegen"
    },
-   "status": "pool",
+   "status": "delivered",
    "url": "https://github.com/microsoft/coveragegen"
   },
   "github:R_kgDOWHAnoQ": {
@@ -92585,6 +92997,93 @@
    "status": "pool",
    "url": "https://github.com/openai/jillclimb"
   },
+  "github:R_kgDOWWoc9w": {
+   "categories": [
+    "skills",
+    "creator_tools",
+    "automation"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:25+00:00",
+   "evaluation": {
+    "categories": [
+     "skills",
+     "creator_tools",
+     "automation"
+    ],
+    "compatibility": [
+     "Claude Code",
+     "Python",
+     "Node.js"
+    ],
+    "contributors": null,
+    "docs": "basic",
+    "install": "git clone https://github.com/binkljinokef/hyperframes",
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "skills",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it helps produce or explain material for your videos",
+     "project": "your AI educational videos"
+    },
+    "requirements": [],
+    "score": 55,
+    "warnings": [
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "github:R_kgDOWWoc9w",
+   "identifier": "R_kgDOWWoc9w",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "binkljinokef/hyperframes",
+   "owner": "binkljinokef",
+   "platform": "github",
+   "priority": "P3",
+   "score": 55,
+   "snapshot": {
+    "created_at": "2026-12-17T03:57:57Z",
+    "default_branch": "main",
+    "description": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
+    "display": "hyperframes",
+    "forks": 21,
+    "found_by": [
+     "search: topic:ai-video"
+    ],
+    "kind": "repository",
+    "language": "Python",
+    "license_spdx": "NOASSERTION",
+    "name": "binkljinokef/hyperframes",
+    "node_id": "R_kgDOWWoc9w",
+    "open_issues": 0,
+    "owner": "binkljinokef",
+    "platform": "github",
+    "platform_id": 1500126455,
+    "pushed_at": "2026-12-23T22:59:15Z",
+    "rid": "github:R_kgDOWWoc9w",
+    "stars": 739,
+    "topics": [
+     "ai-video",
+     "claude-code",
+     "hyperframes",
+     "typescript",
+     "video-editor"
+    ],
+    "url": "https://github.com/binkljinokef/hyperframes"
+   },
+   "status": "pool",
+   "url": "https://github.com/binkljinokef/hyperframes"
+  },
   "github:R_kgDOWWp7Iw": {
    "categories": [
     "automation",
@@ -93858,6 +94357,7 @@
    "kind": "repository",
    "last_checked": "2026-12-24T10:46:49+00:00",
    "last_notified": "2026-12-24T10:48:51+00:00",
+   "last_update_check": "2026-12-24T19:03:28+00:00",
    "licence_class": "FREE AND OPEN SOURCE",
    "name": "thom-heinrich/piratecontextprotocol",
    "owner": "thom-heinrich",
@@ -93902,7 +94402,8 @@
     "url": "https://github.com/thom-heinrich/piratecontextprotocol"
    },
    "status": "delivered",
-   "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "version": "v0.5.10"
   },
   "github:R_kgDOWasnxg": {
    "categories": [
@@ -94690,6 +95191,214 @@
    "status": "pool",
    "url": "https://github.com/foxsnowstudio/ag2-agents"
   },
+  "github:R_kgDOWd-qLg": {
+   "categories": [
+    "skills",
+    "automation",
+    "agent_building",
+    "app_development"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:26+00:00",
+   "evaluation": {
+    "categories": [
+     "skills",
+     "automation",
+     "agent_building",
+     "app_development"
+    ],
+    "compatibility": [
+     "Codex"
+    ],
+    "contributors": null,
+    "docs": "thin",
+    "install": null,
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "skills",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it covers source monitoring, summarising or Telegram delivery, which your news agent does every day",
+     "project": "your AI News Agent"
+    },
+    "requirements": [],
+    "score": 48,
+    "warnings": [
+     "documentation is thin",
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:26+00:00",
+   "id": "github:R_kgDOWd-qLg",
+   "identifier": "R_kgDOWd-qLg",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:26+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "liromanov2002/agent-e",
+   "owner": "liromanov2002",
+   "platform": "github",
+   "priority": "P3",
+   "score": 48,
+   "snapshot": {
+    "created_at": "2026-12-22T22:44:27Z",
+    "default_branch": "main",
+    "description": "Agent E is a desktop automation agent for Windows. Includes task scheduling, scripted workflows, and app control.",
+    "display": "agent-e",
+    "forks": 0,
+    "found_by": [
+     "search: topic:context-engineering"
+    ],
+    "kind": "repository",
+    "language": "Rust",
+    "license_spdx": "NOASSERTION",
+    "name": "liromanov2002/agent-e",
+    "node_id": "R_kgDOWd-qLg",
+    "open_issues": 0,
+    "owner": "liromanov2002",
+    "platform": "github",
+    "platform_id": 1507830318,
+    "pushed_at": "2026-12-24T14:15:04Z",
+    "rid": "github:R_kgDOWd-qLg",
+    "stars": 182,
+    "topics": [
+     "agent",
+     "agent-e",
+     "agent-e-basics",
+     "agent-e-desktop",
+     "agent-e-new-version",
+     "agent-e-pc",
+     "agent-e-review",
+     "agent-e-setup-guide",
+     "agent-e-tutorial",
+     "agent-e-workflow-tips",
+     "agent-skills",
+     "beginner-agent-e",
+     "codex",
+     "context-engineering",
+     "developer-tools",
+     "dsh-plugin",
+     "gpt",
+     "llms",
+     "plugins",
+     "rag"
+    ],
+    "url": "https://github.com/liromanov2002/agent-e"
+   },
+   "status": "pool",
+   "url": "https://github.com/liromanov2002/agent-e"
+  },
+  "github:R_kgDOWd-qdQ": {
+   "categories": [
+    "agent_building",
+    "automation",
+    "productivity",
+    "app_development"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:27+00:00",
+   "evaluation": {
+    "categories": [
+     "agent_building",
+     "automation",
+     "productivity",
+     "app_development"
+    ],
+    "compatibility": [
+     "LangChain",
+     "LangGraph",
+     "Ollama"
+    ],
+    "contributors": null,
+    "docs": "thin",
+    "install": null,
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "agent_building",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it is a building block for agents that remember, use tools and act on their own",
+     "project": "your personal AI agents"
+    },
+    "requirements": [],
+    "score": 50,
+    "warnings": [
+     "documentation is thin",
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:27+00:00",
+   "id": "github:R_kgDOWd-qdQ",
+   "identifier": "R_kgDOWd-qdQ",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:27+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "masonzhou848/agno-agents",
+   "owner": "masonzhou848",
+   "platform": "github",
+   "priority": "P3",
+   "score": 50,
+   "snapshot": {
+    "created_at": "2026-12-22T22:44:32Z",
+    "default_branch": "main",
+    "description": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
+    "display": "agno-agents",
+    "forks": 0,
+    "found_by": [
+     "search: topic:langgraph"
+    ],
+    "kind": "repository",
+    "language": "Rust",
+    "license_spdx": "NOASSERTION",
+    "name": "masonzhou848/agno-agents",
+    "node_id": "R_kgDOWd-qdQ",
+    "open_issues": 0,
+    "owner": "masonzhou848",
+    "platform": "github",
+    "platform_id": 1507830389,
+    "pushed_at": "2026-12-24T14:15:11Z",
+    "rid": "github:R_kgDOWd-qdQ",
+    "stars": 177,
+    "topics": [
+     "a2a",
+     "agents-sdk",
+     "agno",
+     "agno-agents",
+     "agno-agents-advanced-tutorial",
+     "agno-agents-basics",
+     "agno-agents-initial-setup",
+     "agno-agents-installation-guide",
+     "agno-agents-review",
+     "agno-agents-tutorial",
+     "agno-agents-workflow-tips",
+     "autogen",
+     "beginner-agno-agents",
+     "developer-tools",
+     "gemini",
+     "langchain",
+     "langgraph",
+     "ollama",
+     "rag",
+     "self-hosted"
+    ],
+    "url": "https://github.com/masonzhou848/agno-agents"
+   },
+   "status": "pool",
+   "url": "https://github.com/masonzhou848/agno-agents"
+  },
   "github:R_kgDOWd9M0w": {
    "categories": [
     "automation",
@@ -94790,6 +95499,111 @@
    "status": "pool",
    "url": "https://github.com/diasartem381/pipedream-mcp"
   },
+  "github:R_kgDOWd9MtA": {
+   "categories": [
+    "productivity",
+    "prompting",
+    "agent_building",
+    "skills",
+    "app_development",
+    "automation"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:26+00:00",
+   "evaluation": {
+    "categories": [
+     "productivity",
+     "prompting",
+     "agent_building",
+     "skills",
+     "app_development",
+     "automation"
+    ],
+    "compatibility": [],
+    "contributors": null,
+    "docs": "thin",
+    "install": null,
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "productivity",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it covers source monitoring, summarising or Telegram delivery, which your news agent does every day",
+     "project": "your AI News Agent"
+    },
+    "requirements": [],
+    "score": 45,
+    "warnings": [
+     "documentation is thin",
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:26+00:00",
+   "id": "github:R_kgDOWd9MtA",
+   "identifier": "R_kgDOWd9MtA",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:26+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "Mehmet-team16/llm-cli-simonw",
+   "owner": "Mehmet-team16",
+   "platform": "github",
+   "priority": "P3",
+   "score": 45,
+   "snapshot": {
+    "created_at": "2026-12-22T22:16:39Z",
+    "default_branch": "main",
+    "description": "For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and prints token usage.",
+    "display": "llm-cli-simonw",
+    "forks": 0,
+    "found_by": [
+     "search: topic:developer-tools llm"
+    ],
+    "kind": "repository",
+    "language": "Rust",
+    "license_spdx": "NOASSERTION",
+    "name": "Mehmet-team16/llm-cli-simonw",
+    "node_id": "R_kgDOWd9MtA",
+    "open_issues": 0,
+    "owner": "Mehmet-team16",
+    "platform": "github",
+    "platform_id": 1507806388,
+    "pushed_at": "2026-12-24T14:14:51Z",
+    "rid": "github:R_kgDOWd9MtA",
+    "stars": 181,
+    "topics": [
+     "agents",
+     "beginner-cli-simonw",
+     "cli",
+     "cli-simonw",
+     "cli-simonw-basics",
+     "developer-tools",
+     "gemini",
+     "large-language-models",
+     "llm-cli-simonw",
+     "llm-cli-simonw-desktop",
+     "llm-cli-simonw-install",
+     "llm-cli-simonw-pc",
+     "llm-cli-simonw-plugin",
+     "llm-cli-simonw-pro",
+     "llm-cli-simonw-review",
+     "llm-cli-simonw-setup",
+     "llm-cli-simonw-tutorial",
+     "llm-cli-simonw-windows",
+     "llm-cli-simonw-windows-11",
+     "rag"
+    ],
+    "url": "https://github.com/mehmet-team16/llm-cli-simonw"
+   },
+   "status": "pool",
+   "url": "https://github.com/mehmet-team16/llm-cli-simonw"
+  },
   "github:R_kgDOWdJS5Q": {
    "categories": [
     "creator_tools",
@@ -94855,6 +95669,108 @@
    },
    "status": "delivered",
    "url": "https://github.com/nyosegawa/muse-talk"
+  },
+  "github:R_kgDOWd_FOw": {
+   "categories": [
+    "automation",
+    "agent_building",
+    "skills"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:25+00:00",
+   "evaluation": {
+    "categories": [
+     "automation",
+     "agent_building",
+     "skills"
+    ],
+    "compatibility": [
+     "Cursor",
+     "LangGraph"
+    ],
+    "contributors": null,
+    "docs": "basic",
+    "install": null,
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "automation",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it helps produce or explain material for your videos",
+     "project": "your AI educational videos"
+    },
+    "requirements": [],
+    "score": 48,
+    "warnings": [
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "github:R_kgDOWd_FOw",
+   "identifier": "R_kgDOWd_FOw",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "artem-castro/composio",
+   "owner": "artem-castro",
+   "platform": "github",
+   "priority": "P3",
+   "score": 48,
+   "snapshot": {
+    "created_at": "2026-12-22T22:52:20Z",
+    "default_branch": "main",
+    "description": "Composio is a toolset that connects AI agents and LLMs to external apps and APIs. Supports 250+ integrations, OAuth and API key authentication, and a Windows-compatible SDK.",
+    "display": "composio",
+    "forks": 0,
+    "found_by": [
+     "search: topic:developer-tools llm",
+     "search: topic:langgraph"
+    ],
+    "kind": "repository",
+    "language": "Rust",
+    "license_spdx": "NOASSERTION",
+    "name": "artem-castro/composio",
+    "node_id": "R_kgDOWd_FOw",
+    "open_issues": 0,
+    "owner": "artem-castro",
+    "platform": "github",
+    "platform_id": 1507837243,
+    "pushed_at": "2026-12-24T14:15:34Z",
+    "rid": "github:R_kgDOWd_FOw",
+    "stars": 174,
+    "topics": [
+     "agents",
+     "composio",
+     "composio-alternative",
+     "composio-desktop",
+     "composio-features",
+     "composio-portable",
+     "composio-premium",
+     "composio-review",
+     "composio-tutorial",
+     "composio-ultimate",
+     "cursor",
+     "developer-tools",
+     "function-calling",
+     "langgraph",
+     "llmops",
+     "moltbot-plugin",
+     "personal-assistant",
+     "self-hosted",
+     "sse",
+     "workflow-automation"
+    ],
+    "url": "https://github.com/artem-castro/composio"
+   },
+   "status": "pool",
+   "url": "https://github.com/artem-castro/composio"
   },
   "github:R_kgDOWd_GPg": {
    "categories": [
@@ -95169,6 +96085,323 @@
    "status": "pool",
    "url": "https://github.com/malhotrawesley/smolagents"
   },
+  "github:R_kgDOWeAorA": {
+   "categories": [
+    "automation",
+    "app_development",
+    "creator_tools",
+    "agent_building",
+    "skills",
+    "productivity"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:27+00:00",
+   "evaluation": {
+    "categories": [
+     "automation",
+     "app_development",
+     "creator_tools",
+     "agent_building",
+     "skills",
+     "productivity"
+    ],
+    "compatibility": [
+     "MCP"
+    ],
+    "contributors": null,
+    "docs": "thin",
+    "install": null,
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "automation",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it helps produce or explain material for your videos",
+     "project": "your AI educational videos"
+    },
+    "requirements": [],
+    "score": 45,
+    "warnings": [
+     "documentation is thin",
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:27+00:00",
+   "id": "github:R_kgDOWeAorA",
+   "identifier": "R_kgDOWeAorA",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:27+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "Logic4ppRed/smithery-ai",
+   "owner": "Logic4ppRed",
+   "platform": "github",
+   "priority": "P3",
+   "score": 45,
+   "snapshot": {
+    "created_at": "2026-12-22T23:23:11Z",
+    "default_branch": "main",
+    "description": "Connects LLM clients to MCP servers with hosted deployment and config search in Smithery AI.",
+    "display": "smithery-ai",
+    "forks": 0,
+    "found_by": [
+     "search: topic:developer-tools llm"
+    ],
+    "kind": "repository",
+    "language": "Rust",
+    "license_spdx": "NOASSERTION",
+    "name": "Logic4ppRed/smithery-ai",
+    "node_id": "R_kgDOWeAorA",
+    "open_issues": 0,
+    "owner": "Logic4ppRed",
+    "platform": "github",
+    "platform_id": 1507862700,
+    "pushed_at": "2026-12-24T14:16:17Z",
+    "rid": "github:R_kgDOWeAorA",
+    "stars": 173,
+    "topics": [
+     "agent",
+     "api",
+     "audio",
+     "claude-desktop",
+     "claude-integration",
+     "developer-tools",
+     "fastmcp",
+     "llms",
+     "music",
+     "smithery",
+     "smithery-ai",
+     "smithery-ai-desktop",
+     "smithery-ai-pc",
+     "smithery-ai-plugin",
+     "smithery-ai-pro",
+     "smithery-ai-review",
+     "smithery-ai-tutorial",
+     "smithery-ai-windows",
+     "smithery-ai-windows-11",
+     "streaming"
+    ],
+    "url": "https://github.com/logic4ppred/smithery-ai"
+   },
+   "status": "pool",
+   "url": "https://github.com/logic4ppred/smithery-ai"
+  },
+  "github:R_kgDOWeAuug": {
+   "categories": [
+    "agent_building",
+    "app_development",
+    "automation",
+    "productivity"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:27+00:00",
+   "evaluation": {
+    "categories": [
+     "agent_building",
+     "app_development",
+     "automation",
+     "productivity"
+    ],
+    "compatibility": [
+     "LangChain",
+     "LangGraph"
+    ],
+    "contributors": null,
+    "docs": "thin",
+    "install": null,
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "agent_building",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it covers source monitoring, summarising or Telegram delivery, which your news agent does every day",
+     "project": "your AI News Agent"
+    },
+    "requirements": [],
+    "score": 46,
+    "warnings": [
+     "documentation is thin",
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:27+00:00",
+   "id": "github:R_kgDOWeAuug",
+   "identifier": "R_kgDOWeAuug",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:27+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "OldDat4Bird05/langsmith",
+   "owner": "OldDat4Bird05",
+   "platform": "github",
+   "priority": "P3",
+   "score": 46,
+   "snapshot": {
+    "created_at": "2026-12-22T23:25:04Z",
+    "default_branch": "main",
+    "description": "Traces LLM calls and evaluates agent runs with datasets and feedback collection in Langsmith.",
+    "display": "langsmith",
+    "forks": 0,
+    "found_by": [
+     "search: topic:langgraph"
+    ],
+    "kind": "repository",
+    "language": "Rust",
+    "license_spdx": "NOASSERTION",
+    "name": "OldDat4Bird05/langsmith",
+    "node_id": "R_kgDOWeAuug",
+    "open_issues": 0,
+    "owner": "OldDat4Bird05",
+    "platform": "github",
+    "platform_id": 1507864250,
+    "pushed_at": "2026-12-24T14:16:22Z",
+    "rid": "github:R_kgDOWeAuug",
+    "stars": 174,
+    "topics": [
+     "documentation",
+     "fastapi",
+     "groq",
+     "langchain",
+     "langgraph",
+     "langsmith",
+     "langsmith-alternative",
+     "langsmith-comparison",
+     "langsmith-features",
+     "langsmith-portable",
+     "langsmith-premium",
+     "langsmith-review",
+     "langsmith-tracing",
+     "langsmith-tutorial",
+     "langsmith-ultimate",
+     "observability",
+     "pydantic",
+     "rag",
+     "tavily",
+     "workflow"
+    ],
+    "url": "https://github.com/olddat4bird05/langsmith"
+   },
+   "status": "pool",
+   "url": "https://github.com/olddat4bird05/langsmith"
+  },
+  "github:R_kgDOWeBAag": {
+   "categories": [
+    "agent_building",
+    "app_development",
+    "automation",
+    "hackathon",
+    "productivity"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:27+00:00",
+   "evaluation": {
+    "categories": [
+     "agent_building",
+     "app_development",
+     "automation",
+     "hackathon",
+     "productivity"
+    ],
+    "compatibility": [
+     "LangChain",
+     "LangGraph",
+     "Python"
+    ],
+    "contributors": null,
+    "docs": "basic",
+    "install": null,
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "agent_building",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it helps produce or explain material for your videos",
+     "project": "your AI educational videos"
+    },
+    "requirements": [],
+    "score": 52,
+    "warnings": [
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:27+00:00",
+   "id": "github:R_kgDOWeBAag",
+   "identifier": "R_kgDOWeBAag",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:27+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "Mervew2003/langgraph",
+   "owner": "Mervew2003",
+   "platform": "github",
+   "priority": "P3",
+   "score": 52,
+   "snapshot": {
+    "created_at": "2026-12-22T23:30:57Z",
+    "default_branch": "main",
+    "description": "Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and human-in-the-loop interrupts. Developers building LLM agent pipelines.",
+    "display": "langgraph",
+    "forks": 0,
+    "found_by": [
+     "search: topic:langgraph"
+    ],
+    "kind": "repository",
+    "language": "Rust",
+    "license_spdx": "NOASSERTION",
+    "name": "Mervew2003/langgraph",
+    "node_id": "R_kgDOWeBAag",
+    "open_issues": 0,
+    "owner": "Mervew2003",
+    "platform": "github",
+    "platform_id": 1507868778,
+    "pushed_at": "2026-12-24T14:16:40Z",
+    "rid": "github:R_kgDOWeBAag",
+    "stars": 175,
+    "topics": [
+     "deepagents",
+     "fastapi",
+     "gemini",
+     "harness",
+     "langchain",
+     "langgraph",
+     "langgraph-alternative",
+     "langgraph-comparison",
+     "langgraph-desktop",
+     "langgraph-portable",
+     "langgraph-python",
+     "langgraph-review",
+     "langgraph-template",
+     "langgraph-tutorial",
+     "langgraph-ultimate",
+     "llms",
+     "multi-agent",
+     "pydantic",
+     "rag",
+     "tutorial"
+    ],
+    "url": "https://github.com/mervew2003/langgraph"
+   },
+   "status": "pool",
+   "url": "https://github.com/mervew2003/langgraph"
+  },
   "github:R_kgDOWeBCRg": {
    "categories": [
     "agent_building",
@@ -95274,6 +96507,107 @@
    },
    "status": "pool",
    "url": "https://github.com/celiknaledi1987/phidata"
+  },
+  "github:R_kgDOWeBKjg": {
+   "categories": [
+    "app_development",
+    "agent_building",
+    "productivity"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:27+00:00",
+   "evaluation": {
+    "categories": [
+     "app_development",
+     "agent_building",
+     "productivity"
+    ],
+    "compatibility": [
+     "LangGraph"
+    ],
+    "contributors": null,
+    "docs": "thin",
+    "install": null,
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "app_development",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it explains or tests prompting techniques you can apply directly",
+     "project": "your prompting"
+    },
+    "requirements": [],
+    "score": 48,
+    "warnings": [
+     "documentation is thin",
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:27+00:00",
+   "id": "github:R_kgDOWeBKjg",
+   "identifier": "R_kgDOWeBKjg",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:27+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "Johngoel2000/ragas",
+   "owner": "Johngoel2000",
+   "platform": "github",
+   "priority": "P3",
+   "score": 48,
+   "snapshot": {
+    "created_at": "2026-12-22T23:34:15Z",
+    "default_branch": "main",
+    "description": "Ragas is an evaluation framework for LLM applications that scores retrieval and generation quality against test datasets.",
+    "display": "ragas",
+    "forks": 0,
+    "found_by": [
+     "search: topic:langgraph"
+    ],
+    "kind": "repository",
+    "language": "Rust",
+    "license_spdx": "NOASSERTION",
+    "name": "Johngoel2000/ragas",
+    "node_id": "R_kgDOWeBKjg",
+    "open_issues": 0,
+    "owner": "Johngoel2000",
+    "platform": "github",
+    "platform_id": 1507871374,
+    "pushed_at": "2026-12-24T14:16:53Z",
+    "rid": "github:R_kgDOWeBKjg",
+    "stars": 171,
+    "topics": [
+     "agent",
+     "docling",
+     "evals",
+     "evaluation",
+     "fastapi",
+     "genai",
+     "langgraph",
+     "rag",
+     "ragas",
+     "ragas-alternative",
+     "ragas-complete",
+     "ragas-evaluation",
+     "ragas-latest",
+     "ragas-premium",
+     "ragas-review",
+     "ragas-tutorial",
+     "ragas-ultimate",
+     "ragas-update",
+     "retrieval-augmented-generation",
+     "scalable-architecture"
+    ],
+    "url": "https://github.com/johngoel2000/ragas"
+   },
+   "status": "pool",
+   "url": "https://github.com/johngoel2000/ragas"
   },
   "github:R_kgDOWeBakg": {
    "categories": [
@@ -95482,6 +96816,26 @@
    "status": "pool",
    "url": "https://github.com/beverly-web-74/openai-codex-cli"
   },
+  "github:R_kgDOWeByUQ": {
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "first_discovered": "2026-12-24T19:03:27+00:00",
+   "id": "github:R_kgDOWeByUQ",
+   "identifier": "R_kgDOWeByUQ",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:27+00:00",
+   "last_notified": null,
+   "name": "rawilliams486/langfuse-evals",
+   "owner": "rawilliams486",
+   "platform": "github",
+   "reject_reason": "score 41 below the minimum",
+   "score": 41,
+   "status": "rejected",
+   "url": "https://github.com/rawilliams486/langfuse-evals"
+  },
   "github:R_kgDOWeLcQw": {
    "categories": [
     "skills",
@@ -95554,6 +96908,168 @@
    "status": "delivered",
    "url": "https://github.com/nyl3e/cobblemon-mcp",
    "version": "v1.0.1"
+  },
+  "github:R_kgDOWfhUyw": {
+   "categories": [
+    "skills"
+   ],
+   "delivery": {
+    "message_ids": [
+     1833,
+     1834,
+     1835
+    ],
+    "sent_at": "2026-12-24T19:04:44+00:00",
+    "status": "SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:25+00:00",
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "github:R_kgDOWfhUyw",
+   "identifier": "R_kgDOWfhUyw",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": "2026-12-24T19:04:44+00:00",
+   "licence_class": "FREE AND OPEN SOURCE",
+   "name": "adaptyteam/paywall-expert",
+   "owner": "adaptyteam",
+   "platform": "github",
+   "priority": "P0",
+   "score": 85,
+   "snapshot": {
+    "created_at": "2026-12-24T01:17:11Z",
+    "default_branch": "main",
+    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "display": "paywall-expert",
+    "forks": 61,
+    "found_by": [
+     "search: topic:claude-skills"
+    ],
+    "kind": "repository",
+    "language": "Python",
+    "license_spdx": "MIT",
+    "name": "adaptyteam/paywall-expert",
+    "node_id": "R_kgDOWfhUyw",
+    "open_issues": 0,
+    "owner": "adaptyteam",
+    "platform": "github",
+    "platform_id": 1509446859,
+    "pushed_at": "2026-12-24T15:10:45Z",
+    "rid": "github:R_kgDOWfhUyw",
+    "stars": 994,
+    "topics": [
+     "claude-code",
+     "claude-skills",
+     "paywall",
+     "pricing",
+     "subscriptions"
+    ],
+    "url": "https://github.com/adaptyteam/paywall-expert"
+   },
+   "status": "delivered",
+   "url": "https://github.com/adaptyteam/paywall-expert"
+  },
+  "github:R_kgDOWgQOKQ": {
+   "categories": [
+    "skills",
+    "automation",
+    "productivity",
+    "creator_tools"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:25+00:00",
+   "evaluation": {
+    "categories": [
+     "skills",
+     "automation",
+     "productivity",
+     "creator_tools"
+    ],
+    "compatibility": [
+     "Claude Code",
+     "Codex",
+     "Gemini CLI",
+     "Cursor",
+     "VS Code",
+     "MCP"
+    ],
+    "contributors": null,
+    "docs": "good",
+    "install": "claude mcp add --transport http 1mv https://api.1mv.ai/mcp",
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated today",
+    "primary": "skills",
+    "priority": "P2",
+    "reject": null,
+    "relevance": {
+     "hint": "it plugs into the coding agents you already use",
+     "project": "your Claude Code, Codex and Gemini development"
+    },
+    "requirements": [],
+    "score": 62,
+    "warnings": [
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "github:R_kgDOWgQOKQ",
+   "identifier": "R_kgDOWgQOKQ",
+   "kind": "repository",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "1mv-ai/music-video-mcp",
+   "owner": "1mv-ai",
+   "platform": "github",
+   "priority": "P2",
+   "score": 62,
+   "snapshot": {
+    "created_at": "2026-12-24T14:18:46Z",
+    "default_branch": "main",
+    "description": "Official 1MV MCP server for AI music generation, AI music videos and lyric videos. Create songs and videos in ChatGPT, Claude, Codex, Cursor and more. https://1mv.ai",
+    "display": "music-video-mcp",
+    "forks": 0,
+    "found_by": [
+     "MCP registry"
+    ],
+    "kind": "repository",
+    "name": "1mv-ai/music-video-mcp",
+    "node_id": "R_kgDOWgQOKQ",
+    "open_issues": 0,
+    "owner": "1mv-ai",
+    "platform": "github",
+    "platform_id": 1510215209,
+    "pushed_at": "2026-12-24T14:24:19Z",
+    "rid": "github:R_kgDOWgQOKQ",
+    "stars": 0,
+    "topics": [
+     "1mv",
+     "ai-music",
+     "ai-music-generator",
+     "ai-music-video",
+     "ai-video",
+     "chatgpt",
+     "claude",
+     "claude-code",
+     "codex",
+     "cursor",
+     "gemini-cli",
+     "lyric-video",
+     "mcp",
+     "mcp-server",
+     "model-context-protocol",
+     "music-generation",
+     "music-video",
+     "music-video-generator"
+    ],
+    "url": "https://github.com/1mv-ai/music-video-mcp"
+   },
+   "status": "pool",
+   "url": "https://github.com/1mv-ai/music-video-mcp"
   },
   "gitlab:68941949": {
    "categories": [
@@ -96271,6 +97787,26 @@
    },
    "status": "pool",
    "url": "https://huggingface.co/datasets/biglam/historical-newspaper-photographs"
+  },
+  "hf:dataset:bones-studio/seed": {
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "hf:dataset:bones-studio/seed",
+   "identifier": "bones-studio/seed",
+   "kind": "dataset",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": null,
+   "name": "bones-studio/seed",
+   "owner": "bones-studio",
+   "platform": "huggingface",
+   "reject_reason": "score 17 below the minimum",
+   "score": 17,
+   "status": "rejected",
+   "url": "https://huggingface.co/datasets/bones-studio/seed"
   },
   "hf:dataset:ccore/ccore-web-designs": {
    "delivery": {
@@ -97294,7 +98830,7 @@
    "id": "hf:dataset:ilsvrc/imagenet-1k",
    "identifier": "ILSVRC/imagenet-1k",
    "kind": "dataset",
-   "last_checked": "2026-11-24T14:04:26+00:00",
+   "last_checked": "2026-12-24T19:03:25+00:00",
    "last_notified": null,
    "name": "ILSVRC/imagenet-1k",
    "owner": "ILSVRC",
@@ -97399,83 +98935,6 @@
    },
    "status": "expired",
    "url": "https://huggingface.co/datasets/inclusionAI/LingSante-MedGuard"
-  },
-  "hf:dataset:jackrong/deepseek-v4.1-flash-nemotron-competitive-coding-distill": {
-   "categories": [
-    "prompting"
-   ],
-   "delivery": {
-    "message_ids": [],
-    "sent_at": null,
-    "status": "NOT_SENT"
-   },
-   "evaluated_at": "2026-11-24T14:04:27+00:00",
-   "evaluation": {
-    "categories": [
-     "prompting"
-    ],
-    "compatibility": [
-     "Claude Code",
-     "Hugging Face",
-     "Python"
-    ],
-    "contributors": null,
-    "docs": "basic",
-    "install": null,
-    "licence_class": "FREE AND OPEN SOURCE",
-    "licence_note": "cc-by-sa-4.0",
-    "maintenance": "updated 2 days ago",
-    "primary": "prompting",
-    "priority": "P2",
-    "reject": null,
-    "relevance": {
-     "hint": "it shows how to package know-how as reusable skills or instructions",
-     "project": "your reusable AI skills"
-    },
-    "requirements": [],
-    "score": 63,
-    "warnings": []
-   },
-   "first_discovered": "2026-11-24T14:04:27+00:00",
-   "id": "hf:dataset:jackrong/deepseek-v4.1-flash-nemotron-competitive-coding-distill",
-   "identifier": "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
-   "kind": "dataset",
-   "last_checked": "2026-11-24T14:04:27+00:00",
-   "last_notified": null,
-   "licence_class": "FREE AND OPEN SOURCE",
-   "name": "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
-   "owner": "Jackrong",
-   "platform": "huggingface",
-   "priority": "P2",
-   "score": 63,
-   "snapshot": {
-    "created_at": "2026-11-21T01:40:14.000Z",
-    "description": "🐳 DeepSeek-V4.1-Flash Nemotron Competitive Coding Distill Dataset Summary DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill is a supervised fine-tuning and reasoning distillation dataset specifically designed for competitive programming and complex algorithmic problem solving. The problem…",
-    "display": "DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
-    "downloads": 194,
-    "found_by": [
-     "Hugging Face trending datasets"
-    ],
-    "kind": "dataset",
-    "license_spdx": "cc-by-sa-4.0",
-    "likes": 47,
-    "name": "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
-    "owner": "Jackrong",
-    "platform": "huggingface",
-    "pushed_at": "2026-11-21T14:40:49.000Z",
-    "rid": "hf:dataset:jackrong/deepseek-v4.1-flash-nemotron-competitive-coding-distill",
-    "topics": [
-     "reasoning",
-     "distillation",
-     "code",
-     "competitive-programming",
-     "chain-of-thought",
-     "deepseek-v4.1-flash"
-    ],
-    "url": "https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill"
-   },
-   "status": "expired",
-   "url": "https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill"
   },
   "hf:dataset:jackrong/qwen3.8-2.4t-a95b-distill": {
    "categories": [
@@ -100820,163 +102279,6 @@
    "status": "rejected",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
   },
-  "hf:model:inclusionai/ling-3.2-air": {
-   "categories": [
-    "hackathon",
-    "automation"
-   ],
-   "delivery": {
-    "message_ids": [],
-    "sent_at": null,
-    "status": "NOT_SENT"
-   },
-   "evaluated_at": "2026-11-24T14:04:26+00:00",
-   "evaluation": {
-    "categories": [
-     "hackathon",
-     "automation"
-    ],
-    "compatibility": [
-     "Hugging Face",
-     "Python",
-     "Docker"
-    ],
-    "contributors": null,
-    "docs": "good",
-    "install": "docker pull lmsysorg/sglang:dev-Ling-3.0-flash-VL",
-    "licence_class": "FREE AND OPEN SOURCE",
-    "licence_note": "mit",
-    "maintenance": "updated today",
-    "primary": "hackathon",
-    "priority": "P2",
-    "reject": null,
-    "relevance": {
-     "hint": "it saves setup time so you can spend a hackathon on the idea",
-     "project": "your hackathon projects"
-    },
-    "requirements": [
-     "GPU"
-    ],
-    "score": 70,
-    "warnings": []
-   },
-   "first_discovered": "2026-11-24T14:04:26+00:00",
-   "id": "hf:model:inclusionai/ling-3.2-air",
-   "identifier": "inclusionAI/Ling-3.2-air",
-   "kind": "model",
-   "last_checked": "2026-11-24T14:04:26+00:00",
-   "last_notified": null,
-   "licence_class": "FREE AND OPEN SOURCE",
-   "name": "inclusionAI/Ling-3.2-air",
-   "owner": "inclusionAI",
-   "platform": "huggingface",
-   "priority": "P2",
-   "score": 70,
-   "snapshot": {
-    "created_at": "2026-11-23T03:55:12.000Z",
-    "display": "Ling-3.2-air",
-    "downloads": 733,
-    "found_by": [
-     "Hugging Face trending models"
-    ],
-    "kind": "model",
-    "license_spdx": "mit",
-    "likes": 153,
-    "name": "inclusionAI/Ling-3.2-air",
-    "owner": "inclusionAI",
-    "platform": "huggingface",
-    "pushed_at": "2026-11-24T08:31:31.000Z",
-    "rid": "hf:model:inclusionai/ling-3.2-air",
-    "topics": [
-     "safetensors",
-     "bailing_moe_v3_vl",
-     "custom_code",
-     "eval-results",
-     "fp8"
-    ],
-    "url": "https://huggingface.co/inclusionAI/Ling-3.2-air"
-   },
-   "status": "expired",
-   "url": "https://huggingface.co/inclusionAI/Ling-3.2-air"
-  },
-  "hf:model:inclusionai/lingsante-3.1-flash": {
-   "categories": [
-    "hackathon"
-   ],
-   "delivery": {
-    "message_ids": [],
-    "sent_at": null,
-    "status": "NOT_SENT"
-   },
-   "evaluated_at": "2026-11-24T14:04:27+00:00",
-   "evaluation": {
-    "categories": [
-     "hackathon"
-    ],
-    "compatibility": [
-     "Hugging Face",
-     "Python",
-     "Docker"
-    ],
-    "contributors": null,
-    "docs": "good",
-    "install": "docker pull lmsysorg/sglang:dev-ling-3.1-flash",
-    "licence_class": "FREE AND OPEN SOURCE",
-    "licence_note": "mit",
-    "maintenance": "updated 1 day ago",
-    "primary": "hackathon",
-    "priority": "P1",
-    "reject": null,
-    "relevance": {
-     "hint": "it is a building block for agents that remember, use tools and act on their own",
-     "project": "your personal AI agents"
-    },
-    "requirements": [
-     "GPU"
-    ],
-    "score": 72,
-    "warnings": []
-   },
-   "first_discovered": "2026-11-24T14:04:27+00:00",
-   "id": "hf:model:inclusionai/lingsante-3.1-flash",
-   "identifier": "inclusionAI/LingSante-3.1-flash",
-   "kind": "model",
-   "last_checked": "2026-11-24T14:04:27+00:00",
-   "last_notified": null,
-   "licence_class": "FREE AND OPEN SOURCE",
-   "name": "inclusionAI/LingSante-3.1-flash",
-   "owner": "inclusionAI",
-   "platform": "huggingface",
-   "priority": "P1",
-   "score": 72,
-   "snapshot": {
-    "created_at": "2026-11-19T04:30:30.000Z",
-    "display": "LingSante-3.1-flash",
-    "downloads": 1070,
-    "found_by": [
-     "Hugging Face trending models"
-    ],
-    "kind": "model",
-    "license_spdx": "mit",
-    "likes": 137,
-    "name": "inclusionAI/LingSante-3.1-flash",
-    "owner": "inclusionAI",
-    "platform": "huggingface",
-    "pushed_at": "2026-11-23T09:55:51.000Z",
-    "rid": "hf:model:inclusionai/lingsante-3.1-flash",
-    "topics": [
-     "safetensors",
-     "bailing_hybrid",
-     "text-generation",
-     "conversational",
-     "custom_code",
-     "fp8"
-    ],
-    "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash"
-   },
-   "status": "expired",
-   "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash"
-  },
   "hf:model:inclusionai/ming-image-0.2-design": {
    "categories": [
     "creator_tools",
@@ -101338,6 +102640,26 @@
    },
    "status": "pool",
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  },
+  "hf:model:jesdga/mistral-5-nano-basalt": {
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "hf:model:jesdga/mistral-5-nano-basalt",
+   "identifier": "jesdga/Mistral-5-Nano-Basalt",
+   "kind": "model",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": null,
+   "name": "jesdga/Mistral-5-Nano-Basalt",
+   "owner": "jesdga",
+   "platform": "huggingface",
+   "reject_reason": "score 44 below the minimum",
+   "score": 44,
+   "status": "rejected",
+   "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt"
   },
   "hf:model:jesdga/qwen4-35b-a3b-basalt": {
    "categories": [
@@ -103806,6 +105128,88 @@
    "status": "expired",
    "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
   },
+  "hf:model:tencent/hy4.1-flash": {
+   "categories": [
+    "creator_tools"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:25+00:00",
+   "evaluation": {
+    "categories": [
+     "creator_tools"
+    ],
+    "compatibility": [
+     "OpenAI API",
+     "Hugging Face",
+     "Python"
+    ],
+    "contributors": null,
+    "docs": "good",
+    "install": "pip install \"transformers[torch,vision] @ git+https://github.com/huggingface/transformers.git@refs/pull/50903/head\"",
+    "licence_class": "PAID OR RESTRICTED",
+    "licence_note": "licence other restricts use",
+    "maintenance": "updated today",
+    "primary": "creator_tools",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it covers source monitoring, summarising or Telegram delivery, which your news agent does every day",
+     "project": "your AI News Agent"
+    },
+    "requirements": [],
+    "score": 50,
+    "warnings": []
+   },
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "hf:model:tencent/hy4.1-flash",
+   "identifier": "tencent/Hy4.1-flash",
+   "kind": "model",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": null,
+   "licence_class": "PAID OR RESTRICTED",
+   "name": "tencent/Hy4.1-flash",
+   "owner": "tencent",
+   "platform": "huggingface",
+   "priority": "P3",
+   "score": 50,
+   "snapshot": {
+    "created_at": "2026-12-22T12:27:47.000Z",
+    "display": "Hy4.1-flash",
+    "downloads": 167,
+    "found_by": [
+     "Hugging Face trending models"
+    ],
+    "kind": "model",
+    "license_spdx": "other",
+    "likes": 248,
+    "name": "tencent/Hy4.1-flash",
+    "owner": "tencent",
+    "platform": "huggingface",
+    "pushed_at": "2026-12-24T08:06:30.000Z",
+    "rid": "hf:model:tencent/hy4.1-flash",
+    "topics": [
+     "transformers",
+     "safetensors",
+     "hy_v4_flash",
+     "text-generation",
+     "hunyuan",
+     "hy4.1-flash",
+     "moe",
+     "multimodal",
+     "instruct",
+     "image-text-to-text",
+     "conversational",
+     "endpoints_compatible"
+    ],
+    "url": "https://huggingface.co/tencent/Hy4.1-flash"
+   },
+   "status": "pool",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash"
+  },
   "hf:model:thinkingmachines/inkling-2-mini": {
    "categories": [
     "agent_building",
@@ -105111,6 +106515,78 @@
    "score": 43,
    "status": "rejected",
    "url": "https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru"
+  },
+  "hf:space:alexsinhf/minimax-h3-turbo-loras": {
+   "categories": [
+    "creator_tools"
+   ],
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "evaluated_at": "2026-12-24T19:03:25+00:00",
+   "evaluation": {
+    "categories": [
+     "creator_tools"
+    ],
+    "compatibility": [
+     "Hugging Face",
+     "Python"
+    ],
+    "contributors": null,
+    "docs": "basic",
+    "install": "pip install gradio",
+    "licence_class": "LICENCE UNCLEAR",
+    "licence_note": "no recognised licence file",
+    "maintenance": "updated 32 days ago",
+    "primary": "creator_tools",
+    "priority": "P3",
+    "reject": null,
+    "relevance": {
+     "hint": "it is a building block for agents that remember, use tools and act on their own",
+     "project": "your personal AI agents"
+    },
+    "requirements": [],
+    "score": 50,
+    "warnings": [
+     "no clear licence: check before reusing the code"
+    ]
+   },
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "hf:space:alexsinhf/minimax-h3-turbo-loras",
+   "identifier": "AlexSinHF/MiniMax-H3-Turbo-Loras",
+   "kind": "space",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": null,
+   "licence_class": "LICENCE UNCLEAR",
+   "name": "AlexSinHF/MiniMax-H3-Turbo-Loras",
+   "owner": "AlexSinHF",
+   "platform": "huggingface",
+   "priority": "P3",
+   "score": 50,
+   "snapshot": {
+    "created_at": "2026-08-18T20:41:14.000Z",
+    "description": "MiniMax-H3 video + stereo audio with a stackable LoRA rack",
+    "display": "MiniMax-H3-Turbo-Loras",
+    "downloads": 0,
+    "found_by": [
+     "Hugging Face trending Spaces"
+    ],
+    "kind": "space",
+    "likes": 56,
+    "name": "AlexSinHF/MiniMax-H3-Turbo-Loras",
+    "owner": "AlexSinHF",
+    "platform": "huggingface",
+    "pushed_at": "2026-11-22T08:37:24.000Z",
+    "rid": "hf:space:alexsinhf/minimax-h3-turbo-loras",
+    "topics": [
+     "gradio"
+    ],
+    "url": "https://huggingface.co/spaces/AlexSinHF/MiniMax-H3-Turbo-Loras"
+   },
+   "status": "pool",
+   "url": "https://huggingface.co/spaces/AlexSinHF/MiniMax-H3-Turbo-Loras"
   },
   "hf:space:ali-vilab/modelscope-text-to-video-synthesis": {
    "delivery": {
@@ -108124,81 +109600,6 @@
    "status": "pool",
    "url": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS"
   },
-  "hf:space:mrfakename/voice-isolator": {
-   "categories": [
-    "creator_tools",
-    "hackathon"
-   ],
-   "delivery": {
-    "message_ids": [],
-    "sent_at": null,
-    "status": "NOT_SENT"
-   },
-   "evaluated_at": "2026-11-24T14:04:26+00:00",
-   "evaluation": {
-    "categories": [
-     "creator_tools",
-     "hackathon"
-    ],
-    "compatibility": [
-     "Hugging Face",
-     "Python"
-    ],
-    "contributors": null,
-    "docs": "thin",
-    "install": null,
-    "licence_class": "FREE AND OPEN SOURCE",
-    "licence_note": "apache-2.0",
-    "maintenance": "updated 5 days ago",
-    "primary": "creator_tools",
-    "priority": "P3",
-    "reject": null,
-    "relevance": {
-     "hint": "it helps produce or explain material for your videos",
-     "project": "your AI educational videos"
-    },
-    "requirements": [],
-    "score": 48,
-    "warnings": [
-     "documentation is thin"
-    ]
-   },
-   "first_discovered": "2026-11-24T14:04:26+00:00",
-   "id": "hf:space:mrfakename/voice-isolator",
-   "identifier": "mrfakename/voice-isolator",
-   "kind": "space",
-   "last_checked": "2026-11-24T14:04:26+00:00",
-   "last_notified": null,
-   "licence_class": "FREE AND OPEN SOURCE",
-   "name": "mrfakename/voice-isolator",
-   "owner": "mrfakename",
-   "platform": "huggingface",
-   "priority": "P3",
-   "score": 48,
-   "snapshot": {
-    "created_at": "2026-11-18T21:10:31.000Z",
-    "description": "Remove background noise from speech, from files or live",
-    "display": "voice-isolator",
-    "downloads": 0,
-    "found_by": [
-     "Hugging Face trending Spaces"
-    ],
-    "kind": "space",
-    "license_spdx": "apache-2.0",
-    "likes": 27,
-    "name": "mrfakename/voice-isolator",
-    "owner": "mrfakename",
-    "platform": "huggingface",
-    "pushed_at": "2026-11-19T00:11:25.000Z",
-    "rid": "hf:space:mrfakename/voice-isolator",
-    "topics": [
-     "gradio"
-    ],
-    "url": "https://huggingface.co/spaces/mrfakename/voice-isolator"
-   },
-   "status": "expired",
-   "url": "https://huggingface.co/spaces/mrfakename/voice-isolator"
-  },
   "hf:space:neuphonic/neutts-mini-1": {
    "delivery": {
     "message_ids": [],
@@ -109399,6 +110800,26 @@
    "status": "rejected",
    "url": "https://huggingface.co/spaces/ysharma/OpenAI_TTS_New"
   },
+  "hf:space:zenx122/krea2t-revamped": {
+   "delivery": {
+    "message_ids": [],
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "first_discovered": "2026-12-24T19:03:25+00:00",
+   "id": "hf:space:zenx122/krea2t-revamped",
+   "identifier": "Zenx122/Krea2T-Revamped",
+   "kind": "space",
+   "last_checked": "2026-12-24T19:03:25+00:00",
+   "last_notified": null,
+   "name": "Zenx122/Krea2T-Revamped",
+   "owner": "Zenx122",
+   "platform": "huggingface",
+   "reject_reason": "score 38 below the minimum",
+   "score": 38,
+   "status": "rejected",
+   "url": "https://huggingface.co/spaces/Zenx122/Krea2T-Revamped"
+  },
   "hf:space:zerogpu-aoti/wan2-2-fp8da-aoti-faster": {
    "delivery": {
     "message_ids": [],
@@ -109446,11 +110867,11 @@
    "results": 4
   },
   "github:orgs": {
-   "last_run": "2026-12-24T01:38:42+00:00",
-   "results": 26
+   "last_run": "2026-12-24T19:03:22+00:00",
+   "results": 25
   },
   "github:topic:agent-framework": {
-   "last_run": "2026-12-23T10:37:10+00:00",
+   "last_run": "2026-12-24T19:03:15+00:00",
    "results": 20
   },
   "github:topic:agent-skills": {
@@ -109462,7 +110883,7 @@
    "results": 20
   },
   "github:topic:ai-video": {
-   "last_run": "2026-12-23T10:37:12+00:00",
+   "last_run": "2026-12-24T19:03:16+00:00",
    "results": 20
   },
   "github:topic:autogen": {
@@ -109478,7 +110899,7 @@
    "results": 20
   },
   "github:topic:claude-skills": {
-   "last_run": "2026-12-23T10:37:09+00:00",
+   "last_run": "2026-12-24T19:03:14+00:00",
    "results": 20
   },
   "github:topic:codex": {
@@ -109486,11 +110907,11 @@
    "results": 20
   },
   "github:topic:coding-agent": {
-   "last_run": "2026-12-23T10:37:12+00:00",
+   "last_run": "2026-12-24T19:03:17+00:00",
    "results": 20
   },
   "github:topic:context-engineering": {
-   "last_run": "2026-12-23T10:37:11+00:00",
+   "last_run": "2026-12-24T19:03:16+00:00",
    "results": 20
   },
   "github:topic:crewai": {
@@ -109498,7 +110919,7 @@
    "results": 11
   },
   "github:topic:developer-tools llm": {
-   "last_run": "2026-12-23T10:37:09+00:00",
+   "last_run": "2026-12-24T19:03:13+00:00",
    "results": 20
   },
   "github:topic:gemini-cli": {
@@ -109506,8 +110927,8 @@
    "results": 20
   },
   "github:topic:langgraph": {
-   "last_run": "2026-12-23T10:37:13+00:00",
-   "results": 17
+   "last_run": "2026-12-24T19:03:18+00:00",
+   "results": 20
   },
   "github:topic:llm-evaluation": {
    "last_run": "2026-12-23T19:12:38+00:00",
@@ -109538,7 +110959,7 @@
    "results": 20
   },
   "github:topic:telegram-bot llm": {
-   "last_run": "2026-12-23T10:37:10+00:00",
+   "last_run": "2026-12-24T19:03:15+00:00",
    "results": 11
   },
   "github:topic:text-to-speech": {
