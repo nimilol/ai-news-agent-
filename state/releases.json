@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 9
+  "OpenAI API changelog": 10
  },
  "health": {
   "OpenAI API changelog": {
@@ -10805,36 +10805,6 @@
    "status": "SENT",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
-  "openai:gpt-6|review|d45c1b144d": {
-   "attempts": 1,
-   "category": "NEW_MODEL_RELEASE",
-   "created": "2026-11-24T02:21:12+00:00",
-   "id": "openai:gpt-6|review|d45c1b144d",
-   "kind": "review",
-   "last_error": null,
-   "log": [
-    "2026-11-24T02:21:13+00:00 SENT: Telegram confirmed message id(s) [901]"
-   ],
-   "model_name": "GPT-6",
-   "parts": [
-    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: GPT-6</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 23 Nov 2026</i>\n🏢 OpenAI\n<b>What happened:</b> An official OpenAI source points to GPT-6 (GPT-6), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> an official source mentions a model the agent has not seen before, without introducing it\n🔗 <a href=\"https://openai.com/business/customer-stories/richpanel-ai-customer-support\">OpenAI news</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
-   ],
-   "priority": "P1",
-   "receipt": {
-    "status": "NOT_NEEDED"
-   },
-   "release_id": "openai:gpt-6",
-   "sent_at": "2026-11-24T02:21:13+00:00",
-   "sent_parts": {
-    "0": {
-     "at": "2026-11-24T02:21:13+00:00",
-     "message_id": 901,
-     "telegram_date": 1795486873
-    }
-   },
-   "status": "SENT",
-   "verification": "REQUIRES_MANUAL_REVIEW"
-  },
   "openai:gpt-live-1-2|release|df9ce58fe4": {
    "attempts": 1,
    "category": "NEW_MODEL_RELEASE",
@@ -16488,7 +16458,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-17T03:20:09+00:00",
+    "specs_checked": "2026-12-24T03:27:51+00:00",
     "status": "active"
    },
    "gpt-oss-120b": {
@@ -16668,7 +16638,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-17T03:20:09+00:00",
+    "specs_checked": "2026-12-24T03:27:51+00:00",
     "status": "active"
    },
    "o1": {
@@ -16792,7 +16762,7 @@
      "input_modalities": "text, image",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-17T03:20:09+00:00",
+    "specs_checked": "2026-12-24T03:27:52+00:00",
     "status": "active"
    },
    "text-embedding-3-large": {
@@ -16806,7 +16776,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-17T03:20:09+00:00",
+    "specs_checked": "2026-12-24T03:27:52+00:00",
     "status": "active"
    },
    "text-embedding-3-small": {
@@ -16820,7 +16790,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-17T03:20:09+00:00",
+    "specs_checked": "2026-12-24T03:27:52+00:00",
     "status": "active"
    },
    "text-embedding-ada-002": {
@@ -16834,7 +16804,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-17T03:20:09+00:00",
+    "specs_checked": "2026-12-24T03:27:52+00:00",
     "status": "active"
    },
    "text-moderation-latest": {
@@ -20912,6 +20882,7 @@
   "OpenAI news": {
    "initialized": true,
    "seen": [
+    "42d409e8b0768f34",
     "bc05bf2fc9e54c47",
     "b840073b24ee7a21",
     "f0cb2b732f294f46",
