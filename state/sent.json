@@ -66,18 +66,6 @@
    "priority": "P1",
    "title": "Gemini Live Duplex 1"
   },
-  "model:google:gemini-transcribe-1": {
-   "at": "2026-12-11T07:41:40+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Transcribe 1"
-  },
-  "model:google:gemini-transcribe-live-1": {
-   "at": "2026-12-11T07:41:42+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Transcribe Live 1"
-  },
   "model:google:lyria-4": {
    "at": "2026-12-16T04:34:52+00:00",
    "channel": "release",
@@ -264,18 +252,6 @@
    "priority": "P1",
    "title": "Gemini Live 1"
   },
-  "title:1 gemini live transcribe": {
-   "at": "2026-12-11T07:41:42+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Transcribe Live 1"
-  },
-  "title:1 gemini transcribe": {
-   "at": "2026-12-11T07:41:40+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Transcribe 1"
-  },
   "title:1.2 chatgpt live notes release screen sharing video voice": {
    "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
@@ -395,12 +371,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Claude Platform release notes — December 18, 2026"
-  },
-  "title:186 7 aeci anthropic model names paper unreleased": {
-   "at": "2026-12-11T07:41:52+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Anthropic paper names unreleased Model 7 at 186 AECI"
   },
   "title:19 24 7 anthropic billion buying index joins jpmorgan monday nasdaq-100 sees st stock wall": {
    "at": "2026-12-20T17:23:07+00:00",
@@ -618,23 +588,11 @@
    "priority": "P2",
    "title": "Gemini 3.1 Flash TTS"
   },
-  "title:3.5 gemini live transcribe": {
-   "at": "2026-12-11T07:41:44+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 3.5 Transcribe Live"
-  },
   "title:3.5 gemini live translate": {
    "at": "2026-12-15T08:46:12+00:00",
    "channel": "release",
    "priority": "P2",
    "title": "Gemini 3.5 Live Translate"
-  },
-  "title:3.5 gemini transcribe": {
-   "at": "2026-12-11T07:41:43+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 3.5 Transcribe"
   },
   "title:3.5 lyria": {
    "at": "2026-12-16T04:34:53+00:00",
@@ -1367,12 +1325,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic Is WAY Further Ahead Than We Thought"
-  },
-  "title:ai alignment assessments august our report risk updating": {
-   "at": "2026-12-11T07:41:52+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
   },
   "title:ai alpha creditors faces ft lending openai plans scrutinize seeking spending terms tougher": {
    "at": "2026-12-20T17:23:07+00:00",
@@ -3312,6 +3264,11 @@
    "channel": "discovery",
    "title": "agentrail-co/software-factory"
   },
+  "url:https://github.com/aglose/apksim": {
+   "at": "2026-12-25T10:57:24+00:00",
+   "channel": "discovery",
+   "title": "aglose/apksim"
+  },
   "url:https://github.com/agricidaniel/prompting-master-brain": {
    "at": "2026-12-16T11:52:24+00:00",
    "channel": "discovery",
@@ -4026,6 +3983,11 @@
    "channel": "discovery",
    "title": "keli-wen/cospan"
   },
+  "url:https://github.com/kettuai/kettu": {
+   "at": "2026-12-25T10:57:24+00:00",
+   "channel": "discovery",
+   "title": "KettuAI/Kettu"
+  },
   "url:https://github.com/kevin-2023-code/job-agent": {
    "at": "2026-12-20T05:29:49+00:00",
    "channel": "discovery",
@@ -4302,6 +4264,11 @@
    "channel": "discovery",
    "title": "NVIDIA/physicsnemo"
   },
+  "url:https://github.com/nvlabs/nanolize": {
+   "at": "2026-12-25T10:57:24+00:00",
+   "channel": "discovery",
+   "title": "NVlabs/nanolize"
+  },
   "url:https://github.com/nyl3e/cobblemon-mcp": {
    "at": "2026-12-23T10:38:31+00:00",
    "channel": "discovery",
@@ -4366,6 +4333,11 @@
    "channel": "discovery",
    "title": "paulfxyz/cheap-inference"
   },
+  "url:https://github.com/phuryn/product-engineering": {
+   "at": "2026-12-25T10:57:24+00:00",
+   "channel": "discovery",
+   "title": "phuryn/product-engineering"
+  },
   "url:https://github.com/piebald-ai/claude-code-system-prompts": {
    "at": "2026-12-21T11:01:57+00:00",
    "channel": "discovery",
@@ -4410,6 +4382,11 @@
    "at": "2026-12-17T22:22:57+00:00",
    "channel": "discovery",
    "title": "ramuza0113-sketch/lumina-ai-hedge-fund"
+  },
+  "url:https://github.com/ratnesh-181998/ai-engineer": {
+   "at": "2026-12-25T10:57:24+00:00",
+   "channel": "discovery",
+   "title": "Ratnesh-181998/AI-Engineer"
   },
   "url:https://github.com/razzant/claudexor": {
    "at": "2026-12-15T02:25:10+00:00",
@@ -4516,6 +4493,11 @@
    "channel": "discovery",
    "title": "stablyai/orca"
   },
+  "url:https://github.com/stanislavv01/pdfctx": {
+   "at": "2026-12-25T10:57:24+00:00",
+   "channel": "discovery",
+   "title": "StanislavV01/pdfctx"
+  },
   "url:https://github.com/stickerdaniel/linkedin-mcp-server": {
    "at": "2026-12-18T05:44:44+00:00",
    "channel": "discovery",
@@ -4530,6 +4512,11 @@
    "at": "2026-12-14T05:49:54+00:00",
    "channel": "discovery",
    "title": "sybil-solutions/inference-optimisation-skill"
+  },
+  "url:https://github.com/syngnat/gonavi": {
+   "at": "2026-12-25T10:57:24+00:00",
+   "channel": "discovery",
+   "title": "Syngnat/GoNavi"
   },
   "url:https://github.com/synvia-corp/open-higgsfield": {
    "at": "2026-12-24T19:04:44+00:00",
@@ -4830,6 +4817,11 @@
    "at": "2026-12-22T10:40:18+00:00",
    "channel": "discovery",
    "title": "meta-models/Muse-Glimmer-1.5-30B-GGUF"
+  },
+  "url:https://huggingface.co/spaces/harness-hub/harness-leaderboard": {
+   "at": "2026-12-25T10:57:24+00:00",
+   "channel": "discovery",
+   "title": "harness-hub/harness-leaderboard"
   },
   "url:https://huggingface.co/steelmanlabs/dexter-1-0.8b": {
    "at": "2026-12-15T23:37:08+00:00",
