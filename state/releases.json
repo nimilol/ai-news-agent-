@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 14
+  "OpenAI API changelog": 15
  },
  "health": {
   "OpenAI API changelog": {
@@ -6533,6 +6533,56 @@
    "source_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
    "verification": "REQUIRES_MANUAL_REVIEW"
   },
+  "moonshot:kimi-k-3-2-flash": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "moonshot",
+   "comparison_summary": "OpenRouter lists MoonshotAI: Kimi K3.2 Flash",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: OpenRouter model list (early signal)"
+    ],
+    "text": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work..."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-25T14:54:22+00:00",
+     "note": "only third-party sources so far: OpenRouter model list (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+   ],
+   "first_detected": "2026-12-25T14:54:22+00:00",
+   "id": "moonshot:kimi-k-3-2-flash",
+   "last_updated": "2026-12-25T14:54:22+00:00",
+   "model_ids": [
+    "kimi-k3.2-flash"
+   ],
+   "model_name": "Kimi K3.2 Flash",
+   "official_sources": [
+    {
+     "source": "OpenRouter model list (early signal)",
+     "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+   "verification": "UNCONFIRMED"
+  },
   "openai:chat-latest@MAJOR_MODEL_UPGRADE:chat-latest": {
    "announcement_date": "2026-11-24",
    "availability_date": null,
@@ -8986,6 +9036,7 @@
   "google:lyria-4": "google:lyria-4",
   "google:medgemma-2": "google:medgemma-2",
   "moonshot:kimi-k-3-2": "moonshot:kimi-k-3-2",
+  "moonshot:kimi-k-3-2-flash": "moonshot:kimi-k-3-2-flash",
   "openai:gpt-5-6": "openai:gpt-5-6",
   "openai:gpt-5-6-cyber": "openai:gpt-5-6-cyber",
   "openai:gpt-6": "openai:gpt-6",
@@ -22286,6 +22337,7 @@
   "OpenRouter model list (early signal)": {
    "initialized": true,
    "seen": [
+    "moonshotai/kimi-k3.2-flash",
     "openai/gpt-6.2-cyber",
     "anthropic/claude-opus-5.6",
     "anthropic/claude-sonnet-5.6",
