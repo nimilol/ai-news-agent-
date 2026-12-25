@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 15
+  "OpenAI API changelog": 16
  },
  "health": {
   "OpenAI API changelog": {
@@ -1269,6 +1269,56 @@
    "source_url": "https://models.dev/?search=mindlab/macaron-v1.1-venti",
    "verification": "UNCONFIRMED"
   },
+  "alibaba:macaron-v-1-1-venti-max": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists Macaron V1.1 Venti Max for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2026-09-22."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-25T20:39:31+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-25T20:39:31+00:00",
+   "id": "alibaba:macaron-v-1-1-venti-max",
+   "last_updated": "2026-12-25T20:39:31+00:00",
+   "model_ids": [
+    "mindlab/macaron-v1.1-venti-max"
+   ],
+   "model_name": "Macaron V1.1 Venti Max",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=mindlab/macaron-v1.1-venti-max"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=mindlab/macaron-v1.1-venti-max",
+   "verification": "UNCONFIRMED"
+  },
   "alibaba:macaron-v-1-1-venti-pro": {
    "announcement_date": null,
    "availability_date": null,
@@ -1317,6 +1367,56 @@
    "previous_model": null,
    "priority": "P2",
    "source_url": "https://models.dev/?search=mindlab/macaron-v1.1-venti-pro",
+   "verification": "UNCONFIRMED"
+  },
+  "alibaba:macaron-v-1-1-venti-ultra": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": null,
+   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "company": "alibaba",
+   "comparison_summary": "models.dev lists Macaron V1.1 Venti Ultra for alibaba",
+   "delivery": {
+    "attempts": 0,
+    "last_error": null,
+    "message_ids": [],
+    "notification": null,
+    "sent_at": null,
+    "status": "NOT_SENT"
+   },
+   "details": {
+    "reasons": [
+     "only third-party sources so far: models.dev listings (early signal)"
+    ],
+    "text": "Release date on models.dev: 2026-09-22."
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-25T20:39:31+00:00",
+     "note": "only third-party sources so far: models.dev listings (early signal)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://models.dev/"
+   ],
+   "first_detected": "2026-12-25T20:39:31+00:00",
+   "id": "alibaba:macaron-v-1-1-venti-ultra",
+   "last_updated": "2026-12-25T20:39:31+00:00",
+   "model_ids": [
+    "mindlab/macaron-v1.1-venti-ultra"
+   ],
+   "model_name": "Macaron V1.1 Venti Ultra",
+   "official_sources": [
+    {
+     "source": "models.dev listings (early signal)",
+     "url": "https://models.dev/?search=mindlab/macaron-v1.1-venti-ultra"
+    }
+   ],
+   "previous_model": null,
+   "priority": "P2",
+   "source_url": "https://models.dev/?search=mindlab/macaron-v1.1-venti-ultra",
    "verification": "UNCONFIRMED"
   },
   "alibaba:macaron-v-1-tall": {
@@ -8995,7 +9095,9 @@
   "alibaba:kimi-k-3-1-pro-prime": "alibaba:kimi-k-3-1-pro-prime",
   "alibaba:macaron-v-1-1-coding-venti": "alibaba:macaron-v-1-1-coding-venti",
   "alibaba:macaron-v-1-1-venti": "alibaba:macaron-v-1-1-venti",
+  "alibaba:macaron-v-1-1-venti-max": "alibaba:macaron-v-1-1-venti-max",
   "alibaba:macaron-v-1-1-venti-pro": "alibaba:macaron-v-1-1-venti-pro",
+  "alibaba:macaron-v-1-1-venti-ultra": "alibaba:macaron-v-1-1-venti-ultra",
   "alibaba:macaron-v-1-tall": "alibaba:macaron-v-1-tall",
   "alibaba:qwen-3-5-omni-flash": "alibaba:qwen-3-5-omni-flash",
   "alibaba:qwen-3-5-omni-plus": "alibaba:qwen-3-5-omni-plus",
@@ -16393,7 +16495,7 @@
      "input_modalities": "audio, text, video",
      "output_modalities": "audio, text"
     },
-    "specs_checked": "2026-12-18T19:09:28+00:00",
+    "specs_checked": "2026-12-25T20:39:31+00:00",
     "status": "active"
    },
    "gpt-live-transcribe": {
@@ -22629,6 +22731,8 @@
   "models.dev listings (early signal)": {
    "initialized": true,
    "seen": [
+    "alibaba/mindlab/macaron-v1.1-venti-ultra",
+    "alibaba/mindlab/macaron-v1.1-venti-max",
     "anthropic/claude-sonnet-5-6",
     "anthropic/claude-opus-5-6",
     "google/gemini-helium",
