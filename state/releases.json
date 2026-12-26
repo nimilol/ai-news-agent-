@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 17
+  "OpenAI API changelog": 18
  },
  "health": {
   "OpenAI API changelog": {
@@ -16481,7 +16481,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "audio, text"
     },
-    "specs_checked": "2026-12-19T02:19:57+00:00",
+    "specs_checked": "2026-12-26T07:26:23+00:00",
     "status": "active"
    },
    "gpt-live-1.2": {
