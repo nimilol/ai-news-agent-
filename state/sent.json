@@ -90,12 +90,6 @@
    "priority": "P1",
    "title": "GPT-6 Cyber"
   },
-  "model:openai:gpt-6-1-terra-healthcare": {
-   "at": "2026-12-12T01:46:13+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
-  },
   "model:openai:gpt-6-2-cyber": {
    "at": "2026-12-22T01:37:59+00:00",
    "channel": "release",
@@ -113,18 +107,6 @@
    "channel": "release",
    "priority": "P1",
    "title": "GPT-6.3 Astra"
-  },
-  "model:openai:gpt-6-3-astra-healthcare": {
-   "at": "2026-12-12T01:46:13+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
-  },
-  "model:openai:gpt-6-luna-healthcare": {
-   "at": "2026-12-12T01:46:13+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
   },
   "model:openai:gpt-live-1-2": {
    "at": "2026-12-18T19:09:30+00:00",
@@ -864,6 +846,12 @@
    "priority": "P3",
    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
   },
+  "title:5.6 anthropic claude opus releases sonnet": {
+   "at": "2026-12-26T05:52:33+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6"
+  },
   "title:500 bot credits grok month north offers referral tesla up": {
    "at": "2026-12-20T17:23:07+00:00",
    "channel": "digest",
@@ -893,12 +881,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
-  },
-  "title:6.3 astra gpt introducing": {
-   "at": "2026-12-12T01:46:23+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Introducing GPT‑6.3 Astra"
   },
   "title:60-year asked caught chatgpt computer fix his instead man mini-stroke old problem yahoo": {
    "at": "2026-12-13T21:35:04+00:00",
@@ -2178,12 +2160,6 @@
    "priority": "P3",
    "title": "OpenAI Demonstrates Persistent Mode for GPT-6.3 Astra in Codex"
   },
-  "title:astra gpt-6 gpt-6.1 gpt-6.3 healthcare luna terra": {
-   "at": "2026-12-12T01:46:13+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-6.3 Astra Healthcare + GPT-6.1 Terra Healthcare + GPT-6 Luna Healthcare"
-  },
   "title:astra gpt-6.3": {
    "at": "2026-12-22T22:11:10+00:00",
    "channel": "release",
@@ -2243,6 +2219,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Opinion | I Miss Freshman English, Before ChatGPT - WSJ"
+  },
+  "title:begins controls fsd grok out rolling tesla v15.2 voice": {
+   "at": "2026-12-26T05:52:33+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Tesla begins rolling out FSD v15.2 with Grok voice controls"
   },
   "title:ben building claude computers moats openai physical sharp skydive stratechery tech thompson video widgets world": {
    "at": "2026-12-18T12:45:22+00:00",
@@ -3035,6 +3017,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI delays smart speaker launch to spring 2027 amid hardware friction"
+  },
+  "url:https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": {
+   "at": "2026-12-26T05:52:33+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6"
   },
   "url:https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
    "at": "2026-12-12T09:35:02+00:00",
@@ -6968,12 +6956,6 @@
    "priority": "P2",
    "title": "How teams across MIXI build software with Codex"
   },
-  "url:https://openai.com/business/customer-stories/mozilla-firefox-security": {
-   "at": "2026-12-12T01:46:10+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-6 Cyber"
-  },
   "url:https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
    "at": "2026-12-15T08:46:20+00:00",
    "channel": "alerts",
@@ -7057,12 +7039,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
-  },
-  "url:https://openai.com/index/introducing-gpt-6-3-astra": {
-   "at": "2026-12-12T01:46:23+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Introducing GPT‑6.3 Astra"
   },
   "url:https://openai.com/index/introducing-gpt-live-1-2": {
    "at": "2026-12-18T19:09:30+00:00",
@@ -7394,6 +7370,12 @@
    "priority": "P3",
    "title": "OpenAI publishes document on how ChatGPT Search ranks and personalizes results"
   },
+  "url:https://shattered.io/claude-vs-chatgpt-two-new-models-two-january-deadlines-dec-26": {
+   "at": "2026-12-26T05:52:33+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6"
+  },
   "url:https://shattered.io/cursor-alternatives-grok-build-5-picks-0-to-200-dec-13": {
    "at": "2026-12-13T21:35:04+00:00",
    "channel": "digest",
@@ -7441,6 +7423,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Pelican brass band Christmas carols"
+  },
+  "url:https://simonwillison.net/2026/dec/26/sholto-douglas": {
+   "at": "2026-12-26T05:52:33+00:00",
+   "channel": "digest",
+   "priority": "P0",
+   "title": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6"
   },
   "url:https://smallbiztrends.com/openai-pledges-to-keep-humans-in-control-as-ai-advances": {
    "at": "2026-12-19T17:05:05+00:00",
@@ -7621,6 +7609,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Grok 3.6T Training: What Musk’s 20-Day Claim Means - Tesla North"
+  },
+  "url:https://teslanorth.com/2026/12/25/tesla-fsd-v15-2-rollout-grok-voice-tap-to-go": {
+   "at": "2026-12-26T05:52:33+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Tesla begins rolling out FSD v15.2 with Grok voice controls"
   },
   "url:https://teslarati.com/text-messaging-tesla-grok-just-got-so-much-better/tesla-grok-texting-improvements": {
    "at": "2026-12-20T05:00:30+00:00",
