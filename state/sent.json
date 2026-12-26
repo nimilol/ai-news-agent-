@@ -3437,6 +3437,11 @@
    "channel": "discovery",
    "title": "0x4m4/hexstrike-ai"
   },
+  "url:https://github.com/a79-ai/ampup-memory": {
+   "at": "2026-12-26T01:30:24+00:00",
+   "channel": "discovery",
+   "title": "A79-ai/ampup-memory"
+  },
   "url:https://github.com/abolfazlrwm/sokhan": {
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
@@ -3625,6 +3630,11 @@
    "at": "2026-12-19T21:33:59+00:00",
    "channel": "discovery",
    "title": "Azure-Samples/AI-Gateway"
+  },
+  "url:https://github.com/azure/agent-landing-zone": {
+   "at": "2026-12-26T01:30:24+00:00",
+   "channel": "discovery",
+   "title": "Azure/agent-landing-zone"
   },
   "url:https://github.com/b-editor/beutl": {
    "at": "2026-12-15T02:25:10+00:00",
@@ -4297,6 +4307,11 @@
    "channel": "discovery",
    "title": "marselnenaj/tiny-voca-de"
   },
+  "url:https://github.com/mayank953/document-intelligence-system": {
+   "at": "2026-12-26T01:30:24+00:00",
+   "channel": "discovery",
+   "title": "mayank953/document-intelligence-system"
+  },
   "url:https://github.com/mcpware/cross-code-organizer": {
    "at": "2026-12-24T10:48:52+00:00",
    "channel": "discovery",
@@ -4362,6 +4377,11 @@
    "channel": "discovery",
    "title": "modu-ai/moai-adk"
   },
+  "url:https://github.com/moh4696/cinematic-skill": {
+   "at": "2026-12-26T01:30:24+00:00",
+   "channel": "discovery",
+   "title": "Moh4696/cinematic-skill"
+  },
   "url:https://github.com/moh4696/open-3d-skills": {
    "at": "2026-12-22T19:35:08+00:00",
    "channel": "discovery",
@@ -4381,6 +4401,11 @@
    "at": "2026-12-18T05:44:44+00:00",
    "channel": "discovery",
    "title": "mu-zi-lee/hitl-dev-loop"
+  },
+  "url:https://github.com/mukicheung/symhost": {
+   "at": "2026-12-26T01:30:24+00:00",
+   "channel": "discovery",
+   "title": "Mukicheung/SymHost"
   },
   "url:https://github.com/multipleaimodels/multimodels-python-script": {
    "at": "2026-12-17T10:16:41+00:00",
@@ -4645,6 +4670,11 @@
    "at": "2026-12-25T01:33:35+00:00",
    "channel": "discovery",
    "title": "ShawTim/gemini-app2api"
+  },
+  "url:https://github.com/sherwinvishesh/clara": {
+   "at": "2026-12-26T01:30:24+00:00",
+   "channel": "discovery",
+   "title": "sherwinvishesh/clara"
   },
   "url:https://github.com/sherwinvishesh/intelligent-model-router": {
    "at": "2026-12-17T01:53:36+00:00",
@@ -5016,6 +5046,11 @@
    "channel": "discovery",
    "title": "meta-models/Muse-Glimmer-1.5-30B-GGUF"
   },
+  "url:https://huggingface.co/qwen/qwen4-35b-a3b": {
+   "at": "2026-12-26T01:30:24+00:00",
+   "channel": "discovery",
+   "title": "Qwen/Qwen4-35B-A3B"
+  },
   "url:https://huggingface.co/spaces/harness-hub/harness-leaderboard": {
    "at": "2026-12-25T10:57:24+00:00",
    "channel": "discovery",
@@ -5025,6 +5060,11 @@
    "at": "2026-12-15T23:37:08+00:00",
    "channel": "discovery",
    "title": "SteelmanLabs/Dexter-1-0.8B"
+  },
+  "url:https://huggingface.co/unsloth/qwen4-35b-a3b-gguf": {
+   "at": "2026-12-26T01:30:24+00:00",
+   "channel": "discovery",
+   "title": "unsloth/Qwen4-35B-A3B-GGUF"
   },
   "url:https://huggingface.co/zai-org/glm-5.4": {
    "at": "2026-12-23T22:56:38+00:00",
