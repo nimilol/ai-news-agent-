@@ -3384,6 +3384,11 @@
    "channel": "discovery",
    "title": "AgriciDaniel/prompting-master-brain"
   },
+  "url:https://github.com/aidotnet/octopus": {
+   "at": "2026-12-27T13:48:58+00:00",
+   "channel": "discovery",
+   "title": "AIDotNet/Octopus"
+  },
   "url:https://github.com/airshelf/toolbox-mcp": {
    "at": "2026-12-16T11:52:24+00:00",
    "channel": "discovery",
@@ -3403,6 +3408,11 @@
    "at": "2026-12-19T21:33:59+00:00",
    "channel": "discovery",
    "title": "AmrDab/clawdcursor"
+  },
+  "url:https://github.com/anandapurva55/agentic-claims-adjudication-aws": {
+   "at": "2026-12-27T13:48:58+00:00",
+   "channel": "discovery",
+   "title": "anandapurva55/agentic-claims-adjudication-aws"
   },
   "url:https://github.com/andrewmlu/parachute": {
    "at": "2026-12-20T12:46:29+00:00",
@@ -3581,11 +3591,6 @@
    "at": "2026-12-16T11:52:24+00:00",
    "channel": "discovery",
    "title": "brianlee0113/hire-your-mck"
-  },
-  "url:https://github.com/bskrobek/spoofoogle": {
-   "at": "2026-12-13T13:43:26+00:00",
-   "channel": "discovery",
-   "title": "bskrobek/spoofoogle"
   },
   "url:https://github.com/bubugx/lumo": {
    "at": "2026-12-25T18:57:38+00:00",
@@ -3937,11 +3942,6 @@
    "channel": "discovery",
    "title": "gosuda/The-Dalcom-Skills"
   },
-  "url:https://github.com/graphicle-ai/graphicle": {
-   "at": "2026-12-13T13:43:26+00:00",
-   "channel": "discovery",
-   "title": "Graphicle-AI/graphicle"
-  },
   "url:https://github.com/gtai-1/flow-mcp": {
    "at": "2026-12-17T01:53:36+00:00",
    "channel": "discovery",
@@ -4062,6 +4062,11 @@
    "channel": "discovery",
    "title": "jamwithai/production-agentic-rag-course"
   },
+  "url:https://github.com/janishar/helmstudio": {
+   "at": "2026-12-27T13:48:58+00:00",
+   "channel": "discovery",
+   "title": "janishar/helmstudio"
+  },
   "url:https://github.com/jgravelle/jcodemunch-mcp": {
    "at": "2026-12-23T01:34:16+00:00",
    "channel": "discovery",
@@ -4116,11 +4121,6 @@
    "at": "2026-12-18T19:56:51+00:00",
    "channel": "discovery",
    "title": "KevinChu1110/driftnet"
-  },
-  "url:https://github.com/keygraphhq/shannon": {
-   "at": "2026-12-13T13:43:26+00:00",
-   "channel": "discovery",
-   "title": "KeygraphHQ/shannon"
   },
   "url:https://github.com/komako-workshop/stringers": {
    "at": "2026-12-14T05:49:54+00:00",
@@ -4197,6 +4197,11 @@
    "at": "2026-12-14T05:49:54+00:00",
    "channel": "discovery",
    "title": "lumtekvn/lumreels"
+  },
+  "url:https://github.com/lusor-ai/lusor": {
+   "at": "2026-12-27T13:48:58+00:00",
+   "channel": "discovery",
+   "title": "lusor-ai/lusor"
   },
   "url:https://github.com/lyl101010/antigravity-codex-monitor": {
    "at": "2026-12-16T21:19:39+00:00",
@@ -4283,20 +4288,10 @@
    "channel": "discovery",
    "title": "mikaozhao-dot/hardfence"
   },
-  "url:https://github.com/mikutyan4/p-accept": {
-   "at": "2026-12-13T13:43:26+00:00",
-   "channel": "discovery",
-   "title": "mikutyan4/P-Accept"
-  },
   "url:https://github.com/mirabase/mirabase": {
    "at": "2026-12-19T00:49:00+00:00",
    "channel": "discovery",
    "title": "mirabase/mirabase"
-  },
-  "url:https://github.com/misakago/langcore-live2d-studio": {
-   "at": "2026-12-13T13:43:26+00:00",
-   "channel": "discovery",
-   "title": "Misakago/langcore-live2d-studio"
   },
   "url:https://github.com/mnemon-dev/mnemon": {
    "at": "2026-12-20T19:27:45+00:00",
@@ -4322,11 +4317,6 @@
    "at": "2026-12-24T01:39:51+00:00",
    "channel": "discovery",
    "title": "morganlinton/VulcanBench"
-  },
-  "url:https://github.com/mrzoyo/deslop-gpt": {
-   "at": "2026-12-13T13:43:26+00:00",
-   "channel": "discovery",
-   "title": "MrZoyo/deslop-GPT"
   },
   "url:https://github.com/mu-zi-lee/hitl-dev-loop": {
    "at": "2026-12-18T05:44:44+00:00",
@@ -4387,6 +4377,11 @@
    "at": "2026-12-15T02:25:10+00:00",
    "channel": "discovery",
    "title": "nirholas/XActions"
+  },
+  "url:https://github.com/nocodemrli/mini-program-engineering-skill-suite": {
+   "at": "2026-12-27T13:48:58+00:00",
+   "channel": "discovery",
+   "title": "NocodeMrLi/mini-program-engineering-skill-suite"
   },
   "url:https://github.com/nousresearch/hermes-agent-self-evolution": {
    "at": "2026-12-21T00:35:49+00:00",
@@ -4454,6 +4449,11 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ"
+  },
+  "url:https://github.com/openai/whisper": {
+   "at": "2026-12-27T13:48:58+00:00",
+   "channel": "discovery",
+   "title": "openai/whisper"
   },
   "url:https://github.com/ozguradmin/ahenk-turkish-tts": {
    "at": "2026-12-14T05:49:54+00:00",
@@ -4665,6 +4665,11 @@
    "channel": "discovery",
    "title": "stefanovalloncini/parola"
   },
+  "url:https://github.com/stepanowon/zcar-statusline": {
+   "at": "2026-12-27T13:48:58+00:00",
+   "channel": "discovery",
+   "title": "stepanowon/zcar-statusline"
+  },
   "url:https://github.com/stickerdaniel/linkedin-mcp-server": {
    "at": "2026-12-18T05:44:44+00:00",
    "channel": "discovery",
@@ -4731,11 +4736,6 @@
    "channel": "discovery",
    "title": "TiElixir/blender-anything"
   },
-  "url:https://github.com/tiger-ai-lab/clawbench": {
-   "at": "2026-12-13T13:43:26+00:00",
-   "channel": "discovery",
-   "title": "TIGER-AI-Lab/ClawBench"
-  },
   "url:https://github.com/tiger-ai-lab/websitebench": {
    "at": "2026-12-25T01:33:35+00:00",
    "channel": "discovery",
@@ -4745,11 +4745,6 @@
    "at": "2026-12-23T19:15:19+00:00",
    "channel": "discovery",
    "title": "TKY-27/gemini-web-bridge"
-  },
-  "url:https://github.com/traccia-ai/traccia-py": {
-   "at": "2026-12-13T13:43:26+00:00",
-   "channel": "discovery",
-   "title": "traccia-ai/traccia-py"
   },
   "url:https://github.com/trustabl/agent-dashboard": {
    "at": "2026-12-17T01:53:36+00:00",
@@ -5014,6 +5009,11 @@
    "at": "2026-12-15T23:37:08+00:00",
    "channel": "discovery",
    "title": "SteelmanLabs/Dexter-1-0.8B"
+  },
+  "url:https://huggingface.co/telegrammessenger/tinyasr": {
+   "at": "2026-12-27T13:48:58+00:00",
+   "channel": "discovery",
+   "title": "TelegramMessenger/TinyASR"
   },
   "url:https://huggingface.co/unsloth/qwen4-35b-a3b-gguf": {
    "at": "2026-12-26T01:30:24+00:00",
