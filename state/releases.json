@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 22
+  "OpenAI API changelog": 23
  },
  "health": {
   "OpenAI API changelog": {
@@ -9073,15 +9073,21 @@
      "at": "2026-12-22T16:58:22+00:00",
      "note": "TestingCatalog (early signal)",
      "type": "signal"
+    },
+    {
+     "at": "2026-12-27T13:38:36+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "signal"
     }
    ],
    "fingerprints": [
+    "https://testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch",
     "https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date",
     "https://testingcatalog.com/spacexsi-testing-connected-bots-for-grok-bot-ahead-of-grok-4-8"
    ],
    "first_detected": "2026-12-06T10:33:51+00:00",
    "id": "xai:grok-4-8",
-   "last_updated": "2026-12-22T16:58:22+00:00",
+   "last_updated": "2026-12-27T13:38:36+00:00",
    "model_ids": [
     "Grok 4.8"
    ],
@@ -22688,6 +22694,7 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "826459b567b196b3",
     "3f93ac9ce1b128e8",
     "e40ad1422d215508",
     "b8026d50a826ae70",
