@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 26
+  "OpenAI API changelog": 27
  },
  "health": {
   "OpenAI API changelog": {
@@ -6641,23 +6641,89 @@
   "moonshot:kimi-k-3-2-flash": {
    "announcement_date": null,
    "availability_date": null,
-   "availability_status": null,
-   "classification": "UNCONFIRMED_EARLY_SIGNAL",
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
    "company": "moonshot",
-   "comparison_summary": "OpenRouter lists MoonshotAI: Kimi K3.2 Flash",
+   "comparison_summary": "compared with Kimi K3.1 Pro",
    "delivery": {
-    "attempts": 0,
+    "attempts": 1,
     "last_error": null,
-    "message_ids": [],
-    "notification": null,
-    "sent_at": null,
-    "status": "NOT_SENT"
+    "message_ids": [
+     1961,
+     1962
+    ],
+    "notification": "moonshot:kimi-k-3-2-flash|release|d6fe8d7456",
+    "receipt": {
+     "at": "2026-12-28T11:56:23+00:00",
+     "message_id": 1963,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-28T11:56:21+00:00",
+    "status": "SENT"
    },
    "details": {
-    "reasons": [
-     "only third-party sources so far: OpenRouter model list (early signal)"
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Yes: listed in Kimi API models as `kimi-k3.2-flash`",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "built for high-volume everyday tasks such as document processing and information extraction",
+      "source": 1,
+      "text": "Built for high-volume everyday tasks like document processing and information extraction"
+     },
+     {
+      "quote": "latency-sensitive applications such as real-time assistants and browser use",
+      "source": 1,
+      "text": "Built for latency-sensitive applications such as real-time assistants and browser use"
+     }
     ],
-    "text": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work..."
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "multimodal": {
+      "basis": "company statement",
+      "new": "native image and video input",
+      "previous": null,
+      "quote": "native image and video input"
+     }
+    },
+    "explain": {
+     "care": "It allows creators to build long-context multimodal agent workflows that require lower latency and cost-effective high-volume execution.",
+     "different": "It serves as Kimi's first Flash-tier offering, pairing long-context multimodal capabilities with speed.",
+     "does": "Processes high-volume documents and handles latency-sensitive interactive tasks using a 1M-token window with native image and video understanding.",
+     "introduced": "Kimi's first Flash model, kimi-k3.2-flash.",
+     "problem": "Handling latency-critical tasks like browser automation and high-throughput document extraction without sacrificing long context or visual input.",
+     "who": "Developers building real-time AI assistants, browser automation tools, or large-scale document processing pipelines."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "description": "The first model of the new K3.1 series and Kimi's most capable flagship to date: a 3T-class model with native visual understanding and a 1M-token context window, delivering substantial improvements in coding, 3D creation, and financial research and modeling."
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Kimi API models (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "kimi-k3.2-flash": {
+      "name": null,
+      "specs": {
+       "description": "Kimi's first Flash model, with a 1M-token context window and native image and video input, built for high-volume everyday tasks such as document processing and information extraction, and latency-sensitive applications such as real-time assistants and browser use."
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "Introduces Kimi's first Flash model featuring a 1M-token context window.",
+     "Supports native image and video input.",
+     "Designed for high-volume processing and latency-sensitive use cases."
+    ]
    },
    "duplicates": 0,
    "events": [
@@ -6665,28 +6731,38 @@
      "at": "2026-12-25T14:54:22+00:00",
      "note": "only third-party sources so far: OpenRouter model list (early signal)",
      "type": "detected"
+    },
+    {
+     "at": "2026-12-28T11:56:20+00:00",
+     "note": "UNCONFIRMED → OFFICIAL_CONFIRMED",
+     "type": "confirmed"
     }
    ],
    "fingerprints": [
-    "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+    "https://platform.kimi.ai/docs/models.md#kimi-k3.2-flash"
    ],
    "first_detected": "2026-12-25T14:54:22+00:00",
    "id": "moonshot:kimi-k-3-2-flash",
-   "last_updated": "2026-12-25T14:54:22+00:00",
+   "last_updated": "2026-12-28T11:56:21+00:00",
    "model_ids": [
     "kimi-k3.2-flash"
    ],
-   "model_name": "Kimi K3.2 Flash",
+   "model_name": "kimi-k3.2-flash",
    "official_sources": [
     {
-     "source": "OpenRouter model list (early signal)",
-     "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+     "kind": "listed",
+     "source": "Kimi API models",
+     "url": "https://platform.kimi.ai/docs/models.md"
     }
    ],
-   "previous_model": null,
-   "priority": "P2",
-   "source_url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
-   "verification": "UNCONFIRMED"
+   "previous_model": {
+    "id": "kimi-k3.1-pro",
+    "method": "model lineage: same family, previous version (different tier, lower confidence)",
+    "name": "Kimi K3.1 Pro"
+   },
+   "priority": "P1",
+   "source_url": "https://platform.kimi.ai/docs/models.md",
+   "verification": "OFFICIAL_CONFIRMED"
   },
   "openai:chat-latest@MAJOR_MODEL_UPGRADE:chat-latest": {
    "announcement_date": "2026-11-24",
@@ -10497,6 +10573,45 @@
    },
    "status": "SENT",
    "verification": ""
+  },
+  "moonshot:kimi-k-3-2-flash|release|d6fe8d7456": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-28T11:56:20+00:00",
+   "id": "moonshot:kimi-k-3-2-flash|release|d6fe8d7456",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-28T11:56:21+00:00 SENT: Telegram confirmed message id(s) [1961, 1962]",
+    "2026-12-28T11:56:23+00:00 delivery receipt SENT (message id 1963)"
+   ],
+   "model_name": "kimi-k3.2-flash",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nMoonshot AI (Kimi)\n\n<b>NEW MODEL:</b>\nkimi-k3.2-flash\n<code>kimi-k3.2-flash</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: Not stated in the official sources\n• Availability date: Not stated in the official sources\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Yes: listed in Kimi API models as <code>kimi-k3.2-flash</code>\n\n<b>WHAT'S NEW:</b>\n• Introduces Kimi&#x27;s first Flash model featuring a 1M-token context window.\n• Supports native image and video input.\n• Designed for high-volume processing and latency-sensitive use cases.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Kimi&#x27;s first Flash model, kimi-k3.2-flash.\n<b>What it actually does:</b> Processes high-volume documents and handles latency-sensitive interactive tasks using a 1M-token window with native image and video understanding.\n<b>What problem it solves:</b> Handling latency-critical tasks like browser automation and high-throughput document extraction without sacrificing long context or visual input.\n<b>How it differs from before:</b> It serves as Kimi&#x27;s first Flash-tier offering, pairing long-context multimodal capabilities with speed.\n<b>Who benefits:</b> Developers building real-time AI assistants, browser automation tools, or large-scale document processing pipelines.\n<b>Why creators and developers should care:</b> It allows creators to build long-context multimodal agent workflows that require lower latency and cost-effective high-volume execution.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Kimi K3.1 Pro (<code>kimi-k3.1-pro</code>)\nNew model: kimi-k3.2-flash (<code>kimi-k3.2-flash</code>)\n<i>How the previous model was chosen: model lineage: same family, previous version (different tier, lower confidence)</i>\n\n<b>🖼 Multimodal</b> <i>(company statement)</i>\n• Previous: <i>not established</i>\n• New: native image and video input\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Built for high-volume everyday tasks like document processing and information extraction\n• Built for latency-sensitive applications such as real-time assistants and browser use\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• kimi-k3.2-flash is Kimi&#x27;s initial entry into the Flash tier of models. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• It combines a massive 1M-token context window with multimodal support for both native images and video. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• The model targets workloads requiring low latency or high throughput, specifically browser use, assistants, and document extraction. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Context window, Output limit, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• The availability date\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: no release note yet\n• Model information / API page: <a href=\"https://platform.kimi.ai/docs/models.md\">Kimi API models</a>\n<i>(1/2)</i>",
+    "<b>WHY THIS MATTERS:</b>\nkimi-k3.2-flash brings high-throughput, low-latency execution to Kimi&#x27;s 1M-token context window with native video and image processing. This makes long-context multimodal agent workflows and browser use practical at scale.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: kimi-k3.2-flash</i>\n<blockquote expandable><b>A. NEWS: Moonshot AI Adds kimi-k3.2-flash to API: 1M Context Meets Low Latency</b>\n<i>Angle:</i> Coverage of Kimi&#x27;s first Flash model offering native video/image input and 1M context.\n<i>Why it's interesting:</i> Developers tracking high-speed, long-context multimodal models will want to know about this new option.\n<i>Research or testing needed:</i> Verify API pricing, token throughput limits, and official endpoint availability.\n\n<b>B. EDUCATION: Understanding Flash Models: 1M Context and Multimodal Processing at Speed</b>\n<i>Angle:</i> Explaining the technical trade-offs and utility of Flash models for video input and document processing.\n<i>Why it's interesting:</i> Audiences need to understand when to choose high-speed Flash models over heavier flagship models.\n<i>Research or testing needed:</i> Test real-world latency differences and video token ingestion performance.\n\n<b>C. ANALYSIS: Can kimi-k3.2-flash Power Real-Time Browser Agents?</b>\n<i>Angle:</i> Testing Kimi&#x27;s claim of suitability for browser use and latency-sensitive assistant applications.\n<i>Why it's interesting:</i> Browser automation and real-time agents are bottlenecked by vision latency and context size.\n<i>Research or testing needed:</i> Run browser agent benchmarks to measure action latency and video/screenshot comprehension accuracy.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Kimi API models (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 1 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-28T11:56:23+00:00",
+    "message_id": 1963,
+    "status": "SENT"
+   },
+   "release_id": "moonshot:kimi-k-3-2-flash",
+   "sent_at": "2026-12-28T11:56:21+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-28T11:56:21+00:00",
+     "message_id": 1961,
+     "telegram_date": 1798458980
+    },
+    "1": {
+     "at": "2026-12-28T11:56:21+00:00",
+     "message_id": 1962,
+     "telegram_date": 1798458981
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
   },
   "moonshot:kimi-k-3-2|review|4509abeb8c": {
    "attempts": 1,
@@ -15320,6 +15435,17 @@
     ],
     "specs": {
      "description": "The high-speed variant of Kimi K3.1 Pro — same intelligence, about 2-3× the speed."
+    },
+    "status": "active"
+   },
+   "kimi-k3.2-flash": {
+    "first_seen": "2026-12-28T11:53:41+00:00",
+    "name": "kimi-k3.2-flash",
+    "sources": [
+     "Kimi API models"
+    ],
+    "specs": {
+     "description": "Kimi's first Flash model, with a 1M-token context window and native image and video input, built for high-volume everyday tasks such as document processing and information extraction, and latency-sensitive applications such as real-time assistants and browser use."
     },
     "status": "active"
    },
@@ -20208,6 +20334,10 @@
     },
     "kimi-k3.1-pro-highspeed": {
      "h": "6af7ea139be4",
+     "status": "active"
+    },
+    "kimi-k3.2-flash": {
+     "h": "371a0bdc9299",
      "status": "active"
     },
     "kimi-latest": {
