@@ -234,12 +234,6 @@
    "priority": "P2",
    "title": "Anthropic's compute payments to SpaceX start at $1.25 billion per month as revenue growth slows"
   },
-  "title:1.6t eu filing grok market put reveals spacex": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "EU filing reveals SpaceX put Grok 1.6T on market"
-  },
   "title:1.8 4.2 anthropic bio collabs details grok pangram": {
    "at": "2026-12-25T22:55:36+00:00",
    "channel": "digest",
@@ -708,12 +702,6 @@
    "priority": "P1",
    "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
   },
-  "title:5.3 adds free glm latest models openrouter z.ai": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Z.ai adds GLM Latest and GLM 5.3 as free models on OpenRouter"
-  },
   "title:5.4 amazon aws bedrock flagship glm launches loop-transformer mlq.ai z.ai": {
    "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
@@ -1050,6 +1038,12 @@
    "priority": "P3",
    "title": "Claude desktop app adds system-wide Quick Write dictation and translation"
   },
+  "title:adds app cloud codex ipad iphone openai previews": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud"
+  },
   "title:adds audio chatgpt codex generation openai": {
    "at": "2026-12-24T06:05:45+00:00",
    "channel": "digest",
@@ -1067,12 +1061,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Grok Bot Adds Code Mode to Turn Routines Into Reusable Scripts - Howl.Link"
-  },
-  "title:adds bot financial grok integrations platform": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Grok Bot adds new financial platform integrations"
   },
   "title:adds build coding gemini google grok helium model xai": {
    "at": "2026-12-19T17:05:05+00:00",
@@ -1157,6 +1145,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Former xAI engineer alleges he was fired after flagging safety risks in Grok - The Pioneer"
+  },
+  "title:after anthropic backlash claude desktop privacy removes scanner system": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic removes Claude Desktop system scanner after privacy backlash"
   },
   "title:after conditions eim-1 experimental incident internal model more openai restrictive resumes security testing under": {
    "at": "2026-12-24T13:53:18+00:00",
@@ -1410,23 +1404,11 @@
    "priority": "P1",
    "title": "METR finds Anthropic safety controls cannot stop rogue AI"
   },
-  "title:ai anthropic ceo downplays existential risk": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic CEO downplays existential AI risk"
-  },
   "title:ai anthropic claude constitution curb misuse updates": {
    "at": "2026-12-22T14:00:55+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic updates Claude’s constitution to curb AI misuse"
-  },
-  "title:ai anthropic discovered emergent hidden language": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic AI discovered emergent hidden language"
   },
   "title:ai anthropic enters era meta openai users vie voice": {
    "at": "2026-12-23T13:53:10+00:00",
@@ -1632,12 +1614,6 @@
    "priority": "P2",
    "title": "Musk Shares Internal Grok Model Artificial Analysis Scores"
   },
-  "title:analysts anthropic coverage initiate reacts stock": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Analysts initiate coverage of Anthropic, stock reacts"
-  },
   "title:animating worlds": {
    "at": "2026-12-23T17:58:20+00:00",
    "channel": "alerts",
@@ -1841,12 +1817,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack - SecurityWeek"
-  },
-  "title:anyone ask claude complex has hn software system written": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Ask HN: Has anyone written a complex software system with Claude?"
   },
   "title:anything chatgpt closing day do make official": {
    "at": "2026-12-16T08:35:39+00:00",
@@ -2118,6 +2088,12 @@
    "priority": "P2",
    "title": "SpaceXSI testing Linear Bots support for Grok Bot"
   },
+  "title:bot built-in editor grok presentation spacexsi tests": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "SpaceXSI tests built-in presentation editor for Grok Bot"
+  },
   "title:bot channel grok imessage integrates into linear support tests xai": {
    "at": "2026-12-23T22:56:38+00:00",
    "channel": "digest",
@@ -2250,12 +2226,6 @@
    "priority": "P3",
    "title": "OpenAI launches ChatGPT Marketing plugin to unify campaign data and tools"
   },
-  "title:can grok read send tesla texts vehicles": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Grok can read and send texts in Tesla vehicles"
-  },
   "title:canada office openai opening": {
    "at": "2026-12-22T23:06:39+00:00",
    "channel": "digest",
@@ -2309,12 +2279,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
-  },
-  "title:chatgpt codex elevated error rates": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Elevated error rates in ChatGPT and Codex"
   },
   "title:chatgpt collaboration computer launches openai real-time skydive": {
    "at": "2026-12-20T21:37:26+00:00",
@@ -2531,12 +2495,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "GPT-Ada helps physicists make progress on decades-old problems"
-  },
-  "title:deprecation model notice openai outlines periods": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI outlines model deprecation notice periods"
   },
   "title:deprecations fine-tuning openai self-serve update": {
    "at": "2026-12-16T08:35:39+00:00",
@@ -2982,12 +2940,6 @@
    "priority": "P0",
    "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
-  "url:https://cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Analysts initiate coverage of Anthropic, stock reacts"
-  },
   "url:https://cnbc.com/2026/12/20/anthropic-ai-claude.html": {
    "at": "2026-12-21T05:42:36+00:00",
    "channel": "digest",
@@ -3156,12 +3108,6 @@
    "priority": "P2",
    "title": "Gary Marcus Cites Rumors Sam Altman Could Be Replaced at OpenAI"
   },
-  "url:https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Analysts initiate coverage of Anthropic, stock reacts"
-  },
   "url:https://finance.yahoo.com/technology/article/dan-ives-sees-anthropic-stock-hitting-200-but-theres-a-catch-130948764.html": {
    "at": "2026-12-23T13:53:10+00:00",
    "channel": "digest",
@@ -3203,12 +3149,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Motley Fool"
-  },
-  "url:https://forbes.com/sites/siladityaray/2026/12/14/anthropic-ceo-says-risk-of-ai-wiping-out-humanity-is-much-lower-than-10": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic CEO downplays existential AI risk"
   },
   "url:https://forkast.news/grok-lists-stripe-service-provisioning-but-its-purchase-flow-remains-unspecified": {
    "at": "2026-12-26T13:01:27+00:00",
@@ -4168,6 +4108,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Block Anthropic traffic from your websites"
+  },
+  "url:https://github.com/liteloadercc/liteloadercc/blob/main/docs/device-check-umber-finch-conclusions.md": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic removes Claude Desktop system scanner after privacy backlash"
   },
   "url:https://github.com/littleshell112/memdock": {
    "at": "2026-12-28T12:05:58+00:00",
@@ -5196,12 +5142,6 @@
    "priority": "P2",
    "title": "OpenAI launches Skydive for real-time computer collaboration with ChatGPT"
   },
-  "url:https://nasdaq.com/articles/anthropic-overvalued": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Analysts initiate coverage of Anthropic, stock reacts"
-  },
   "url:https://newatlas.com/ai-humanoids/openai-skydive-computer-control": {
    "at": "2026-12-20T12:15:15+00:00",
    "channel": "digest",
@@ -5381,12 +5321,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Ling-3.3-flash vs GLM-5.3-Flash: 41 vs 26, alleen gewichten - OrcaRouter"
-  },
-  "url:https://news.google.com/rss/articles/cbmic0fvx3lxte85efm3nhm4wkxllxbozdnhyxpnczl2tdvyvudxzvvrtfn3wlhkvwhpn2fia2ngeflfburiuulgnnbot1lszc1lngtbbnppwtvvved4lvphutven2rttlmxyvrtulbzlxfiu0thejk5ngduaku": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Analysts initiate coverage of Anthropic, stock reacts"
   },
   "url:https://news.google.com/rss/articles/cbmic0fvx3lxte93v2lbngqxtxbvwnbrnnlsvtfgefjbbkduemxeluexdjq4uen3ukzpn0pkzepkclvvvxotwgvwnedynf9sb0hty1dyq3nvovppx1bbvtz5ehjlb1jpendvmzj3ew4yzw8tr2rsu0rcefzicg8": {
    "at": "2026-12-23T22:56:38+00:00",
@@ -5664,6 +5598,12 @@
    "priority": "P2",
    "title": "xAI and Elon Musk sued for wrongful death over Grok gambling advice"
   },
+  "url:https://news.google.com/rss/articles/cbmigwfbvv95cuxpcmjsr2pab0tinm5hnuu2zuncrtrhrhjnc1dodxfnvu11tvjfu0ngnfz1wgjoqlzmb1ljwxdknk1qthg5cjrkzku2qxrts1q3m0nouvvmmet1bwzbsxrhytnstuhqedq2y0n4nwl5eloytknzawr0z2n0bjneyxdyzwhrvq": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic removes Claude Desktop system scanner after privacy backlash"
+  },
   "url:https://news.google.com/rss/articles/cbmigwfbvv95cuxqm2u3v3rhn3lxnvbqwvi1t01tatbxquk0vtlondr0vuswrwl1bmdpy1gtvmkxdnmwsvpdagtyblrfmdvnvuxmaxbrskvpdvg4vdvcstj2qjbfnxrdbui4cjlwb0r3cgj0dfbhrdvhugpeodrivxnongxzc0otlvzuuhd1sq": {
    "at": "2026-12-23T13:53:10+00:00",
    "channel": "digest",
@@ -5723,12 +5663,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic launches Claude Conjectures catalog with $100M in biology research grants"
-  },
-  "url:https://news.google.com/rss/articles/cbmihwfbvv95cuxovndxnungmvj6twdqdxdrouhnaxpkowrqmznpz3dhwerbdg53y09rwljived3ru5dngnhzjbzodl2sfdjmdeyzwwyte43lxvzmf95n2dwrjuymkq1tk15qtjmtji4b0j3ukx3wudsmli5whrva2y5d0mzzmtxwjfjegnvruqxcxc": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Grok can read and send texts in Tesla vehicles"
   },
   "url:https://news.google.com/rss/articles/cbmihwfbvv95cuxqddlhuud6ogppyk5hy09nekvmwgz2c002x1o2z2w4nvlurhhxb0ctnwhptvixlxveztryowdpymv6b3nlekhkthzhlwfob1puafzbelploet6dklpzkozwunznudwqth6ehdqnnq3zulicwlnbkpoaefzz3dqsmvoatduqm0wawc": {
    "at": "2026-12-22T00:39:01+00:00",
@@ -5819,12 +5753,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit - Futurism"
-  },
-  "url:https://news.google.com/rss/articles/cbmijafbvv95cuxowdrbamroyvzczvyzlxd0cglhukh1rfpucuozqjfnufrochlwcg1cb2hkbwhdvgx2bnhieepoa2xummfnelj4alkzslvczefua0mytw9nduhtcne4mdzinvqzsgxhaxlhcu5magtmdw11vhppdvqxdw40vfhvttg2c1a0dddlz2twcnbenq": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "EU filing reveals SpaceX put Grok 1.6T on market"
   },
   "url:https://news.google.com/rss/articles/cbmijafbvv95cuxplwl6wvjlawdmdxb1wnjosgg3re5pmfk5eu9scjfbzjddzeotn2vjwlo2m2prtehsqxrqov9lnwxxqzzetznms0q1vvfycwrwmzd2r0peei1zd2ljafdcvzdlvmq0szdcdjdjtzd4lvo0yxdoymltzzfmew1xnhnlwxpjbe8tmjfzsktrva": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -6192,6 +6120,12 @@
    "priority": "P2",
    "title": "Anthropic publishes version 2 of Claude’s constitution"
   },
+  "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxnu2m5re5zblhrs0fhekrlyjhvueo5tlv1wupsammwt01ou21gadfjd21pehvvykjsd1hgdkptswgycnjzlw1osgd3auludetjlwxxwm5kbfu0vli0wudvn1a4wmn4vxittzbowg9huhk1ow5zwmxhsermtexndww0tmjjm3v6ctreckz5enotrzvnc2jwckpzlvlsmkntr0prumr1d1hb": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic removes Claude Desktop system scanner after privacy backlash"
+  },
   "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxoeujvmjdbtgm1wjlfq3y0otvbsxlerneyn3jeudu2ym8xr2c0swtqtjcxdwlabnzvvhaywu5hr3r3cet2surfwk1pn3zgqw9nmtvyzvrslwoydhzmtxvvntiym3nyrudmy1bmuty2uglqbgzxewjfzdhwy0utwfdrm1hhvu1yxzf5rffycmdoquvcdg5yz2dyr0zzwwdinjfmvdvbavlr": {
    "at": "2026-12-17T13:05:40+00:00",
    "channel": "digest",
@@ -6275,6 +6209,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic to wall off model weights as AI agents outnumber staff 10-to-1 - Dealroom"
+  },
+  "url:https://news.google.com/rss/articles/cbmiqgfbvv95cuxnszm1cld2vwptrjltm29lz3zbdu12cetidgvivtlfbtdxb0hkew5zumjwlu1bmthqcezvcwszt3o5rw1fmffmuvzncwd0cgvoalhtvwhvqmz4evplsm04c3f2b1htqmvadfhnbjbumvnjdxnhbm0ymdd3c3dhxznlwfjzcwjeuw85ae01lxkyvtnardvzazi2v05nte9pr2z4tf9fykg0nkfnqq": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic removes Claude Desktop system scanner after privacy backlash"
   },
   "url:https://news.google.com/rss/articles/cbmiqgfbvv95cuxouhnxa1rubwtyqmvgotvyrwjcdgj2zmvuehblzureu05ybmzyzktumgf1r0fvdtfhx09kuk5zc3jevnptzndmcjjrczdjc2m2ds05qmjfx2l1q1u2duttynzdzknxnxvldkp6tfdzm1fxae5osvboyvf4vhv4otvsmhntek1hn0rdekphmdhyc3vpuwxzdfnqr3hks0tvv0nay3bqx1dnskhydw": {
    "at": "2026-12-17T13:05:40+00:00",
@@ -6449,12 +6389,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI faces tougher lending terms as creditors scrutinize AI spending plans: FT - Seeking Alpha"
-  },
-  "url:https://news.google.com/rss/articles/cbmiuafbvv95cuxntmrwcktuvkjgq1hrynzpujqzqkqxne5nqjg0vg4xa2iza2qynxvmcnrvrm1ztg56sxrmwgo1c1fpuvbmmlrot3lludvpefjwdurwvez1x1joynp2cwzvcviwmnpgckxqqnl3eufsakpqodddwwlnqxvishrwcul5chhgtgttuffowwi4ofbewup4n1pbnfhqrvnqc19btxiychlmamffc2xfnudnqvbnqwzhsjlmdxju": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic AI discovered emergent hidden language"
   },
   "url:https://news.google.com/rss/articles/cbmiuafbvv95cuxoay1sc09ndjrgz211vw9iczv4wxgyamfisjvayznfrtjrnujxn1nacexwszbinfm1z0oxyw1kvhdxdw5ob1hduxlrbzq5mfnurdhjzmhlcmrrmxjmsvnooxdyajlix0zubmxzoc1hajfoslo0t0v2ulczr1bzwhpjdvdnx1o1c2y1sxrwmzfyngd0mwvmyvpeog91b0m3ohvzd2fjcwz4nnrzmfjrsdntbur1tk5sbk4w": {
    "at": "2026-12-21T05:42:36+00:00",
@@ -7008,18 +6942,6 @@
    "priority": "P3",
    "title": "New free model on OpenRouter: ScaleDown: Toolcall Fast (free) (scaledown/toolcall-fast:free)"
   },
-  "url:https://openrouter.ai/z-ai/glm-5.3:free": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Z.ai adds GLM Latest and GLM 5.3 as free models on OpenRouter"
-  },
-  "url:https://openrouter.ai/~z-ai/glm-latest:free": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Z.ai adds GLM Latest and GLM 5.3 as free models on OpenRouter"
-  },
   "url:https://orcarouter.ai/blog/glm-5-4-uncensored-benchmark": {
    "at": "2026-12-24T06:05:45+00:00",
    "channel": "digest",
@@ -7134,12 +7056,6 @@
    "priority": "P1",
    "title": "METR finds Anthropic safety controls cannot stop rogue AI"
   },
-  "url:https://remio.ai/articles/grok-bot-expands-financial-platform-connections": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Grok Bot adds new financial platform integrations"
-  },
   "url:https://remio.ai/articles/grok-build-adds-cloud-agent-management": {
    "at": "2026-12-17T05:53:43+00:00",
    "channel": "digest",
@@ -7182,17 +7098,17 @@
    "priority": "P2",
    "title": "OpenAI opens internal models to select firms after agent mishap"
   },
-  "url:https://reuters.com/business/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo-2026-12-14": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Analysts initiate coverage of Anthropic, stock reacts"
-  },
   "url:https://reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17": {
    "at": "2026-12-17T05:53:43+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic halts work with Mercor following data contractor breach"
+  },
+  "url:https://searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic removes Claude Desktop system scanner after privacy backlash"
   },
   "url:https://searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007": {
    "at": "2026-12-25T06:01:24+00:00",
@@ -7313,12 +7229,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2"
-  },
-  "url:https://status.openai.com//incidents/01m9rnr3b60ngc52dm88nq673r": {
-   "at": "2026-12-14T14:09:24+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Elevated error rates in ChatGPT and Codex"
   },
   "url:https://status.openai.com//incidents/01m9xp3aveke64amnnwtr9t4tc": {
    "at": "2026-12-16T08:35:39+00:00",
@@ -7500,6 +7410,12 @@
    "priority": "P2",
    "title": "Grok Bot can now build and deploy hosted web apps"
   },
+  "url:https://testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud"
+  },
   "url:https://testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders": {
    "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
@@ -7560,6 +7476,12 @@
    "priority": "P3",
    "title": "OpenAI develops social profile sharing features for ChatGPT"
   },
+  "url:https://testingcatalog.com/spacexsi-testing-built-in-presentation-editor-for-grok-bot": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "SpaceXSI tests built-in presentation editor for Grok Bot"
+  },
   "url:https://testingcatalog.com/spacexsi-testing-connected-bots-for-grok-bot-ahead-of-grok-4-8": {
    "at": "2026-12-22T14:00:55+00:00",
    "channel": "digest",
@@ -7583,6 +7505,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "GPT‑6.2 Astra loses to humans in New Yorker cartoon caption contest"
+  },
+  "url:https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic removes Claude Desktop system scanner after privacy backlash"
   },
   "url:https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning": {
    "at": "2026-12-22T00:39:01+00:00",
@@ -7769,6 +7697,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic built Rattle for a world ‘when LLMs write most code’ - The Next Web"
+  },
+  "url:https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode": {
+   "at": "2026-12-28T22:28:02+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud"
   },
   "url:https://thenextweb.com/news/openai-retail-spaces-hardware-job-listings": {
    "at": "2026-12-25T22:55:36+00:00",
