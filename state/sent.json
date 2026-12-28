@@ -576,6 +576,12 @@
    "priority": "P3",
    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive"
   },
+  "title:3d animations editable generating gpt-ada model openai previews": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "OpenAI previews GPT-Ada model for generating editable 3D animations"
+  },
   "title:4 argon gemini": {
    "at": "2026-12-16T16:06:55+00:00",
    "channel": "release",
@@ -839,6 +845,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Zhipu’s Z.ai and MiniMax tumble over 80% amid China AI gap"
+  },
+  "title:80 ai fall hong kong minimax over peaks percent zhipu": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Zhipu AI and MiniMax fall over 80 percent from Hong Kong peaks"
   },
   "title:9to5mac agent ai bot call carplay grok lets you your": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -1356,6 +1368,12 @@
    "priority": "P1",
    "title": "Anthropic blocks Claude from assisting with foundational AI pretraining and research"
   },
+  "title:ai anthropic authority backlash comments deleted engineer lethal spark": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Deleted Anthropic engineer comments on lethal AI authority spark backlash"
+  },
   "title:ai anthropic axios breakthrough critics itself keep next say trying": {
    "at": "2026-12-20T17:23:07+00:00",
    "channel": "digest",
@@ -1739,6 +1757,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic Expands Claude Code with MCP Event Subscriptions and Rust SDK"
+  },
+  "title:anthropic claude desktop extensive faces hardware inside over profiling scrutiny": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic faces scrutiny over extensive hardware profiling inside Claude Desktop"
   },
   "title:anthropic claude developing pages playable": {
    "at": "2026-12-26T14:59:03+00:00",
@@ -2346,6 +2370,12 @@
    "priority": "P1",
    "title": "Plan your next group trip with ChatGPT Sites"
   },
+  "title:chatgpt in-chat integrated music native playback player spotify tests": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "ChatGPT tests integrated native Spotify player for in-chat music playback"
+  },
   "title:chatgpt like make sound you": {
    "at": "2026-12-16T08:35:39+00:00",
    "channel": "digest",
@@ -2453,6 +2483,18 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI reportedly considers IPO filing as soon as February"
+  },
+  "title:control driving fsd grok introduces maneuvers tesla v15.2 voice": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Tesla FSD v15.2 introduces Grok voice control for driving maneuvers"
+  },
+  "title:cools fourth-quarter growth internal miss openai results revenue targets": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "OpenAI revenue growth cools as fourth-quarter results miss internal targets"
   },
   "title:create live music skydive videos": {
    "at": "2026-12-22T23:06:39+00:00",
@@ -3036,6 +3078,12 @@
    "priority": "P1",
    "title": "Anthropic study reveals multi-agent Claude teams suffer organizational breakdowns"
   },
+  "url:https://emergent.sh/news/openai-previews-gpt-ada-editable-3d-animation": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "OpenAI previews GPT-Ada model for generating editable 3D animations"
+  },
   "url:https://en.koreadaily.com/ai-agents-virtual-wedding-openai": {
    "at": "2026-12-25T22:55:36+00:00",
    "channel": "digest",
@@ -3161,6 +3209,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Greg Brockman on OpenAI IPO roadmap, Dots assistant, and human control"
+  },
+  "url:https://ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "OpenAI revenue growth cools as fourth-quarter results miss internal targets"
   },
   "url:https://ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f": {
    "at": "2026-12-20T12:15:15+00:00",
@@ -3376,11 +3430,6 @@
    "at": "2026-12-22T19:35:08+00:00",
    "channel": "discovery",
    "title": "antirez/ds4"
-  },
-  "url:https://github.com/apogeegit/apogee-mcp": {
-   "at": "2026-12-14T05:49:54+00:00",
-   "channel": "discovery",
-   "title": "ApogeeGIT/apogee-mcp"
   },
   "url:https://github.com/aribk7/revana-js": {
    "at": "2026-12-18T13:10:29+00:00",
@@ -3792,11 +3841,6 @@
    "channel": "discovery",
    "title": "gogoymh/auto-ontology-mcp"
   },
-  "url:https://github.com/gogoymh/ontology-anything": {
-   "at": "2026-12-14T05:49:54+00:00",
-   "channel": "discovery",
-   "title": "gogoymh/ontology-anything"
-  },
   "url:https://github.com/goldziher/ai-rulez": {
    "at": "2026-12-16T11:52:24+00:00",
    "channel": "discovery",
@@ -3871,11 +3915,6 @@
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
    "title": "Harrypatria/senior-fde"
-  },
-  "url:https://github.com/helicone/helicone": {
-   "at": "2026-12-14T05:49:54+00:00",
-   "channel": "discovery",
-   "title": "Helicone/helicone"
   },
   "url:https://github.com/henryk149/langchain-ai-sdk-kit": {
    "at": "2026-12-21T11:01:57+00:00",
@@ -4037,11 +4076,6 @@
    "channel": "discovery",
    "title": "KevinChu1110/driftnet"
   },
-  "url:https://github.com/komako-workshop/stringers": {
-   "at": "2026-12-14T05:49:54+00:00",
-   "channel": "discovery",
-   "title": "komako-workshop/stringers"
-  },
   "url:https://github.com/kriasoft/react-starter-kit": {
    "at": "2026-12-23T01:34:16+00:00",
    "channel": "discovery",
@@ -4056,11 +4090,6 @@
    "at": "2026-12-24T10:48:52+00:00",
    "channel": "discovery",
    "title": "kuk-888/aws-quick2api"
-  },
-  "url:https://github.com/kvsdileep/company-brain-starter-kit": {
-   "at": "2026-12-14T05:49:54+00:00",
-   "channel": "discovery",
-   "title": "kvsdileep/company-brain-starter-kit"
   },
   "url:https://github.com/kyanitelabs/kinocut": {
    "at": "2026-12-28T01:27:49+00:00",
@@ -4117,11 +4146,6 @@
    "at": "2026-12-17T18:02:34+00:00",
    "channel": "discovery",
    "title": "loopgain-ai/loopgain"
-  },
-  "url:https://github.com/lumtekvn/lumreels": {
-   "at": "2026-12-14T05:49:54+00:00",
-   "channel": "discovery",
-   "title": "lumtekvn/lumreels"
   },
   "url:https://github.com/lusor-ai/lusor": {
    "at": "2026-12-27T13:48:58+00:00",
@@ -4390,11 +4414,6 @@
    "channel": "discovery",
    "title": "openai/whisper"
   },
-  "url:https://github.com/ozguradmin/ahenk-turkish-tts": {
-   "at": "2026-12-14T05:49:54+00:00",
-   "channel": "discovery",
-   "title": "ozguradmin/ahenk-turkish-tts"
-  },
   "url:https://github.com/panniantong/agent-reach": {
    "at": "2026-12-26T17:50:54+00:00",
    "channel": "discovery",
@@ -4619,11 +4638,6 @@
    "at": "2026-12-21T21:15:41+00:00",
    "channel": "discovery",
    "title": "Sudhendra/pretrain-index"
-  },
-  "url:https://github.com/sybil-solutions/inference-optimisation-skill": {
-   "at": "2026-12-14T05:49:54+00:00",
-   "channel": "discovery",
-   "title": "sybil-solutions/inference-optimisation-skill"
   },
   "url:https://github.com/synapseorch-ai/synapse-ai": {
    "at": "2026-12-26T22:17:02+00:00",
@@ -5010,6 +5024,12 @@
    "priority": "P2",
    "title": "xAI and Elon Musk sued for wrongful death over Grok gambling advice"
   },
+  "url:https://investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "OpenAI revenue growth cools as fourth-quarter results miss internal targets"
+  },
   "url:https://jo3-l.dev/posts/chonky-sdk": {
    "at": "2026-12-16T08:35:39+00:00",
    "channel": "digest",
@@ -5027,6 +5047,12 @@
    "channel": "release",
    "priority": "P1",
    "title": "Kimi K3.2 Flash"
+  },
+  "url:https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Deleted Anthropic engineer comments on lethal AI authority spark backlash"
   },
   "url:https://kucoin.com/news/flash/musk-revises-grok-4-8-plan-shifts-to-1-8-trillion-cyclic-model-test-version-expected-after-christmas": {
    "at": "2026-12-25T06:01:24+00:00",
@@ -5201,6 +5227,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "xAI brings Grok Build CLI to cross-platform VMs"
+  },
+  "url:https://news.google.com/rss/articles/cbmia0fvx3lxte5cx216shhrrelwlvhzullfowq2z2nqb21feu9qb2hjs1ngsznmx3vkwhdit3m2bmf3dlvlnffrnvd0dew4rgzhztj4x2rlalnprlh3rjvdy1bowl9badi2bwhyyuszajjir19r": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Tesla FSD v15.2 introduces Grok voice control for driving maneuvers"
   },
   "url:https://news.google.com/rss/articles/cbmia0fvx3lxte5ubxvici1lnxq4bjfuvkfyaud1qw1hrjzzytyxejfluffvala2uli3wxhmmwt3ewtxz0nzuutorzuyyu0wzjfvvv9etda1lu1qq2zcdzjomnlyc24trw1jzi1mui1envfayvzj": {
    "at": "2026-12-22T23:06:39+00:00",
@@ -5604,6 +5636,12 @@
    "priority": "P2",
    "title": "Anthropic added to Nasdaq‑100, stock expected to slip"
   },
+  "url:https://news.google.com/rss/articles/cbmihgfbvv95cuxnukvvt29png9bdvnfb19iyxd1vkixc2rftlfzntdwwtjndkjpxze1dnvbcthjnvnhmfjyuffiq1u3sdh5nwxvs3dfazbqwllndkmwyvz0mdjhchrsr2lzwfvbnji2whvceuvarkpwemiwdxhuemrlcheyympzvwdnd1jpz3rcqq": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Tesla FSD v15.2 introduces Grok voice control for driving maneuvers"
+  },
   "url:https://news.google.com/rss/articles/cbmihgfbvv95cuxnwvhpn1g3x1divy1rbwzvewtkvnp1wmr0ovy5yvpwn1o5wevfss1fyxplrfr4b1rkwkpfmy1wujjiylzvc3jzeuvxys1fy2lfamu5bhnqd19iac1cu1mzdghpsfdoylrnszjqdzizexbtamnxtuvmudb5r0xitzlnnzy2cxfhdw": {
    "at": "2026-12-17T13:05:40+00:00",
    "channel": "digest",
@@ -5753,6 +5791,12 @@
    "channel": "digest",
    "priority": "P0",
    "title": "OpenAI introduces Skydive for real-time computer use on Mac"
+  },
+  "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxnz1rzwxnzczlyqte4djhmq096vfh2eui0vkzfowxvnle0wmn6s203chhctkrhvvvhdzltx01ssehoz1nobg80z0lhskxkd3hzmupibwdemhbam2r1y3vqvmm4s3ezowt0um9wqknxbgljtxjhs2nzu1drdvzbr1hmmhpkbeq4zvbwtepcalhb": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "ChatGPT tests integrated native Spotify player for in-chat music playback"
   },
   "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxovefsr2pnblflutd6dlmyuerdtnrzv1gwnxc3vzlarfi4ddzqmmn4zdbnbuqywxo1t0tra3btwwjxctnbqjlkvtvvulhqcnrwtxlvrwhkakvyqvvszlitdm8zdjjmnhzyyxkzuem4evpfs09kq2vfeujybmxluetjxzliofkwtvpwm1o1wedn": {
    "at": "2026-12-23T22:56:38+00:00",
@@ -6408,6 +6452,12 @@
    "priority": "P3",
    "title": "Oracle and OpenAI’s Project Jupiter Gas Pipeline Is Delayed Again, to May 2027 - 24/7 Wall St."
   },
+  "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxnwwpouxbjauvlt1riz29woup0s1u3evz0rgjlrlozqm0tu0rez3joynjzywpaql85s0xpnhy0x3vhyww1vllcv1q4mu5zwdl2u1pjx1hwahpkehztckw0q0szv2c0emppcvpivmntbngzeknjzkvjeeznouhjztnkv3joy0e2djetd0vhuvjsbe9iovpyrxjvnfzzsxpknllwazlzb1zwvw14nhpzmkr2zv9ktkwztw9fcmxxynbb": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Deleted Anthropic engineer comments on lethal AI authority spark backlash"
+  },
   "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxqsnvywfvlvkvns1hqae9uuluybdnkb011uw02n3hmbtbjz2lieghxcmpynhzjznexuxfjuvjqavfnsmthu19znk4yynlob2xhefq1vxjuagzsvzfnmngybmvwavpntwtwbnbvrwl5evbasxzwxzjtnvpxdff2uwpwu3jzatbwslvhzhrzvtfhrdzzv2hvlwrnz1npv3h1wfhxx19bnjzredbqwlm2n0zxbzjuztbon2vxtzzht3rn": {
    "at": "2026-12-23T13:53:10+00:00",
    "channel": "digest",
@@ -6643,10 +6693,10 @@
    "title": "Stony Brook University Partners with OpenAI to Understand How People and AI Work Together - SBU News"
   },
   "url:https://news.ycombinator.com/item": {
-   "at": "2026-12-25T22:55:36+00:00",
+   "at": "2026-12-28T06:31:56+00:00",
    "channel": "digest",
-   "priority": "P3",
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+   "priority": "P2",
+   "title": "Deleted Anthropic engineer comments on lethal AI authority spark backlash"
   },
   "url:https://newsbytesapp.com/news/science/xai-unveils-grok-48-with-a-18-trillion-parameter-model/tldr": {
    "at": "2026-12-25T06:01:24+00:00",
@@ -7170,6 +7220,12 @@
    "priority": "P2",
    "title": "OpenAI Outlines Research Strategy to Preserve Human Agency Over Agents"
   },
+  "url:https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic faces scrutiny over extensive hardware profiling inside Claude Desktop"
+  },
   "url:https://startupfortune.com/grok-bot-users-burn-through-weekly-limits-in-days-and-roast-xai-on-x": {
    "at": "2026-12-19T17:05:05+00:00",
    "channel": "digest",
@@ -7187,6 +7243,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI says its model proved the BSD rank conjecture, and no one has checked it yet - Startup Fortune"
+  },
+  "url:https://startupfortune.com/zhipu-and-minimax-shares-trade-more-than-80-below-their-2026-highs": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Zhipu AI and MiniMax fall over 80 percent from Hong Kong peaks"
   },
   "url:https://status.claude.com/incidents/2bh29nlrjdcv": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -7357,10 +7419,10 @@
    "title": "Anthropic launches Claude Quick Write and live translation"
   },
   "url:https://testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player": {
-   "at": "2026-12-28T02:56:52+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "ChatGPT is working on a built-in Spotify music player"
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "ChatGPT tests integrated native Spotify player for in-chat music playback"
   },
   "url:https://testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt": {
    "at": "2026-12-17T05:53:43+00:00",
@@ -7746,6 +7808,12 @@
    "priority": "P3",
    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
   },
+  "url:https://twitter.com/addyosmani/status/2137276318526148657": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic faces scrutiny over extensive hardware profiling inside Claude Desktop"
+  },
   "url:https://twitter.com/choblin29/status/2135375741286338975": {
    "at": "2026-12-25T13:47:50+00:00",
    "channel": "digest",
@@ -7763,6 +7831,18 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Open-Source Community Protests Anthropic Safeguards on Pretraining Research"
+  },
+  "url:https://twitter.com/mgrczyk/status/2136614860826067238": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Deleted Anthropic engineer comments on lethal AI authority spark backlash"
+  },
+  "url:https://twitter.com/nicodalporto/status/2137242152950452287": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Deleted Anthropic engineer comments on lethal AI authority spark backlash"
   },
   "url:https://twitter.com/vaibhavlab/status/2134883562709303615": {
    "at": "2026-12-22T23:06:39+00:00",
@@ -7889,6 +7969,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI's Skydive has a free, open-source alternative"
+  },
+  "url:https://zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes": {
+   "at": "2026-12-28T06:31:56+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "Deleted Anthropic engineer comments on lethal AI authority spark backlash"
   }
  }
 }
