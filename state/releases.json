@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 27
+  "OpenAI API changelog": 28
  },
  "health": {
   "OpenAI API changelog": {
@@ -6725,7 +6725,7 @@
      "Designed for high-volume processing and latency-sensitive use cases."
     ]
    },
-   "duplicates": 0,
+   "duplicates": 1,
    "events": [
     {
      "at": "2026-12-25T14:54:22+00:00",
@@ -6736,6 +6736,11 @@
      "at": "2026-12-28T11:56:20+00:00",
      "note": "UNCONFIRMED → OFFICIAL_CONFIRMED",
      "type": "confirmed"
+    },
+    {
+     "at": "2026-12-28T22:43:39+00:00",
+     "note": "models.dev listings (early signal)",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -6743,7 +6748,7 @@
    ],
    "first_detected": "2026-12-25T14:54:22+00:00",
    "id": "moonshot:kimi-k-3-2-flash",
-   "last_updated": "2026-12-28T11:56:21+00:00",
+   "last_updated": "2026-12-28T22:43:39+00:00",
    "model_ids": [
     "kimi-k3.2-flash"
    ],
@@ -19529,6 +19534,7 @@
   "Gemini API release notes": {
    "initialized": true,
    "seen": [
+    "daef9b2913a69e1f",
     "a0f1ffce93650294",
     "a181ec15d919838c",
     "7e165120ad2de4b6",
@@ -22920,6 +22926,7 @@
   "models.dev listings (early signal)": {
    "initialized": true,
    "seen": [
+    "moonshotai/kimi-k3.2-flash",
     "alibaba/mindlab/macaron-v1.1-venti-ultra",
     "alibaba/mindlab/macaron-v1.1-venti-max",
     "anthropic/claude-sonnet-5-6",
