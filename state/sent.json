@@ -3540,11 +3540,6 @@
    "priority": "P3",
    "title": "Anthropic's Crypto-Notes"
   },
-  "url:https://github.com/anthropics/multi-agent-political-economy": {
-   "at": "2026-12-15T23:37:08+00:00",
-   "channel": "discovery",
-   "title": "anthropics/multi-agent-political-economy"
-  },
   "url:https://github.com/anthropics/rattle": {
    "at": "2026-12-19T09:32:36+00:00",
    "channel": "discovery",
@@ -3715,6 +3710,11 @@
    "channel": "discovery",
    "title": "chen9965/shift"
   },
+  "url:https://github.com/chinnac52/rebill-graph": {
+   "at": "2026-12-29T23:51:22+00:00",
+   "channel": "discovery",
+   "title": "chinnac52/Rebill-Graph"
+  },
   "url:https://github.com/cixisvesper/dsh-soundtry": {
    "at": "2026-12-23T01:34:16+00:00",
    "channel": "discovery",
@@ -3825,11 +3825,6 @@
    "channel": "discovery",
    "title": "domdomegg/airtable-mcp-server"
   },
-  "url:https://github.com/doorlessai/explainer-video": {
-   "at": "2026-12-15T23:37:08+00:00",
-   "channel": "discovery",
-   "title": "doorlessai/explainer-video"
-  },
   "url:https://github.com/duyunzhoudyz/dyz-med-paper-skills": {
    "at": "2026-12-26T17:50:54+00:00",
    "channel": "discovery",
@@ -3915,11 +3910,6 @@
    "channel": "discovery",
    "title": "feenlace/mcp-1c"
   },
-  "url:https://github.com/felipebasurto/unslop-ui": {
-   "at": "2026-12-15T23:37:08+00:00",
-   "channel": "discovery",
-   "title": "felipebasurto/unslop-ui"
-  },
   "url:https://github.com/first-fluke/oh-my-agent": {
    "at": "2026-12-22T02:48:06+00:00",
    "channel": "discovery",
@@ -3945,6 +3935,11 @@
    "channel": "discovery",
    "title": "fossasia/arnstack"
   },
+  "url:https://github.com/fournarin/claymation": {
+   "at": "2026-12-29T23:51:22+00:00",
+   "channel": "discovery",
+   "title": "fournarin/claymation"
+  },
   "url:https://github.com/ftooling/fcode": {
    "at": "2026-12-22T02:48:06+00:00",
    "channel": "discovery",
@@ -3959,11 +3954,6 @@
    "at": "2026-12-23T01:34:16+00:00",
    "channel": "discovery",
    "title": "future-agi/future-agi"
-  },
-  "url:https://github.com/future-agi/omega": {
-   "at": "2026-12-15T23:37:08+00:00",
-   "channel": "discovery",
-   "title": "future-agi/omega"
   },
   "url:https://github.com/gary23w/f-ck_data_brokers": {
    "at": "2026-12-16T11:52:24+00:00",
@@ -4295,6 +4285,11 @@
    "channel": "discovery",
    "title": "LemonFace0309/charles-skills"
   },
+  "url:https://github.com/leobernazzoli/co-op": {
+   "at": "2026-12-29T23:51:22+00:00",
+   "channel": "discovery",
+   "title": "LeoBernazzoli/co-op"
+  },
   "url:https://github.com/leonxlnx/cinetic": {
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
@@ -4331,6 +4326,11 @@
    "at": "2026-12-17T18:02:34+00:00",
    "channel": "discovery",
    "title": "loopgain-ai/loopgain"
+  },
+  "url:https://github.com/lucaisgrowing/muse-switcher": {
+   "at": "2026-12-29T23:51:22+00:00",
+   "channel": "discovery",
+   "title": "lucaisgrowing/muse-switcher"
   },
   "url:https://github.com/lusor-ai/lusor": {
    "at": "2026-12-27T13:48:58+00:00",
@@ -4955,10 +4955,10 @@
    "channel": "discovery",
    "title": "trustabl/shadow-ai"
   },
-  "url:https://github.com/tubelabhq/youtube-research-skills": {
-   "at": "2026-12-15T23:37:08+00:00",
+  "url:https://github.com/unagi-cq/cdp-bridge-mcp": {
+   "at": "2026-12-29T23:51:22+00:00",
    "channel": "discovery",
-   "title": "TubeLabHQ/youtube-research-skills"
+   "title": "Unagi-cq/cdp-bridge-mcp"
   },
   "url:https://github.com/unitycatalog/unitycatalog": {
    "at": "2026-12-19T00:49:00+00:00",
@@ -4979,6 +4979,11 @@
    "at": "2026-12-17T18:02:34+00:00",
    "channel": "discovery",
    "title": "Vibha-Ramprakash/claude-video-effects"
+  },
+  "url:https://github.com/visionaix/agentrypoint": {
+   "at": "2026-12-29T23:51:22+00:00",
+   "channel": "discovery",
+   "title": "VisionAIx/agentrypoint"
   },
   "url:https://github.com/vllm-project/vllm": {
    "at": "2026-12-24T01:39:51+00:00",
@@ -5004,6 +5009,11 @@
    "at": "2026-12-27T19:58:53+00:00",
    "channel": "discovery",
    "title": "w8123/EnterpriseAgentFramework"
+  },
+  "url:https://github.com/walmfml88886666/paper2lab": {
+   "at": "2026-12-29T23:51:22+00:00",
+   "channel": "discovery",
+   "title": "walmfml88886666/Paper2Lab"
   },
   "url:https://github.com/wanxingai/lightagent": {
    "at": "2026-12-28T12:05:58+00:00",
@@ -5164,16 +5174,6 @@
    "channel": "discovery",
    "title": "ArnieRamesh/CounterStrike-Dataset"
   },
-  "url:https://huggingface.co/datasets/lumineresearch/lumine2-data": {
-   "at": "2026-12-15T23:37:08+00:00",
-   "channel": "discovery",
-   "title": "LumineResearch/Lumine2-data"
-  },
-  "url:https://huggingface.co/datasets/rpgforgeai/librivox-character-voices": {
-   "at": "2026-12-15T23:37:08+00:00",
-   "channel": "discovery",
-   "title": "RPGForgeAI/librivox-character-voices"
-  },
   "url:https://huggingface.co/datasets/theagenticdatacompany/open-yap-1k": {
    "at": "2026-12-19T21:33:59+00:00",
    "channel": "discovery",
@@ -5209,6 +5209,11 @@
    "channel": "discovery",
    "title": "meta-models/Muse-Glimmer-1.5-30B-GGUF"
   },
+  "url:https://huggingface.co/openbmb/minicpm-o-5_5": {
+   "at": "2026-12-29T23:51:22+00:00",
+   "channel": "discovery",
+   "title": "openbmb/MiniCPM-o-5_5"
+  },
   "url:https://huggingface.co/qwen/qwen4-35b-a3b": {
    "at": "2026-12-26T01:30:24+00:00",
    "channel": "discovery",
@@ -5218,11 +5223,6 @@
    "at": "2026-12-25T10:57:24+00:00",
    "channel": "discovery",
    "title": "harness-hub/harness-leaderboard"
-  },
-  "url:https://huggingface.co/steelmanlabs/dexter-1-0.8b": {
-   "at": "2026-12-15T23:37:08+00:00",
-   "channel": "discovery",
-   "title": "SteelmanLabs/Dexter-1-0.8B"
   },
   "url:https://huggingface.co/telegrammessenger/tinyasr": {
    "at": "2026-12-27T13:48:58+00:00",
