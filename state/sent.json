@@ -600,30 +600,6 @@
    "priority": "P2",
    "title": "Lyria 3 Clip Preview"
   },
-  "title:3 flash gemini": {
-   "at": "2026-12-15T08:46:11+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "Gemini 3 Flash"
-  },
-  "title:3.1 flash gemini live": {
-   "at": "2026-12-15T08:46:12+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "Gemini 3.1 Flash Live"
-  },
-  "title:3.1 flash gemini tts": {
-   "at": "2026-12-15T08:46:13+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "Gemini 3.1 Flash TTS"
-  },
-  "title:3.5 gemini live translate": {
-   "at": "2026-12-15T08:46:12+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "Gemini 3.5 Live Translate"
-  },
   "title:3.5 lyria": {
    "at": "2026-12-16T04:34:53+00:00",
    "channel": "release",
@@ -1038,12 +1014,6 @@
    "priority": "P1",
    "title": "Elevated errors and latency across several APIs"
   },
-  "title:across build codex mixi software teams": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "How teams across MIXI build software with Codex"
-  },
   "title:across business chatgpt elevated errors plans plus pro team": {
    "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
@@ -1284,12 +1254,6 @@
    "priority": "P2",
    "title": "Newsweek files class-action copyright lawsuit against OpenAI"
   },
-  "title:age human preserving superintelligence understanding": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Preserving human understanding in the age of superintelligence"
-  },
   "title:agency agents human openai outlines over preserve research strategy": {
    "at": "2026-12-19T17:05:05+00:00",
    "channel": "digest",
@@ -1385,12 +1349,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "METR report flags Anthropic AI agents oversight gaps"
-  },
-  "title:agents ai api check codex decisions keeps ollive": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex"
   },
   "title:agents ai behavior daily human-like korea openai surprises virtual wedding": {
    "at": "2026-12-25T22:55:36+00:00",
@@ -1776,12 +1734,6 @@
    "priority": "P2",
    "title": "A Sonnet for Another Machine"
   },
-  "title:answer insurance": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Is insurance the answer?"
-  },
   "title:anthropic applicants claims grant independent over require research similar terms waive": {
    "at": "2026-12-24T13:53:18+00:00",
    "channel": "digest",
@@ -2052,12 +2004,6 @@
    "priority": "P3",
    "title": "Robinhood lets Elon Musk's Grok trade for customers with human approval switched off - Startup Fortune"
   },
-  "title:apps bot build can deploy grok hosted web": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Grok Bot can now build and deploy hosted web apps"
-  },
   "title:apps build can digital grok iphone mac owning trends without you": {
    "at": "2026-12-20T05:00:30+00:00",
    "channel": "digest",
@@ -2322,12 +2268,6 @@
    "priority": "P2",
    "title": "How Brex is testing Daybreak to speed up security reviews"
   },
-  "title:bring holiday magic more norad openai santa tracks": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
-  },
   "title:brings build cli cross-platform grok vms xai": {
    "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
@@ -2417,12 +2357,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Musk: Looped Grok Models Let SpaceX “Set Effort Levels Easily.” That Makes Their Higher Serving Cost Easier to Charge For - Yahoo Finance"
-  },
-  "title:chat chatgpt experience into merges openai tabs unified work": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI merges Chat and Work tabs into unified ChatGPT experience"
   },
   "title:chatgpt citybiz developing hub inside likely openai startup": {
    "at": "2026-12-18T12:45:22+00:00",
@@ -2598,12 +2532,6 @@
    "priority": "P3",
    "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI"
   },
-  "title:coderabbit codex designer ideas into software turns": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex"
-  },
   "title:codex deprecating desktop intel mac openai support": {
    "at": "2026-12-19T05:12:08+00:00",
    "channel": "digest",
@@ -2615,12 +2543,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI Expands Skydive Voice Computer Control to Windows Desktops"
-  },
-  "title:computer introduces mac openai real-time skydive use": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
   },
   "title:connection conversation deutsche into telekom turns": {
    "at": "2026-12-16T16:07:10+00:00",
@@ -2795,12 +2717,6 @@
    "channel": "release",
    "priority": "P1",
    "title": "kimi-k3.2-flash"
-  },
-  "title:meet skydive": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Meet Skydive"
   },
   "title:model openai partners reportedly selected sol tests": {
    "at": "2026-12-27T05:47:07+00:00",
@@ -3505,6 +3421,11 @@
    "channel": "discovery",
    "title": "Aletheore/Aletheore"
   },
+  "url:https://github.com/alisaitteke/photoshop-mcp": {
+   "at": "2026-12-29T17:30:31+00:00",
+   "channel": "discovery",
+   "title": "alisaitteke/photoshop-mcp"
+  },
   "url:https://github.com/alphadl/mesh-repair-mcp": {
    "at": "2026-12-25T18:57:38+00:00",
    "channel": "discovery",
@@ -3727,6 +3648,11 @@
    "at": "2026-12-26T10:27:44+00:00",
    "channel": "discovery",
    "title": "calmrocks/ai-engineer-notebooks"
+  },
+  "url:https://github.com/cbcoutinho/nextcloud-mcp-server": {
+   "at": "2026-12-29T17:30:31+00:00",
+   "channel": "discovery",
+   "title": "cbcoutinho/nextcloud-mcp-server"
   },
   "url:https://github.com/ccarter01011/traxagent-plugin": {
    "at": "2026-12-21T00:35:49+00:00",
@@ -4173,6 +4099,11 @@
    "channel": "discovery",
    "title": "inclusionAI/AWorld"
   },
+  "url:https://github.com/infiniflow/ragflow": {
+   "at": "2026-12-29T17:30:31+00:00",
+   "channel": "discovery",
+   "title": "infiniflow/ragflow"
+  },
   "url:https://github.com/ink-q/agy-fast": {
    "at": "2026-12-21T00:35:49+00:00",
    "channel": "discovery",
@@ -4182,6 +4113,11 @@
    "at": "2026-12-25T01:33:35+00:00",
    "channel": "discovery",
    "title": "Innei/artideck"
+  },
+  "url:https://github.com/ivanmurzak/unity-mcp": {
+   "at": "2026-12-29T17:30:31+00:00",
+   "channel": "discovery",
+   "title": "IvanMurzak/Unity-MCP"
   },
   "url:https://github.com/jacobthejacobs/claude-lean": {
    "at": "2026-12-23T19:15:19+00:00",
@@ -4600,6 +4536,11 @@
    "channel": "discovery",
    "title": "O2eg/prompt-and-agent-engineering"
   },
+  "url:https://github.com/oliverhees/paibot": {
+   "at": "2026-12-29T17:30:31+00:00",
+   "channel": "discovery",
+   "title": "oliverhees/paibot"
+  },
   "url:https://github.com/onlyreadai/onlyread": {
    "at": "2026-12-18T19:56:51+00:00",
    "channel": "discovery",
@@ -4636,6 +4577,11 @@
    "at": "2026-12-22T02:48:06+00:00",
    "channel": "discovery",
    "title": "patchorbit/domscribe"
+  },
+  "url:https://github.com/pbakaus/impeccable": {
+   "at": "2026-12-29T17:30:31+00:00",
+   "channel": "discovery",
+   "title": "pbakaus/impeccable"
   },
   "url:https://github.com/phuryn/product-engineering": {
    "at": "2026-12-25T10:57:24+00:00",
@@ -4707,6 +4653,11 @@
    "channel": "discovery",
    "title": "Ratnesh-181998/AI-Engineer"
   },
+  "url:https://github.com/realmatthewhsu/folkbench-mcp": {
+   "at": "2026-12-29T17:30:31+00:00",
+   "channel": "discovery",
+   "title": "realMatthewhsu/folkbench-mcp"
+  },
   "url:https://github.com/redai-studio/relax": {
    "at": "2026-12-24T19:04:44+00:00",
    "channel": "discovery",
@@ -4751,6 +4702,11 @@
    "at": "2026-12-21T00:35:49+00:00",
    "channel": "discovery",
    "title": "saadkamal/opensky"
+  },
+  "url:https://github.com/sagargupta16/awesome-mcp-servers": {
+   "at": "2026-12-29T17:30:31+00:00",
+   "channel": "discovery",
+   "title": "Sagargupta16/awesome-mcp-servers"
   },
   "url:https://github.com/saksham10arora-dotcom/everything-claude-codex": {
    "at": "2026-12-17T10:16:41+00:00",
@@ -5740,18 +5696,6 @@
    "priority": "P2",
    "title": "Anthropic stock hits record closing high of $157.05, valuing the company at roughly $2 trillion"
   },
-  "url:https://news.google.com/rss/articles/cbmif0fvx3lxte1rluftdvvftxnywc1iqmnlsxprrezccfrwq2dzmti3wkv1ndh0r0dfdm1acenfakdztg9pulp3ofl5ehvkx19mcf80tvpiyul0n3datzbscjrksefowmwytve4wdfvtmp5a1dqm1rvtkllu3h3z0dmnljhrdyzeeu": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
-  },
-  "url:https://news.google.com/rss/articles/cbmif0fvx3lxte1xnnlfy0tktws0oc14lujwcdu1ytnnunewz0wxcnlicghrd0xmrwduvfpgszzgruv6nxh5ry0xvxjwc3y1czjgq3dot0pgqmrzaljhrkv5bhfnwehjbhzbbmm4oevxtejpuvz6b3y0z0yyagd5cgoys0p3we1wegc": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
-  },
   "url:https://news.google.com/rss/articles/cbmif0fvx3lxte5dt3j1v0dwd0zmdnjva3n4ee5kvzfwvxj4smh3a2y1zjfare1ctejklxrjb2z1cwvknfjrmlq2z2pnd0lqchvoau1uafrlvemxcm41sehuqkv2qla4v2hftdnhv2n2vvjzz2xjqxe3r3ltqxmyylg1cflczmphele": {
    "at": "2026-12-24T22:56:44+00:00",
    "channel": "digest",
@@ -5865,12 +5809,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "METR audit warns Anthropic AI agents can bypass safety controls"
-  },
-  "url:https://news.google.com/rss/articles/cbmigafbvv95cuxnymdtrw1pskzwnhjgt1lpvzd6qznhtdzfs1rtsgxiqmhpu0lgetlhbudmymxmd3pemhhhx0lndu1cahrmakvpcjnlbwdsbfvesjnlz3pjc0hlawlmahb4cgnxcudoafltzvnsznvmdnh1wutqwhzwshbxvexbluvmoa": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
   },
   "url:https://news.google.com/rss/articles/cbmigafbvv95cuxnzeoya0c4awprwldxwtrqd2rzmwpyzvk0delsdwz1r0ritutcsdf3x3jxnewtrfplndlkckr0x2c0r1ixywhordhtq2nomhvnwurysjdxrdv4mzzmmghibnzsdmvlyjnsevpsckrfn0dymjyzslhgzjkym21urkv2oq": {
    "at": "2026-12-23T22:56:38+00:00",
@@ -6093,12 +6031,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic's OSS Scanner led to 21,337 open-source fixes in 2 months - The Next Web"
-  },
-  "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxnoc1pcfv6wl9uqjmxtzbaztyxvtnqvjngamroehbplxzrrxjqwllzv1ltandtq3r4muw2wm1cukv6ukdsdwlzcy1cu2lvvgrzuvcteklpzjixtdm5zdjdzwzyxzhcvgtmmwpzyjl0mew1bvdhrle4swlnvk80wkd3yvlwee9tvzq5ee9jzxr3": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
   },
   "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxnz1rzwxnzczlyqte4djhmq096vfh2eui0vkzfowxvnle0wmn6s203chhctkrhvvvhdzltx01ssehoz1nobg80z0lhskxkd3hzmupibwdemhbam2r1y3vqvmm4s3ezowt0um9wqknxbgljtxjhs2nzu1drdvzbr1hmmhpkbeq4zvbwtepcalhb": {
    "at": "2026-12-28T06:31:56+00:00",
@@ -6604,12 +6536,6 @@
    "priority": "P1",
    "title": "OpenAI details internal agent 'wedding' incident and resumes testing"
   },
-  "url:https://news.google.com/rss/articles/cbmiqwfbvv95cuxooxbtdklynjfbmkdiu3l4nzbmufhidvdjd244qlbpchhwb2xbcwrlcdi3qjnczc1gyvzfmg85uhj2szflwkk2v0g3r2vnv2nfnlzmtwqzq2p6cdhqb3vawm1qs19fmmrxm3o3q29jynv6tktrsdjdqxbrcfltbmroanvadkowrk9jlwrqc1rsnkhxwtnns19wbkzqt20wwk5zqtfmykhhz3dcsvu": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
-  },
   "url:https://news.google.com/rss/articles/cbmiqwfbvv95cuxqshdirgwyyvnryulsa2xga0ltm0fjmzranmzvqldkdk53zej1adloz0g5zm04vkdozer1qtu3mgj5dvlvte5tumt3zmz6y0tjexhyufjluw9hthnbqxnnq1nycddhdgdcmzzfy2lov1hfae1ss09logv0wlbry09er0hoq3dhclrubjm2s3pzbwtuu1r1a0rvdkthyklemzdevgxvymxfz3pgzza": {
    "at": "2026-12-17T13:05:40+00:00",
    "channel": "digest",
@@ -6675,12 +6601,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic stock hits record closing high of $157.05, valuing the company at roughly $2 trillion"
-  },
-  "url:https://news.google.com/rss/articles/cbmisgfbvv95cuxocnrwms16am5irjdudhd2nvhjndbdlvrhchvrdunvwhz6etbsdwxka3viyvc5yuhvsxpmxzznc3ljdl94dtnyuetyuxlrc21hthzpnjbvwxoyodhzmf81rhdtu3ldshzws0hnefjeotayawmxoek5c2m3bl9onjbwvgnxdm5ymfhrs1ppytlob2ptcuq3tudlvljrn3fpvnf4mxlqothfsunqdw52mlzizerb": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
   },
   "url:https://news.google.com/rss/articles/cbmisgfbvv95cuxpckg0lvz5bmxhrxbecw1etfbnnmptymlqc0pycxhrrjbytxoxchjklu9svmdctxjstuvyddbytdduc09venzfchlyohbzegfhn2dhtulsbjjwynm5uk10mu5mn2ozvxvrumdozxfrlvjqandctdjfwtfwdnrgvdc2azjos053yk5ptkutanjsampyvklsvvjpc09imlczrfztqknqa2pscmzidtmxymvbvgz30gg_aufvx3lxtfa2nwxud1bku0licxf2b2eyx1rvmgdiqllurwppekt2txvxz0jtmxl2tlvawwgylxpftvljs1hrmzzvx3kznmdjbvlfafpsa2vfr01fskzinexndwfpnxzveww5ymfsofbjthpmtgvbdeljz1zpsc1bqmnyci0wrelqsgwybf9dn2cxt1uyrwzoamqyzfzwajcyrudfzfdzuuvquzatul9rzdbqde1plvrjy2n6zulhneficwk0c2dr": {
    "at": "2026-12-20T17:23:07+00:00",
@@ -6849,12 +6769,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Four US States Sue OpenAI, Anthropic, and Others to Halt Frontier AI"
-  },
-  "url:https://news.google.com/rss/articles/cbmiwafbvv95cuxoudhvd1ntv3f2sevyv1atytntlun2nevkdfvdskldoec1mjbdrm0ymtfsswrbwklywjhmmetwmfnlmmdwndbmc1zowu0tvgpxd2tds0dqn1mtq0zxrevfynfkcnk1wgzfafmtsm5oexfksnzmc1izdnfdejlfmeletwxhdxu4x2lpvhbiedrxaxb0enbeeflrckt2wnpin3romghtvm5zbdjuvnjtyuflbnczb09odvfeylvpqkzylug": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
   },
   "url:https://news.google.com/rss/articles/cbmiwafbvv95cuxpnkm0m1zsquvvanrybhpxr2zhckmyoetrvdvfzfbxrgfqy0pmmnvjuuh0ovzmmldhqu95qu5fxzvnmuxzdtjrcehpavutbelqujdwltrks3zquhbiwkjibehtsjbrv09wzfozqkkxrunxrm9on0rwm2t0mvz4ytrwsu1ndhdlcm1yb2trtu1izkzxcld1alhby2vqterpuk9qdmd6ys1mv0fpwhpfa05yy0e1bjnevgrycwm4uzqttue": {
    "at": "2026-12-19T05:12:08+00:00",
@@ -7114,12 +7028,6 @@
    "priority": "P2",
    "title": "How Brex is testing Daybreak to speed up security reviews"
   },
-  "url:https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex"
-  },
   "url:https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
    "at": "2026-12-16T16:07:10+00:00",
    "channel": "alerts",
@@ -7137,18 +7045,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "How Meesho lets AI clear low-risk pull requests"
-  },
-  "url:https://openai.com/business/customer-stories/mixi-codex": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "How teams across MIXI build software with Codex"
-  },
-  "url:https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex"
   },
   "url:https://openai.com/business/customer-stories/perfectted": {
    "at": "2026-12-17T10:09:33+00:00",
@@ -7228,35 +7124,17 @@
    "priority": "P1",
    "title": "GPT-Live-1.2"
   },
-  "url:https://openai.com/index/is-insurance-the-answer": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Is insurance the answer?"
-  },
   "url:https://openai.com/index/market-beyond-your-means": {
    "at": "2026-12-18T19:09:45+00:00",
    "channel": "alerts",
    "priority": "P2",
    "title": "Market beyond your means"
   },
-  "url:https://openai.com/index/meet-skydive": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
-  },
   "url:https://openai.com/index/next-generation-game-development": {
    "at": "2026-12-21T19:13:37+00:00",
    "channel": "alerts",
    "priority": "P2",
    "title": "The next generation of game development"
-  },
-  "url:https://openai.com/index/norad-tracks-santa-2026": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
   },
   "url:https://openai.com/index/openai-safety-cases-update": {
    "at": "2026-12-23T06:03:04+00:00",
@@ -7269,12 +7147,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Opening an OpenAI Office in Canada"
-  },
-  "url:https://openai.com/index/preserving-human-understanding": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Preserving human understanding in the age of superintelligence"
   },
   "url:https://openai.com/index/surprising-agent-behavior-in-eim1": {
    "at": "2026-12-24T06:05:45+00:00",
@@ -7672,12 +7544,6 @@
    "priority": "P3",
    "title": "Anthropic brings quick write and live translation to Claude - Yahoo Tech"
   },
-  "url:https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
-  },
   "url:https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive": {
    "at": "2026-12-17T05:53:43+00:00",
    "channel": "digest",
@@ -7810,12 +7676,6 @@
    "priority": "P2",
    "title": "Musk Shares Internal Grok Model Artificial Analysis Scores"
   },
-  "url:https://testingcatalog.com/grok-bot-can-now-build-and-deploy-apps-with-hosting-and-sign-in": {
-   "at": "2026-12-15T08:46:20+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Grok Bot can now build and deploy hosted web apps"
-  },
   "url:https://testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud": {
    "at": "2026-12-28T22:28:02+00:00",
    "channel": "digest",
@@ -7827,12 +7687,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
-  },
-  "url:https://testingcatalog.com/openai-launches-skydive-for-real-time-computer-use-on-mac": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
   },
   "url:https://testingcatalog.com/openai-launches-voyager-program-with-new-gpt-ada-model": {
    "at": "2026-12-21T15:20:04+00:00",
@@ -8014,18 +7868,6 @@
    "priority": "P3",
    "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web"
   },
-  "url:https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI merges Chat and Work tabs into unified ChatGPT experience"
-  },
-  "url:https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
-  },
   "url:https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": {
    "at": "2026-12-27T13:18:04+00:00",
    "channel": "digest",
@@ -8121,12 +7963,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Daniela Amodei’s Anthropic stake hits $37 billion before Dec. 21 - TheStreet"
-  },
-  "url:https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": {
-   "at": "2026-12-15T13:56:07+00:00",
-   "channel": "digest",
-   "priority": "P0",
-   "title": "OpenAI introduces Skydive for real-time computer use on Mac"
   },
   "url:https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": {
    "at": "2026-12-16T21:06:45+00:00",
