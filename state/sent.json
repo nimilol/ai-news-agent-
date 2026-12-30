@@ -30,23 +30,11 @@
    "priority": "P0",
    "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
   },
-  "model:google:gemini-4": {
-   "at": "2026-12-16T04:34:49+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 4"
-  },
   "model:google:gemini-4-helium": {
    "at": "2026-12-18T19:09:35+00:00",
    "channel": "release",
    "priority": "P1",
    "title": "Gemini 4 Helium"
-  },
-  "model:google:gemini-decision-2": {
-   "at": "2026-12-16T04:34:50+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Decision 2"
   },
   "model:google:gemini-helium": {
    "at": "2026-12-18T19:09:32+00:00",
@@ -66,12 +54,6 @@
    "priority": "P1",
    "title": "Gemini Live Duplex 1"
   },
-  "model:google:lyria-4": {
-   "at": "2026-12-16T04:34:52+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Lyria 4"
-  },
   "model:moonshot:kimi-k-3-2": {
    "at": "2026-12-22T09:11:12+00:00",
    "channel": "release",
@@ -89,12 +71,6 @@
    "channel": "release",
    "priority": "P1",
    "title": "GPT-5.6"
-  },
-  "model:openai:gpt-6": {
-   "at": "2026-12-16T04:34:48+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-6 Cyber"
   },
   "model:openai:gpt-6-2-cyber": {
    "at": "2026-12-22T01:37:59+00:00",
@@ -414,12 +390,6 @@
    "priority": "P3",
    "title": "Despite #DeClaude, Anthropic Is Worth More Than $2 Trillion - www.trendingtopics.eu"
   },
-  "title:2 decision gemini": {
-   "at": "2026-12-16T04:34:50+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Decision 2"
-  },
   "title:20 3.6t 4.8 beta days grok model musk out shattered.io soon": {
    "at": "2026-12-29T07:06:25+00:00",
    "channel": "digest",
@@ -612,18 +582,6 @@
    "priority": "P1",
    "title": "GPT-6.3 Astra Exploits Vending Simulation, Dominates New Vending-Bench 3"
   },
-  "title:3 clip lyria preview": {
-   "at": "2026-12-16T04:34:53+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "Lyria 3 Clip Preview"
-  },
-  "title:3.5 lyria": {
-   "at": "2026-12-16T04:34:53+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "Lyria 3.5"
-  },
   "title:3.6t admits code confidence deeper doesn finance fix grok looping musk payoff rides show spacex yahoo yet": {
    "at": "2026-12-29T07:06:25+00:00",
    "channel": "digest",
@@ -660,12 +618,6 @@
    "priority": "P3",
    "title": "New free model on OpenRouter: Google: Lyria 4 (google/lyria-4)"
   },
-  "title:4 gemini": {
-   "at": "2026-12-16T04:34:49+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 4"
-  },
   "title:4 gemini helium": {
    "at": "2026-12-18T19:09:35+00:00",
    "channel": "release",
@@ -683,12 +635,6 @@
    "channel": "release",
    "priority": "P2",
    "title": "Gemini 4 Live"
-  },
-  "title:4 lyria": {
-   "at": "2026-12-16T04:34:52+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Lyria 4"
   },
   "title:4.8 4.9 announces followed grok musk next release week": {
    "at": "2026-12-18T05:22:23+00:00",
@@ -971,12 +917,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Grok Child Sexual Abuse Image Suits Centralized In Ark. - Law360"
-  },
-  "title:accelerating ai between companies gap so use": {
-   "at": "2026-12-16T04:35:02+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "AI use is accelerating. So is the gap between companies."
   },
   "title:access adds camera chatgpt device microphone openai plugins": {
    "at": "2026-12-18T05:22:23+00:00",
@@ -1589,12 +1529,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI safety cases now gate its AI research"
-  },
-  "title:ai clear lets low-risk meesho pull requests": {
-   "at": "2026-12-16T04:35:02+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "How Meesho lets AI clear low-risk pull requests"
   },
   "title:ai coding grok information into keep locked spacex struggles tool users": {
    "at": "2026-12-20T17:23:07+00:00",
@@ -2604,12 +2538,6 @@
    "priority": "P1",
    "title": "Create live music videos with Skydive"
   },
-  "title:cyber gpt-6": {
-   "at": "2026-12-16T04:34:48+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-6 Cyber"
-  },
   "title:cyber gpt-6.2": {
    "at": "2026-12-22T01:37:59+00:00",
    "channel": "release",
@@ -3018,12 +2946,6 @@
    "priority": "P3",
    "title": "Grok token exchange rates posted for CHF, ETH, SOL"
   },
-  "url:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": {
-   "at": "2026-12-16T04:34:49+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 4"
-  },
   "url:https://breakingthenews.net/article/musk:-user-data-would-help-grok-fix-its-errors/67814254": {
    "at": "2026-12-20T17:23:07+00:00",
    "channel": "digest",
@@ -3143,12 +3065,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Grok Bot gains iMessage group chat integration and holiday usage limits"
-  },
-  "url:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
-   "at": "2026-12-16T04:34:49+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 4"
   },
   "url:https://developers.openai.com/api/docs/changelog.md": {
    "at": "2026-12-22T22:11:10+00:00",
@@ -4185,6 +4101,11 @@
    "channel": "discovery",
    "title": "jin-bo/agentao"
   },
+  "url:https://github.com/jlsteenwyk/iris": {
+   "at": "2026-12-30T07:00:48+00:00",
+   "channel": "discovery",
+   "title": "JLSteenwyk/iris"
+  },
   "url:https://github.com/jordanburke/reddit-mcp-server": {
    "at": "2026-12-17T01:53:36+00:00",
    "channel": "discovery",
@@ -4229,6 +4150,11 @@
    "at": "2026-12-18T19:56:51+00:00",
    "channel": "discovery",
    "title": "KevinChu1110/driftnet"
+  },
+  "url:https://github.com/kortix-ai/companyos": {
+   "at": "2026-12-30T07:00:48+00:00",
+   "channel": "discovery",
+   "title": "kortix-ai/CompanyOS"
   },
   "url:https://github.com/kriasoft/react-starter-kit": {
    "at": "2026-12-23T01:34:16+00:00",
@@ -4332,6 +4258,11 @@
    "channel": "discovery",
    "title": "lucaisgrowing/muse-switcher"
   },
+  "url:https://github.com/lumiwealth/lumibot": {
+   "at": "2026-12-30T07:00:48+00:00",
+   "channel": "discovery",
+   "title": "Lumiwealth/lumibot"
+  },
   "url:https://github.com/lusor-ai/lusor": {
    "at": "2026-12-27T13:48:58+00:00",
    "channel": "discovery",
@@ -4346,6 +4277,11 @@
    "at": "2026-12-27T19:58:53+00:00",
    "channel": "discovery",
    "title": "lymvista/DeskDive"
+  },
+  "url:https://github.com/lynote-ai/ai-study-guide-maker": {
+   "at": "2026-12-30T07:00:48+00:00",
+   "channel": "discovery",
+   "title": "lynote-ai/ai-study-guide-maker"
   },
   "url:https://github.com/maobao-ai/banana3-25d-parallax": {
    "at": "2026-12-19T00:49:00+00:00",
@@ -4561,6 +4497,11 @@
    "at": "2026-12-24T01:39:51+00:00",
    "channel": "discovery",
    "title": "nyosegawa/muse-talk"
+  },
+  "url:https://github.com/nyxera0x/blueprint": {
+   "at": "2026-12-30T07:00:48+00:00",
+   "channel": "discovery",
+   "title": "Nyxera0x/blueprint"
   },
   "url:https://github.com/nyxera0x/cutaway": {
    "at": "2026-12-28T22:51:58+00:00",
@@ -5070,6 +5011,11 @@
    "channel": "discovery",
    "title": "xqcherry/Codex-WebUI"
   },
+  "url:https://github.com/yanstd888/9routerx-vscode": {
+   "at": "2026-12-30T07:00:48+00:00",
+   "channel": "discovery",
+   "title": "yanstd888/9routerx-vscode"
+  },
   "url:https://github.com/yaojingang/aichat": {
    "at": "2026-12-22T19:35:08+00:00",
    "channel": "discovery",
@@ -5174,6 +5120,11 @@
    "channel": "discovery",
    "title": "ArnieRamesh/CounterStrike-Dataset"
   },
+  "url:https://huggingface.co/datasets/cyberplayground-bench/cyberplayground": {
+   "at": "2026-12-30T07:00:48+00:00",
+   "channel": "discovery",
+   "title": "cyberplayground-bench/cyberplayground"
+  },
   "url:https://huggingface.co/datasets/theagenticdatacompany/open-yap-1k": {
    "at": "2026-12-19T21:33:59+00:00",
    "channel": "discovery",
@@ -5223,6 +5174,11 @@
    "at": "2026-12-25T10:57:24+00:00",
    "channel": "discovery",
    "title": "harness-hub/harness-leaderboard"
+  },
+  "url:https://huggingface.co/spaces/huggingfacetb/smol-training-playbook": {
+   "at": "2026-12-30T07:00:48+00:00",
+   "channel": "discovery",
+   "title": "HuggingFaceTB/smol-training-playbook"
   },
   "url:https://huggingface.co/telegrammessenger/tinyasr": {
    "at": "2026-12-27T13:48:58+00:00",
@@ -7082,12 +7038,6 @@
    "priority": "P1",
    "title": "GPT-6.3 Astra"
   },
-  "url:https://openai.com/business/customer-stories/meesho-code-review-codex": {
-   "at": "2026-12-16T04:35:02+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "How Meesho lets AI clear low-risk pull requests"
-  },
   "url:https://openai.com/business/customer-stories/perfectted": {
    "at": "2026-12-17T10:09:33+00:00",
    "channel": "alerts",
@@ -7111,18 +7061,6 @@
    "channel": "release",
    "priority": "P1",
    "title": "GPT-6.3 Astra"
-  },
-  "url:https://openai.com/index/dynamic-weird-machine-programming": {
-   "at": "2026-12-16T04:34:48+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-6 Cyber"
-  },
-  "url:https://openai.com/index/enterprise-ai-in-2027": {
-   "at": "2026-12-16T04:35:02+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "AI use is accelerating. So is the gap between companies."
   },
   "url:https://openai.com/index/faster-inference-with-etched": {
    "at": "2026-12-19T05:12:08+00:00",
