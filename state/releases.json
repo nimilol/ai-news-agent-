@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 33
+  "OpenAI API changelog": 34
  },
  "health": {
   "OpenAI API changelog": {
@@ -16963,7 +16963,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-23T10:27:07+00:00",
+    "specs_checked": "2026-12-30T17:47:29+00:00",
     "status": "active"
    },
    "gpt-image-2.5-sunburst": {
@@ -16979,7 +16979,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-23T10:27:08+00:00",
+    "specs_checked": "2026-12-30T17:47:29+00:00",
     "status": "active"
    },
    "gpt-image-2.6-flare": {
@@ -16995,7 +16995,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-23T10:27:08+00:00",
+    "specs_checked": "2026-12-30T17:47:29+00:00",
     "status": "active"
    },
    "gpt-image-2.6-sunburst": {
@@ -17011,7 +17011,7 @@
      "output_modalities": "image",
      "output_price": 30.0
     },
-    "specs_checked": "2026-12-23T10:27:08+00:00",
+    "specs_checked": "2026-12-30T17:47:29+00:00",
     "status": "active"
    },
    "gpt-live-1": {
