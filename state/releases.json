@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 34
+  "OpenAI API changelog": 35
  },
  "health": {
   "OpenAI API changelog": {
@@ -2020,6 +2020,467 @@
     "id": "Qwen-Audio-3.0-TTS-Plus",
     "method": "model lineage: same family, previous version (different tier, lower confidence)",
     "name": "Qwen Audio 3.0 Tts Plus"
+   },
+   "priority": "P1",
+   "source_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "alibaba:qwen-audio-4-asr": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "alibaba",
+   "comparison_summary": "compared with Qwen Audio 3.1 Asr Flash",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     2040,
+     2041
+    ],
+    "notification": "alibaba:qwen-audio-4-asr|release|033e550288",
+    "receipt": {
+     "at": "2026-12-30T23:56:27+00:00",
+     "message_id": 2042,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-30T23:56:27+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Yes: listed in Alibaba Cloud Model Studio new models as `qwen-audio-4-asr`",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "speech captured in challenging acoustic conditions.",
+      "source": 1,
+      "text": "Transcribes speech captured in challenging acoustic conditions."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "does": "Transcribes audio with timestamps and consistent speaker labels, handling multilingual speech and challenging acoustic conditions.",
+     "introduced": "Qwen-Audio-4-ASR, an audio language model for speech recognition and speaker diarization."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "description": "Qwen-Audio-3.1-ASR-Flash is a large-scale model supporting efficient short speech recognition, designed for high-quality, multilingual, and cultural content transcription scenarios. The model supports multilingual and multi-regional Chinese dialect recognition, and is optimized for the rhythm, cadence, and classical Chinese expression of ancient Chinese poetry. It features context enhancement,…"
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "qwen-audio-4-asr": {
+      "name": null,
+      "specs": {
+       "description": "Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across…"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "Transcribes recordings with speaker labels and timestamps across multilingual audio and challenging acoustic conditions.",
+     "Associates each speaker's words with timestamps and maintains consistent speaker labels via speaker diarization."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-30T23:50:58+00:00",
+     "note": "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://alibabacloud.com/help/model-studio/newly-released-models#Qwen-Audio-4-ASR",
+    "https://alibabacloud.com/help/model-studio/newly-released-models#qwen-audio-4-asr"
+   ],
+   "first_detected": "2026-12-30T23:50:58+00:00",
+   "id": "alibaba:qwen-audio-4-asr",
+   "last_updated": "2026-12-30T23:56:27+00:00",
+   "model_ids": [
+    "qwen-audio-4-asr"
+   ],
+   "model_name": "Qwen-Audio-4-ASR",
+   "official_sources": [
+    {
+     "kind": "listed",
+     "source": "Alibaba Cloud Model Studio new models",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
+     "kind": "listed",
+     "source": "Alibaba Cloud Model Studio new models",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    }
+   ],
+   "previous_model": {
+    "id": "Qwen-Audio-3.1-ASR-Flash",
+    "method": "model lineage: same family, previous version (different tier, lower confidence)",
+    "name": "Qwen Audio 3.1 Asr Flash"
+   },
+   "priority": "P1",
+   "source_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "alibaba:qwen-audio-4-asr-streaming": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "alibaba",
+   "comparison_summary": "compared with Qwen Audio 3.1 Asr Flash",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     2037,
+     2038
+    ],
+    "notification": "alibaba:qwen-audio-4-asr-streaming|release|c96a823346",
+    "receipt": {
+     "at": "2026-12-30T23:56:26+00:00",
+     "message_id": 2039,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-30T23:56:25+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Yes: listed in Alibaba Cloud Model Studio new models as `qwen-audio-4-asr-streaming`",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "making it ideal for applications such as voice input, real-time subtitling, meetings, and customer service calls.",
+      "source": 1,
+      "text": "The model is suited for applications like voice input, live subtitling, meetings, and call centers."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "It provides an API-ready model for streaming multilingual and Chinese dialect speech recognition directly on Alibaba Cloud Model Studio.",
+     "does": "It delivers continuous, incremental speech-to-text transcriptions as audio streams in.",
+     "introduced": "Qwen-Audio-4-ASR-Streaming, a real-time automatic speech recognition model.",
+     "problem": "Handling speech recognition tasks that require real-time, low-latency text output as audio is being captured.",
+     "who": "Developers building voice input tools, live subtitling, meeting transcription, and customer service call handling."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "description": "Qwen-Audio-3.1-ASR-Flash is a large-scale model supporting efficient short speech recognition, designed for high-quality, multilingual, and cultural content transcription scenarios. The model supports multilingual and multi-regional Chinese dialect recognition, and is optimized for the rhythm, cadence, and classical Chinese expression of ancient Chinese poetry. It features context enhancement,…"
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "qwen-audio-4-asr-streaming": {
+      "name": null,
+      "specs": {
+       "description": "Qwen-Audio-4-ASR-Streaming is a streaming model designed for real-time automatic speech recognition (ASR). It provides continuous, incremental transcriptions as audio is received, making it ideal for applications such as voice input, real-time subtitling, meetings, and customer service calls. The model supports a wide range of languages and Chinese dialects, and now includes an optional,…"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "It delivers continuous, incremental transcriptions as audio is streamed.",
+     "It supports a broad selection of languages and regional Chinese dialects."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-30T23:49:55+00:00",
+     "note": "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://alibabacloud.com/help/model-studio/newly-released-models#Qwen-Audio-4-ASR-Streaming",
+    "https://alibabacloud.com/help/model-studio/newly-released-models#qwen-audio-4-asr-streaming"
+   ],
+   "first_detected": "2026-12-30T23:49:55+00:00",
+   "id": "alibaba:qwen-audio-4-asr-streaming",
+   "last_updated": "2026-12-30T23:56:25+00:00",
+   "model_ids": [
+    "qwen-audio-4-asr-streaming"
+   ],
+   "model_name": "Qwen-Audio-4-ASR-Streaming",
+   "official_sources": [
+    {
+     "kind": "listed",
+     "source": "Alibaba Cloud Model Studio new models",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
+     "kind": "listed",
+     "source": "Alibaba Cloud Model Studio new models",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    }
+   ],
+   "previous_model": {
+    "id": "Qwen-Audio-3.1-ASR-Flash",
+    "method": "model lineage: same family, previous version (different tier, lower confidence)",
+    "name": "Qwen Audio 3.1 Asr Flash"
+   },
+   "priority": "P1",
+   "source_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "alibaba:qwen-audio-4-live": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "alibaba",
+   "comparison_summary": "compared with Qwen Audio 3.1 Live",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     2046,
+     2047
+    ],
+    "notification": "alibaba:qwen-audio-4-live|release|e6941b3e89",
+    "receipt": {
+     "at": "2026-12-30T23:56:30+00:00",
+     "message_id": 2048,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-30T23:56:29+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Yes: listed in Alibaba Cloud Model Studio new models as `qwen-audio-4-live`",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "delivers significant advancements in model intelligence, low-latency full-duplex interaction, and agentic task execution",
+      "source": 1,
+      "text": "Delivers significant advancements in model intelligence, low-latency full-duplex interaction, and agentic task execution."
+     },
+     {
+      "quote": "enables smarter, more natural, and more capable voice experiences, allowing users to converse and accomplish tasks simultaneously",
+      "source": 1,
+      "text": "Enables smarter, more natural, and more capable voice experiences."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "It makes it possible to build voice applications where agents converse naturally and take actions concurrently.",
+     "different": "It provides natively full-duplex interaction combined with agentic capabilities rather than traditional voice interfaces.",
+     "does": "Enables low-latency voice conversations while performing agentic task execution simultaneously.",
+     "introduced": "Qwen-Audio-4-Live, a next-generation natively full-duplex speech interaction model service.",
+     "problem": "Handling task execution and conversational voice interaction at the same time without high latency.",
+     "who": "Developers and end users creating or interacting with real-time conversational voice agents."
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "description": "The model supports real-time voice conversations. While an application or a background model handles a task, the voice model can keep talking with the user and speak the result when it is ready."
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "qwen-audio-4-live": {
+      "name": null,
+      "specs": {
+       "description": "Qwen-Audio-4-Live is a next-generation, natively full-duplex speech interaction model service that delivers significant advancements in model intelligence, low-latency full-duplex interaction, and agentic task execution. It enables smarter, more natural, and more capable voice experiences, allowing users to converse and accomplish tasks simultaneously. The model enhances complex query…"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "Introduces a natively full-duplex speech interaction service with low latency.",
+     "Enables agentic task execution alongside real-time voice conversation."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-30T23:56:25+00:00",
+     "note": "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://alibabacloud.com/help/model-studio/newly-released-models#Qwen-Audio-4-Live",
+    "https://alibabacloud.com/help/model-studio/newly-released-models#qwen-audio-4-live"
+   ],
+   "first_detected": "2026-12-30T23:56:25+00:00",
+   "id": "alibaba:qwen-audio-4-live",
+   "last_updated": "2026-12-30T23:56:29+00:00",
+   "model_ids": [
+    "qwen-audio-4-live"
+   ],
+   "model_name": "Qwen-Audio-4-Live",
+   "official_sources": [
+    {
+     "kind": "listed",
+     "source": "Alibaba Cloud Model Studio new models",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
+     "kind": "listed",
+     "source": "Alibaba Cloud Model Studio new models",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    }
+   ],
+   "previous_model": {
+    "id": "qwen-audio-3.1-live",
+    "method": "model lineage: same family and tier, previous version in the official catalog",
+    "name": "Qwen Audio 3.1 Live"
+   },
+   "priority": "P1",
+   "source_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "alibaba:qwen-audio-4-tts": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "alibaba",
+   "comparison_summary": "compared with Qwen Audio 3.1 Asr Flash",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     2043,
+     2044
+    ],
+    "notification": "alibaba:qwen-audio-4-tts|release|445f5dab13",
+    "receipt": {
+     "at": "2026-12-30T23:56:29+00:00",
+     "message_id": 2045,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-30T23:56:28+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-lite-latest",
+    "api_access": "Yes: listed in Alibaba Cloud Model Studio new models as `qwen-audio-4-tts`",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages.",
+      "source": 1,
+      "text": "Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "care": "it offers independent control over timbre and style and multiple voice cloning modes for flexible audio generation",
+     "different": "gives finer control over speech delivery by letting you control timbre and speaking style independently",
+     "does": "generates natural-sounding speech in multiple languages, Chinese dialects, and accents",
+     "introduced": "Qwen-Audio-4-TTS",
+     "problem": "limited expression and control in speech delivery and voice cloning",
+     "who": "developers and creators working with multilingual speech synthesis and voice cloning"
+    },
+    "flagship": false,
+    "improved": [],
+    "previous_specs": {
+     "description": "Qwen-Audio-3.1-ASR-Flash is a large-scale model supporting efficient short speech recognition, designed for high-quality, multilingual, and cultural content transcription scenarios. The model supports multilingual and multi-regional Chinese dialect recognition, and is optimized for the rhythm, cadence, and classical Chinese expression of ancient Chinese poetry. It features context enhancement,…"
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "qwen-audio-4-tts": {
+      "name": null,
+      "specs": {
+       "description": "Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages. It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery. You can control timbre and speaking style independently and combine them for a wider range of expression. Multiple voice cloning modes let you choose how closely to reproduce the…"
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": [
+     "It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery.",
+     "You can control timbre and speaking style independently and combine them for a wider range of expression.",
+     "Multiple voice cloning modes let you choose how closely to reproduce the…"
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-30T23:54:10+00:00",
+     "note": "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://alibabacloud.com/help/model-studio/newly-released-models#Qwen-Audio-4-TTS",
+    "https://alibabacloud.com/help/model-studio/newly-released-models#qwen-audio-4-tts"
+   ],
+   "first_detected": "2026-12-30T23:54:10+00:00",
+   "id": "alibaba:qwen-audio-4-tts",
+   "last_updated": "2026-12-30T23:56:28+00:00",
+   "model_ids": [
+    "qwen-audio-4-tts"
+   ],
+   "model_name": "Qwen-Audio-4-TTS",
+   "official_sources": [
+    {
+     "kind": "listed",
+     "source": "Alibaba Cloud Model Studio new models",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
+     "kind": "listed",
+     "source": "Alibaba Cloud Model Studio new models",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    }
+   ],
+   "previous_model": {
+    "id": "Qwen-Audio-3.1-ASR-Flash",
+    "method": "model lineage: same family, previous version (different tier, lower confidence)",
+    "name": "Qwen Audio 3.1 Asr Flash"
    },
    "priority": "P1",
    "source_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
@@ -9487,6 +9948,10 @@
   "alibaba:qwen-4-max": "alibaba:qwen-4-max",
   "alibaba:qwen-audio-3-1-live": "alibaba:qwen-audio-3-1-live",
   "alibaba:qwen-audio-3-1-understanding": "alibaba:qwen-audio-3-1-understanding",
+  "alibaba:qwen-audio-4-asr": "alibaba:qwen-audio-4-asr",
+  "alibaba:qwen-audio-4-asr-streaming": "alibaba:qwen-audio-4-asr-streaming",
+  "alibaba:qwen-audio-4-live": "alibaba:qwen-audio-4-live",
+  "alibaba:qwen-audio-4-tts": "alibaba:qwen-audio-4-tts",
   "alibaba:qwen-flash-character": "alibaba:qwen-flash-character",
   "alibaba:qwen-image-3-5": "alibaba:qwen-image-3-5",
   "alibaba:qwen-mt-flash": "alibaba:qwen-mt-flash",
@@ -9646,6 +10111,162 @@
      "at": "2026-12-08T22:34:02+00:00",
      "message_id": 1298,
      "telegram_date": 1796769242
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "alibaba:qwen-audio-4-asr-streaming|release|c96a823346": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-30T23:49:55+00:00",
+   "id": "alibaba:qwen-audio-4-asr-streaming|release|c96a823346",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-30T23:56:25+00:00 SENT: Telegram confirmed message id(s) [2037, 2038]",
+    "2026-12-30T23:56:26+00:00 delivery receipt SENT (message id 2039)"
+   ],
+   "model_name": "Qwen-Audio-4-ASR-Streaming",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nAlibaba (Qwen)\n\n<b>NEW MODEL:</b>\nQwen-Audio-4-ASR-Streaming\n<code>qwen-audio-4-asr-streaming</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: Not stated in the official sources\n• Availability date: Not stated in the official sources\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Yes: listed in Alibaba Cloud Model Studio new models as <code>qwen-audio-4-asr-streaming</code>\n\n<b>WHAT'S NEW:</b>\n• It delivers continuous, incremental transcriptions as audio is streamed.\n• It supports a broad selection of languages and regional Chinese dialects.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Qwen-Audio-4-ASR-Streaming, a real-time automatic speech recognition model.\n<b>What it actually does:</b> It delivers continuous, incremental speech-to-text transcriptions as audio streams in.\n<b>What problem it solves:</b> Handling speech recognition tasks that require real-time, low-latency text output as audio is being captured.\n<b>Who benefits:</b> Developers building voice input tools, live subtitling, meeting transcription, and customer service call handling.\n<b>Why creators and developers should care:</b> It provides an API-ready model for streaming multilingual and Chinese dialect speech recognition directly on Alibaba Cloud Model Studio.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Qwen Audio 3.1 Asr Flash (<code>Qwen-Audio-3.1-ASR-Flash</code>)\nNew model: Qwen-Audio-4-ASR-Streaming (<code>qwen-audio-4-asr-streaming</code>)\n<i>How the previous model was chosen: model lineage: same family, previous version (different tier, lower confidence)</i>\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• The model is suited for applications like voice input, live subtitling, meetings, and call centers.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• The model provides real-time automatic speech recognition by processing audio incrementally as it arrives. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• It covers a wide range of languages alongside various Chinese dialects for live transcription tasks. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Multimodal, Context window, Output limit, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• The availability date\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: no release note yet\n• Model information / API page: <a href=\"https://www.alibabacloud.com/help/en/model-studio/newly-released-models\">Alibaba Cloud Model Studio new models</a>\n\n<b>WHY THIS MATTERS:</b>\nQwen-Audio-4-ASR-Streaming gives developers a real-time transcription option for live speech tasks like meetings and voice input. It expands language coverage to include multiple Chinese dialects alongside a wide selection of languages.\n<i>(1/2)</i>",
+    "<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Qwen-Audio-4-ASR-Streaming</i>\n<blockquote expandable><b>A. NEWS: Alibaba Releases Qwen-Audio-4-ASR-Streaming for Real-Time Transcription</b>\n<i>Angle:</i> Alibaba Cloud adds a dedicated streaming speech recognition model to its Model Studio catalog.\n<i>Why it's interesting:</i> Developers need low-latency, real-time streaming speech recognition for live meeting and voice UI applications.\n<i>Research or testing needed:</i> Check the API documentation for latency numbers, supported language lists, and pricing.\n\n<b>B. EDUCATION: How Streaming ASR Works with Qwen-Audio-4</b>\n<i>Angle:</i> Explaining how incremental chunk-based transcription works for live audio feeds.\n<i>Why it's interesting:</i> Streaming speech recognition requires different architecture and API handling compared to batch audio transcription.\n<i>Research or testing needed:</i> Review the optional parameters cut off in the description and test streaming chunk sizes.\n\n<b>C. ANALYSIS: Testing Qwen-Audio-4-ASR-Streaming on Dialects and Live Voice Input</b>\n<i>Angle:</i> Assessing accuracy on diverse Chinese dialects and multilingual speech streams.\n<i>Why it's interesting:</i> Speech models often struggle with regional dialects and live noise in customer service or meeting environments.\n<i>Research or testing needed:</i> Set up a test suite with various Chinese regional dialects and multi-speaker meeting audio.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 1 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-30T23:56:26+00:00",
+    "message_id": 2039,
+    "status": "SENT"
+   },
+   "release_id": "alibaba:qwen-audio-4-asr-streaming",
+   "sent_at": "2026-12-30T23:56:25+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-30T23:56:25+00:00",
+     "message_id": 2037,
+     "telegram_date": 1798674985
+    },
+    "1": {
+     "at": "2026-12-30T23:56:25+00:00",
+     "message_id": 2038,
+     "telegram_date": 1798674985
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "alibaba:qwen-audio-4-asr|release|033e550288": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-30T23:50:58+00:00",
+   "id": "alibaba:qwen-audio-4-asr|release|033e550288",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-30T23:56:27+00:00 SENT: Telegram confirmed message id(s) [2040, 2041]",
+    "2026-12-30T23:56:27+00:00 delivery receipt SENT (message id 2042)"
+   ],
+   "model_name": "Qwen-Audio-4-ASR",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nAlibaba (Qwen)\n\n<b>NEW MODEL:</b>\nQwen-Audio-4-ASR\n<code>qwen-audio-4-asr</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: Not stated in the official sources\n• Availability date: Not stated in the official sources\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Yes: listed in Alibaba Cloud Model Studio new models as <code>qwen-audio-4-asr</code>\n\n<b>WHAT'S NEW:</b>\n• Transcribes recordings with speaker labels and timestamps across multilingual audio and challenging acoustic conditions.\n• Associates each speaker&#x27;s words with timestamps and maintains consistent speaker labels via speaker diarization.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Qwen-Audio-4-ASR, an audio language model for speech recognition and speaker diarization.\n<b>What it actually does:</b> Transcribes audio with timestamps and consistent speaker labels, handling multilingual speech and challenging acoustic conditions.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Qwen Audio 3.1 Asr Flash (<code>Qwen-Audio-3.1-ASR-Flash</code>)\nNew model: Qwen-Audio-4-ASR (<code>qwen-audio-4-asr</code>)\n<i>How the previous model was chosen: model lineage: same family, previous version (different tier, lower confidence)</i>\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Transcribes speech captured in challenging acoustic conditions.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Qwen-Audio-4-ASR provides joint speech recognition and speaker diarization. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• It supports timestamping and consistent speaker labeling across multilingual audio recordings. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Multimodal, Context window, Output limit, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• The availability date\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: no release note yet\n• Model information / API page: <a href=\"https://www.alibabacloud.com/help/en/model-studio/newly-released-models\">Alibaba Cloud Model Studio new models</a>\n\n<b>WHY THIS MATTERS:</b>\nQwen-Audio-4-ASR provides integrated speech recognition with speaker diarization and timestamps for complex multi-speaker audio. For AI developers, it simplifies building transcription workflows that require identifying who spoke when under difficult acoustic conditions.\n<i>(1/2)</i>",
+    "<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Qwen-Audio-4-ASR</i>\n<blockquote expandable><b>A. NEWS: Alibaba Introduces Qwen-Audio-4-ASR</b>\n<i>Angle:</i> Alibaba&#x27;s new audio language model combines transcription with speaker diarization and timestamping.\n<i>Why it's interesting:</i> Developers need integrated speech recognition that handles multiple speakers and difficult audio.\n<i>Research or testing needed:</i> Check availability, API pricing, and context limits on Alibaba Cloud Model Studio.\n\n<b>B. EDUCATION: How Qwen-Audio-4-ASR Handles Speaker Diarization</b>\n<i>Angle:</i> Explaining how audio language models associate words with speaker labels and timestamps.\n<i>Why it's interesting:</i> Speaker diarization is typically handled as a separate pipeline; unified audio models change this architecture.\n<i>Research or testing needed:</i> Evaluate accuracy of timestamp alignment and speaker consistency across long audio files.\n\n<b>C. ANALYSIS: Testing Qwen-Audio-4-ASR in Challenging Acoustic Conditions</b>\n<i>Angle:</i> Benchmarking transcription and speaker diarization under background noise and multilingual cross-talk.\n<i>Why it's interesting:</i> Verifying Alibaba&#x27;s claims regarding robust handling of challenging acoustic settings.\n<i>Research or testing needed:</i> Run side-by-side transcription tests against existing Whisper or Qwen-Audio predecessors on noisy multi-speaker recordings.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 0 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-30T23:56:27+00:00",
+    "message_id": 2042,
+    "status": "SENT"
+   },
+   "release_id": "alibaba:qwen-audio-4-asr",
+   "sent_at": "2026-12-30T23:56:27+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-30T23:56:26+00:00",
+     "message_id": 2040,
+     "telegram_date": 1798674986
+    },
+    "1": {
+     "at": "2026-12-30T23:56:27+00:00",
+     "message_id": 2041,
+     "telegram_date": 1798674987
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "alibaba:qwen-audio-4-live|release|e6941b3e89": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-30T23:56:25+00:00",
+   "id": "alibaba:qwen-audio-4-live|release|e6941b3e89",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-30T23:56:29+00:00 SENT: Telegram confirmed message id(s) [2046, 2047]",
+    "2026-12-30T23:56:30+00:00 delivery receipt SENT (message id 2048)"
+   ],
+   "model_name": "Qwen-Audio-4-Live",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nAlibaba (Qwen)\n\n<b>NEW MODEL:</b>\nQwen-Audio-4-Live\n<code>qwen-audio-4-live</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: Not stated in the official sources\n• Availability date: Not stated in the official sources\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Yes: listed in Alibaba Cloud Model Studio new models as <code>qwen-audio-4-live</code>\n\n<b>WHAT'S NEW:</b>\n• Introduces a natively full-duplex speech interaction service with low latency.\n• Enables agentic task execution alongside real-time voice conversation.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Qwen-Audio-4-Live, a next-generation natively full-duplex speech interaction model service.\n<b>What it actually does:</b> Enables low-latency voice conversations while performing agentic task execution simultaneously.\n<b>What problem it solves:</b> Handling task execution and conversational voice interaction at the same time without high latency.\n<b>How it differs from before:</b> It provides natively full-duplex interaction combined with agentic capabilities rather than traditional voice interfaces.\n<b>Who benefits:</b> Developers and end users creating or interacting with real-time conversational voice agents.\n<b>Why creators and developers should care:</b> It makes it possible to build voice applications where agents converse naturally and take actions concurrently.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Qwen Audio 3.1 Live (<code>qwen-audio-3.1-live</code>)\nNew model: Qwen-Audio-4-Live (<code>qwen-audio-4-live</code>)\n<i>How the previous model was chosen: model lineage: same family and tier, previous version in the official catalog</i>\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Delivers significant advancements in model intelligence, low-latency full-duplex interaction, and agentic task execution.\n• Enables smarter, more natural, and more capable voice experiences.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Qwen-Audio-4-Live operates as a natively full-duplex speech interaction model service. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• It combines low-latency conversational speech with agentic task execution so users can talk and complete tasks concurrently. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Multimodal, Context window, Output limit, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• The availability date\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: no release note yet\n• Model information / API page: <a href=\"https://www.alibabacloud.com/help/en/model-studio/newly-released-models\">Alibaba Cloud Model Studio new models</a>\n\n<b>WHY THIS MATTERS:</b>\nQwen-Audio-4-Live combines natively full-duplex speech with agentic execution for simultaneous conversation and task completion. This gives developers the foundation to build responsive, low-latency voice agents that act while they speak.\n<i>(1/2)</i>",
+    "<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Qwen-Audio-4-Live</i>\n<blockquote expandable><b>A. NEWS: Alibaba Lists Qwen-Audio-4-Live on Model Studio</b>\n<i>Angle:</i> Coverage of Alibaba Cloud releasing Qwen-Audio-4-Live featuring natively full-duplex voice interaction and agentic execution.\n<i>Why it's interesting:</i> It highlights Alibaba&#x27;s latest push into low-latency, agentic speech interaction services.\n<i>Research or testing needed:</i> Check exact API availability, pricing, and documentation details on Alibaba Cloud Model Studio.\n\n<b>B. EDUCATION: What Is Natively Full-Duplex Voice AI?</b>\n<i>Angle:</i> Explaining full-duplex audio and how models like Qwen-Audio-4-Live converse and execute tasks simultaneously.\n<i>Why it's interesting:</i> Helps developers understand the technical shift from turn-based voice bots to simultaneous full-duplex agentic systems.\n<i>Research or testing needed:</i> Investigate architectural approaches to full-duplex audio streaming and concurrent agent tool execution.\n\n<b>C. ANALYSIS: Qwen-Audio-4-Live: Testing Agentic Task Execution During Voice Calls</b>\n<i>Angle:</i> Hands-on evaluation of voice latency and reliability when triggering tasks during live conversation.\n<i>Why it's interesting:</i> Builders need to know whether the promised low latency and simultaneous task execution hold up in practice.\n<i>Research or testing needed:</i> Measure turn-taking latency, interruption handling, and tool-calling execution times via the API.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)</i>\n<i>AI reading by gemini/gemini-flash-latest; 1 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-30T23:56:30+00:00",
+    "message_id": 2048,
+    "status": "SENT"
+   },
+   "release_id": "alibaba:qwen-audio-4-live",
+   "sent_at": "2026-12-30T23:56:29+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-30T23:56:29+00:00",
+     "message_id": 2046,
+     "telegram_date": 1798674989
+    },
+    "1": {
+     "at": "2026-12-30T23:56:29+00:00",
+     "message_id": 2047,
+     "telegram_date": 1798674989
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "alibaba:qwen-audio-4-tts|release|445f5dab13": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-30T23:54:10+00:00",
+   "id": "alibaba:qwen-audio-4-tts|release|445f5dab13",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-30T23:56:28+00:00 SENT: Telegram confirmed message id(s) [2043, 2044]",
+    "2026-12-30T23:56:29+00:00 delivery receipt SENT (message id 2045)"
+   ],
+   "model_name": "Qwen-Audio-4-TTS",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nAlibaba (Qwen)\n\n<b>NEW MODEL:</b>\nQwen-Audio-4-TTS\n<code>qwen-audio-4-tts</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: Not stated in the official sources\n• Availability date: Not stated in the official sources\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Yes: listed in Alibaba Cloud Model Studio new models as <code>qwen-audio-4-tts</code>\n\n<b>WHAT'S NEW:</b>\n• It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery.\n• You can control timbre and speaking style independently and combine them for a wider range of expression.\n• Multiple voice cloning modes let you choose how closely to reproduce the…\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Qwen-Audio-4-TTS\n<b>What it actually does:</b> generates natural-sounding speech in multiple languages, Chinese dialects, and accents\n<b>What problem it solves:</b> limited expression and control in speech delivery and voice cloning\n<b>How it differs from before:</b> gives finer control over speech delivery by letting you control timbre and speaking style independently\n<b>Who benefits:</b> developers and creators working with multilingual speech synthesis and voice cloning\n<b>Why creators and developers should care:</b> it offers independent control over timbre and style and multiple voice cloning modes for flexible audio generation</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Qwen Audio 3.1 Asr Flash (<code>Qwen-Audio-3.1-ASR-Flash</code>)\nNew model: Qwen-Audio-4-TTS (<code>qwen-audio-4-tts</code>)\n<i>How the previous model was chosen: model lineage: same family, previous version (different tier, lower confidence)</i>\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages.\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Qwen-Audio-4-TTS is a newly listed speech synthesis model that generates natural-sounding speech across multiple languages, accents, and Chinese dialects. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n• It provides independent control over timbre and speaking style to allow a wider range of expression. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n• It also features multiple voice cloning modes for varying degrees of reproduction. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Multimodal, Context window, Output limit, Tool use &amp; agents, Speed &amp; latency, API pricing\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• The availability date\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: no release note yet\n• Model information / API page: <a href=\"https://www.alibabacloud.com/help/en/model-studio/newly-released-models\">Alibaba Cloud Model Studio new models</a>\n\n<b>WHY THIS MATTERS:</b>\nQwen-Audio-4-TTS gives developers advanced speech synthesis capabilities with fine-grained control over timbre, style, and voice cloning. Knowing how to integrate independent style and timbre controls can unlock more expressive voice applications.\n<i>(1/2)</i>",
+    "<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Qwen-Audio-4-TTS</i>\n<blockquote expandable><b>A. NEWS: Alibaba Releases Qwen-Audio-4-TTS</b>\n<i>Angle:</i> Overview of the new speech synthesis model and its core features\n<i>Why it's interesting:</i> It introduces new capabilities for multilingual text-to-speech and voice cloning.\n<i>Research or testing needed:</i> Verify API access methods, supported language lists, and exact voice cloning modes.\n\n<b>B. EDUCATION: How to Use Independent Timbre and Style Controls in Qwen-Audio-4-TTS</b>\n<i>Angle:</i> A technical breakdown of how to combine timbre and speaking style for expressive speech\n<i>Why it's interesting:</i> Independent control over these parameters allows for more precise audio generation.\n<i>Research or testing needed:</i> Test the API parameters for timbre and speaking style manipulation.\n\n<b>C. ANALYSIS: Testing Qwen-Audio-4-TTS Voice Cloning Modes</b>\n<i>Angle:</i> Evaluating the fidelity and options of the multiple voice cloning modes\n<i>Why it's interesting:</i> Understanding how closely the cloning modes reproduce target voices is crucial for production use.\n<i>Research or testing needed:</i> Run comparative tests across all available voice cloning modes.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)</i>\n<i>AI reading by gemini/gemini-flash-lite-latest; 0 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-30T23:56:29+00:00",
+    "message_id": 2045,
+    "status": "SENT"
+   },
+   "release_id": "alibaba:qwen-audio-4-tts",
+   "sent_at": "2026-12-30T23:56:28+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-30T23:56:28+00:00",
+     "message_id": 2043,
+     "telegram_date": 1798674988
+    },
+    "1": {
+     "at": "2026-12-30T23:56:28+00:00",
+     "message_id": 2044,
+     "telegram_date": 1798674988
     }
    },
    "status": "SENT",
@@ -11540,6 +12161,50 @@
     },
     "status": "active"
    },
+   "Qwen-Audio-4-ASR": {
+    "first_seen": "2026-12-30T23:47:03+00:00",
+    "name": "Qwen-Audio-4-ASR",
+    "sources": [
+     "Alibaba Cloud Model Studio new models"
+    ],
+    "specs": {
+     "description": "Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across…"
+    },
+    "status": "active"
+   },
+   "Qwen-Audio-4-ASR-Streaming": {
+    "first_seen": "2026-12-30T23:47:03+00:00",
+    "name": "Qwen-Audio-4-ASR-Streaming",
+    "sources": [
+     "Alibaba Cloud Model Studio new models"
+    ],
+    "specs": {
+     "description": "Qwen-Audio-4-ASR-Streaming is a streaming model designed for real-time automatic speech recognition (ASR). It provides continuous, incremental transcriptions as audio is received, making it ideal for applications such as voice input, real-time subtitling, meetings, and customer service calls. The model supports a wide range of languages and Chinese dialects, and now includes an optional,…"
+    },
+    "status": "active"
+   },
+   "Qwen-Audio-4-Live": {
+    "first_seen": "2026-12-30T23:47:03+00:00",
+    "name": "Qwen-Audio-4-Live",
+    "sources": [
+     "Alibaba Cloud Model Studio new models"
+    ],
+    "specs": {
+     "description": "Qwen-Audio-4-Live is a next-generation, natively full-duplex speech interaction model service that delivers significant advancements in model intelligence, low-latency full-duplex interaction, and agentic task execution. It enables smarter, more natural, and more capable voice experiences, allowing users to converse and accomplish tasks simultaneously. The model enhances complex query…"
+    },
+    "status": "active"
+   },
+   "Qwen-Audio-4-TTS": {
+    "first_seen": "2026-12-30T23:47:03+00:00",
+    "name": "Qwen-Audio-4-TTS",
+    "sources": [
+     "Alibaba Cloud Model Studio new models"
+    ],
+    "specs": {
+     "description": "Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages. It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery. You can control timbre and speaking style independently and combine them for a wider range of expression. Multiple voice cloning modes let you choose how closely to reproduce the…"
+    },
+    "status": "active"
+   },
    "Qwen-Image-3.5": {
     "first_seen": "2026-12-30T09:33:59+00:00",
     "name": "Qwen-Image-3.5",
@@ -11887,6 +12552,50 @@
     ],
     "specs": {
      "description": "Qwen-Audio-3.1-Understanding is an audio-language model that combines speech recognition, speaker-attributed transcription, and general-purpose audio understanding. It supports speaker-attributed transcription of multi-speaker recordings and understanding of speech, environmental sounds, and music."
+    },
+    "status": "active"
+   },
+   "qwen-audio-4-asr": {
+    "first_seen": "2026-12-30T23:47:03+00:00",
+    "name": "qwen-audio-4-asr",
+    "sources": [
+     "Alibaba Cloud Model Studio new models"
+    ],
+    "specs": {
+     "description": "Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across…"
+    },
+    "status": "active"
+   },
+   "qwen-audio-4-asr-streaming": {
+    "first_seen": "2026-12-30T23:47:03+00:00",
+    "name": "qwen-audio-4-asr-streaming",
+    "sources": [
+     "Alibaba Cloud Model Studio new models"
+    ],
+    "specs": {
+     "description": "Qwen-Audio-4-ASR-Streaming is a streaming model designed for real-time automatic speech recognition (ASR). It provides continuous, incremental transcriptions as audio is received, making it ideal for applications such as voice input, real-time subtitling, meetings, and customer service calls. The model supports a wide range of languages and Chinese dialects, and now includes an optional,…"
+    },
+    "status": "active"
+   },
+   "qwen-audio-4-live": {
+    "first_seen": "2026-12-30T23:47:03+00:00",
+    "name": "qwen-audio-4-live",
+    "sources": [
+     "Alibaba Cloud Model Studio new models"
+    ],
+    "specs": {
+     "description": "Qwen-Audio-4-Live is a next-generation, natively full-duplex speech interaction model service that delivers significant advancements in model intelligence, low-latency full-duplex interaction, and agentic task execution. It enables smarter, more natural, and more capable voice experiences, allowing users to converse and accomplish tasks simultaneously. The model enhances complex query…"
+    },
+    "status": "active"
+   },
+   "qwen-audio-4-tts": {
+    "first_seen": "2026-12-30T23:47:03+00:00",
+    "name": "qwen-audio-4-tts",
+    "sources": [
+     "Alibaba Cloud Model Studio new models"
+    ],
+    "specs": {
+     "description": "Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages. It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery. You can control timbre and speaking style independently and combine them for a wider range of expression. Multiple voice cloning modes let you choose how closely to reproduce the…"
     },
     "status": "active"
    },
@@ -17680,6 +18389,22 @@
      "h": "e4c32072803f",
      "status": "active"
     },
+    "Qwen-Audio-4-ASR": {
+     "h": "12873362945a",
+     "status": "active"
+    },
+    "Qwen-Audio-4-ASR-Streaming": {
+     "h": "fe27b8cec7ce",
+     "status": "active"
+    },
+    "Qwen-Audio-4-Live": {
+     "h": "73f791b7e634",
+     "status": "active"
+    },
+    "Qwen-Audio-4-TTS": {
+     "h": "e6af20b3eb6d",
+     "status": "active"
+    },
     "Qwen-Image-3.5": {
      "h": "22442d514eca",
      "status": "active"
@@ -17806,6 +18531,22 @@
     },
     "qwen-audio-3.1-understanding": {
      "h": "e4c32072803f",
+     "status": "active"
+    },
+    "qwen-audio-4-asr": {
+     "h": "12873362945a",
+     "status": "active"
+    },
+    "qwen-audio-4-asr-streaming": {
+     "h": "fe27b8cec7ce",
+     "status": "active"
+    },
+    "qwen-audio-4-live": {
+     "h": "73f791b7e634",
+     "status": "active"
+    },
+    "qwen-audio-4-tts": {
+     "h": "e6af20b3eb6d",
      "status": "active"
     },
     "qwen-coder-plus": {

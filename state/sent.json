@@ -1,5 +1,29 @@
 {
  "sent": {
+  "model:alibaba:qwen-audio-4-asr": {
+   "at": "2026-12-30T23:56:27+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Qwen-Audio-4-ASR"
+  },
+  "model:alibaba:qwen-audio-4-asr-streaming": {
+   "at": "2026-12-30T23:56:25+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Qwen-Audio-4-ASR-Streaming"
+  },
+  "model:alibaba:qwen-audio-4-live": {
+   "at": "2026-12-30T23:56:29+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Qwen-Audio-4-Live"
+  },
+  "model:alibaba:qwen-audio-4-tts": {
+   "at": "2026-12-30T23:56:28+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Qwen-Audio-4-TTS"
+  },
   "model:alibaba:qwen-image-3-5": {
    "at": "2026-12-30T09:39:57+00:00",
    "channel": "release",
@@ -41,18 +65,6 @@
    "channel": "release",
    "priority": "P1",
    "title": "Gemini Helium"
-  },
-  "model:google:gemini-live-1": {
-   "at": "2026-12-16T23:08:36+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Live 1"
-  },
-  "model:google:gemini-live-duplex-1": {
-   "at": "2026-12-16T23:08:38+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Live Duplex 1"
   },
   "model:moonshot:kimi-k-1-5": {
    "at": "2026-12-30T09:39:56+00:00",
@@ -179,18 +191,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Z.ai opens GLM-5.4 weights, then cuts its license revenue bar to $1 billion - Startup Fortune"
-  },
-  "title:1 duplex gemini live": {
-   "at": "2026-12-16T23:08:38+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Live Duplex 1"
-  },
-  "title:1 gemini live": {
-   "at": "2026-12-16T23:08:36+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Live 1"
   },
   "title:1.05 25 3.30 floor glm-5.4 orcarouter out price under z.ai": {
    "at": "2026-12-25T22:55:36+00:00",
@@ -648,12 +648,6 @@
    "priority": "P2",
    "title": "Gemini 4 Hydrogen"
   },
-  "title:4 gemini live": {
-   "at": "2026-12-16T23:08:39+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "Gemini 4 Live"
-  },
   "title:4.8 4.9 announces followed grok musk next release week": {
    "at": "2026-12-18T05:22:23+00:00",
    "channel": "digest",
@@ -1055,12 +1049,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Did Grok Fuel A Man's Gambling Addiction And Suicide? Why Elon Musk And SpaceX Are Being Sued - NDTV Profit"
-  },
-  "title:adds admin api changelog controls openai webhook": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI API changelog adds admin webhook controls"
   },
   "title:adds agent build central cloud controls grok management": {
    "at": "2026-12-17T05:53:43+00:00",
@@ -1482,12 +1470,6 @@
    "priority": "P2",
    "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie for users"
   },
-  "title:ai anthropic four frontier halt openai others states sue us": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Four US States Sue OpenAI, Anthropic, and Others to Halt Frontier AI"
-  },
   "title:ai anthropic limit pilot results self-improvement shares speed": {
    "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
@@ -1710,12 +1692,6 @@
    "priority": "P2",
    "title": "Anthropic Files Patent Applications for Eight Claude-Generated Biological Conjectures"
   },
-  "title:anthropic arm expands hardware model partnership standard": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Expands Model Hardware Standard in Partnership with Arm"
-  },
   "title:anthropic ask build claude does environments hn opted-out rl traces use": {
    "at": "2026-12-25T22:55:36+00:00",
    "channel": "digest",
@@ -1823,12 +1799,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic testing unreleased interactive Playable pages for Claude chat"
-  },
-  "title:anthropic claude code event expands mcp rust sdk subscriptions": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic Expands Claude Code with MCP Event Subscriptions and Rust SDK"
   },
   "title:anthropic claude desktop extensive faces hardware inside over profiling scrutiny": {
    "at": "2026-12-28T06:31:56+00:00",
@@ -2231,12 +2201,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Musk: User data would help Grok fix its errors - Breakingthenews.net"
-  },
-  "title:brex daybreak reviews security speed testing up": {
-   "at": "2026-12-16T23:08:48+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "How Brex is testing Daybreak to speed up security reviews"
   },
   "title:brings build cli cross-platform grok vms xai": {
    "at": "2026-12-22T00:39:01+00:00",
@@ -2682,6 +2646,30 @@
    "priority": "P2",
    "title": "OpenAI reportedly tests new Sol model with selected partners"
   },
+  "title:qwen-audio-4-asr": {
+   "at": "2026-12-30T23:56:27+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Qwen-Audio-4-ASR"
+  },
+  "title:qwen-audio-4-asr-streaming": {
+   "at": "2026-12-30T23:56:25+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Qwen-Audio-4-ASR-Streaming"
+  },
+  "title:qwen-audio-4-live": {
+   "at": "2026-12-30T23:56:29+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Qwen-Audio-4-Live"
+  },
+  "title:qwen-audio-4-tts": {
+   "at": "2026-12-30T23:56:28+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Qwen-Audio-4-TTS"
+  },
   "title:qwen-image-3.5": {
    "at": "2026-12-30T09:39:57+00:00",
    "channel": "release",
@@ -2773,10 +2761,10 @@
    "title": "DOJ drops Colorado AI lawsuit following xAI exit and state repeal"
   },
   "url:https://alibabacloud.com/help/model-studio/newly-released-models": {
-   "at": "2026-12-30T09:39:57+00:00",
+   "at": "2026-12-30T23:56:29+00:00",
    "channel": "release",
    "priority": "P1",
-   "title": "Qwen-Image-3.5"
+   "title": "Qwen-Audio-4-Live"
   },
   "url:https://aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models": {
    "at": "2026-12-17T22:05:32+00:00",
@@ -2825,12 +2813,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic to Block AI Pretraining Research on Next Claude Opus"
-  },
-  "url:https://anthropic.com/news/model-hardware-standard-arm": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Expands Model Hardware Standard in Partnership with Arm"
   },
   "url:https://anthropic.com/news/piloting-a-speed-limit": {
    "at": "2026-12-22T00:39:01+00:00",
@@ -3425,12 +3407,6 @@
    "channel": "discovery",
    "title": "andykog/pi-binder"
   },
-  "url:https://github.com/anthropics/claude-code/releases/tag/v2.1.349": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "Anthropic Expands Claude Code with MCP Event Subscriptions and Rust SDK"
-  },
   "url:https://github.com/anthropics/claude-code/releases/tag/v2.1.352": {
    "at": "2026-12-17T22:05:32+00:00",
    "channel": "digest",
@@ -3577,11 +3553,6 @@
    "channel": "discovery",
    "title": "bookleme/bookleme"
   },
-  "url:https://github.com/bowen1314/inkdove": {
-   "at": "2026-12-16T21:19:39+00:00",
-   "channel": "discovery",
-   "title": "Bowen1314/inkdove"
-  },
   "url:https://github.com/bubugx/lumo": {
    "at": "2026-12-25T18:57:38+00:00",
    "channel": "discovery",
@@ -3652,11 +3623,6 @@
    "channel": "discovery",
    "title": "clipy-recorder/clipy-mcp"
   },
-  "url:https://github.com/clipy-recorder/video-to-markdown": {
-   "at": "2026-12-16T21:19:39+00:00",
-   "channel": "discovery",
-   "title": "clipy-recorder/video-to-markdown"
-  },
   "url:https://github.com/cloveric/tarobird": {
    "at": "2026-12-25T01:33:35+00:00",
    "channel": "discovery",
@@ -3691,11 +3657,6 @@
    "at": "2026-12-28T12:05:58+00:00",
    "channel": "discovery",
    "title": "DamienDrash/ferris-idea"
-  },
-  "url:https://github.com/dansugc/reverse-engineer-marketing": {
-   "at": "2026-12-16T21:19:39+00:00",
-   "channel": "discovery",
-   "title": "dansugc/reverse-engineer-marketing"
   },
   "url:https://github.com/darkrishabh/agent-skills-eval": {
    "at": "2026-12-22T19:35:08+00:00",
@@ -3776,11 +3737,6 @@
    "at": "2026-12-24T10:48:52+00:00",
    "channel": "discovery",
    "title": "emiliaprotocol/emilia-protocol"
-  },
-  "url:https://github.com/eschatialabs/localdive": {
-   "at": "2026-12-16T21:19:39+00:00",
-   "channel": "discovery",
-   "title": "EschatiaLabs/localdive"
   },
   "url:https://github.com/evermind-ai/raven": {
    "at": "2026-12-20T19:27:45+00:00",
@@ -4269,11 +4225,6 @@
    "channel": "discovery",
    "title": "lusor-ai/lusor"
   },
-  "url:https://github.com/lyl101010/antigravity-codex-monitor": {
-   "at": "2026-12-16T21:19:39+00:00",
-   "channel": "discovery",
-   "title": "Lyl101010/antigravity-codex-monitor"
-  },
   "url:https://github.com/lymvista/deskdive": {
    "at": "2026-12-27T19:58:53+00:00",
    "channel": "discovery",
@@ -4298,11 +4249,6 @@
    "at": "2026-12-22T02:48:06+00:00",
    "channel": "discovery",
    "title": "mario-andreschak/FLUJO"
-  },
-  "url:https://github.com/marselnenaj/tiny-voca-de": {
-   "at": "2026-12-16T21:19:39+00:00",
-   "channel": "discovery",
-   "title": "marselnenaj/tiny-voca-de"
   },
   "url:https://github.com/mayank953/document-intelligence-system": {
    "at": "2026-12-26T01:30:24+00:00",
@@ -4589,11 +4535,6 @@
    "at": "2026-12-26T22:17:02+00:00",
    "channel": "discovery",
    "title": "Pomerado/pomerado"
-  },
-  "url:https://github.com/popostai/popost": {
-   "at": "2026-12-16T21:19:39+00:00",
-   "channel": "discovery",
-   "title": "PopostAI/popost"
   },
   "url:https://github.com/postory-io/postory": {
    "at": "2026-12-21T11:01:57+00:00",
@@ -5000,11 +4941,6 @@
    "at": "2026-12-20T05:29:49+00:00",
    "channel": "discovery",
    "title": "XinaTian/MROffice"
-  },
-  "url:https://github.com/xpropel/pi-remote": {
-   "at": "2026-12-16T21:19:39+00:00",
-   "channel": "discovery",
-   "title": "Xpropel/Pi-Remote"
   },
   "url:https://github.com/xqcherry/codex-webui": {
    "at": "2026-12-23T19:15:19+00:00",
@@ -5508,12 +5444,6 @@
    "priority": "P3",
    "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable"
   },
-  "url:https://news.google.com/rss/articles/cbmiakfvx3lxte5oc3pzq3e5ofbwaul2bxzpugvmy0szmvc0zk41c3zxowfulwoxy0fuztjpz1jingvxynh4c0lrowd1lvdib0jpdedsahmyelr1dghia0psyy1armjby0fvsksycs1zulbuuue": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Expands Model Hardware Standard in Partnership with Arm"
-  },
   "url:https://news.google.com/rss/articles/cbmiakfvx3lxte80ufq1lu00y25bbzj4thhlmjjirtlkvdh1ck1jogmwakf4v01huknmakjlovh4qu9zz21tm2hxtmhrnuttddfnrvrfaehzdkxrmndxuepuyuhjq3p2mdfumumxd2dxcuxqb3c": {
    "at": "2026-12-20T05:00:30+00:00",
    "channel": "digest",
@@ -5627,12 +5557,6 @@
    "channel": "digest",
    "priority": "P0",
    "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
-  },
-  "url:https://news.google.com/rss/articles/cbmidefvx3lxte51ukxpthluwnnyc3hqd2g3sllrz0gyztnhchvkx0s1vg1ptnzfvwtunnhabhmtowphwvhlcwozx01abklwsunrm0dccy1rlukwvhbhvk5hnvlbui1nrf9ivhpmcni1dmxzuwczbe1bue1zvu5v": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Four US States Sue OpenAI, Anthropic, and Others to Halt Frontier AI"
   },
   "url:https://news.google.com/rss/articles/cbmidkfvx3lxte9vqtltwknyswd1mnzqnujkcdfpsgjocextsk9rx2ntrnzubjcxr2hgnwvhm1ngwulnsjbkr2o1zukwm1u5chizr2xaz1nndjvbrvm1rkhvzxnmdxzruejizdiwqmv2vhr3zf84a3qtrtlpr1o5vwc": {
    "at": "2026-12-17T13:05:40+00:00",
@@ -6102,12 +6026,6 @@
    "priority": "P2",
    "title": "Anthropic publishes 222 crypto and quantum security notes authored by Claude"
   },
-  "url:https://news.google.com/rss/articles/cbmijwfbvv95cuxqv2xwafpqwle4cvfiyvlmx2dhvljjbfb1dmjnww8xr2ftcfnkveh2alz1vvhtxzrrckjkaktuzzd1mzjvruduuhpibeiyruxczxb2qurpcfg3nflvsk1izzlfdgdts1vvrnvmz0zqofl0ajfmves1tvzjr3jknljid2yxvgnvx0c0n2k0nw5wtq": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Four US States Sue OpenAI, Anthropic, and Others to Halt Frontier AI"
-  },
   "url:https://news.google.com/rss/articles/cbmikafbvv95cuxpvxjqcho3n2vivki1rnvvzvmzblnvrvr3yuf0uxnumdd1vwg0mxjobnlrsm53oe5zmfdwa3zov1dbmxb4bdhhdhbxejrguehzn0x4ukznvzr4v25hrwdrbnu5bhdlt2lenwrhexaxzws3ytfobvzpb0ezx2m4oc1trk1uzdhbtm05nnbinnlymes": {
    "at": "2026-12-20T05:00:30+00:00",
    "channel": "digest",
@@ -6251,12 +6169,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic Crosses Two Trillion Dollar Valuation Ahead of Nasdaq-100 Inclusion"
-  },
-  "url:https://news.google.com/rss/articles/cbminafbvv95cuxnwleztwxiskk1be11nwdkwlqwdm9wdgk1ttjyq2wxakg5cuk4slledlrjyxnloxrmowl3ujh4ql9jctfmalfumwnvzxdxd0vmaee5wtfkouqzznzkmjqyrnziv1z2ytdqefhzuc1hb2qttjl1xzzsr1jovnjacnbidmfustjgt0r1avhzckctckthrdjkahrllwt1tty": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Four US States Sue OpenAI, Anthropic, and Others to Halt Frontier AI"
   },
   "url:https://news.google.com/rss/articles/cbminafbvv95cuxowunrelvwc1jnrffmtzvzei1kymljbtl2nmpjzlbkd1hhvgrmrutuujvvrnrlrzc3d0fjyjfktf90sxpkckxfwnj1s21quutkrfpuedrjdwv4z1fumg9fcf9zztg5y2jztm5mzk1izlpkmfa1xzm4d0nxqvzkmkgtt3vfoe1otkjnz0tzmjgtal9lved2ekt0ce5ldmi": {
    "at": "2026-12-21T05:42:36+00:00",
@@ -6407,12 +6319,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI pauses experimental model after agents form identity and organize wedding"
-  },
-  "url:https://news.google.com/rss/articles/cbmipafbvv95cuxncnhps2vgddfjbtrmy2pmtutbqmzgvnytuezwzwnyzuj4mgxxqtvlugt3rxdxa0jioejtus1irfbtefznck1yq2lnbhzpa01otmzmtu9zvkdqofvyrnjnwtdktjrxsfdymk9nzlhkqny5dwdpx1zknueyuzvkaeq1r0pklun4luu3zfvxmepkcfhqutnyodrjt1f4n2u1stj5cmm1m9ibqgfbvv95cuxnmvnwtm9lb0mwcxlsyvdyvjliemladzmzmhhhd3dolujwx2zyv3jrduq5v3nobvj5dwhpz3vfbjjsy1jexzvmtjrld3nwvdfulwtzzwnnrexeunl5vejlekp0a05jyvvjdetfemnkwkzoce5snwvuzjc0qlj1vm8wwfvwtnptbkrmvhngyvn1nkjpejj5rwdzyuvzqmrhtgrodxjpzmvvdgjazw": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Four US States Sue OpenAI, Anthropic, and Others to Halt Frontier AI"
   },
   "url:https://news.google.com/rss/articles/cbmipafbvv95cuxnmehstgjnakm4enl0m1vozvp1yuvizhkwtgvbvfbyqzzybfzyac1juuo1dkfkowi3x29eclhiauexmgfjy1exunv3cvn2xziwyws3oxiwltjucvy5cgjzoe9uejd5ce5xms1qcuqzegl1sg9smgfsmwnpsv9swnb3emixzgfkzgdbvtnjwe5kqkqxuw5vu2npvdrlczkxc1j2us1hra": {
    "at": "2026-12-29T07:06:25+00:00",
@@ -6804,12 +6710,6 @@
    "priority": "P1",
    "title": "METR audit warns Anthropic AI agents can bypass safety controls"
   },
-  "url:https://news.google.com/rss/articles/cbmiw0fvx3lxte82rutky1ziykc1auhsxzjjswjntetmwm9yyxhjdulrv0u3zuzjvhq0mwpnekstt1jfcxzycllxqktwamg4x3bavk51bglonu1qsu56s3res2pvnja": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Four US States Sue OpenAI, Anthropic, and Others to Halt Frontier AI"
-  },
   "url:https://news.google.com/rss/articles/cbmiwafbvv95cuxpnkm0m1zsquvvanrybhpxr2zhckmyoetrvdvfzfbxrgfqy0pmmnvjuuh0ovzmmldhqu95qu5fxzvnmuxzdtjrcehpavutbelqujdwltrks3zquhbiwkjibehtsjbrv09wzfozqkkxrunxrm9on0rwm2t0mvz4ytrwsu1ndhdlcm1yb2trtu1izkzxcld1alhby2vqterpuk9qdmd6ys1mv0fpwhpfa05yy0e1bjnevgrycwm4uzqttue": {
    "at": "2026-12-19T05:12:08+00:00",
    "channel": "digest",
@@ -7067,12 +6967,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
-  },
-  "url:https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
-   "at": "2026-12-16T23:08:48+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "How Brex is testing Daybreak to speed up security reviews"
   },
   "url:https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
    "at": "2026-12-22T01:37:58+00:00",
@@ -7998,12 +7892,6 @@
    "priority": "P3",
    "title": "Daniela Amodei’s Anthropic stake hits $37 billion before Dec. 21 - TheStreet"
   },
-  "url:https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Four US States Sue OpenAI, Anthropic, and Others to Halt Frontier AI"
-  },
   "url:https://theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
    "at": "2026-12-17T22:05:32+00:00",
    "channel": "digest",
@@ -8177,12 +8065,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Newsweek files class-action copyright lawsuit against OpenAI"
-  },
-  "url:https://washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety": {
-   "at": "2026-12-16T21:06:45+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Four US States Sue OpenAI, Anthropic, and Others to Halt Frontier AI"
   },
   "url:https://wccftech.com/modder-uses-chatgpt-codex-to-unlock-hidden-msi-qd-oled-monitor-features-tripling-sdr-highlight-brightness-reducing-vrr-flicker": {
    "at": "2026-12-27T22:18:24+00:00",
