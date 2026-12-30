@@ -6,12 +6,6 @@
    "priority": "P1",
    "title": "Qwen-Image-3.5"
   },
-  "model:anthropic:claude-fable-5-2": {
-   "at": "2026-12-16T16:07:10+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Testers say Anthropic is routing Fable 5.2 to Fable Next"
-  },
   "model:anthropic:claude-opus-4-5": {
    "at": "2026-12-18T19:09:45+00:00",
    "channel": "alerts",
@@ -588,12 +582,6 @@
    "priority": "P2",
    "title": "OpenAI previews GPT-Ada model for generating editable 3D animations"
   },
-  "title:4 argon gemini": {
-   "at": "2026-12-16T16:06:55+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 4 Argon"
-  },
   "title:4 gemini helium": {
    "at": "2026-12-18T19:09:35+00:00",
    "channel": "release",
@@ -689,12 +677,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon"
-  },
-  "title:5.2 anthropic fable next routing say testers": {
-   "at": "2026-12-16T16:07:10+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Testers say Anthropic is routing Fable 5.2 to Fable Next"
   },
   "title:5.2 claude elevated errors fable mythos": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -1055,12 +1037,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Claude Code v2.1.352 adds stacked PR reviews and MCP safety controls"
-  },
-  "title:advancing arm hardware model standard": {
-   "at": "2026-12-16T16:07:10+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Advancing the Model Hardware Standard with Arm"
   },
   "title:advantage ai everyone making perfectted": {
    "at": "2026-12-17T10:09:33+00:00",
@@ -2376,12 +2352,6 @@
    "priority": "P3",
    "title": "OpenAI Expands Skydive Voice Computer Control to Windows Desktops"
   },
-  "title:connection conversation deutsche into telekom turns": {
-   "at": "2026-12-16T16:07:10+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "How Deutsche Telekom turns conversation into connection"
-  },
   "title:considers february filing ipo openai reportedly soon": {
    "at": "2026-12-17T13:05:40+00:00",
    "channel": "digest",
@@ -3149,6 +3119,11 @@
    "channel": "discovery",
    "title": "0x4m4/hexstrike-ai"
   },
+  "url:https://github.com/1jehuang/jcode": {
+   "at": "2026-12-30T17:15:12+00:00",
+   "channel": "discovery",
+   "title": "1jehuang/jcode"
+  },
   "url:https://github.com/a79-ai/ampup-memory": {
    "at": "2026-12-26T01:30:24+00:00",
    "channel": "discovery",
@@ -3209,20 +3184,15 @@
    "channel": "discovery",
    "title": "aglose/apksim"
   },
-  "url:https://github.com/agricidaniel/prompting-master-brain": {
-   "at": "2026-12-16T11:52:24+00:00",
-   "channel": "discovery",
-   "title": "AgriciDaniel/prompting-master-brain"
-  },
   "url:https://github.com/aidotnet/octopus": {
    "at": "2026-12-27T13:48:58+00:00",
    "channel": "discovery",
    "title": "AIDotNet/Octopus"
   },
-  "url:https://github.com/airshelf/toolbox-mcp": {
-   "at": "2026-12-16T11:52:24+00:00",
+  "url:https://github.com/alanwpy/obsidian-agent-mesh": {
+   "at": "2026-12-30T17:15:12+00:00",
    "channel": "discovery",
-   "title": "airshelf/toolbox-mcp"
+   "title": "AlanWPY/obsidian-agent-mesh"
   },
   "url:https://github.com/aletheore/aletheore": {
    "at": "2026-12-24T10:48:52+00:00",
@@ -3248,6 +3218,11 @@
    "at": "2026-12-27T13:48:58+00:00",
    "channel": "discovery",
    "title": "anandapurva55/agentic-claims-adjudication-aws"
+  },
+  "url:https://github.com/andrew-babo/gflow4ai": {
+   "at": "2026-12-30T17:15:12+00:00",
+   "channel": "discovery",
+   "title": "andrew-babo/gflow4ai"
   },
   "url:https://github.com/andrewmlu/parachute": {
    "at": "2026-12-20T12:46:29+00:00",
@@ -3381,6 +3356,11 @@
    "channel": "discovery",
    "title": "Balanov/shim"
   },
+  "url:https://github.com/bgub/pokka": {
+   "at": "2026-12-30T17:15:12+00:00",
+   "channel": "discovery",
+   "title": "bgub/pokka"
+  },
   "url:https://github.com/biomklfasery/decepticon": {
    "at": "2026-12-29T07:34:42+00:00",
    "channel": "discovery",
@@ -3415,11 +3395,6 @@
    "at": "2026-12-16T21:19:39+00:00",
    "channel": "discovery",
    "title": "Bowen1314/inkdove"
-  },
-  "url:https://github.com/brianlee0113/hire-your-mck": {
-   "at": "2026-12-16T11:52:24+00:00",
-   "channel": "discovery",
-   "title": "brianlee0113/hire-your-mck"
   },
   "url:https://github.com/bubugx/lumo": {
    "at": "2026-12-25T18:57:38+00:00",
@@ -3525,11 +3500,6 @@
    "at": "2026-12-23T10:38:31+00:00",
    "channel": "discovery",
    "title": "cth9191/cpp-motion-guide"
-  },
-  "url:https://github.com/customermates/customermates": {
-   "at": "2026-12-16T11:52:24+00:00",
-   "channel": "discovery",
-   "title": "customermates/customermates"
   },
   "url:https://github.com/damiendrash/ferris-idea": {
    "at": "2026-12-28T12:05:58+00:00",
@@ -3721,11 +3691,6 @@
    "channel": "discovery",
    "title": "future-agi/future-agi"
   },
-  "url:https://github.com/gary23w/f-ck_data_brokers": {
-   "at": "2026-12-16T11:52:24+00:00",
-   "channel": "discovery",
-   "title": "gary23w/f-ck_data_brokers"
-  },
   "url:https://github.com/genieincodebottle/generative-ai": {
    "at": "2026-12-20T12:46:29+00:00",
    "channel": "discovery",
@@ -3745,11 +3710,6 @@
    "at": "2026-12-18T13:10:29+00:00",
    "channel": "discovery",
    "title": "gogoymh/auto-ontology-mcp"
-  },
-  "url:https://github.com/goldziher/ai-rulez": {
-   "at": "2026-12-16T11:52:24+00:00",
-   "channel": "discovery",
-   "title": "Goldziher/ai-rulez"
   },
   "url:https://github.com/google-deepmind/formal-papers": {
    "at": "2026-12-17T22:22:57+00:00",
@@ -3981,6 +3941,11 @@
    "channel": "discovery",
    "title": "kalil0321/reverse-api-engineer"
   },
+  "url:https://github.com/kantiai/kanti-tts": {
+   "at": "2026-12-30T17:15:12+00:00",
+   "channel": "discovery",
+   "title": "kantiai/kanti-tts"
+  },
   "url:https://github.com/keli-wen/cospan": {
    "at": "2026-12-17T22:22:57+00:00",
    "channel": "discovery",
@@ -4132,6 +4097,11 @@
    "at": "2026-12-30T07:00:48+00:00",
    "channel": "discovery",
    "title": "lynote-ai/ai-study-guide-maker"
+  },
+  "url:https://github.com/mankidev/codixel": {
+   "at": "2026-12-30T17:15:12+00:00",
+   "channel": "discovery",
+   "title": "mankidev/codixel"
   },
   "url:https://github.com/maobao-ai/banana3-25d-parallax": {
    "at": "2026-12-19T00:49:00+00:00",
@@ -4389,6 +4359,11 @@
    "channel": "discovery",
    "title": "openai/whisper"
   },
+  "url:https://github.com/openbmb/voxcpm": {
+   "at": "2026-12-30T17:15:12+00:00",
+   "channel": "discovery",
+   "title": "OpenBMB/VoxCPM"
+  },
   "url:https://github.com/panniantong/agent-reach": {
    "at": "2026-12-26T17:50:54+00:00",
    "channel": "discovery",
@@ -4443,6 +4418,11 @@
    "at": "2026-12-22T10:40:18+00:00",
    "channel": "discovery",
    "title": "prakashperam/Personal-Brain-Builder"
+  },
+  "url:https://github.com/prithvi-web/cinematic-city-blender": {
+   "at": "2026-12-30T17:15:12+00:00",
+   "channel": "discovery",
+   "title": "Prithvi-Web/cinematic-city-blender"
   },
   "url:https://github.com/pugarte7/spanish-top-tech-companies": {
    "at": "2026-12-23T01:34:16+00:00",
@@ -4514,11 +4494,6 @@
    "channel": "discovery",
    "title": "ryaker/outlook-mcp"
   },
-  "url:https://github.com/ryanalberts/best-of-agent-harnesses": {
-   "at": "2026-12-16T11:52:24+00:00",
-   "channel": "discovery",
-   "title": "RyanAlberts/best-of-Agent-Harnesses"
-  },
   "url:https://github.com/saadkamal/opensky": {
    "at": "2026-12-21T00:35:49+00:00",
    "channel": "discovery",
@@ -4548,11 +4523,6 @@
    "at": "2026-12-21T11:01:57+00:00",
    "channel": "discovery",
    "title": "seeyaSisyphus/cyberslots"
-  },
-  "url:https://github.com/seraphimserapis/tool-eval-bench": {
-   "at": "2026-12-16T11:52:24+00:00",
-   "channel": "discovery",
-   "title": "SeraphimSerapis/tool-eval-bench"
   },
   "url:https://github.com/sergebulaev/linkedin-skills": {
    "at": "2026-12-26T17:50:54+00:00",
@@ -6822,12 +6792,6 @@
    "priority": "P2",
    "title": "How Brex is testing Daybreak to speed up security reviews"
   },
-  "url:https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
-   "at": "2026-12-16T16:07:10+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "How Deutsche Telekom turns conversation into connection"
-  },
   "url:https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
    "at": "2026-12-22T01:37:58+00:00",
    "channel": "release",
@@ -7505,12 +7469,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "xAI integrates Grok Bot into iMessage and tests Linear channel support"
-  },
-  "url:https://testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next": {
-   "at": "2026-12-16T16:07:10+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Testers say Anthropic is routing Fable 5.2 to Fable Next"
   },
   "url:https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest": {
    "at": "2026-12-29T19:58:11+00:00",
