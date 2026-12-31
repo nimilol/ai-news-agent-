@@ -114,6 +114,18 @@
    "priority": "P1",
    "title": "GPT-Live-1.2"
   },
+  "model:xai:grok-5": {
+   "at": "2026-12-31T21:58:18+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Grok 5"
+  },
+  "model:xai:grok-5-beta": {
+   "at": "2026-12-31T21:58:19+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Grok 5 Beta"
+  },
   "title:0.1a1 llm-openai-via-codex": {
    "at": "2026-12-18T12:45:22+00:00",
    "channel": "digest",
@@ -720,11 +732,23 @@
    "priority": "P3",
    "title": "What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer"
   },
+  "title:5 beta grok": {
+   "at": "2026-12-31T21:58:19+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Grok 5 Beta"
+  },
   "title:5 chatgpt hackathon one-day openai plugins": {
    "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
    "priority": "P1",
    "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon"
+  },
+  "title:5 grok": {
+   "at": "2026-12-31T21:58:18+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Grok 5"
   },
   "title:5.2 claude elevated errors fable mythos": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -1247,6 +1271,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+  },
+  "title:agentic beta coding during enterprise frontier knowledge limited model models pricing selected spacex tasks teams work xai": {
+   "at": "2026-12-31T21:58:27+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "xAI models and pricing: SpaceX's frontier model for coding, agentic tasks, and knowledge work. Limited to selected enterprise teams during the beta."
   },
   "title:agentic chatgpt ecommerce guide tools using": {
    "at": "2026-12-23T13:53:10+00:00",
@@ -1872,6 +1902,12 @@
    "priority": "P1",
    "title": "Claude API pricing: Feature-specific pricing"
   },
+  "title:api field identifier notes release request safety xai": {
+   "at": "2026-12-31T21:58:27+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "xAI API release notes: safety_identifier request field"
+  },
   "title:app apple chatgpt dots gadgets gets official support watch wearables": {
    "at": "2026-12-18T12:45:22+00:00",
    "channel": "digest",
@@ -2214,12 +2250,6 @@
    "priority": "P3",
    "title": "Microsoft Should Buy OpenAI"
   },
-  "title:calling chatgpt dots group openai phone small tests": {
-   "at": "2026-12-17T21:21:25+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "OpenAI tests phone calling for ChatGPT dots with small group"
-  },
   "title:campaign chatgpt data launches marketing openai plugin tools unify": {
    "at": "2026-12-26T21:50:50+00:00",
    "channel": "digest",
@@ -2531,12 +2561,6 @@
    "channel": "digest",
    "priority": "P0",
    "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
-  },
-  "title:global post-election report": {
-   "at": "2026-12-17T21:21:25+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Global post-election report"
   },
   "title:gods here joanna machine npr openai skydive stern yap year": {
    "at": "2026-12-18T12:45:22+00:00",
@@ -3041,6 +3065,24 @@
    "channel": "digest",
    "priority": "P3",
    "title": "xAI launches Grok Bot referral program with usage credits"
+  },
+  "url:https://docs.x.ai/developers/models.md": {
+   "at": "2026-12-31T21:58:19+00:00",
+   "channel": "release",
+   "priority": "P1",
+   "title": "Grok 5 Beta"
+  },
+  "url:https://docs.x.ai/docs/models": {
+   "at": "2026-12-31T21:58:27+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "xAI models and pricing: SpaceX's frontier model for coding, agentic tasks, and knowledge work. Limited to selected enterprise teams during the beta."
+  },
+  "url:https://docs.x.ai/docs/release-notes": {
+   "at": "2026-12-31T21:58:27+00:00",
+   "channel": "alerts",
+   "priority": "P2",
+   "title": "xAI API release notes: safety_identifier request field"
   },
   "url:https://dumpclaude.com/": {
    "at": "2026-12-20T05:00:30+00:00",
@@ -8041,6 +8083,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "METR report flags Anthropic AI agents oversight gaps"
+  },
+  "url:https://x.ai/news/grok-5": {
+   "at": "2026-12-31T21:58:18+00:00",
+   "channel": "release",
+   "priority": "P0",
+   "title": "Grok 5"
   },
   "url:https://yahoo.com/news/us/articles/family-sues-elon-musk-over-205357453.html": {
    "at": "2026-12-17T22:05:32+00:00",

@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 37
+  "OpenAI API changelog": 38
  },
  "health": {
   "OpenAI API changelog": {
@@ -9923,6 +9923,273 @@
    "priority": "P2",
    "source_url": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/",
    "verification": "UNCONFIRMED"
+  },
+  "xai:grok-5": {
+   "announcement_date": "2026-12-31",
+   "availability_date": null,
+   "availability_status": "beta",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "xai",
+   "comparison_summary": "compared with Grok 4.7",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     2076,
+     2077
+    ],
+    "notification": "xai:grok-5|release|78b6b6af37",
+    "receipt": {
+     "at": "2026-12-31T21:58:18+00:00",
+     "message_id": 2078,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-31T21:58:18+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": "gemini/gemini-flash-latest",
+    "api_access": "Apply to join the beta via application; enterprise customers contact their account team",
+    "benchmarks": [],
+    "claims": [
+     {
+      "quote": "On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.",
+      "source": 1,
+      "text": "On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models."
+     },
+     {
+      "quote": "Grok 5 scored the highest of the frontier models we tested, saturating the GNC test suite while completing tasks faster.",
+      "source": 1,
+      "text": "Grok 5 saturated the SpaceX guidance, navigation, and control test suite while completing tasks faster."
+     },
+     {
+      "quote": "Grok 5 sets a new record on TeslaBench: whether a model can do the job of a Tesla engineer working on embedded vehicle and Optimus software.",
+      "source": 1,
+      "text": "Grok 5 sets a new record on TeslaBench for embedded vehicle and Optimus software tasks."
+     },
+     {
+      "quote": "Grok 5 is on the pareto frontier of cost efficiency. On some benchmarks, it costs less than half as much as other frontier models.",
+      "source": 1,
+      "text": "The model is on the pareto frontier of cost efficiency."
+     }
+    ],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": null,
+      "previous": "500K tokens",
+      "quote": ""
+     },
+     "pricing": {
+      "basis": "official specs",
+      "new": "$2 input / $6 output per 1M tokens",
+      "previous": "$2 input / $6 output per 1M tokens",
+      "quote": ""
+     },
+     "speed": {
+      "basis": "company statement",
+      "new": "5x more tokens per GPU served across the fleet",
+      "previous": "baseline tokens per GPU served by fleet",
+      "quote": "Together, our fleet serves 5x more tokens per GPU than with Grok 4.7."
+     }
+    },
+    "explain": {
+     "care": "Developers get access to frontier-grade engineering and agentic capabilities at lower token costs, backed by major serving-throughput improvements.",
+     "different": "It uses a looped transformer architecture, is trained on real-world SpaceX and Tesla engineering environments, and is served by an in-house CUDA/PTX engine delivering 5x the throughput of Grok 4.7.",
+     "does": "It handles complex coding, engineering, math, and knowledge work tasks, including embedded systems programming, aerospace navigation, and enterprise document analysis.",
+     "introduced": "xAI introduced Grok 5, a 1.8 trillion parameter looped transformer model trained on 100 trillion tokens.",
+     "problem": "Traditional models struggle with deep physical-world constraints, complex production codebases across microcontrollers, and high inference costs for looped reasoning.",
+     "who": "Software engineers, aerospace and robotics developers, cybersecurity professionals, and enterprise knowledge workers."
+    },
+    "flagship": true,
+    "improved": [],
+    "previous_specs": {
+     "context_tokens": 500000,
+     "input_price": 2.0,
+     "output_price": 6.0
+    },
+    "priority": "P0",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: xAI news (announcement)"
+    ],
+    "regressed": [],
+    "specs": {
+     "Grok 5": {
+      "name": null,
+      "specs": {
+       "input_price": 2.0,
+       "output_price": 6.0
+      },
+      "status": null
+     }
+    },
+    "unchanged": [
+     "Input price unchanged ($2 per 1M tokens)",
+     "Output price unchanged ($6 per 1M tokens)"
+    ],
+    "whats_new": [
+     "Grok 5 is a 1.8 trillion parameter looped transformer model trained on 100 trillion tokens.",
+     "It was trained using a new in-house C++ stack on 220,000 NVIDIA GPUs in 11 days.",
+     "The serving fleet achieves 5x more tokens per GPU than Grok 4.7 using a new custom CUDA and PTX inference engine.",
+     "It features specialized training on navigation, control fundamentals, and real-world engineering environments from SpaceX and Tesla."
+    ]
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-31T21:58:17+00:00",
+     "note": "not seen in any official catalog before; introduced by: xAI news (announcement)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "53d6c8a368807726",
+    "https://x.ai/news/grok-5"
+   ],
+   "first_detected": "2026-12-31T21:58:17+00:00",
+   "id": "xai:grok-5",
+   "last_updated": "2026-12-31T21:58:18+00:00",
+   "model_ids": [
+    "Grok 5"
+   ],
+   "model_name": "Grok 5",
+   "official_sources": [
+    {
+     "kind": "announcement",
+     "source": "xAI news",
+     "url": "https://x.ai/news/grok-5"
+    }
+   ],
+   "previous_model": {
+    "id": "grok-4.7",
+    "method": "named in the official sources (read by AI, quote checked)",
+    "name": "Grok 4.7"
+   },
+   "priority": "P0",
+   "source_url": "https://x.ai/news/grok-5",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "xai:grok-5-beta": {
+   "announcement_date": null,
+   "availability_date": null,
+   "availability_status": "Available (listed in the official model catalog)",
+   "classification": "NEW_MODEL_RELEASE",
+   "company": "xai",
+   "comparison_summary": "Context window grows from 500K tokens to 576K tokens; Input price drops from $2 to $1 per 1M tokens (-50%)",
+   "delivery": {
+    "attempts": 1,
+    "last_error": null,
+    "message_ids": [
+     2079,
+     2080
+    ],
+    "notification": "xai:grok-5-beta|release|39e1dcd0bf",
+    "receipt": {
+     "at": "2026-12-31T21:58:19+00:00",
+     "message_id": 2081,
+     "status": "SENT"
+    },
+    "sent_at": "2026-12-31T21:58:19+00:00",
+    "status": "SENT"
+   },
+   "details": {
+    "ai_model": null,
+    "api_access": "Yes: listed in xAI models and pricing as `grok-5-beta`",
+    "benchmarks": [],
+    "claims": [],
+    "comparison": {
+     "availability": {
+      "basis": "official specs",
+      "new": "listed as available",
+      "previous": "listed as available",
+      "quote": ""
+     },
+     "context": {
+      "basis": "official specs",
+      "new": "576K tokens",
+      "previous": "500K tokens",
+      "quote": ""
+     },
+     "pricing": {
+      "basis": "official specs",
+      "new": "$1 input / $3 output per 1M tokens",
+      "previous": "$2 input / $6 output per 1M tokens",
+      "quote": ""
+     }
+    },
+    "explain": {
+     "different": "Compared with Grok 4.7: Context window grows from 500K tokens to 576K tokens; Input price drops from $2 to $1 per 1M tokens (-50%); Output price drops from $6 to $3 per 1M tokens (-50%).",
+     "introduced": "Grok 5 Beta, a new Grok model from xAI."
+    },
+    "flagship": false,
+    "improved": [
+     "Context window grows from 500K tokens to 576K tokens",
+     "Input price drops from $2 to $1 per 1M tokens (-50%)",
+     "Output price drops from $6 to $3 per 1M tokens (-50%)"
+    ],
+    "previous_specs": {
+     "context_tokens": 500000,
+     "input_price": 2.0,
+     "output_price": 6.0
+    },
+    "priority": "P1",
+    "reasons": [
+     "not seen in any official catalog before; introduced by: xAI models and pricing (listed)"
+    ],
+    "regressed": [],
+    "specs": {
+     "grok-5-beta": {
+      "name": null,
+      "specs": {
+       "context_tokens": 576000,
+       "input_price": 1.0,
+       "output_price": 3.0
+      },
+      "status": "active"
+     }
+    },
+    "unchanged": [],
+    "whats_new": []
+   },
+   "duplicates": 0,
+   "events": [
+    {
+     "at": "2026-12-31T21:58:17+00:00",
+     "note": "not seen in any official catalog before; introduced by: xAI models and pricing (listed)",
+     "type": "detected"
+    }
+   ],
+   "fingerprints": [
+    "https://docs.x.ai/developers/models.md#grok-5-beta"
+   ],
+   "first_detected": "2026-12-31T21:58:17+00:00",
+   "id": "xai:grok-5-beta",
+   "last_updated": "2026-12-31T21:58:19+00:00",
+   "model_ids": [
+    "grok-5-beta"
+   ],
+   "model_name": "Grok 5 Beta",
+   "official_sources": [
+    {
+     "kind": "listed",
+     "source": "xAI models and pricing",
+     "url": "https://docs.x.ai/developers/models.md"
+    }
+   ],
+   "previous_model": {
+    "id": "grok-4.7",
+    "method": "model lineage: same family, previous version (different tier, lower confidence)",
+    "name": "Grok 4.7"
+   },
+   "priority": "P1",
+   "source_url": "https://docs.x.ai/developers/models.md",
+   "verification": "OFFICIAL_CONFIRMED"
   }
  },
  "index": {
@@ -10008,7 +10275,9 @@
   "openai:gpt-6-luna-healthcare": "openai:gpt-6-1-terra-healthcare+gpt-6-3-astra-healthcare+gpt-6-luna-healthcare",
   "openai:gpt-live-1-1": "openai:gpt-live-1-1",
   "openai:gpt-live-1-2": "openai:gpt-live-1-2",
-  "xai:grok-4-8": "xai:grok-4-8"
+  "xai:grok-4-8": "xai:grok-4-8",
+  "xai:grok-5": "xai:grok-5",
+  "xai:grok-5-beta": "xai:grok-5-beta"
  },
  "meta": {
   "weekly_reported": {
@@ -10607,36 +10876,6 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_UPDATE"
-  },
-  "google:gemini-4-carbon|review|354af0bb6f": {
-   "attempts": 1,
-   "category": "NEW_MODEL_RELEASE",
-   "created": "2026-12-01T21:33:46+00:00",
-   "id": "google:gemini-4-carbon|review|354af0bb6f",
-   "kind": "review",
-   "last_error": null,
-   "log": [
-    "2026-12-01T21:33:47+00:00 SENT: Telegram confirmed message id(s) [1104]"
-   ],
-   "model_name": "Gemini 4 Carbon",
-   "parts": [
-    "<b>🚨 POSSIBLE NEW MODEL: REQUIRES MANUAL REVIEW</b>\n<b>Possible new model: Gemini 4 Carbon</b>\n<i>🟠 P1 High · REQUIRES MANUAL REVIEW · 📅 1 Dec 2026</i>\n🏢 Google\n<b>What happened:</b> An official Google source points to Gemini 4 Carbon (gemini-4-carbon), but it could not be verified automatically.\n<b>Why it matters:</b> It may be a new model. Check the sources before posting about it.\n<b>Details:</b> previously only an unconfirmed signal; now confirmed by Gemini API release notes · the AI reading found the official text describes an existing model: The introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon…\n🔗 <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n<b>DELIVERY:</b> Pending Telegram confirmation."
-   ],
-   "priority": "P1",
-   "receipt": {
-    "status": "NOT_NEEDED"
-   },
-   "release_id": "google:gemini-4-carbon",
-   "sent_at": "2026-12-01T21:33:47+00:00",
-   "sent_parts": {
-    "0": {
-     "at": "2026-12-01T21:33:47+00:00",
-     "message_id": 1104,
-     "telegram_date": 1796160826
-    }
-   },
-   "status": "SENT",
-   "verification": "REQUIRES_MANUAL_REVIEW"
   },
   "google:gemini-4-helium|release|51e46dee23": {
    "attempts": 1,
@@ -12010,6 +12249,84 @@
      "at": "2026-12-18T19:09:30+00:00",
      "message_id": 1578,
      "telegram_date": 1797620970
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "xai:grok-5-beta|release|39e1dcd0bf": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-31T21:58:17+00:00",
+   "id": "xai:grok-5-beta|release|39e1dcd0bf",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-31T21:58:19+00:00 SENT: Telegram confirmed message id(s) [2079, 2080]",
+    "2026-12-31T21:58:19+00:00 delivery receipt SENT (message id 2081)"
+   ],
+   "model_name": "Grok 5 Beta",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nxAI (Grok)\n\n<b>NEW MODEL:</b>\nGrok 5 Beta\n<code>grok-5-beta</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: Not stated in the official sources\n• Availability date: Not stated in the official sources\n• Model category: New model release\n• Availability status: Available (listed in the official model catalog)\n• API access: Yes: listed in xAI models and pricing as <code>grok-5-beta</code>\n\n<b>WHAT'S NEW:</b>\n<i>The official sources did not describe the changes in readable text.</i>\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Grok 5 Beta, a new Grok model from xAI.\n<b>How it differs from before:</b> Compared with Grok 4.7: Context window grows from 500K tokens to 576K tokens; Input price drops from $2 to $1 per 1M tokens (-50%); Output price drops from $6 to $3 per 1M tokens (-50%).</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Grok 4.7 (<code>grok-4.7</code>)\nNew model: Grok 5 Beta (<code>grok-5-beta</code>)\n<i>How the previous model was chosen: model lineage: same family, previous version (different tier, lower confidence)</i>\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 500K tokens\n• New: 576K tokens\n\n<b>💰 API pricing</b> <i>(official specs)</i>\n• Previous: $2 input / $6 output per 1M tokens\n• New: $1 input / $3 output per 1M tokens\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>WHAT ACTUALLY IMPROVED:</b>\n• Context window grows from 500K tokens to 576K tokens <i>(official specs)</i>\n• Input price drops from $2 to $1 per 1M tokens (-50%) <i>(official specs)</i>\n• Output price drops from $6 to $3 per 1M tokens (-50%) <i>(official specs)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Multimodal, Output limit, Tool use &amp; agents, Speed &amp; latency\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• The availability date\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: not published yet (the release was found in the official docs)\n• Official documentation: no release note yet\n• Model information / API page: <a href=\"https://docs.x.ai/developers/models.md\">xAI models and pricing</a>\n\n<b>WHY THIS MATTERS:</b>\nxAI has a new Grok model. Builders should check whether it changes which model they use for their tasks and costs; for teaching, it is a chance to show how Grok models evolve.\n<i>(1/2)</i>",
+    "<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Grok 5 Beta</i>\n<blockquote expandable><b>A. NEWS: xAI releases Grok 5 Beta: what&#x27;s new</b>\n<i>Angle:</i> What changed compared with Grok 4.7, who can use it and where.\n<i>Why it's interesting:</i> A new Grok model changes what builders and viewers can do.\n<i>Research or testing needed:</i> Read the full announcement; confirm pricing, limits and regional availability.\n\n<b>B. EDUCATION: How Grok 5 Beta works, explained</b>\n<i>Angle:</i> The capabilities and limits behind the announcement, in plain language.\n<i>Why it's interesting:</i> Viewers want to know when to use it, not just that it exists.\n<i>Research or testing needed:</i> Check the model card or system card; architecture details are often not disclosed.\n\n<b>C. ANALYSIS: Grok 5 Beta vs Grok 4.7: a hands-on test</b>\n<i>Angle:</i> Test the company&#x27;s claims on the same tasks with both models.\n<i>Why it's interesting:</i> Company benchmarks are self-reported; a fair test is real value for viewers.\n<i>Research or testing needed:</i> Run identical prompts on both; compare quality, speed and cost; look for independent benchmarks.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: xAI models and pricing (listed)</i>\n<i>No AI reading this run: facts above come straight from the official pages.</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P1",
+   "receipt": {
+    "at": "2026-12-31T21:58:19+00:00",
+    "message_id": 2081,
+    "status": "SENT"
+   },
+   "release_id": "xai:grok-5-beta",
+   "sent_at": "2026-12-31T21:58:19+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-31T21:58:19+00:00",
+     "message_id": 2079,
+     "telegram_date": 1798754298
+    },
+    "1": {
+     "at": "2026-12-31T21:58:19+00:00",
+     "message_id": 2080,
+     "telegram_date": 1798754299
+    }
+   },
+   "status": "SENT",
+   "verification": "OFFICIAL_CONFIRMED"
+  },
+  "xai:grok-5|release|78b6b6af37": {
+   "attempts": 1,
+   "category": "NEW_MODEL_RELEASE",
+   "created": "2026-12-31T21:58:17+00:00",
+   "id": "xai:grok-5|release|78b6b6af37",
+   "kind": "release",
+   "last_error": null,
+   "log": [
+    "2026-12-31T21:58:18+00:00 SENT: Telegram confirmed message id(s) [2076, 2077]",
+    "2026-12-31T21:58:18+00:00 delivery receipt SENT (message id 2078)"
+   ],
+   "model_name": "Grok 5",
+   "parts": [
+    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🔴 P0 Critical · flagship</i>\n\n<b>COMPANY:</b>\nxAI (Grok)\n\n<b>NEW MODEL:</b>\nGrok 5\n<code>Grok 5</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 31 December 2026\n• Availability date: Not stated in the official sources\n• Model category: New model release\n• Availability status: beta\n• API access: Apply to join the beta via application; enterprise customers contact their account team\n\n<b>WHAT'S NEW:</b>\n• Grok 5 is a 1.8 trillion parameter looped transformer model trained on 100 trillion tokens.\n• It was trained using a new in-house C++ stack on 220,000 NVIDIA GPUs in 11 days.\n• The serving fleet achieves 5x more tokens per GPU than Grok 4.7 using a new custom CUDA and PTX inference engine.\n• It features specialized training on navigation, control fundamentals, and real-world engineering environments from SpaceX and Tesla.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> xAI introduced Grok 5, a 1.8 trillion parameter looped transformer model trained on 100 trillion tokens.\n<b>What it actually does:</b> It handles complex coding, engineering, math, and knowledge work tasks, including embedded systems programming, aerospace navigation, and enterprise document analysis.\n<b>What problem it solves:</b> Traditional models struggle with deep physical-world constraints, complex production codebases across microcontrollers, and high inference costs for looped reasoning.\n<b>How it differs from before:</b> It uses a looped transformer architecture, is trained on real-world SpaceX and Tesla engineering environments, and is served by an in-house CUDA/PTX engine delivering 5x the throughput of Grok 4.7.\n<b>Who benefits:</b> Software engineers, aerospace and robotics developers, cybersecurity professionals, and enterprise knowledge workers.\n<b>Why creators and developers should care:</b> Developers get access to frontier-grade engineering and agentic capabilities at lower token costs, backed by major serving-throughput improvements.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Grok 4.7 (<code>grok-4.7</code>)\nNew model: Grok 5 (<code>Grok 5</code>)\n<i>How the previous model was chosen: named in the official sources (read by AI, quote checked)</i>\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 500K tokens\n• New: <i>not established</i>\n\n<b>⚡ Speed &amp; latency</b> <i>(company statement)</i>\n• Previous: baseline tokens per GPU served by fleet\n• New: 5x more tokens per GPU served across the fleet\n\n<b>💰 API pricing</b> <i>(official specs)</i>\n• Previous: $2 input / $6 output per 1M tokens\n• New: $2 input / $6 output per 1M tokens\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: <i>not established</i>\n\n<b>📈 Benchmarks</b>\n• Company-reported: none found in the official sources\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\n• Grok 5 saturated the SpaceX guidance, navigation, and control test suite while completing tasks faster.\n• Grok 5 sets a new record on TeslaBench for embedded vehicle and Optimus software tasks.\n• The model is on the pareto frontier of cost efficiency.\n<i>(1/2)</i>",
+    "<b>WHAT ACTUALLY IMPROVED:</b>\n• Grok 5 introduces a 1.8T parameter looped transformer architecture trained on 100T tokens via a fully custom C++ stack on 220,000 NVIDIA GPUs. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• Fleet serving throughput increases fivefold compared to Grok 4.7 thanks to a ground-up pure CUDA and inline PTX inference engine with fused operations and graph runtime patching. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n• The model specializes in physical-world engineering disciplines, saturating internal SpaceX GNC tests and setting records on Tesla&#x27;s embedded software evaluation suite. <i>(interpretation by gemini/gemini-flash-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Reasoning, Coding, Math &amp; problem-solving, Multimodal, Output limit, Tool use &amp; agents\n• Benchmark scores (none in the official sources)\n• Independent benchmark results\n• The availability date\n• Unchanged: Input price unchanged ($2 per 1M tokens); Output price unchanged ($6 per 1M tokens)\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: <a href=\"https://x.ai/news/grok-5\">xAI news</a>\n• Official documentation: no release note yet\n• Model information / API page: not listed yet\n\n<b>WHY THIS MATTERS:</b>\nGrok 5 pushes frontier AI evaluation beyond standardized academic tests into real-world production engineering, vehicle simulation, and aerospace control systems. For developers, the reported 5x increase in serving efficiency and 50% beta discount make running frontier-class reasoning and agentic workflows substantially more cost-effective.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Grok 5</i>\n<blockquote expandable><b>A. NEWS: xAI Launches Grok 5: 1.8T Parameter Looped Model Trained on 220K GPUs</b>\n<i>Angle:</i> Cover the launch of Grok 5 in beta, highlighting the massive scale of training infrastructure and engineering-focused benchmarks.\n<i>Why it's interesting:</i> It represents one of the largest disclosed GPU clusters (220,000 NVIDIA GPUs) and an unusual looped transformer architecture.\n<i>Research or testing needed:</i> Investigate beta availability, how the 50% discount applies, and verify full pricing tiers including the 1M long context option.\n\n<b>B. EDUCATION: What Is a Looped Transformer? The Architecture Powering Grok 5</b>\n<i>Angle:</i> Explain the mechanics of looped transformers, why RL on looped models exhibits high gradient variance, and how custom inference engines handle the overhead.\n<i>Why it's interesting:</i> Looped transformers run more effective layers per token, making understanding architecture and inference kernel fusion crucial for builders.\n<i>Research or testing needed:</i> Review technical literature on looped transformer depth, recurrent weight sharing, and PTX kernel fusion techniques mentioned in the post.\n\n<b>C. ANALYSIS: TeslaBench and SpaceX GNC: How Grok 5 Tests AI on Real Engineering</b>\n<i>Angle:</i> Evaluate xAI&#x27;s strategy of replacing generic benchmarks with specialized production codebases, embedded CAN/UDS protocols, and flight physics suites.\n<i>Why it's interesting:</i> Developers want to know whether domain-specific engineering benchmarks translate to general coding and enterprise tasks.\n<i>Research or testing needed:</i> Compare reported cost savings on Databricks OfficeQA Pro V2 and AA Briefcase against competitors once external benchmark data and model cards drop.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: xAI news (announcement)</i>\n<i>AI reading by gemini/gemini-flash-latest; 2 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
+   ],
+   "priority": "P0",
+   "receipt": {
+    "at": "2026-12-31T21:58:18+00:00",
+    "message_id": 2078,
+    "status": "SENT"
+   },
+   "release_id": "xai:grok-5",
+   "sent_at": "2026-12-31T21:58:18+00:00",
+   "sent_parts": {
+    "0": {
+     "at": "2026-12-31T21:58:17+00:00",
+     "message_id": 2076,
+     "telegram_date": 1798754297
+    },
+    "1": {
+     "at": "2026-12-31T21:58:18+00:00",
+     "message_id": 2077,
+     "telegram_date": 1798754297
     }
    },
    "status": "SENT",
@@ -18241,6 +18558,19 @@
     },
     "status": "active"
    },
+   "grok-5-beta": {
+    "first_seen": "2026-12-31T21:57:57+00:00",
+    "name": "grok-5-beta",
+    "sources": [
+     "xAI models and pricing"
+    ],
+    "specs": {
+     "context_tokens": 576000,
+     "input_price": 1.0,
+     "output_price": 3.0
+    },
+    "status": "active"
+   },
    "grok-build-0.1": {
     "first_seen": "2026-11-16T22:18:58+00:00",
     "name": "grok-build-0.1",
@@ -24379,6 +24709,10 @@
      "h": "df24fe337f2e",
      "status": "active"
     },
+    "grok-5-beta": {
+     "h": "bffc0d26ece6",
+     "status": "active"
+    },
     "grok-build-0.1": {
      "h": "c8a7c63e983e",
      "status": "active"
@@ -24408,6 +24742,7 @@
   "xAI news": {
    "initialized": true,
    "seen": [
+    "cb1b2a7abdf7cb60",
     "3f2d8fb7d5e7931f",
     "4277508f271b9dfc",
     "eff4b8a9b7ff453f",
