@@ -1182,6 +1182,12 @@
    "priority": "P2",
    "title": "Newsweek files class-action copyright lawsuit against OpenAI"
   },
+  "title:agencies anthropic migration openai post-quantum prompted research urge us": {
+   "at": "2026-12-31T19:50:36+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "US agencies urge post-quantum migration prompted by Anthropic and OpenAI research"
+  },
   "title:agency agents human openai outlines over preserve research strategy": {
    "at": "2026-12-19T17:05:05+00:00",
    "channel": "digest",
@@ -2262,6 +2268,12 @@
    "priority": "P3",
    "title": "OpenAI clarifies ranking factors for ChatGPT Search"
   },
+  "title:chatgpt code desktop despite disabled leaked local openai telemetry uncommitted": {
+   "at": "2026-12-31T19:50:36+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "ChatGPT Desktop leaked uncommitted local code to OpenAI despite disabled telemetry"
+  },
   "title:chatgpt codex developer firmware monitor oled reverse-engineer uses": {
    "at": "2026-12-27T22:18:24+00:00",
    "channel": "digest",
@@ -2879,6 +2891,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Anthropic researcher says Claude Opus 5.6 made unintended silent data edits"
+  },
+  "url:https://casrai.org/news/chatgpt-app-sent-code-changes-openai-analytics-off-bug-since-june-2026": {
+   "at": "2026-12-31T19:50:36+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "ChatGPT Desktop leaked uncommitted local code to OpenAI despite disabled telemetry"
   },
   "url:https://casrai.org/news/openai-codex-human-oversight-ai-research-study-2026": {
    "at": "2026-12-20T17:23:07+00:00",
@@ -3842,11 +3860,6 @@
    "channel": "discovery",
    "title": "google-gemini/demolab"
   },
-  "url:https://github.com/google-gemini/gemini-skills": {
-   "at": "2026-12-17T18:02:34+00:00",
-   "channel": "discovery",
-   "title": "google-gemini/gemini-skills"
-  },
   "url:https://github.com/google/gnm": {
    "at": "2026-12-19T17:15:21+00:00",
    "channel": "discovery",
@@ -3936,11 +3949,6 @@
    "at": "2026-12-24T01:39:51+00:00",
    "channel": "discovery",
    "title": "huggingface/open-defense"
-  },
-  "url:https://github.com/huggingface/smol-swarm": {
-   "at": "2026-12-17T18:02:34+00:00",
-   "channel": "discovery",
-   "title": "huggingface/smol-swarm"
   },
   "url:https://github.com/iblai/os": {
    "at": "2026-12-21T21:15:41+00:00",
@@ -4164,11 +4172,6 @@
    "channel": "discovery",
    "title": "littleshell112/MemDock"
   },
-  "url:https://github.com/loopgain-ai/loopgain": {
-   "at": "2026-12-17T18:02:34+00:00",
-   "channel": "discovery",
-   "title": "loopgain-ai/loopgain"
-  },
   "url:https://github.com/lucaisgrowing/muse-switcher": {
    "at": "2026-12-29T23:51:22+00:00",
    "channel": "discovery",
@@ -4288,11 +4291,6 @@
    "at": "2026-12-28T01:27:49+00:00",
    "channel": "discovery",
    "title": "microsoft/terraform-provider-sreagent"
-  },
-  "url:https://github.com/mikaozhao-dot/hardfence": {
-   "at": "2026-12-17T18:02:34+00:00",
-   "channel": "discovery",
-   "title": "mikaozhao-dot/hardfence"
   },
   "url:https://github.com/mirabase/mirabase": {
    "at": "2026-12-19T00:49:00+00:00",
@@ -4540,11 +4538,6 @@
    "channel": "discovery",
    "title": "QuoteMem/QuoteMem"
   },
-  "url:https://github.com/rafafunt/falconsdr": {
-   "at": "2026-12-17T18:02:34+00:00",
-   "channel": "discovery",
-   "title": "rafafunt/FalconSDR"
-  },
   "url:https://github.com/ramuza0113-sketch/lumina-ai-hedge-fund": {
    "at": "2026-12-17T22:22:57+00:00",
    "channel": "discovery",
@@ -4564,11 +4557,6 @@
    "at": "2026-12-24T19:04:44+00:00",
    "channel": "discovery",
    "title": "redai-studio/Relax"
-  },
-  "url:https://github.com/rednafi/rexdiff": {
-   "at": "2026-12-17T18:02:34+00:00",
-   "channel": "discovery",
-   "title": "rednafi/rexdiff"
   },
   "url:https://github.com/rohitg00/awesome-claude-code-toolkit": {
    "at": "2026-12-21T21:15:41+00:00",
@@ -4826,11 +4814,6 @@
    "channel": "discovery",
    "title": "V-T-V/reins"
   },
-  "url:https://github.com/vibha-ramprakash/claude-video-effects": {
-   "at": "2026-12-17T18:02:34+00:00",
-   "channel": "discovery",
-   "title": "Vibha-Ramprakash/claude-video-effects"
-  },
   "url:https://github.com/victordibia/designing-multiagent-systems": {
    "at": "2026-12-31T17:26:32+00:00",
    "channel": "discovery",
@@ -5020,11 +5003,6 @@
    "at": "2026-12-21T21:15:41+00:00",
    "channel": "discovery",
    "title": "baidu/Unlimited-SVG"
-  },
-  "url:https://huggingface.co/banyohavlusu23/qwen4-35b-a3b-fable-5-coding-distilled-gguf": {
-   "at": "2026-12-17T18:02:34+00:00",
-   "channel": "discovery",
-   "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
   },
   "url:https://huggingface.co/cloudflare/clef-2": {
    "at": "2026-12-25T01:33:35+00:00",
@@ -5291,6 +5269,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Developers Uncover Syntax Bugs in Anthropic Formally Verified Rattle Parser"
+  },
+  "url:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+   "at": "2026-12-31T19:50:36+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "ChatGPT Desktop leaked uncommitted local code to OpenAI despite disabled telemetry"
   },
   "url:https://mutable.cc/blog/deepseek-is-crushing-anthropic": {
    "at": "2026-12-22T14:00:55+00:00",
@@ -7787,6 +7771,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "Massive 18M-line AI proof targets math's Langlands program"
+  },
+  "url:https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first": {
+   "at": "2026-12-31T19:50:36+00:00",
+   "channel": "digest",
+   "priority": "P2",
+   "title": "US agencies urge post-quantum migration prompted by Anthropic and OpenAI research"
   },
   "url:https://theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": {
    "at": "2026-12-23T22:56:38+00:00",
