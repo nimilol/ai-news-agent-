@@ -342,12 +342,6 @@
    "priority": "P3",
    "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters"
   },
-  "title:17b anthropic chip nvidia purchases raise talks": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic in talks to raise $17B for Nvidia chip purchases"
-  },
   "title:18 2026 claude december notes platform release": {
    "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
@@ -852,12 +846,6 @@
    "priority": "P2",
    "title": "GPT‑6.2 Astra loses to humans in New Yorker cartoon caption contest"
   },
-  "title:7 amid hang over rotation seng shares surge tech zhipu": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu shares surge over 7% amid Hang Seng tech rotation"
-  },
   "title:7 anthropic chain-of-thought evaluates metr model problems solving unreleased without": {
    "at": "2026-12-26T21:50:50+00:00",
    "channel": "digest",
@@ -1091,12 +1079,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Claude Code v2.1.352 adds stacked PR reviews and MCP safety controls"
-  },
-  "title:advantage ai everyone making perfectted": {
-   "at": "2026-12-17T10:09:33+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "PerfectTed is making AI everyone’s advantage"
   },
   "title:advice after allegedly dealroom gambling gave grok musk sued suicide xai": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -2310,12 +2292,6 @@
    "priority": "P3",
    "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web"
   },
-  "title:chatgpt develops features openai profile sharing social": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "OpenAI develops social profile sharing features for ChatGPT"
-  },
   "title:chatgpt document openai personalizes publishes ranks results search": {
    "at": "2026-12-24T13:53:18+00:00",
    "channel": "digest",
@@ -2436,12 +2412,6 @@
    "priority": "P3",
    "title": "OpenAI Expands Skydive Voice Computer Control to Windows Desktops"
   },
-  "title:considers february filing ipo openai reportedly soon": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "OpenAI reportedly considers IPO filing as soon as February"
-  },
   "title:control driving fsd grok introduces maneuvers tesla v15.2 voice": {
    "at": "2026-12-28T06:31:56+00:00",
    "channel": "digest",
@@ -2483,12 +2453,6 @@
    "channel": "alerts",
    "priority": "P2",
    "title": "GPT-Ada helps physicists make progress on decades-old problems"
-  },
-  "title:details dynamic exploits live machine openai programming weird": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI details Dynamic Weird Machine Programming for live exploits"
   },
   "title:development game generation next": {
    "at": "2026-12-21T19:13:37+00:00",
@@ -3138,18 +3102,6 @@
    "priority": "P2",
    "title": "Anthropic's compute payments to SpaceX start at $1.25 billion per month as revenue growth slows"
   },
-  "url:https://finance.yahoo.com/markets/stocks/articles/openai-could-ipo-filing-public-123239219.html": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "OpenAI reportedly considers IPO filing as soon as February"
-  },
-  "url:https://finance.yahoo.com/technology/ai/articles/anthropic-talks-raise-17-billion-111739973.html": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Anthropic in talks to raise $17B for Nvidia chip purchases"
-  },
   "url:https://finance.yahoo.com/technology/ai/articles/openais-2026-didnt-way-instagrams-191700944.html": {
    "at": "2026-12-30T19:33:47+00:00",
    "channel": "digest",
@@ -3389,11 +3341,6 @@
    "channel": "discovery",
    "title": "andrewmlu/parachute"
   },
-  "url:https://github.com/andrewngcanton-gif/mcp-superassistant-g": {
-   "at": "2026-12-17T10:16:41+00:00",
-   "channel": "discovery",
-   "title": "andrewngcanton-gif/MCP-SuperAssistant-G"
-  },
   "url:https://github.com/andykog/pi-binder": {
    "at": "2026-12-23T10:38:31+00:00",
    "channel": "discovery",
@@ -3444,6 +3391,11 @@
    "at": "2026-12-22T19:35:08+00:00",
    "channel": "discovery",
    "title": "antirez/ds4"
+  },
+  "url:https://github.com/apimodels/muse-video-prompts": {
+   "at": "2026-12-31T17:26:32+00:00",
+   "channel": "discovery",
+   "title": "apimodels/muse-video-prompts"
   },
   "url:https://github.com/aribk7/revana-js": {
    "at": "2026-12-18T13:10:29+00:00",
@@ -3545,6 +3497,11 @@
    "channel": "discovery",
    "title": "bookleme/bookleme"
   },
+  "url:https://github.com/bubbuild/bub": {
+   "at": "2026-12-31T17:25:05+00:00",
+   "channel": "discovery",
+   "title": "bubbuild/bub"
+  },
   "url:https://github.com/bubugx/lumo": {
    "at": "2026-12-25T18:57:38+00:00",
    "channel": "discovery",
@@ -3625,6 +3582,11 @@
    "channel": "discovery",
    "title": "cocoindex-io/cocomem"
   },
+  "url:https://github.com/comfy-org/comfy-mcp": {
+   "at": "2026-12-31T17:26:32+00:00",
+   "channel": "discovery",
+   "title": "Comfy-Org/comfy-mcp"
+  },
   "url:https://github.com/coplaydev/unity-mcp": {
    "at": "2026-12-30T23:58:28+00:00",
    "channel": "discovery",
@@ -3665,6 +3627,11 @@
    "channel": "discovery",
    "title": "DeadInternetStudios/unslop-godot"
   },
+  "url:https://github.com/deadinternetstudios/wet-pixels": {
+   "at": "2026-12-31T17:26:32+00:00",
+   "channel": "discovery",
+   "title": "DeadInternetStudios/wet-pixels"
+  },
   "url:https://github.com/deepseek-ai/3fs": {
    "at": "2026-12-21T11:01:57+00:00",
    "channel": "discovery",
@@ -3680,10 +3647,10 @@
    "channel": "discovery",
    "title": "developer-hq/DevAtlas"
   },
-  "url:https://github.com/devopness/devopness": {
-   "at": "2026-12-17T10:16:41+00:00",
+  "url:https://github.com/devvmhq/devvm": {
+   "at": "2026-12-31T17:26:32+00:00",
    "channel": "discovery",
-   "title": "devopness/devopness"
+   "title": "devvmhq/devvm"
   },
   "url:https://github.com/didilili/mianstack": {
    "at": "2026-12-25T01:33:35+00:00",
@@ -3825,6 +3792,11 @@
    "channel": "discovery",
    "title": "future-agi/future-agi"
   },
+  "url:https://github.com/gacherubini/revy-agents": {
+   "at": "2026-12-31T17:25:05+00:00",
+   "channel": "discovery",
+   "title": "gacherubini/revy-agents"
+  },
   "url:https://github.com/genieincodebottle/generative-ai": {
    "at": "2026-12-20T12:46:29+00:00",
    "channel": "discovery",
@@ -3840,10 +3812,20 @@
    "channel": "discovery",
    "title": "gensecaihq/Wazuh-MCP-Server"
   },
+  "url:https://github.com/gentleman-programming/gentle-shell-gpui": {
+   "at": "2026-12-31T17:26:32+00:00",
+   "channel": "discovery",
+   "title": "Gentleman-Programming/gentle-shell-gpui"
+  },
   "url:https://github.com/glade-tool/glade-mcp": {
    "at": "2026-12-30T23:58:28+00:00",
    "channel": "discovery",
    "title": "Glade-tool/glade-mcp"
+  },
+  "url:https://github.com/gnosil/semantix": {
+   "at": "2026-12-31T17:25:05+00:00",
+   "channel": "discovery",
+   "title": "Gnosil/semantix"
   },
   "url:https://github.com/gogoymh/auto-ontology-mcp": {
    "at": "2026-12-18T13:10:29+00:00",
@@ -3854,11 +3836,6 @@
    "at": "2026-12-17T22:22:57+00:00",
    "channel": "discovery",
    "title": "google-deepmind/formal-papers"
-  },
-  "url:https://github.com/google-deepmind/liveav_bench": {
-   "at": "2026-12-17T10:16:41+00:00",
-   "channel": "discovery",
-   "title": "google-deepmind/liveav_bench"
   },
   "url:https://github.com/google-gemini/demolab": {
    "at": "2026-12-24T19:04:44+00:00",
@@ -4187,11 +4164,6 @@
    "channel": "discovery",
    "title": "littleshell112/MemDock"
   },
-  "url:https://github.com/longevitywxz/omniagent": {
-   "at": "2026-12-17T10:16:41+00:00",
-   "channel": "discovery",
-   "title": "longevitywxz/OmniAgent"
-  },
   "url:https://github.com/loopgain-ai/loopgain": {
    "at": "2026-12-17T18:02:34+00:00",
    "channel": "discovery",
@@ -4201,6 +4173,11 @@
    "at": "2026-12-29T23:51:22+00:00",
    "channel": "discovery",
    "title": "lucaisgrowing/muse-switcher"
+  },
+  "url:https://github.com/lukaizj/prompt-gallery": {
+   "at": "2026-12-31T17:25:05+00:00",
+   "channel": "discovery",
+   "title": "lukaizj/prompt-gallery"
   },
   "url:https://github.com/lumiwealth/lumibot": {
    "at": "2026-12-30T07:00:48+00:00",
@@ -4287,6 +4264,16 @@
    "channel": "discovery",
    "title": "microsoft/CoverageGen"
   },
+  "url:https://github.com/microsoft/freehand": {
+   "at": "2026-12-31T17:25:05+00:00",
+   "channel": "discovery",
+   "title": "microsoft/FreeHand"
+  },
+  "url:https://github.com/microsoft/moge-4d": {
+   "at": "2026-12-31T17:25:05+00:00",
+   "channel": "discovery",
+   "title": "microsoft/MoGe-4D"
+  },
   "url:https://github.com/microsoft/prompty": {
    "at": "2026-12-26T10:27:44+00:00",
    "channel": "discovery",
@@ -4337,6 +4324,11 @@
    "channel": "discovery",
    "title": "morganlinton/VulcanBench"
   },
+  "url:https://github.com/motionsites-ai/cinematic-scroll": {
+   "at": "2026-12-31T17:26:32+00:00",
+   "channel": "discovery",
+   "title": "Motionsites-AI/cinematic-scroll"
+  },
   "url:https://github.com/mu-zi-lee/hitl-dev-loop": {
    "at": "2026-12-18T05:44:44+00:00",
    "channel": "discovery",
@@ -4346,11 +4338,6 @@
    "at": "2026-12-26T01:30:24+00:00",
    "channel": "discovery",
    "title": "Mukicheung/SymHost"
-  },
-  "url:https://github.com/multipleaimodels/multimodels-python-script": {
-   "at": "2026-12-17T10:16:41+00:00",
-   "channel": "discovery",
-   "title": "MultipleAIModels/multimodels-python-script"
   },
   "url:https://github.com/nagisanzenin/nonhuman": {
    "at": "2026-12-19T17:15:21+00:00",
@@ -4371,11 +4358,6 @@
    "at": "2026-12-22T10:40:18+00:00",
    "channel": "discovery",
    "title": "nextlevelbuilder/ui-ux-pro-max-skill"
-  },
-  "url:https://github.com/nexu-io/opentv": {
-   "at": "2026-12-17T10:16:41+00:00",
-   "channel": "discovery",
-   "title": "nexu-io/opentv"
   },
   "url:https://github.com/nickhuuu/offerbuddy": {
    "at": "2026-12-22T19:35:08+00:00",
@@ -4623,10 +4605,10 @@
    "channel": "discovery",
    "title": "Sagargupta16/awesome-mcp-servers"
   },
-  "url:https://github.com/saksham10arora-dotcom/everything-claude-codex": {
-   "at": "2026-12-17T10:16:41+00:00",
+  "url:https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills": {
+   "at": "2026-12-31T17:25:05+00:00",
    "channel": "discovery",
-   "title": "saksham10arora-dotcom/everything-claude-codex"
+   "title": "sakuraoxo-clio/weiyu-vibevideo-skills"
   },
   "url:https://github.com/scrolltide/ai-studio-skill": {
    "at": "2026-12-24T01:39:51+00:00",
@@ -4849,6 +4831,11 @@
    "channel": "discovery",
    "title": "Vibha-Ramprakash/claude-video-effects"
   },
+  "url:https://github.com/victordibia/designing-multiagent-systems": {
+   "at": "2026-12-31T17:26:32+00:00",
+   "channel": "discovery",
+   "title": "victordibia/designing-multiagent-systems"
+  },
   "url:https://github.com/visionaix/agentrypoint": {
    "at": "2026-12-29T23:51:22+00:00",
    "channel": "discovery",
@@ -4939,6 +4926,11 @@
    "channel": "discovery",
    "title": "xqcherry/Codex-WebUI"
   },
+  "url:https://github.com/xxiaer/source-first": {
+   "at": "2026-12-31T17:26:32+00:00",
+   "channel": "discovery",
+   "title": "XXiaer/source-first"
+  },
   "url:https://github.com/yanstd888/9routerx-vscode": {
    "at": "2026-12-30T07:00:48+00:00",
    "channel": "discovery",
@@ -4953,11 +4945,6 @@
    "at": "2026-12-18T19:56:51+00:00",
    "channel": "discovery",
    "title": "Yasine8710/orbit"
-  },
-  "url:https://github.com/yatuk/multi-model-orchestra": {
-   "at": "2026-12-17T10:16:41+00:00",
-   "channel": "discovery",
-   "title": "yatuk/multi-model-orchestra"
   },
   "url:https://github.com/yicheng47/runner": {
    "at": "2026-12-18T05:44:44+00:00",
@@ -5058,6 +5045,11 @@
    "at": "2026-12-19T21:33:59+00:00",
    "channel": "discovery",
    "title": "TheAgenticDataCompany/open-yap-1k"
+  },
+  "url:https://huggingface.co/facebook/stem-fission": {
+   "at": "2026-12-31T17:25:05+00:00",
+   "channel": "discovery",
+   "title": "facebook/stem-fission"
   },
   "url:https://huggingface.co/generalreasoning/relic-y2k-20b-chat": {
    "at": "2026-12-22T02:48:06+00:00",
@@ -5558,12 +5550,6 @@
    "priority": "P0",
    "title": "Z.ai releases open weights for GLM-5.4 Loop Transformer"
   },
-  "url:https://news.google.com/rss/articles/cbmidkfvx3lxte9vqtltwknyswd1mnzqnujkcdfpsgjocextsk9rx2ntrnzubjcxr2hgnwvhm1ngwulnsjbkr2o1zukwm1u5chizr2xaz1nndjvbrvm1rkhvzxnmdxzruejizdiwqmv2vhr3zf84a3qtrtlpr1o5vwc": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu shares surge over 7% amid Hang Seng tech rotation"
-  },
   "url:https://news.google.com/rss/articles/cbmie0fvx3lxte9oegx6nklwdfhqwvvvsvdmrdviy0dnztffmhzpeg5qdvpdndvjqxytrddprgs2qlgtuwpfumlqrlrtwe9vcjb4em9zrlvscdnhvfpsqjjqmvy4ag1obk5zzglxuvrguhdit2tttgfiswtmytjfn3zxcgjsrq": {
    "at": "2026-12-24T22:56:44+00:00",
    "channel": "digest",
@@ -5822,12 +5808,6 @@
    "priority": "P3",
    "title": "Tesla FSD v15.2 introduces Grok voice control for driving maneuvers"
   },
-  "url:https://news.google.com/rss/articles/cbmihgfbvv95cuxnwvhpn1g3x1divy1rbwzvewtkvnp1wmr0ovy5yvpwn1o5wevfss1fyxplrfr4b1rkwkpfmy1wujjiylzvc3jzeuvxys1fy2lfamu5bhnqd19iac1cu1mzdghpsfdoylrnszjqdzizexbtamnxtuvmudb5r0xitzlnnzy2cxfhdw": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu shares surge over 7% amid Hang Seng tech rotation"
-  },
   "url:https://news.google.com/rss/articles/cbmihgfbvv95cuxovghhwthhm2nsou5inhpsrzf5agdtx2d3rgm5ag8xv3pzvdbsri1ynfzhdvhwvepoew1hb3mzehdsyzh1tuc1m2ribgkzmmfsr3niz0rsyjvtelkwsdzzv1jtrhdwdmhis2h6bjv4axrfcdg0vu0xng0yz3rjb2pnadnlvxfrdw": {
    "at": "2026-12-30T19:33:47+00:00",
    "channel": "digest",
@@ -6074,12 +6054,6 @@
    "priority": "P3",
    "title": "Odds of Elon Musk Launching Grok 4.8 Tuesday Surge From 5% to 81% After ‘Leak’ on X - Benzinga"
   },
-  "url:https://news.google.com/rss/articles/cbmilgfbvv95cuxoq2feqlf4a3pyvxpowjdochpcnm1vsdhftxnzztv5bhfqrgvhdvjytkc3etgwduhayxhickv2y194wljmd1o3wenjbe9uzeqzotjoq1znx2zebhbrmdvjtuponxdsu0jut2zhyuzjcws3qnlymzvuyngwltbmlwm3bthia0oxung5me5knjfaegvrtjjjdve": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu shares surge over 7% amid Hang Seng tech rotation"
-  },
   "url:https://news.google.com/rss/articles/cbmilgfbvv95cuxosw9wtg9fq1pfytjvmlzovhlnmuuwmfnlt2dmslg0te1hoc03metqa2qyywzpvzc1mwpyswluune5zv9nvmxqnfzpemjjnvrknmjjr3j0yjjeenhfnfjdu0ktz0ldogh3d1lvrmrpb2o3evbxrnkzthrmyxbzdvcwcvjlr3rqwwszrnuwylzoadbmrurhuhc": {
    "at": "2026-12-29T07:06:25+00:00",
    "channel": "digest",
@@ -6254,12 +6228,6 @@
    "priority": "P2",
    "title": "Anthropic revenue explodes 45‑fold"
   },
-  "url:https://news.google.com/rss/articles/cbminwfbvv95cuxpzkl6befkadnowu9jlvbiztjqewhazhndnhcxy0nsukkwbkxynnvwcg5bd19laveyb2pvnjferxrjzy1qx0itvtv0dvhedevwedrjemc0tuzgu242nkw1shvrwfdrx3pnd1ayruvhouxladvtbmhwauxkx3qtduxetxlinvbrsvfpz3lfy19fr3hfzmwttwdjcti1z1hguw8": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu shares surge over 7% amid Hang Seng tech rotation"
-  },
   "url:https://news.google.com/rss/articles/cbmio0fvx3lxte1zb0i3mvjoufrprjvzzhbhwtuyrmpqmtjry2xpyjvsdmd0ujffovqtnudrm2utv21qtulz": {
    "at": "2026-12-26T13:01:27+00:00",
    "channel": "digest",
@@ -6392,12 +6360,6 @@
    "priority": "P1",
    "title": "Anthropic removes Claude Desktop system scanner after privacy backlash"
   },
-  "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxoeujvmjdbtgm1wjlfq3y0otvbsxlerneyn3jeudu2ym8xr2c0swtqtjcxdwlabnzvvhaywu5hr3r3cet2surfwk1pn3zgqw9nmtvyzvrslwoydhzmtxvvntiym3nyrudmy1bmuty2uglqbgzxewjfzdhwy0utwfdrm1hhvu1yxzf5rffycmdoquvcdg5yz2dyr0zzwwdinjfmvdvbavlr": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "OpenAI reportedly considers IPO filing as soon as February"
-  },
   "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxoszdvd1d3c3fxtjaztvhdv3zwa2z4mgr3dllbtvrkd0foz1cyngxjwfdkn2nwznzuazmtam5vwgqwmzdcvuhsyu9qcfmwbfjnn1a5zwmza19pdvcys2tfd1bfu0vhtefyulj1nm1tu1jzvk1jczdinhntznvpow13am1szkixt3zfdmpzywpmclp0z3zfblj3b0xir2jrrhljdglhqxln": {
    "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
@@ -6488,12 +6450,6 @@
    "priority": "P1",
    "title": "Anthropic removes Claude Desktop system scanner after privacy backlash"
   },
-  "url:https://news.google.com/rss/articles/cbmiqgfbvv95cuxouhnxa1rubwtyqmvgotvyrwjcdgj2zmvuehblzureu05ybmzyzktumgf1r0fvdtfhx09kuk5zc3jevnptzndmcjjrczdjc2m2ds05qmjfx2l1q1u2duttynzdzknxnxvldkp6tfdzm1fxae5osvboyvf4vhv4otvsmhntek1hn0rdekphmdhyc3vpuwxzdfnqr3hks0tvv0nay3bqx1dnskhydw": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI details Dynamic Weird Machine Programming for live exploits"
-  },
   "url:https://news.google.com/rss/articles/cbmiqgfbvv95cuxqq3pklxjcb2hrqvn2og9duw0tbhp0umziqnbqakncvgk5rmzizepzq3z6n1g3utvqmvjxuw5lcnpuddfnak4xovu2v2njunbxeujsr0rktgvbcndrzgliemswmmdvc2njbhfxwlzqrmlcqi1jwtncajjyunlybnetdfuwuty0zmz1bwkxdxzyc21xvjlgze5cehz6zhnxdmvsd2rpodnorkw4zw": {
    "at": "2026-12-29T19:58:11+00:00",
    "channel": "digest",
@@ -6523,12 +6479,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI details internal agent 'wedding' incident and resumes testing"
-  },
-  "url:https://news.google.com/rss/articles/cbmiqwfbvv95cuxqshdirgwyyvnryulsa2xga0ltm0fjmzranmzvqldkdk53zej1adloz0g5zm04vkdozer1qtu3mgj5dvlvte5tumt3zmz6y0tjexhyufjluw9hthnbqxnnq1nycddhdgdcmzzfy2lov1hfae1ss09logv0wlbry09er0hoq3dhclrubjm2s3pzbwtuu1r1a0rvdkthyklemzdevgxvymxfz3pgzza": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P2",
-   "title": "Zhipu shares surge over 7% amid Hang Seng tech rotation"
   },
   "url:https://news.google.com/rss/articles/cbmirafbvv95cuxqteniovvctwc0qmg5zuv1eurfmghjc09mx0o5aw95bu1ndvjmz3fybfhpaglpswfvr0vvnvf5owfiluhwchhvvknhetlilw9sagy2ynrzv3jtedjkx3rnrkx1amlbwk5tbw8wtlg4de9etw5fnlhfdfi4s1lkvev2mtn1y3birdrzrnbhnlbkbfg1umhqzmq2cnuymvdlwxy3y3pis1dodlnpb2jh": {
    "at": "2026-12-29T07:06:25+00:00",
@@ -7015,12 +6965,6 @@
    "channel": "release",
    "priority": "P1",
    "title": "GPT-6.3 Astra"
-  },
-  "url:https://openai.com/business/customer-stories/perfectted": {
-   "at": "2026-12-17T10:09:33+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "PerfectTed is making AI everyone’s advantage"
   },
   "url:https://openai.com/business/customer-stories/qodo": {
    "at": "2026-12-19T02:19:58+00:00",
@@ -7664,12 +7608,6 @@
    "priority": "P2",
    "title": "OpenAI reportedly tests new Sol model with selected partners"
   },
-  "url:https://testingcatalog.com/openai-works-on-new-social-features-for-chatgpt-profiles": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P3",
-   "title": "OpenAI develops social profile sharing features for ChatGPT"
-  },
   "url:https://testingcatalog.com/spacexsi-testing-built-in-presentation-editor-for-grok-bot": {
    "at": "2026-12-28T22:28:02+00:00",
    "channel": "digest",
@@ -7837,12 +7775,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI delays smart speaker launch to spring 2027 amid hardware friction"
-  },
-  "url:https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time": {
-   "at": "2026-12-17T13:05:40+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "OpenAI details Dynamic Weird Machine Programming for live exploits"
   },
   "url:https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents": {
    "at": "2026-12-18T12:45:22+00:00",
