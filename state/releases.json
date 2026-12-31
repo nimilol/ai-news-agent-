@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 35
+  "OpenAI API changelog": 36
  },
  "health": {
   "OpenAI API changelog": {
@@ -10311,39 +10311,6 @@
    "status": "SENT",
    "verification": "OFFICIAL_CONFIRMED"
   },
-  "anthropic:claude-opus-4-8@MAJOR_MODEL_UPGRADE:claude-opus-4-8|update|4c3fd981c2": {
-   "attempts": 1,
-   "category": "MAJOR_MODEL_UPGRADE",
-   "created": "2026-12-01T02:36:50+00:00",
-   "id": "anthropic:claude-opus-4-8@MAJOR_MODEL_UPGRADE:claude-opus-4-8|update|4c3fd981c2",
-   "kind": "update",
-   "last_error": null,
-   "log": [
-    "2026-12-01T02:36:51+00:00 SENT: Telegram confirmed message id(s) [1096]",
-    "2026-12-01T02:36:51+00:00 delivery receipt SENT (message id 1097)"
-   ],
-   "model_name": "Claude Opus 4.8",
-   "parts": [
-    "<b>🔄 MAJOR MODEL UPGRADE</b>\n<b>Claude Opus 4.8: We’ve removed fast mode for Claude Opus 4.8.</b>\n<i>🟠 P1 High · OFFICIAL UPDATE · 📅 30 Nov 2026</i>\n🏢 Anthropic\n<b>What happened:</b> We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: &quot;fast&quot; now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove speed from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep speed: &quot;fast&quot; . See Migrating to Claude Opus 5.5 from Claude Opus 4.8 and Availability of fast mode .\n<b>Why it matters:</b> A new version of a model people already use: behaviour, quality or price may change.\n<b>Details:</b> claude-opus-4-8, Claude Opus 4.8\n🔗 <a href=\"https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal\">Claude Platform release notes</a> · <a href=\"https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal\">Claude Platform release notes</a> · <a href=\"https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal\">Claude Platform release notes</a>\n<i>official update to an existing model</i>\n<b>DELIVERY:</b> Pending Telegram confirmation."
-   ],
-   "priority": "P1",
-   "receipt": {
-    "at": "2026-12-01T02:36:51+00:00",
-    "message_id": 1097,
-    "status": "SENT"
-   },
-   "release_id": "anthropic:claude-opus-4-8@MAJOR_MODEL_UPGRADE:claude-opus-4-8",
-   "sent_at": "2026-12-01T02:36:51+00:00",
-   "sent_parts": {
-    "0": {
-     "at": "2026-12-01T02:36:51+00:00",
-     "message_id": 1096,
-     "telegram_date": 1796092610
-    }
-   },
-   "status": "SENT",
-   "verification": "OFFICIAL_UPDATE"
-  },
   "anthropic:claude-opus-5-6|release|2bf6fb3cc9": {
    "attempts": 1,
    "category": "NEW_MODEL_RELEASE",
@@ -17777,7 +17744,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-24T03:27:51+00:00",
+    "specs_checked": "2026-12-31T06:51:15+00:00",
     "status": "active"
    },
    "gpt-oss-120b": {
@@ -17957,7 +17924,7 @@
      "input_modalities": "audio, text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-24T03:27:51+00:00",
+    "specs_checked": "2026-12-31T06:51:15+00:00",
     "status": "active"
    },
    "o1": {
@@ -18081,7 +18048,7 @@
      "input_modalities": "text, image",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-24T03:27:52+00:00",
+    "specs_checked": "2026-12-31T06:51:15+00:00",
     "status": "active"
    },
    "text-embedding-3-large": {
@@ -18095,7 +18062,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-24T03:27:52+00:00",
+    "specs_checked": "2026-12-31T06:51:15+00:00",
     "status": "active"
    },
    "text-embedding-3-small": {
@@ -18109,7 +18076,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-24T03:27:52+00:00",
+    "specs_checked": "2026-12-31T06:51:15+00:00",
     "status": "active"
    },
    "text-embedding-ada-002": {
@@ -18123,7 +18090,7 @@
      "input_modalities": "text",
      "output_modalities": "text"
     },
-    "specs_checked": "2026-12-24T03:27:52+00:00",
+    "specs_checked": "2026-12-31T06:51:15+00:00",
     "status": "active"
    },
    "text-moderation-latest": {
