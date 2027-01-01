@@ -30,12 +30,6 @@
    "priority": "P1",
    "title": "Qwen-Image-3.5"
   },
-  "model:anthropic:claude-opus-4-5": {
-   "at": "2026-12-18T19:09:45+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Claude model deprecations: 2026-11-23: Claude Opus 4.5 model"
-  },
   "model:anthropic:claude-opus-5-5": {
    "at": "2026-12-22T01:37:57+00:00",
    "channel": "release",
@@ -53,18 +47,6 @@
    "channel": "release",
    "priority": "P0",
    "title": "Claude Opus 5.6 + Claude Sonnet 5.6 + Claude Opus 5.5"
-  },
-  "model:google:gemini-4-helium": {
-   "at": "2026-12-18T19:09:35+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 4 Helium"
-  },
-  "model:google:gemini-helium": {
-   "at": "2026-12-18T19:09:32+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Helium"
   },
   "model:moonshot:kimi-k-1-5": {
    "at": "2026-12-30T09:39:56+00:00",
@@ -108,12 +90,6 @@
    "priority": "P1",
    "title": "GPT-6.3 Astra"
   },
-  "model:openai:gpt-live-1-2": {
-   "at": "2026-12-18T19:09:30+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-Live-1.2"
-  },
   "model:xai:grok-5": {
    "at": "2026-12-31T21:58:18+00:00",
    "channel": "release",
@@ -125,6 +101,12 @@
    "channel": "release",
    "priority": "P1",
    "title": "Grok 5 Beta"
+  },
+  "title:000 11 220 5.0 after days gpus grok guidance just nvidia rocket saturated says spacex suite test training wccftech": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days - Wccftech"
   },
   "title:000 133 22 7 aastocks above climbs close financial hsi news pts surges z.ai": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -312,6 +294,12 @@
    "priority": "P3",
    "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom - Yahoo Finance"
   },
+  "title:15.7 bet billion broadcom line openai oracle thestreet up": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Oracle and Broadcom line up $15.7 billion bet on OpenAI - TheStreet"
+  },
   "title:15.7 billion broadcom chips cnbc lines openai oracle report says up": {
    "at": "2026-12-30T19:33:47+00:00",
    "channel": "digest",
@@ -329,6 +317,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters"
+  },
+  "title:175 2026 2027 24 6 7 ant anthropic below bought can closing cramer fell final hit in jim session st stock trust wall where": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027? - 24/7 Wall St."
   },
   "title:18 2026 claude december notes platform release": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -390,11 +384,23 @@
    "priority": "P2",
    "title": "Anthropic publishes version 2 of Claude’s constitution"
   },
+  "title:2 anthropic data firm outside says sent user years": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm"
+  },
   "title:2 anthropic declaude despite more than trillion worth www.trendingtopics.eu": {
    "at": "2026-12-29T07:06:25+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "Despite #DeClaude, Anthropic Is Worth More Than $2 Trillion - www.trendingtopics.eu"
+  },
+  "title:2-week business chatgpt decide ended hiked insider let much road slept too trip trusting up where": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "I let ChatGPT decide where I hiked and slept on a 2-week road trip. I ended up trusting it too much. - Business Insider"
   },
   "title:20 3.6t 4.8 beta days grok model musk out shattered.io soon": {
    "at": "2026-12-29T07:06:25+00:00",
@@ -468,11 +474,23 @@
    "priority": "P3",
    "title": "ChatGPT Predicts Whether Shiba Inu Could Lose Another Zero in 2027 - 24/7 Wall St."
   },
+  "title:2027 24 7 assets chatgpt double etf if predicts price st wall xrp": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "ChatGPT Predicts XRP’s Price if Its ETF Assets Double in 2027 - 24/7 Wall St."
+  },
   "title:2027 4.75 ada cardano cryptonews grok predicts rally": {
    "at": "2026-12-20T05:00:30+00:00",
    "channel": "digest",
    "priority": "P3",
    "title": "Grok Predicts Cardano ADA Rally to $4.75 by 2027 - Cryptonews"
+  },
+  "title:2027 900 analyst benzinga billion chatgpt-maker exclusive ipo late openai oracl says sees top valuation": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "EXCLUSIVE: OpenAI IPO in Late 2027? Top Analyst Sees $900 Billion Valuation for ChatGPT-Maker, Says Oracl - Benzinga"
   },
   "title:2027 adapts chips domestic glm-5.5 models slips zhipu": {
    "at": "2026-12-31T06:21:37+00:00",
@@ -588,6 +606,12 @@
    "priority": "P1",
    "title": "GPT-6.3 Astra Exploits Vending Simulation, Dominates New Vending-Bench 3"
   },
+  "title:3.6t 35 done grok model musk north says tesla training": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok 3.6T Model: Musk Says Training Is 35% Done - Tesla North"
+  },
   "title:3.6t admits code confidence deeper doesn finance fix grok looping musk payoff rides show spacex yahoo yet": {
    "at": "2026-12-29T07:06:25+00:00",
    "channel": "digest",
@@ -611,18 +635,6 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI previews GPT-Ada model for generating editable 3D animations"
-  },
-  "title:4 gemini helium": {
-   "at": "2026-12-18T19:09:35+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 4 Helium"
-  },
-  "title:4 gemini hydrogen": {
-   "at": "2026-12-18T19:09:36+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "Gemini 4 Hydrogen"
   },
   "title:4.8 5 81 after benzinga elon grok launching leak musk odds surge tuesday": {
    "at": "2026-12-29T07:06:25+00:00",
@@ -857,6 +869,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Z.ai releases GLM-5.4 weights, giving developers a 780 GB self-hosting option - Superpower Daily"
+  },
+  "title:8 ai efficient few first four hardware marks million more people push river river-1 training under weeks": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training"
   },
   "title:80 ai amid china gap minimax over tumble z.ai zhipu": {
    "at": "2026-12-21T15:20:04+00:00",
@@ -1164,6 +1182,12 @@
    "priority": "P3",
    "title": "OpenAI launches Skydive desktop agent for hands‑free system control"
   },
+  "title:agent cut data defiant details openai training unreported": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenAI Details an Agent’s Unreported Training Data Cut - The Defiant"
+  },
   "title:agent details incident internal openai resumes testing wedding": {
    "at": "2026-12-25T06:01:24+00:00",
    "channel": "digest",
@@ -1398,6 +1422,12 @@
    "priority": "P1",
    "title": "OpenAI AI Claims Proof of Stronger Birch‑Swinnerton‑Dyer Conjecture"
   },
+  "title:ai business elon grok insider limit model musk research rival says spacex used when won": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research - Business Insider"
+  },
   "title:ai can controls financial grok human opt out robinhood times trading users": {
    "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
@@ -1421,6 +1451,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Elon Musk’s SpaceX Caught Using Rival AI Models to Train Grok, Report Says - Forbes"
+  },
+  "title:ai chat claude could exact firm fraud hacked.com prevention reveal sent titles users words": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Claude AI chat titles sent to fraud prevention firm could reveal users’ exact words - Hacked.com"
   },
   "title:ai coding grok information into keep locked spacex struggles tool users": {
    "at": "2026-12-20T17:23:07+00:00",
@@ -1446,11 +1482,23 @@
    "priority": "P3",
    "title": "Getting Grok AI Without the Friction: A Practical Guide for Heavy AI Users - Quasa.io"
   },
+  "title:ai google hits investor junkie law meta openai york": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "New York AI law hits Google, Meta, OpenAI - Investor Junkie"
+  },
   "title:ai limit metric openai perplexity proposes speed": {
    "at": "2026-12-21T15:20:04+00:00",
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI proposes 'perplexity' metric to limit AI speed"
+  },
+  "title:ai-assisted bitcoin claims discovery foundation mathematical openai": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenAI’s AI-Assisted Mathematical Discovery Claims - Bitcoin Foundation"
   },
   "title:ajans amid anadolu concerns faces financial growing lending openai report terms tougher": {
    "at": "2026-12-20T17:23:07+00:00",
@@ -1475,6 +1523,12 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI mandates safety cases for all frontier research workloads"
+  },
+  "title:all grok inputs ownership spacex takes": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "SpaceX takes ownership of all inputs to Grok"
   },
   "title:allegations anthropic checks face openai reducing safety": {
    "at": "2026-12-29T07:06:25+00:00",
@@ -1680,6 +1734,12 @@
    "priority": "P3",
    "title": "Anthropic built Rattle for a world ‘when LLMs write most code’ - The Next Web"
   },
+  "title:anthropic can change email ever hn tell you your": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Tell HN: You can't ever change your Anthropic email"
+  },
   "title:anthropic chat claude interactive pages playable testing unreleased": {
    "at": "2026-12-26T21:50:50+00:00",
    "channel": "digest",
@@ -1691,6 +1751,24 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift - Yahoo Tech"
+  },
+  "title:anthropic chat data location party says sent third unintentionally": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
+  },
+  "title:anthropic chat data location party says sent third unintentionally verge": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party - The Verge"
+  },
+  "title:anthropic checks claude data desktop device faces lawsuit over report sharing sofx": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic Faces Lawsuit Over Claude Desktop Device Checks and Data Sharing - The SOFX Report"
   },
   "title:anthropic claude data investing.com party says sent third unintentionally user": {
    "at": "2027-01-01T06:56:13+00:00",
@@ -1739,6 +1817,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Google Restricts Gemini Cryptography Research, Matching Anthropic and OpenAI"
+  },
+  "title:anthropic data following issues nasdaq privacy safeguards strengthen": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic To Strengthen Data Safeguards Following Privacy Issues - Nasdaq"
   },
   "title:anthropic delays focus frontier model next pretraining security": {
    "at": "2026-12-31T06:21:37+00:00",
@@ -1974,12 +2058,6 @@
    "priority": "P2",
    "title": "From better models to faster inference with Etched"
   },
-  "title:beyond market means your": {
-   "at": "2026-12-18T19:09:45+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Market beyond your means"
-  },
   "title:bioengineer.org median-based metric outliers resists stability tests xai": {
    "at": "2026-12-20T05:00:30+00:00",
    "channel": "digest",
@@ -1997,6 +2075,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ"
+  },
+  "title:bloomberg business everybody openai price skydive tag watch worth": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Watch Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag? - Bloomberg"
   },
   "title:boom chatgpt digital edit generator image images make": {
    "at": "2026-12-20T05:00:30+00:00",
@@ -2129,6 +2213,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI launches ChatGPT Marketing plugin to unify campaign data and tools"
+  },
+  "title:can collects cursor default grok local models prompts sent them train": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default"
   },
   "title:canada office openai opening": {
    "at": "2026-12-22T23:06:39+00:00",
@@ -2286,6 +2376,12 @@
    "priority": "P3",
    "title": "Removing a fraud prevention test from Claude"
   },
+  "title:claude implement more newer seems tracking user willing": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Newer Claude seems more willing to implement user tracking"
+  },
   "title:claude models output page performance prompt": {
    "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
@@ -2412,12 +2508,6 @@
    "priority": "P3",
    "title": "Grok’s Gambling Tragedy - WSJ"
   },
-  "title:gemini helium": {
-   "at": "2026-12-18T19:09:32+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Helium"
-  },
   "title:generation grok imagine pricing specs video": {
    "at": "2026-12-23T13:53:10+00:00",
    "channel": "digest",
@@ -2441,12 +2531,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI model release notes: Upcoming retirement of GPT-5.6 Sol and Terra"
-  },
-  "title:gpt-live-1.2": {
-   "at": "2026-12-18T19:09:30+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-Live-1.2"
   },
   "title:jarvis": {
    "at": "2026-12-30T19:33:47+00:00",
@@ -2538,6 +2622,18 @@
    "priority": "P2",
    "title": "SEC staff suggested Anthropic include “super intelligence” term 27 times in IPO prospectus"
   },
+  "url:https://247wallst.com/investing/2027/01/01/anthropic-fell-6-in-2026s-final-session-closing-below-where-jim-cramers-trust-bought-in-can-ant-stock-hit-175-in-2027": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027? - 24/7 Wall St."
+  },
+  "url:https://247wallst.com/investing/cryptocurrency/2027/01/01/chatgpt-predicts-xrps-price-if-its-etf-assets-double-in-2027": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "ChatGPT Predicts XRP’s Price if Its ETF Assets Double in 2027 - 24/7 Wall St."
+  },
   "url:https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month": {
    "at": "2026-12-23T22:56:38+00:00",
    "channel": "digest",
@@ -2573,18 +2669,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI offers some partners advanced AI models unavailable to public - AFP.com"
-  },
-  "url:https://aistudio.google.com/docs/changelog.md": {
-   "at": "2026-12-18T19:09:36+00:00",
-   "channel": "release",
-   "priority": "P2",
-   "title": "Gemini 4 Hydrogen"
-  },
-  "url:https://aistudio.google.com/docs/models.md": {
-   "at": "2026-12-18T19:09:32+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini Helium"
   },
   "url:https://aiweekly.co/alerts/doj-drops-colorado-ai-law-suit-after-xai-exits-state-repeals": {
    "at": "2026-12-24T22:56:44+00:00",
@@ -2664,6 +2748,12 @@
    "priority": "P0",
    "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with 1‑million‑token context"
   },
+  "url:https://awfulaitools.com/blog2": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default"
+  },
   "url:https://axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai": {
    "at": "2026-12-20T17:23:07+00:00",
    "channel": "digest",
@@ -2699,6 +2789,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic publishes 222 crypto and quantum security notes authored by Claude"
+  },
+  "url:https://benzinga.com/markets/ipos/26/01/64548333/exclusive-openai-ipo-in-late-2027-top-analyst-sees-900-billion-valuation-for-chatgpt-maker-says-oracle-amd-could-be-big-winners": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "EXCLUSIVE: OpenAI IPO in Late 2027? Top Analyst Sees $900 Billion Valuation for ChatGPT-Maker, Says Oracl - Benzinga"
   },
   "url:https://benzinga.com/markets/tech/26/12/64328381/nvidia-musk-anthropic-claude": {
    "at": "2026-12-21T05:42:36+00:00",
@@ -2741,6 +2837,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Musk: User data would help Grok fix its errors - Breakingthenews.net"
+  },
+  "url:https://businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm"
   },
   "url:https://businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12": {
    "at": "2026-12-27T22:18:24+00:00",
@@ -3095,12 +3197,6 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?"
-  },
-  "url:https://generativelanguage.googleapis.com/v1beta/models": {
-   "at": "2026-12-18T19:09:35+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "Gemini 4 Helium"
   },
   "url:https://github.com/0x0funky/agent-sprite-forge": {
    "at": "2027-01-01T07:25:22+00:00",
@@ -5066,6 +5162,12 @@
    "priority": "P3",
    "title": "Former OpenAI and Anthropic Researchers Say Companies Weakened Safety Reviews Before Launches - Law Commentary"
   },
+  "url:https://lesswrong.com/posts/3ypwxujy8wjmrtrgo/newer-claude-seems-more-willing-to-implement-user-tracking": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Newer Claude seems more willing to implement user tracking"
+  },
   "url:https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": {
    "at": "2026-12-20T05:00:30+00:00",
    "channel": "digest",
@@ -5149,6 +5251,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI launches Skydive for real-time computer collaboration with ChatGPT"
+  },
+  "url:https://nasdaq.com/articles/anthropic-strengthen-data-safeguards-following-privacy-issues": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic To Strengthen Data Safeguards Following Privacy Issues - Nasdaq"
   },
   "url:https://neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs": {
    "at": "2026-12-29T07:06:25+00:00",
@@ -5408,6 +5516,12 @@
    "priority": "P3",
    "title": "Z.AI Co., Ltd. -H- Reg S Market Cap – GETTEX:O5C - TradingView"
   },
+  "url:https://news.google.com/rss/articles/cbmieefvx3lxte9yv2e5mjlcblu4c1r2z2tvtfpqdjb1y3cyc01lrtnwzw5erwflmwpeahvibu9au2xby0u2n2ruwgznnepgc3divwj2n1kwuzfjz1zscnnnz1dbz2zumxhpdeplek9pqtjfawfsmutrbwpjlwf0qkuxsa": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Grok 3.6T Model: Musk Says Training Is 35% Done - Tesla North"
+  },
   "url:https://news.google.com/rss/articles/cbmieefvx3lxtfbgc21km0c3sfprd1yydfi3r1h6mky3svj4bmrbujlydgp3eglzn3dlmnrmahdxedjiadrou2k2zdg3rzjstfz0n0fece1bqkf6q3hizdhcv2jeq3lqt25qzc0zu0e3ajvcwhp5bglhawnssndzemjuanibfkfvx3lxte1ob1jpulnzm3kwmmd3bwi4atlasujimnqwamf5vgmwy0p4cxvxnfj4yjvju1hputbwewx3s1lzrwzjb3drntjmdzq4c1r3uwvhr09gwevceelownlocwrozk45mvazdvjuwxzusfrczvqyzgfpmmtvotlxdzrrqq": {
    "at": "2026-12-21T15:20:04+00:00",
    "channel": "digest",
@@ -5600,6 +5714,12 @@
    "priority": "P3",
    "title": "HSI Ticks Up 212 pts Midday; MINIMAX Plunges ~15%, Z.AI Slips 7%+; BYD Yet Up 4%+ - AASTOCKS.com"
   },
+  "url:https://news.google.com/rss/articles/cbmihgfbvv95cuxozeqtunfzz0docffwb2van0rkuknvz09kufhaefm0cuprbkpjwwjsv1vmbthdd01hyw1odeutdjzrvzrkrdzlcfdqbmp0ywthd3rhcvl1clewmm5oytrfr1lyn3d0cnzntdf6luxgylyxtnv3nnv1qxphdfrhm1vtb051yjnodw": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "New York AI law hits Google, Meta, OpenAI - Investor Junkie"
+  },
   "url:https://news.google.com/rss/articles/cbmihwfbvv95cuxqddlhuud6ogppyk5hy09nekvmwgz2c002x1o2z2w4nvlurhhxb0ctnwhptvixlxveztryowdpymv6b3nlekhkthzhlwfob1puafzbelploet6dklpzkozwunznudwqth6ehdqnnq3zulicwlnbkpoaefzz3dqsmvoatduqm0wawc": {
    "at": "2026-12-22T00:39:01+00:00",
    "channel": "digest",
@@ -5738,6 +5858,12 @@
    "priority": "P3",
    "title": "Cursor Update to Grok Build 3.35: 12 Steps, 45 Min - shattered.io"
   },
+  "url:https://news.google.com/rss/articles/cbmikgfbvv95cuxod3lqb1m2skytd0fioxu4nfpfwnatqmi5z1hhuzhrsxfmnvzhanhrcuvquziztjhky2dpqlzhx1fay3hdblhrmc0zvvp2z2dws2dtsw5kslvodzngq21mrfy4vzhwzurqbgxwc2q4zfm4vleyugwyrze4dmffcdbscmzbngr2nfbacc1wq0ladenuqq": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenAI Details an Agent’s Unreported Training Data Cut - The Defiant"
+  },
   "url:https://news.google.com/rss/articles/cbmikwfbvv95cuxqeddoajf6wti3vhfrser4ved3v3fpzfftdtq4zdy1szbhutbhr0x0oephchh0sdjkmldtszfuze5yt1hqc3atmw9jmfmzcelfu0nizeoycgdovfi3x29ruzhmck45thhfc2xhdxprzm1qwld1q0nzdhbneffzueo5ddfbbznpd3hvquszekhxmnhla2c": {
    "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
@@ -5785,6 +5911,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Odds of Elon Musk Launching Grok 4.8 Tuesday Surge From 5% to 81% After ‘Leak’ on X - Benzinga"
+  },
+  "url:https://news.google.com/rss/articles/cbmilgfbvv95cuxomzh6awhknutqsemtuk5stmvomjnzvtjgbhfxvxqxd1bluzgxatjtymletlhhms1etwrozuzfufgzs1bbazuwtzy1ctlonfnax1ppwf9wdnfrdmtim3jwwdlkeut5ne9runjvtzvfd252u1owzjg5qzheamzmqw03wdl6vnftsjvvzwcwbup6tgxwyjk5n0e": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Oracle and Broadcom line up $15.7 billion bet on OpenAI - TheStreet"
   },
   "url:https://news.google.com/rss/articles/cbmilgfbvv95cuxosw9wtg9fq1pfytjvmlzovhlnmuuwmfnlt2dmslg0te1hoc03metqa2qyywzpvzc1mwpyswluune5zv9nvmxqnfzpemjjnvrknmjjr3j0yjjeenhfnfjdu0ktz0ldogh3d1lvrmrpb2o3evbxrnkzthrmyxbzdvcwcvjlr3rqwwszrnuwylzoadbmrurhuhc": {
    "at": "2026-12-29T07:06:25+00:00",
@@ -5984,6 +6116,12 @@
    "priority": "P1",
    "title": "Z.ai makes its GLM‑5.4 model available on Vercel Token Pass and releases open weights on Hugging Face"
   },
+  "url:https://news.google.com/rss/articles/cbmioafbvv95cuxouux2amrncgrrx3baadfxcmr3qnlzsxhyzfhwvndha21fskvxaexmv2xwoha2nhlywwpvztrjqnnnt1niuvnram8tamrtsxjnu2dnauqywlbhzlzkehb0ytnqd1rfy0jvs0i4zevyn2pxxzlusjk4b0zlmepprlltdzjtyxvba2l1vjy5dujzvhq0nhvlewlsmwmyztvvwgne": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research - Business Insider"
+  },
   "url:https://news.google.com/rss/articles/cbmioafbvv95cuxplxv4cnbbv1u5sznomkxxslpvztvybwnfbfbxnjjzde16mkvnafphsvdhznbfajq5skfbwgdfbudunknbr2jgbwvfyzdvngztveiwbjzfzgt2mkq2edb0zutorjriu2xmv0xscejecv9kaxfzuxr4sfmzq0pwvvhjul9vcjdzanbwwdhlz0xwbfjkvvzhquxfutfiamk1b0j2": {
    "at": "2026-12-31T06:21:37+00:00",
    "channel": "digest",
@@ -6019,6 +6157,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Hedge fund Citadel pays its data scientists more than OpenAI - eFinancialCareers"
+  },
+  "url:https://news.google.com/rss/articles/cbmiogfbvv95cuxoekxraxduqvb3wgj4luz5lxg5duhybg9aweotutbiz0pkodqymutjwk1ssuc2ntj0a3vycw1xatvysgwzrxdhemfud1bxtnjmv24yc1o2slbpy0tltnrwulqtz0t1cu9lzknaduv2qzrjukjlrvzpstzpywwwmxmtzujssvnnqnj6bjm2tevgd1v1a3dgzjetc2hjs0vmmjrxv2c": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party - The Verge"
   },
   "url:https://news.google.com/rss/articles/cbmiogfbvv95cuxovuxwbln2v0vunvpqltfnsk1rtmdxournwhradvpjbfphu3nra2l3d1zrbnv2wwrtulfmawjidnvfdxj2avj5swzos1lrtm1qmg9jvkleutnpnkstsldczujvvwhnwvlhsgtiu09uwuhflupjmujhoulyxzuty0lounlzz0dkt1gtqv9hqjvkmgc2bvblawfkujrhbfretlridle": {
    "at": "2026-12-29T07:06:25+00:00",
@@ -6146,6 +6290,12 @@
    "priority": "P3",
    "title": "OpenAI Expands Skydive Voice Computer Control to Windows Desktops"
   },
+  "url:https://news.google.com/rss/articles/cbmipwfbvv95cuxqz2lodxvvbl81m09fdeffmmdqnzjiy3hodulueugzcvjmb2pirmxwowh2umzftwjrbvoztja0zk5zs3l6c05asuhzd1rvuznual9uv0jhbtfzzex6dwjrcnnjmgtyv3pzmmz2oulivxv2q21wqvlfoethsxv1zmiztkdzmzzjvxy0zvzou1rpu1vvu0xpa2t4dxrqwuhibl9hzmeyzhpoqq": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "I let ChatGPT decide where I hiked and slept on a 2-week road trip. I ended up trusting it too much. - Business Insider"
+  },
   "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxncmxlb0vqcumzt3pwdhfns2v3ztc3zg5jogdan2dinkzddvvkalo4dms3ter4tmc1mmjcv2v6zk90nzjfmexat250tfbcddfyt2qzsvm4v3pwbjrhmkjbcktmvu42cm1uetjjctbode0xaxjumxg5elv1y043sxbamko4m2u0bzjqvdhgzgnotjm4tnk3mugwexy4cjlyd3zjb0y3a1vsn1o": {
    "at": "2026-12-18T21:59:58+00:00",
    "channel": "digest",
@@ -6157,6 +6307,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Anthropic hoards AI research power while developers fight back with a licence - Startup Fortune"
+  },
+  "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxnvjrguvjgmtdnblz0rtfrx2lmlugyohvqlvdosw1jcln4atjnbwetufjidkhgbjfox0h3c2rkt2pzmec4zdfddgi4ellcq2jnmlb0qy1ox3o1ul9loxl1mgo2qnn6zjlsqnzzne82sgtuzgtfuklfmmhzlxfzrlhiq2hhww9rmfleujbcthr5bldnuxg4ztrxamtvcdzhmwdrywzpbudscxe": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "OpenAI’s AI-Assisted Mathematical Discovery Claims - Bitcoin Foundation"
   },
   "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxonkvzww5islpva0ppqznjzm9hahnzdnrutfkxckf2cmd2tfhqmln2wvrncuvty2zovkhsykrmtnu3b2zrcvzwbunic2zvtjjsywxjcde2x3m4tkj3wkkxrlhmsvh6qux2dfznr1fmqmjwsuvfa0xpyth0ahf2yuvqoefpugdsajjlujnbtwxlwgeyzmfqetbqahhvufqwwwnhu05otc10nvg": {
    "at": "2026-12-31T06:21:37+00:00",
@@ -6223,6 +6379,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "Anthropic Crosses Two Trillion Dollar Valuation Ahead of Nasdaq-100 Inclusion"
+  },
+  "url:https://news.google.com/rss/articles/cbmirgfbvv95cuxnwxh5d2zyve84cwq3mtnpyze1c3a0vmvuyultq2hvmgdxq3hiqwfuag1mmwrttfnprxdbqlbquuttrdbguuniuzrrbe5uqxc3wg9fvgh5ztnfb19joe1kovrhauzcywr0ag9luutyru52s1l2dhfob3y0ou9mumhhd0jnb3bfzgryzdj2y3jbsgltngrcudjwofjjyxm2qmvbm0dxwu1yu1ltyvnwz2c": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Watch Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag? - Bloomberg"
   },
   "url:https://news.google.com/rss/articles/cbmirgfbvv95cuxpzvr4lxlpehowt3dkouhhrnbqnxzfvvfpszlxyuf1yzbsmnf0es03zmo3ewnguzret1f3oet3rtf2yxdsby1sz0xvcey4vgjhzxvzdmzrujlyoexxmi0zdlnmc0jjdgrpa3jsd1fdcg1nahe3dnbud3fyblr5efbiduzbou5ra25ynwtlytrmekrcc3utv0vly3ftbhpsnul2vnjks0lrdmlmvmviuve": {
    "at": "2026-12-18T21:59:58+00:00",
@@ -6536,6 +6698,12 @@
    "priority": "P1",
    "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
   },
+  "url:https://news.google.com/rss/articles/cbmiz0fvx3lxte5odzvzc0tsoev2njrjyu1dn1hpqxvwehd6bjduodliv2fib3r6snn0bld2wknqx190uwrjvw1mz0psbnz2zwvomkxqrwtuzvnssktznhowyzdxmnpnnziyq25pdlhytzg": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Claude AI chat titles sent to fraud prevention firm could reveal users’ exact words - Hacked.com"
+  },
   "url:https://news.google.com/rss/articles/cbmiz0fvx3lxte5wmhjvwktzc3o4ytbibxr5rufycki2znrjmxretfvlv0jqdvfznzcyx29bduhzmhctb0yxenhxnjbkmk5oveu0werttvdxzlherurvtuyttfq1ym95stc4c3itznvumdg": {
    "at": "2026-12-24T06:05:45+00:00",
    "channel": "digest",
@@ -6603,10 +6771,10 @@
    "title": "Anthropic blocks Claude from assisting with foundational AI pretraining and research"
   },
   "url:https://news.ycombinator.com/item": {
-   "at": "2027-01-01T06:56:13+00:00",
+   "at": "2027-01-01T19:52:32+00:00",
    "channel": "digest",
    "priority": "P3",
-   "title": "Ask HN: Good alternatives to Claude?"
+   "title": "Tell HN: You can't ever change your Anthropic email"
   },
   "url:https://newsbytesapp.com/news/science/xai-unveils-grok-48-with-a-18-trillion-parameter-model/tldr": {
    "at": "2026-12-25T06:01:24+00:00",
@@ -6697,18 +6865,6 @@
    "channel": "digest",
    "priority": "P1",
    "title": "OpenAI unveils GPT‑6.2 Cyber for Daybreak security access"
-  },
-  "url:https://openai.com/index/introducing-gpt-live-1-2": {
-   "at": "2026-12-18T19:09:30+00:00",
-   "channel": "release",
-   "priority": "P1",
-   "title": "GPT-Live-1.2"
-  },
-  "url:https://openai.com/index/market-beyond-your-means": {
-   "at": "2026-12-18T19:09:45+00:00",
-   "channel": "alerts",
-   "priority": "P2",
-   "title": "Market beyond your means"
   },
   "url:https://openai.com/index/next-generation-game-development": {
    "at": "2026-12-21T19:13:37+00:00",
@@ -7021,6 +7177,12 @@
    "channel": "digest",
    "priority": "P2",
    "title": "OpenAI Outlines Research Strategy to Preserve Human Agency Over Agents"
+  },
+  "url:https://sofx.com/anthropic-faces-lawsuit-over-claude-desktop-device-checks-and-data-sharing": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic Faces Lawsuit Over Claude Desktop Device Checks and Data Sharing - The SOFX Report"
   },
   "url:https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop": {
    "at": "2026-12-28T06:31:56+00:00",
@@ -7352,6 +7514,12 @@
    "priority": "P2",
    "title": "Whistleblowers Detail Safety Standard Relaxations at Anthropic and OpenAI"
   },
+  "url:https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training"
+  },
   "url:https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation": {
    "at": "2026-12-19T12:05:42+00:00",
    "channel": "digest",
@@ -7508,6 +7676,12 @@
    "priority": "P1",
    "title": "OpenAI resumes testing of experimental EIM-1 model under more restrictive conditions after internal security incident"
   },
+  "url:https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
+  },
   "url:https://tldr.tech/ai/2026-12-23": {
    "at": "2026-12-23T22:56:38+00:00",
    "channel": "digest",
@@ -7586,6 +7760,12 @@
    "priority": "P2",
    "title": "Deleted Anthropic engineer comments on lethal AI authority spark backlash"
   },
+  "url:https://twitter.com/senerman/status/2138786177440219534": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "SpaceX takes ownership of all inputs to Grok"
+  },
   "url:https://twitter.com/thdxr/status/2138493207973376212": {
    "at": "2027-01-01T06:56:13+00:00",
    "channel": "digest",
@@ -7639,6 +7819,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Developer Uses ChatGPT and Codex to Reverse-Engineer OLED Monitor Firmware"
+  },
+  "url:https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days": {
+   "at": "2027-01-01T19:52:32+00:00",
+   "channel": "digest",
+   "priority": "P3",
+   "title": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days - Wccftech"
   },
   "url:https://wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up": {
    "at": "2026-12-20T12:15:15+00:00",
