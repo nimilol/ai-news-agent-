@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 38
+  "OpenAI API changelog": 39
  },
  "health": {
   "OpenAI API changelog": {
@@ -10040,12 +10040,17 @@
      "It features specialized training on navigation, control fundamentals, and real-world engineering environments from SpaceX and Tesla."
     ]
    },
-   "duplicates": 0,
+   "duplicates": 1,
    "events": [
     {
      "at": "2026-12-31T21:58:17+00:00",
      "note": "not seen in any official catalog before; introduced by: xAI news (announcement)",
      "type": "detected"
+    },
+    {
+     "at": "2027-01-01T02:53:28+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -10054,7 +10059,7 @@
    ],
    "first_detected": "2026-12-31T21:58:17+00:00",
    "id": "xai:grok-5",
-   "last_updated": "2026-12-31T21:58:18+00:00",
+   "last_updated": "2027-01-01T02:53:28+00:00",
    "model_ids": [
     "Grok 5"
    ],
@@ -24326,6 +24331,7 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "a6a8c99a7ab41587",
     "826459b567b196b3",
     "3f93ac9ce1b128e8",
     "e40ad1422d215508",
