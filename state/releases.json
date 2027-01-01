@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 40
+  "OpenAI API changelog": 41
  },
  "health": {
   "OpenAI API changelog": {
@@ -2624,12 +2624,17 @@
      "It can process up to 10 reference images in one request to merge styles, subjects, and backgrounds."
     ]
    },
-   "duplicates": 0,
+   "duplicates": 1,
    "events": [
     {
      "at": "2026-12-30T09:39:56+00:00",
      "note": "not seen in any official catalog before; introduced by: Alibaba Cloud Model Studio new models (listed)",
      "type": "detected"
+    },
+    {
+     "at": "2027-01-01T20:04:16+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -2638,7 +2643,7 @@
    ],
    "first_detected": "2026-12-30T09:39:56+00:00",
    "id": "alibaba:qwen-image-3-5",
-   "last_updated": "2026-12-30T09:39:57+00:00",
+   "last_updated": "2027-01-01T20:04:16+00:00",
    "model_ids": [
     "qwen-image-3.5"
    ],
@@ -10983,45 +10988,6 @@
    },
    "status": "SENT",
    "verification": "OFFICIAL_UPDATE"
-  },
-  "google:gemini-4-live+gemini-4-live-translate|release|d77dba0908": {
-   "attempts": 1,
-   "category": "NEW_MODEL_RELEASE",
-   "created": "2026-12-02T17:36:29+00:00",
-   "id": "google:gemini-4-live+gemini-4-live-translate|release|d77dba0908",
-   "kind": "release",
-   "last_error": null,
-   "log": [
-    "2026-12-02T17:36:31+00:00 SENT: Telegram confirmed message id(s) [1121, 1122]",
-    "2026-12-02T17:36:32+00:00 delivery receipt SENT (message id 1123)"
-   ],
-   "model_name": "Gemini 4 Live + Gemini 4 Live Translate",
-   "parts": [
-    "🚨 <b>NEW AI MODEL RELEASE</b>\n<i>🚨 NEW MODEL RELEASES · 🟠 P1 High</i>\n\n<b>COMPANY:</b>\nGoogle (Gemini)\n\n<b>NEW MODEL:</b>\nGemini 4 Live + Gemini 4 Live Translate\n<code>gemini-4-live</code>, <code>gemini-4-live-translate</code>\n\n<b>RELEASE INFORMATION:</b>\n• Announcement date: 18 November 2026\n• Availability date: 2 December 2026\n• Model category: New model release\n• Availability status: rolling out\n• API access: Google AI Studio and the Gemini Live API\n\n<b>WHAT'S NEW:</b>\n• Gemini 4 Live cuts audio latency by over 3x and introduces adjustable thinking levels.\n• Both models add support for over 2,000 preset voices in Google AI Studio and the Gemini Live API.\n\n<blockquote expandable><b>📘 Explained</b>\n<b>What was introduced:</b> Gemini 4 Live and Gemini 4 Live Translate\n<b>What it actually does:</b> Deliver faster, real-time audio interactions, proactive video analysis, and multi-language speech translation\n<b>What problem it solves:</b> Voice agents forcing a tradeoff between fast models that struggle with complex requests and smart models that leave users waiting\n<b>How it differs from before:</b> Pairs low initial audio latency with adjustable background thinking levels for robust task completion and parallel tool execution\n<b>Who benefits:</b> Developers building voice agents, enterprise users, and consumers using Gemini apps, Search, Meet, and intelligent eyewear\n<b>Why creators and developers should care:</b> It enables real-time conversational agents that can execute background tool calls and reason at high levels without awkward silences.</blockquote>\n\n<b>COMPARISON WITH PREVIOUS MODEL:</b>\nPrevious model: Gemini 3.8 Live (<code>gemini-3.8-live</code>)\nNew model: Gemini 4 Live + Gemini 4 Live Translate (<code>gemini-4-live</code>)\n<i>How the previous model was chosen: named by the company in the announcement — \"ini 4 Live: Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional h\"</i>\n\n<b>🧠 Reasoning</b> <i>(company statement)</i>\n• Previous: 65.1%\n• New: Reaches a 79.6% Tau Voice v2 score at high thinking\n\n<b>🖼 Multimodal</b> <i>(official specs)</i>\n• Previous: in: Text, images, audio · out: Text and audio\n• New: in: Text, images, audio, video · out: Text and audio\n\n<b>📏 Context window</b> <i>(official specs)</i>\n• Previous: 131,072 tokens\n• New: 131,072 tokens\n\n<b>📤 Output limit</b> <i>(official specs)</i>\n• Previous: 65,536 tokens\n• New: 65,536 tokens\n\n<b>⚡ Speed &amp; latency</b> <i>(company statement)</i>\n• Previous: Over a second\n• New: Cuts initial latency down to 0.39 seconds\n\n<b>🌍 Availability</b> <i>(official specs)</i>\n• Previous: listed as available\n• New: listed as available\n\n<b>📈 Benchmarks</b>\n<i>Company-reported (from the official announcement):</i>\n• Tau Voice v2: 79.6% vs 65.1% before\n• Independent: none collected (the agent only reads official sources)\n\n<b>💬 Qualitative claims by the company</b>\n• Gemini 4 Live sits on the Pareto frontier of speed and reasoning quality at high thinking.\n• Gemini 4 Live Translate starts fastest among evaluated models while delivering near-top translation quality.\n<i>(1/2)</i>",
-    "<b>WHAT ACTUALLY IMPROVED:</b>\n• New input types: video <i>(official specs)</i>\n• Tau Voice v2: 79.6% vs 65.1% <i>(company-reported)</i>\n• Gemini 4 Live significantly reduces time to first audio, cutting latency down to 0.39 seconds compared to over a second previously. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n• The model introduces adjustable thinking levels that allow it to handle multi-step reasoning and tool use without slowing down conversational responses. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n• Gemini 4 Live Translate cuts initial translation start time nearly in half while improving accuracy and speaker echo reduction across more than 70 languages. <i>(interpretation by gemini/gemini-flash-lite-latest, from the sources above)</i>\n\n<b>WHAT HAS NOT BEEN ESTABLISHED:</b>\n• No evidence yet for: Architecture / family, Coding, Math &amp; problem-solving, Tool use &amp; agents, API pricing\n• Independent benchmark results\n• Unchanged: Context window unchanged (131,072 tokens); Output limit unchanged (65,536 tokens)\n\n<b>OFFICIAL SOURCES:</b>\n• Original announcement: <a href=\"https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/\">Google DeepMind blog</a>\n• Official documentation: <a href=\"https://aistudio.google.com/docs/changelog.md\">Gemini API release notes</a>\n• Model information / API page: <a href=\"https://aistudio.google.com/docs/models.md\">Gemini API models</a>\n\n<b>WHY THIS MATTERS:</b>\nGemini 4 Live and its translation counterpart bridge the gap between low latency and complex reasoning, allowing developers to build responsive voice agents that handle multi-step tool calls. With new capabilities like proactive video and thousands of preset voices, developers gain powerful primitives for real-time multimodal applications.\n\n<b>💡 CONTENT OPPORTUNITIES</b>\n<i>Based on: Gemini 4 Live + Gemini 4 Live Translate</i>\n<blockquote expandable><b>A. NEWS: Google Announces Gemini 4 Live: 3x Faster Audio &amp; Adjustable Thinking</b>\n<i>Angle:</i> Breaking down the core speed and reasoning upgrades in Gemini 4 Live.\n<i>Why it's interesting:</i> It establishes a new performance baseline for real-time voice agents.\n<i>Research or testing needed:</i> Verify the 0.39s latency claim and test how high thinking levels affect conversational flow.\n\n<b>B. EDUCATION: How to Use Proactive Video and Thinking Levels in Gemini 4 Live</b>\n<i>Angle:</i> A technical walkthrough of setting up proactive video and configuring thinking levels in Google AI Studio.\n<i>Why it's interesting:</i> These are powerful new developer controls for event-driven agent behavior.\n<i>Research or testing needed:</i> Test proactive video triggers and latency impacts under different thinking configurations.\n\n<b>C. ANALYSIS: Gemini 4 Live Translate vs. Previous Generation: Benchmarking Speed and Quality</b>\n<i>Angle:</i> Evaluating the latency reduction and translation accuracy across multiple language pairs.\n<i>Why it's interesting:</i> Real-time speech translation typically suffers from high lag or poor rhythm.\n<i>Research or testing needed:</i> Test translation speed and echo reduction in noisy environments.\n\n<i>Ideas only. You decide what becomes a video or post.</i></blockquote>\n\n<b>VERIFICATION:</b>\nOFFICIAL CONFIRMED\n<i>not seen in any official catalog before; introduced by: Google DeepMind blog (announcement), Google Gemini blog (announcement), Gemini API release notes (changelog), Gemini API models (listed), Gemini API model list (listed)</i>\n<i>AI reading by gemini/gemini-flash-lite-latest; 2 unsupported AI statements discarded</i>\n\n<b>DELIVERY:</b>\nPending Telegram confirmation.\n<i>(2/2)</i>"
-   ],
-   "priority": "P1",
-   "receipt": {
-    "at": "2026-12-02T17:36:32+00:00",
-    "message_id": 1123,
-    "status": "SENT"
-   },
-   "release_id": "google:gemini-4-live+gemini-4-live-translate",
-   "sent_at": "2026-12-02T17:36:31+00:00",
-   "sent_parts": {
-    "0": {
-     "at": "2026-12-02T17:36:31+00:00",
-     "message_id": 1121,
-     "telegram_date": 1796232990
-    },
-    "1": {
-     "at": "2026-12-02T17:36:31+00:00",
-     "message_id": 1122,
-     "telegram_date": 1796232991
-    }
-   },
-   "status": "SENT",
-   "verification": "OFFICIAL_CONFIRMED"
   },
   "google:gemini-4-live@MODEL_AVAILABILITY:2026-12|update|7d4d67d37f": {
    "attempts": 1,
@@ -24331,6 +24297,7 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "304df4f98ff7299a",
     "a6a8c99a7ab41587",
     "826459b567b196b3",
     "3f93ac9ce1b128e8",
