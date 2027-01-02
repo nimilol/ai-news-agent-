@@ -10304,6 +10304,11 @@
    "alibaba:qwen-4": "2026-12-05",
    "alibaba:qwen-audio-3-1-live": "2026-11-28",
    "alibaba:qwen-audio-3-1-understanding": "2026-12-13",
+   "alibaba:qwen-audio-4-asr": "2027-01-02",
+   "alibaba:qwen-audio-4-asr-streaming": "2027-01-02",
+   "alibaba:qwen-audio-4-live": "2027-01-02",
+   "alibaba:qwen-audio-4-tts": "2027-01-02",
+   "alibaba:qwen-image-3-5": "2027-01-02",
    "anthropic:claude-opus-5-6": "2026-12-26",
    "google:gemini-4-live+gemini-4-live-translate": "2026-12-05",
    "google:gemini-4-neon": "2026-11-21",
@@ -10323,7 +10328,9 @@
    "openai:gpt-6-2-sol": "2026-11-21",
    "openai:gpt-6-3-astra": "2026-12-13",
    "openai:gpt-live-1-1": "2026-11-21",
-   "openai:gpt-live-1-2": "2026-12-19"
+   "openai:gpt-live-1-2": "2026-12-19",
+   "xai:grok-5": "2027-01-02",
+   "xai:grok-5-beta": "2027-01-02"
   }
  },
  "outbox": {
