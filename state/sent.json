@@ -138,12 +138,6 @@
    "priority": "P2",
    "title": "OpenAI Recruits for Physical Retail Strategy with Roles Up to $423,000"
   },
-  "title:000 43 agents anthropic bureaucratic causes finds gridlock internal swarm": {
-   "at": "2026-12-19T12:05:42+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Finds Swarm of 43,000 Internal Agents Causes Bureaucratic Gridlock"
-  },
   "title:000-word 31 agents eim-1 going openai publishes report rogue": {
    "at": "2026-12-24T22:56:44+00:00",
    "channel": "digest",
@@ -612,12 +606,6 @@
    "priority": "P3",
    "title": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers. - The Motley Fool"
   },
-  "title:3 astra dominates exploits gpt-6.3 simulation vending vending-bench": {
-   "at": "2026-12-19T12:05:42+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "GPT-6.3 Astra Exploits Vending Simulation, Dominates New Vending-Bench 3"
-  },
   "title:3.6t 35 done grok model musk north says tesla training": {
    "at": "2027-01-01T19:52:32+00:00",
    "channel": "digest",
@@ -929,6 +917,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI’s Skydive exposes a blind spot in enterprise access controls - SC Media"
+  },
+  "title:accidental anthropic data discloses sharing sift user": {
+   "at": "2027-01-02T13:43:55+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic discloses accidental user data sharing with Sift"
   },
   "title:across apis elevated errors latency several": {
    "at": "2026-12-20T05:00:30+00:00",
@@ -2640,12 +2634,6 @@
    "priority": "P2",
    "title": "Analysts forecast Anthropic stock surge to $200"
   },
-  "url:https://beinsure.com/news/anthropics-internal-ai-agents-create-gridlock": {
-   "at": "2026-12-19T12:05:42+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "Anthropic Finds Swarm of 43,000 Internal Agents Causes Bureaucratic Gridlock"
-  },
   "url:https://benzinga.com/crypto/cryptocurrency/26/12/64395893/anthropics-claude-finds-bitcoins-post-quantum-key-upgrade-tough-to-crack": {
    "at": "2026-12-23T06:03:04+00:00",
    "channel": "digest",
@@ -3236,11 +3224,6 @@
    "priority": "P3",
    "title": "Anthropic's Crypto-Notes"
   },
-  "url:https://github.com/anthropics/rattle": {
-   "at": "2026-12-19T09:32:36+00:00",
-   "channel": "discovery",
-   "title": "anthropics/rattle"
-  },
   "url:https://github.com/anthropics/skills": {
    "at": "2027-01-02T06:56:26+00:00",
    "channel": "discovery",
@@ -3260,11 +3243,6 @@
    "at": "2026-12-22T19:35:08+00:00",
    "channel": "discovery",
    "title": "Arize-ai/phoenix"
-  },
-  "url:https://github.com/asgeirtj/system_prompts_leaks": {
-   "at": "2026-12-19T09:32:36+00:00",
-   "channel": "discovery",
-   "title": "asgeirtj/system_prompts_leaks"
   },
   "url:https://github.com/ashlrai/spool": {
    "at": "2027-01-01T23:58:23+00:00",
@@ -3365,11 +3343,6 @@
    "at": "2026-12-25T18:57:38+00:00",
    "channel": "discovery",
    "title": "bubugx/lumo"
-  },
-  "url:https://github.com/bulaofen0036-coder/tia_portal_openness_mcp": {
-   "at": "2026-12-19T09:32:36+00:00",
-   "channel": "discovery",
-   "title": "bulaofen0036-coder/TIA_Portal_Openness_MCP"
   },
   "url:https://github.com/bytepioneer-ai/codex-host": {
    "at": "2026-12-23T01:34:16+00:00",
@@ -3620,11 +3593,6 @@
    "at": "2026-12-22T02:48:06+00:00",
    "channel": "discovery",
    "title": "foryourhealth111-pixel/Vibe-Skills"
-  },
-  "url:https://github.com/fossasia/arnstack": {
-   "at": "2026-12-19T09:32:36+00:00",
-   "channel": "discovery",
-   "title": "fossasia/arnstack"
   },
   "url:https://github.com/fournarin/claymation": {
    "at": "2026-12-29T23:51:22+00:00",
@@ -4088,11 +4056,6 @@
    "channel": "discovery",
    "title": "microsoft/prompty"
   },
-  "url:https://github.com/microsoft/sparbliterate": {
-   "at": "2026-12-19T09:32:36+00:00",
-   "channel": "discovery",
-   "title": "microsoft/Sparbliterate"
-  },
   "url:https://github.com/microsoft/terraform-provider-sreagent": {
    "at": "2026-12-28T01:27:49+00:00",
    "channel": "discovery",
@@ -4434,11 +4397,6 @@
    "channel": "discovery",
    "title": "sergebulaev/linkedin-skills"
   },
-  "url:https://github.com/shanraisshan/claude-code-best-practice": {
-   "at": "2026-12-19T09:32:36+00:00",
-   "channel": "discovery",
-   "title": "shanraisshan/claude-code-best-practice"
-  },
   "url:https://github.com/shawtim/gemini-app2api": {
    "at": "2026-12-25T01:33:35+00:00",
    "channel": "discovery",
@@ -4458,11 +4416,6 @@
    "at": "2026-12-31T23:51:48+00:00",
    "channel": "discovery",
    "title": "sidharthrajaram/walle"
-  },
-  "url:https://github.com/simonlin1212/tradingagents-astock": {
-   "at": "2026-12-19T09:32:36+00:00",
-   "channel": "discovery",
-   "title": "simonlin1212/TradingAgents-astock"
   },
   "url:https://github.com/snailsploit/claude-red": {
    "at": "2026-12-20T19:27:45+00:00",
@@ -4558,11 +4511,6 @@
    "at": "2026-12-28T01:27:49+00:00",
    "channel": "discovery",
    "title": "tensorpass/aiconnect"
-  },
-  "url:https://github.com/the-open-agent/openagent": {
-   "at": "2026-12-19T09:32:36+00:00",
-   "channel": "discovery",
-   "title": "the-open-agent/openagent"
   },
   "url:https://github.com/the-shop/mitnc": {
    "at": "2026-12-19T17:05:05+00:00",
@@ -5726,6 +5674,12 @@
    "priority": "P3",
    "title": "Anthropic Says It Mistakenly Shared User Data with Vendor - The Information"
   },
+  "url:https://news.google.com/rss/articles/cbmilafbvv95cuxoy1uycs1hvg52txd6q1fumznknzexmutzb0nzb0owtzfktmnazxrqu1bqrdvwyzn6otjay3lkzew1vw1rwdhmmk5qr0zfwvvwafa2ytzqukvkq05watfxzlnxlvdgmjbqbxvnbjdwbnatvjhvnxnibkfdyi1mrwhsvzz6t2lvee1zvfjvcjdqswzlbm5z": {
+   "at": "2027-01-02T13:43:55+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic discloses accidental user data sharing with Sift"
+  },
   "url:https://news.google.com/rss/articles/cbmilafbvv95cuxpztawotlndhnxodn5auc2oum0bnjvwe01x09bdc15tvp0nzzfmdvizwtzbgzlwe5swmjozlhkx2pyafpvtxdvwgpurzf2aw1xbmhbstlnwmnwq2hjrdlvvmzmekpqz1dcsehqtjjwvehvtmjfyvlrmffoslnav2f2as1hakg0strhywphwufnxzy1eg5s": {
    "at": "2026-12-30T19:33:47+00:00",
    "channel": "digest",
@@ -6223,6 +6177,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "Z.ai releases GLM-5.4 weights, giving developers a 780 GB self-hosting option - Superpower Daily"
+  },
+  "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxovxownmrrrvprd2zjqm4wsw55b0nytnhuevz4n3d0be83bwjpc2ntow5su05qwu9snhc3nzzjrurlv2gxr1f2d29lovjpqux6q3kxejrpqmdezhdoalrsuegtnzfwqxoxend2thjmrgrqzdhnchfpamvmagw4afdbzhrrow0tvxztmue5x294c1rmulqwcxlddjbhnllnevcxnfzrufnqtvbvckjqww5v": {
+   "at": "2027-01-02T13:43:55+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic discloses accidental user data sharing with Sift"
   },
   "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxpt2tvsmjlmef0n2juu0lrdxlndnjlevfmvfita2vtckpcvepsr1fjvmxarvm4qzq5nffrn1niug5qvjhnykn5utdkmun3negxee13vvdkuuo4vffwnzuzzv9hn1nlbmm1ymj5mzf2vjktofd0qvdhu0rar19ievn1r0ctrdjsnwzhv2y3v0hrzuz1umluu2nrruxmywywrxh5cgleakfhektamvfkry1z": {
    "at": "2026-12-23T06:03:04+00:00",
@@ -7280,12 +7240,6 @@
    "priority": "P3",
    "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training"
   },
-  "url:https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation": {
-   "at": "2026-12-19T12:05:42+00:00",
-   "channel": "digest",
-   "priority": "P1",
-   "title": "GPT-6.3 Astra Exploits Vending Simulation, Dominates New Vending-Bench 3"
-  },
   "url:https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop": {
    "at": "2026-12-24T13:53:18+00:00",
    "channel": "digest",
@@ -7555,6 +7509,12 @@
    "channel": "digest",
    "priority": "P3",
    "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture - Unite.AI"
+  },
+  "url:https://unn.ua/news/anthropic-accidentally-shared-claude-users-data-with-a-third-party-company-what-we-know": {
+   "at": "2027-01-02T13:43:55+00:00",
+   "channel": "digest",
+   "priority": "P1",
+   "title": "Anthropic discloses accidental user data sharing with Sift"
   },
   "url:https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass": {
    "at": "2026-12-24T22:56:44+00:00",
