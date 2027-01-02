@@ -3961,6 +3961,11 @@
    "channel": "discovery",
    "title": "littleshell112/MemDock"
   },
+  "url:https://github.com/lmnr-ai/lmnr": {
+   "at": "2027-01-02T16:33:02+00:00",
+   "channel": "discovery",
+   "title": "lmnr-ai/lmnr"
+  },
   "url:https://github.com/lucaisgrowing/muse-switcher": {
    "at": "2026-12-29T23:51:22+00:00",
    "channel": "discovery",
@@ -4337,6 +4342,11 @@
    "channel": "discovery",
    "title": "redai-studio/Relax"
   },
+  "url:https://github.com/rhesis-ai/rhesis": {
+   "at": "2027-01-02T16:33:02+00:00",
+   "channel": "discovery",
+   "title": "rhesis-ai/rhesis"
+  },
   "url:https://github.com/rohitg00/awesome-claude-code-toolkit": {
    "at": "2026-12-21T21:15:41+00:00",
    "channel": "discovery",
@@ -4356,6 +4366,11 @@
    "at": "2027-01-01T07:25:22+00:00",
    "channel": "discovery",
    "title": "RunMaestro/Maestro"
+  },
+  "url:https://github.com/rust-mcp-stack/rust-mcp-sdk": {
+   "at": "2027-01-02T16:33:02+00:00",
+   "channel": "discovery",
+   "title": "rust-mcp-stack/rust-mcp-sdk"
   },
   "url:https://github.com/rustyardorg/rustyard": {
    "at": "2026-12-28T22:51:58+00:00",
@@ -4432,6 +4447,11 @@
    "channel": "discovery",
    "title": "spences10/mcp-omnisearch"
   },
+  "url:https://github.com/sresarehumantoo/artex-cc": {
+   "at": "2027-01-02T16:33:02+00:00",
+   "channel": "discovery",
+   "title": "sresarehumantoo/ARTEX-CC"
+  },
   "url:https://github.com/stablyai/orca": {
    "at": "2026-12-24T19:04:44+00:00",
    "channel": "discovery",
@@ -4441,6 +4461,11 @@
    "at": "2027-01-02T06:56:26+00:00",
    "channel": "discovery",
    "title": "stacklok/toolhive"
+  },
+  "url:https://github.com/stanfordnlp/dspy": {
+   "at": "2027-01-02T16:33:02+00:00",
+   "channel": "discovery",
+   "title": "stanfordnlp/dspy"
   },
   "url:https://github.com/stanislavv01/pdfctx": {
    "at": "2026-12-25T10:57:24+00:00",
@@ -4548,10 +4573,20 @@
    "channel": "discovery",
    "title": "TIGER-AI-Lab/WebsiteBench"
   },
+  "url:https://github.com/timothywarner-org/claude-code": {
+   "at": "2027-01-02T16:33:02+00:00",
+   "channel": "discovery",
+   "title": "timothywarner-org/claude-code"
+  },
   "url:https://github.com/tky-27/gemini-web-bridge": {
    "at": "2026-12-23T19:15:19+00:00",
    "channel": "discovery",
    "title": "TKY-27/gemini-web-bridge"
+  },
+  "url:https://github.com/toni-sm/skrl": {
+   "at": "2027-01-02T16:33:02+00:00",
+   "channel": "discovery",
+   "title": "Toni-SM/skrl"
   },
   "url:https://github.com/trailhq/trail-code": {
    "at": "2026-12-30T23:58:28+00:00",
@@ -4592,6 +4627,11 @@
    "at": "2026-12-29T23:51:22+00:00",
    "channel": "discovery",
    "title": "VisionAIx/agentrypoint"
+  },
+  "url:https://github.com/vladimir-human/ru-marketplace-mcp": {
+   "at": "2027-01-02T16:33:02+00:00",
+   "channel": "discovery",
+   "title": "Vladimir-Human/ru-marketplace-mcp"
   },
   "url:https://github.com/vllm-project/vllm": {
    "at": "2026-12-24T01:39:51+00:00",
