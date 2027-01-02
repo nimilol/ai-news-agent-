@@ -710,7 +710,7 @@
   }
  ],
  "failures": {
-  "OpenAI API changelog": 43
+  "OpenAI API changelog": 44
  },
  "health": {
   "OpenAI API changelog": {
@@ -5144,7 +5144,7 @@
      "Introduces four scalable thinking levels (low, medium, default high, and xhigh) to control intelligence and token spend."
     ]
    },
-   "duplicates": 2,
+   "duplicates": 3,
    "events": [
     {
      "at": "2026-11-18T14:16:23+00:00",
@@ -5165,6 +5165,11 @@
      "at": "2026-12-27T06:00:12+00:00",
      "note": "TestingCatalog (early signal)",
      "type": "duplicate"
+    },
+    {
+     "at": "2027-01-02T15:30:20+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -5177,7 +5182,7 @@
    ],
    "first_detected": "2026-11-18T14:16:23+00:00",
    "id": "google:gemini-4-neon",
-   "last_updated": "2026-12-27T06:00:12+00:00",
+   "last_updated": "2027-01-02T15:30:20+00:00",
    "model_ids": [
     "gemini-4-neon"
    ],
@@ -10045,7 +10050,7 @@
      "It features specialized training on navigation, control fundamentals, and real-world engineering environments from SpaceX and Tesla."
     ]
    },
-   "duplicates": 1,
+   "duplicates": 2,
    "events": [
     {
      "at": "2026-12-31T21:58:17+00:00",
@@ -10056,6 +10061,11 @@
      "at": "2027-01-01T02:53:28+00:00",
      "note": "TestingCatalog (early signal)",
      "type": "duplicate"
+    },
+    {
+     "at": "2027-01-02T15:30:20+00:00",
+     "note": "TestingCatalog (early signal)",
+     "type": "duplicate"
     }
    ],
    "fingerprints": [
@@ -10064,7 +10074,7 @@
    ],
    "first_detected": "2026-12-31T21:58:17+00:00",
    "id": "xai:grok-5",
-   "last_updated": "2027-01-01T02:53:28+00:00",
+   "last_updated": "2027-01-02T15:30:20+00:00",
    "model_ids": [
     "Grok 5"
    ],
@@ -24297,6 +24307,8 @@
   "TestingCatalog (early signal)": {
    "initialized": true,
    "seen": [
+    "292d9764718dc710",
+    "81600c46566d1d1f",
     "304df4f98ff7299a",
     "a6a8c99a7ab41587",
     "826459b567b196b3",
