@@ -3241,6 +3241,11 @@
    "channel": "discovery",
    "title": "anthropics/rattle"
   },
+  "url:https://github.com/anthropics/skills": {
+   "at": "2027-01-02T06:56:26+00:00",
+   "channel": "discovery",
+   "title": "anthropics/skills"
+  },
   "url:https://github.com/antirez/ds4": {
    "at": "2026-12-22T19:35:08+00:00",
    "channel": "discovery",
@@ -3285,6 +3290,11 @@
    "at": "2026-12-27T19:58:53+00:00",
    "channel": "discovery",
    "title": "AutonomOps/OpenDevv"
+  },
+  "url:https://github.com/autonomous-ai/openharness": {
+   "at": "2027-01-02T06:56:26+00:00",
+   "channel": "discovery",
+   "title": "autonomous-ai/openharness"
   },
   "url:https://github.com/azure-samples/ai-gateway": {
    "at": "2026-12-19T21:33:59+00:00",
@@ -3421,10 +3431,20 @@
    "channel": "discovery",
    "title": "cloveric/tarobird"
   },
+  "url:https://github.com/colombo-77/trapman": {
+   "at": "2027-01-02T06:56:26+00:00",
+   "channel": "discovery",
+   "title": "colombo-77/Trapman"
+  },
   "url:https://github.com/comfy-org/comfy-mcp": {
    "at": "2026-12-31T17:26:32+00:00",
    "channel": "discovery",
    "title": "Comfy-Org/comfy-mcp"
+  },
+  "url:https://github.com/conductor-oss/conductor": {
+   "at": "2027-01-02T06:56:26+00:00",
+   "channel": "discovery",
+   "title": "conductor-oss/conductor"
   },
   "url:https://github.com/coplaydev/unity-mcp": {
    "at": "2026-12-30T23:58:28+00:00",
@@ -3470,6 +3490,11 @@
    "at": "2026-12-31T17:26:32+00:00",
    "channel": "discovery",
    "title": "DeadInternetStudios/wet-pixels"
+  },
+  "url:https://github.com/deenukhan/animation-styles": {
+   "at": "2027-01-02T06:56:26+00:00",
+   "channel": "discovery",
+   "title": "deenukhan/animation-styles"
   },
   "url:https://github.com/deepseek-ai/3fs": {
    "at": "2026-12-21T11:01:57+00:00",
@@ -4073,6 +4098,11 @@
    "channel": "discovery",
    "title": "microsoft/terraform-provider-sreagent"
   },
+  "url:https://github.com/mlflow/mlflow": {
+   "at": "2027-01-02T06:56:26+00:00",
+   "channel": "discovery",
+   "title": "mlflow/mlflow"
+  },
   "url:https://github.com/mnemon-dev/mnemon": {
    "at": "2026-12-20T19:27:45+00:00",
    "channel": "discovery",
@@ -4122,6 +4152,11 @@
    "at": "2026-12-23T10:38:31+00:00",
    "channel": "discovery",
    "title": "nanafy/memhole"
+  },
+  "url:https://github.com/nassim-arifette/mobile-runner": {
+   "at": "2027-01-02T06:56:26+00:00",
+   "channel": "discovery",
+   "title": "nassim-arifette/mobile-runner"
   },
   "url:https://github.com/navadeep0508/kryth": {
    "at": "2026-12-31T23:51:48+00:00",
@@ -4448,6 +4483,11 @@
    "at": "2026-12-24T19:04:44+00:00",
    "channel": "discovery",
    "title": "stablyai/orca"
+  },
+  "url:https://github.com/stacklok/toolhive": {
+   "at": "2027-01-02T06:56:26+00:00",
+   "channel": "discovery",
+   "title": "stacklok/toolhive"
   },
   "url:https://github.com/stanislavv01/pdfctx": {
    "at": "2026-12-25T10:57:24+00:00",
